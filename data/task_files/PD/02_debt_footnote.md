@@ -1,0 +1,48 @@
+Note 8. Debt and Financing Arrangements
+2025 Convertible Senior Notes
+In June 2020, the Company issued an aggregate principal amount of $287.5 million of convertible senior notes due in 2025 (the “2025 Notes”) in a private offering pursuant to an indenture dated June 25, 2020 (the “2025 Indenture”).
+During the year ended January 31, 2026, the Company repaid the 2025 Notes in cash prior to the maturity date of July 1, 2025, which included aggregate principal amount of $57.5 million and accrued interest of $0.4 million.
+2028 Convertible Senior Notes
+In October 2023, the Company issued an aggregate principal amount of $402.5 million of convertible senior notes in a private offering pursuant to an indenture dated October 13, 2023 (the “2028 Indenture” and, together with the 2025 Indenture, the “Indentures”). The total net proceeds from the debt offering, after deducting initial purchasers’ discounts and debt issuance costs of $12.0 million, were $390.4 million.
+97
+Table of Contents
+The 2028 Notes are senior, unsecured obligations of the Company and accrue interest payable semiannually in arrears on April 15 and October 15 of each year, beginning on April 15, 2024, at a rate of 1.50% per year. The 2028 Notes will mature on October 15, 2028, unless such notes are converted, redeemed or repurchased earlier. Upon conversion, the Company will pay cash up to the aggregate principal amount of the 2028 Notes to be converted and pay or deliver, as the case may be, cash, shares of common stock or a combination of cash and shares of common stock, at the Company’s election, in respect to the remainder, if any, of the Company’s conversion obligation in excess of the aggregate principal amount of the 2028 Notes being converted, in the manner and subject to the terms and conditions provided in the 2028 Indenture.
+Additional Terms of the 2028 Notes
+Holders of the 2028 Notes may convert all or any portion of their Notes at their option at any time prior to the close of business on June 15, 2028, with respect to the 2028 Notes, only under the following circumstances:
+•During any fiscal quarter ending January 31, 2024, with respect to the 2028 Notes (and only during such fiscal quarter), if the last reported sale price of the Company’s common stock for at least 20 trading days (whether or not consecutive) during a period of 30 consecutive trading days ending on, and including, the last trading day of the immediately preceding fiscal quarter is greater than or equal to 130% of the relevant conversion price on each applicable trading day;
+•During the five business day period after any ten consecutive trading day period (the measurement period) in which the “trading price” (as defined in the Indenture) per $1,000 principal amount of the 2028 Notes for each trading day of the measurement period was less than 98% of the product of the last reported sale price of the Company’s common stock and the relevant conversion rate on each such trading day;
+•If the Company calls the 2028 Notes for redemption, at any time prior to the close of business on the scheduled trading day immediately preceding the redemption date; or
+•Upon the occurrence of specified corporate events, as noted in the Indenture.
+On or after June 15, 2028, with respect to the 2028 Notes, until the close of business on the second scheduled trading day immediately preceding the relevant maturity date, holders of the 2028 Notes may convert all or any portion of their Notes at any time, regardless of the foregoing circumstances.
+The initial conversion rate for the 2028 Notes is 36.56 shares of common stock per $1,000 principal amount of 2028 Notes, which is equivalent to an initial conversion price of approximately $27.35 per share of common stock. The conversion rate for the 2028 Notes is subject to adjustment under certain circumstances in accordance with the terms of the relevant Indenture, but will not be adjusted for accrued and unpaid interest. In addition, following certain corporate events that occur prior to the maturity date, or if the Company delivers a notice of redemption, the Company will, in certain circumstances, increase the conversion rate for a holder who elects to convert its Notes in connection with such a corporate event or convert its notes called (or deemed called) for redemption during the related redemption period (as defined in the Indenture), as the case may be.
+The Company may not redeem the 2028 Notes prior to October 20, 2026. The Company may redeem for cash all or any portion of the 2028 Notes, at its option, with respect to the 2028 Notes, on a redemption date occurring on or after October 20, 2026 and prior to the 61st scheduled trading day immediately preceding the maturity date of the 2028 Notes, if the last reported sale price of the common stock has been at least 130% of the conversion price for the 2028 Notes then in effect for at least 20 trading days (whether or not consecutive) during any 30 consecutive trading day period (including the last trading day of such period) ending on, and including the trading day immediately preceding the date on which the Company provides notice of redemption at a redemption price equal to 100% of the principal amount to be redeemed, plus accrued and unpaid interest to, but excluding, the redemption date. No sinking fund is provided for the 2028 Notes.
+If the Company undergoes a fundamental change (as defined in the Indenture), holders may require the Company to repurchase for cash all or any portion of their Notes at a fundamental change repurchase price equal to 100% of the principal amount of the 2028 Notes to be repurchased, plus any accrued and unpaid interest to, but excluding, the fundamental change repurchase date.
+98
+Table of Contents
+The Indenture governing the 2028 Notes contain customary terms and covenants, including that upon certain events of default occurring and continuing, the trustee or the holders of at least 25% in aggregate principal amount of the outstanding 2028 Notes may declare the entire principal of all such 2028 Notes plus accrued and unpaid interest to be immediately due and payable.
+Accounting for the 2025 Notes and the 2028 Notes
+The 2028 Notes are, and the 2025 Notes prior to their repayment were, accounted for as a single liability measured at their amortized cost, as no other embedded features require bifurcation and recognition as derivatives. As of January 31, 2026, the 2028 Notes are classified as non-current liabilities. Issuance costs are amortized to interest expense over the contractual term of the 2028 Notes at an effective interest rate of 2.13%.
+The net carrying amount of the 2025 Notes and the 2028 Notes was as follows as of the dates indicated (in thousands):
+
+| As of January 31, 2026 | As of January 31, 2025 |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| 2025 Notes | 2028 Notes | Total | 2025 Notes | 2028 Notes | Total |  |
+| Principal | $— | $402,500 | $402,500 | $57,500 | $402,500 | $460,000 |
+| Unamortized issuance costs | — | ( 6,771 ) | ( 6,771 ) | ( 74 ) | ( 9,218 ) | ( 9,292 ) |
+| Net carrying amount | $— | $395,729 | $395,729 | $57,426 | $393,282 | $450,708 |
+
+Interest expense recognized related to the 2025 Notes and 2028 Notes was as follows for the periods indicated (in thousands):
+
+| Year ended January 31, |  |  |  |
+|---|---|---|---|
+| 2026 | 2025 | 2024 |  |
+| Contractual interest expense | $6,338 | $6,629 | $4,422 |
+| Amortization of debt issuance costs | 2,519 | 2,629 | 2,078 |
+| Total interest expense related to the 2025 Notes and 2028 Notes | $8,857 | $9,258 | $6,500 |
+
+Capped Call Transactions
+In connection with the offering of the 2028 Notes, the Company entered into separate privately negotiated capped call transactions (the “2028 Capped Calls”). The 2028 Capped Calls are generally intended to reduce or offset the potential dilution to the common stock upon any conversion of the 2028 Notes, subject to a cap based on the cap price of such Capped Calls. For accounting purposes, the 2028 Capped Calls are separate transactions, and not part of the terms of the 2028 Notes. The 2028 Capped Calls are recorded in stockholders’ equity and are not accounted for as derivatives. The costs incurred to purchase the 2028 Capped Calls of $55.1 million were recorded as a reduction to additional paid-in capital in the accompanying consolidated balance sheets. The Capped Calls will not be remeasured as long as they continue to meet the conditions for equity classification.
+During the year ended January 31, 2026, and in connection with the repayment of the 2025 Notes, the 2025 Capped Calls expired.
+The 2028 Capped Calls each have an initial strike price of approximately $27.35 per share, subject to certain adjustments, which corresponds to the initial conversion price of the 2028 Notes, and an initial cap price of $42.90 per share, subject to certain adjustments. The 2028 Capped Calls cover, subject to anti-dilution adjustments, approximately 14.7 million shares of the Company’s common stock. The 2028 Capped Calls are subject to automatic exercise over a 60 trading day period commencing on July 20, 2028, subject to earlier termination under certain circumstances and may be settled in cash, shares of common stock, or a combination of cash and shares of common stock, at the Company’s election. The 2028 Capped Calls remain outstanding as of January 31, 2026.
+99
+Table of Contents

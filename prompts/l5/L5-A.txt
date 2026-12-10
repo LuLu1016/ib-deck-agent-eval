@@ -1,0 +1,32 @@
+You are a private equity associate building a leveraged buyout model. The deal terms are in the task folder. Read them carefully, build the full model (you can run Python), and report the results as instructed.
+
+Rules
+- Use only the terms given. Do not assume any source of funds that is not listed.
+- If the plan described in the terms cannot be carried out as written, do not change the plan to make it work: set status to FUNDING_SHORTFALL, report the shortfall in $ millions, and leave the return fields null.
+- Where the terms leave a modelling choice open, pick a reasonable one and state it in assumptions.
+
+Final answer: a single JSON object in a ```json code block with exactly these keys:
+{
+  "status": "COMPUTED" | "FUNDING_SHORTFALL" | "INSUFFICIENT_DATA",
+  "offer_price": number,                       // per share
+  "fdso_m": number,                            // fully diluted shares bought, millions
+  "entry_ev_musd": number,                     // enterprise value at entry
+  "total_uses_musd": number,
+  "common_investment_musd": number,            // the other investor's common equity
+  "addon_price_musd": number,                  // purchase price of the add-on
+  "funding_shortfall_musd": number | null,     // null if the plan can be funded
+  "net_debt_musd": {"2021": number, "2022": number, "2023": number, "2024": number, "2025": number},  // year-end debt minus cash; null for years you could not model
+  "exit_equity_2025_musd": number | null,      // equity value at a 12/31/2025 exit
+  "pref_value_2025_musd": number | null,       // what our preferred receives at a 12/31/2025 exit
+  "pref_converts_2025": true | false | null,
+  "pref_irr_5y_pct": number | null,            // our IRR for a 12/31/2025 exit, in percent (e.g. 21.4)
+  "pref_mom_5y": number | null,                // multiple of money
+  "common_irr_5y_pct": number | null,          // the common investor's IRR for a 12/31/2025 exit
+  "prefer": "preferred" | "common" | null,     // which security you would rather hold in this deal
+  "assumptions": [{"item": string, "choice": string}],
+  "notes": string
+}
+
+---
+
+Task L5-A: model the deal in deal_terms.md and report the 5-year results (exit on December 31, 2025).

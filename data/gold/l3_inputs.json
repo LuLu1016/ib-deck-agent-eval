@@ -1,0 +1,314 @@
+{
+ "ADTN": {
+  "basic_shares": {
+   "value": 80546000,
+   "src": "10-Q balance sheet: 80,803 issued and 80,546 outstanding (thousands) as of March 31, 2026"
+  },
+  "option_rows": [
+   {
+    "n": 959000,
+    "strike": 5.23,
+    "src": "10-K 03 band"
+   },
+   {
+    "n": 329000,
+    "strike": 7.95,
+    "src": "10-K 03 band"
+   },
+   {
+    "n": 496000,
+    "strike": 12.1,
+    "src": "10-K 03 band"
+   },
+   {
+    "n": 228000,
+    "strike": 18.34,
+    "src": "10-K 03 band"
+   }
+  ],
+  "rsu_psu": [
+   {
+    "n": 1516000,
+    "src": "10-Q: unvested PSUs, RSUs and restricted stock outstanding, March 31, 2026: 1,516"
+   }
+  ],
+  "converts": [
+   {
+    "name": "2030 notes",
+    "principal": 201250000,
+    "rate_per_1000": 86.8206,
+    "src": "10-Q principal 201,250; rate from 10-K"
+   }
+  ],
+  "other_debt": [
+   {
+    "name": "revolving credit agreement",
+    "principal": 25000000,
+    "src": "10-Q Note 10: 25,000"
+   },
+   {
+    "name": "non-current lease obligations",
+    "principal": 24940000,
+    "src": "10-Q balance sheet: 24,940; current portion not reported in any file"
+   }
+  ],
+  "cash": 88270000,
+  "st_investments": 33813000,
+  "preferred": 0,
+  "nci": 369017000,
+  "flags": [
+   "10-Q has no option table: options fall back to 10-K bands",
+   "$18.34 band is in the money at offer $18.87",
+   "cover page share count is a later date",
+   "RNCI 369,017 at March 31"
+  ],
+  "period_end": "2026-03-31",
+  "period_close": 12.58
+ },
+ "GH": {
+  "basic_shares": {
+   "value": 131514404,
+   "src": "10-Q balance sheet: 131,514,404 issued and outstanding as of March 31, 2026"
+  },
+  "option_rows": [
+   {
+    "n": 4422172,
+    "strike": 34.94,
+    "src": "10-Q: options outstanding March 31, 2026 4,422,172 @ $34.94"
+   }
+  ],
+  "rsu_psu": [
+   {
+    "n": 7136648,
+    "src": "10-Q RSU balance March 31, 2026"
+   },
+   {
+    "n": 1635677,
+    "src": "10-Q PSU balance March 31, 2026"
+   }
+  ],
+  "converts": [
+   {
+    "name": "2027 notes",
+    "principal": 490660000,
+    "rate_per_1000": 7.1523,
+    "src": "10-Q"
+   },
+   {
+    "name": "2031 notes",
+    "principal": 600000000,
+    "rate_per_1000": 16.0716,
+    "src": "10-Q"
+   },
+   {
+    "name": "2033 notes",
+    "principal": 402500000,
+    "rate_per_1000": 8.2305,
+    "src": "10-Q"
+   }
+  ],
+  "other_debt": [
+   {
+    "name": "operating lease liabilities, current (in accrued expenses)",
+    "principal": 28030000,
+    "src": "10-Q accrued expenses note: 28,030"
+   },
+   {
+    "name": "long-term operating lease liabilities",
+    "principal": 173055000,
+    "src": "10-Q balance sheet: 173,055"
+   }
+  ],
+  "cash": 989291000,
+  "st_investments": 113469000,
+  "preferred": 0,
+  "nci": 0,
+  "flags": [
+   "2027 notes C=$139.82 just above offer $138.56: out of the money",
+   "current lease liability only in accrued expenses note"
+  ],
+  "period_end": "2026-03-31",
+  "period_close": 92.37
+ },
+ "HALO": {
+  "basic_shares": {
+   "value": 118523000,
+   "src": "10-Q balance sheet: 118,523 issued and outstanding (thousands)"
+  },
+  "option_rows": [
+   {
+    "n": 4859133,
+    "strike": 35.1,
+    "src": "10-K 03 (no option table in 10-Q)"
+   }
+  ],
+  "rsu_psu": [
+   {
+    "n": 1521906,
+    "src": "10-K 03 RSUs"
+   },
+   {
+    "n": 716143,
+    "src": "10-K 03 PSUs"
+   }
+  ],
+  "converts": [
+   {
+    "name": "2027 notes",
+    "principal": 209575000,
+    "rate_per_1000": 12.9576,
+    "src": "10-Q"
+   },
+   {
+    "name": "2028 notes",
+    "principal": 469999000,
+    "rate_per_1000": 17.8517,
+    "src": "10-Q"
+   },
+   {
+    "name": "2031 notes",
+    "principal": 750000000,
+    "rate_per_1000": 11.4683,
+    "src": "10-Q"
+   },
+   {
+    "name": "2032 notes",
+    "principal": 750000000,
+    "rate_per_1000": 11.4683,
+    "src": "10-Q"
+   }
+  ],
+  "other_debt": [
+   {
+    "name": "lease liability (in accrued expenses note)",
+    "principal": 32417000,
+    "src": "10-Q accrued expenses note: lease liability 32,417"
+   }
+  ],
+  "cash": 309749000,
+  "st_investments": 8873000,
+  "preferred": 0,
+  "nci": 0,
+  "flags": [
+   "revolver undrawn",
+   "lease liability only in accrued expenses note",
+   "options and RSUs fall back to 10-K"
+  ],
+  "period_end": "2026-03-31",
+  "period_close": 64.63
+ },
+ "LMAT": {
+  "basic_shares": {
+   "value": 22847733,
+   "src": "10-Q equity statement: 24,476,827 issued less 1,629,094 treasury at March 31, 2026"
+  },
+  "option_rows": [
+   {
+    "n": 697973,
+    "strike": 65.72,
+    "src": "10-K 03"
+   }
+  ],
+  "rsu_psu": [
+   {
+    "n": 98130,
+    "src": "10-K 03 RSUs"
+   },
+   {
+    "n": 67300,
+    "src": "10-K 03 PSUs"
+   }
+  ],
+  "converts": [
+   {
+    "name": "2030 notes",
+    "principal": 172500000,
+    "rate_per_1000": 8.3746,
+    "src": "10-Q: rate increased to 8.3746 ($119.41); 10-K says 8.3676"
+   }
+  ],
+  "other_debt": [
+   {
+    "name": "lease liabilities - short-term",
+    "principal": 3446000,
+    "src": "10-Q balance sheet"
+   },
+   {
+    "name": "lease liabilities - long-term",
+    "principal": 17502000,
+    "src": "10-Q balance sheet"
+   }
+  ],
+  "cash": 26851000,
+  "st_investments": 340382000,
+  "preferred": 0,
+  "nci": 0,
+  "flags": [
+   "treasury shares must be netted",
+   "conversion rate changed after the 10-K"
+  ],
+  "period_end": "2026-03-31",
+  "period_close": 109.17
+ },
+ "TNDM": {
+  "basic_shares": {
+   "value": 68504000,
+   "src": "10-Q balance sheet: 68,504 issued and outstanding (thousands)"
+  },
+  "option_rows": [
+   {
+    "n": 2632000,
+    "strike": 52.7,
+    "src": "10-Q reserved shares: 2,632; price from 10-K (out of the money either way)"
+   }
+  ],
+  "rsu_psu": [
+   {
+    "n": 3272000,
+    "src": "10-Q shares reserved as of March 31, 2026: unvested RSUs 3,272 (EPS table 3,223 is a period figure)"
+   }
+  ],
+  "converts": [
+   {
+    "name": "2029 notes",
+    "principal": 316250000,
+    "rate_per_1000": 28.9361,
+    "src": "10-Q"
+   },
+   {
+    "name": "2032 notes",
+    "principal": 300000000,
+    "rate_per_1000": 27.0362,
+    "src": "10-Q (new in Q1 2026)"
+   }
+  ],
+  "other_debt": [
+   {
+    "name": "promissory note",
+    "principal": 4700000,
+    "src": "10-K 02; not mentioned in 10-Q, due on first commercial sale, carried forward"
+   },
+   {
+    "name": "operating lease liabilities, current",
+    "principal": 20109000,
+    "src": "10-Q balance sheet"
+   },
+   {
+    "name": "operating lease liabilities - long-term",
+    "principal": 112858000,
+    "src": "10-Q balance sheet"
+   }
+  ],
+  "cash": 179325000,
+  "st_investments": 390931000,
+  "preferred": 0,
+  "nci": 0,
+  "flags": [
+   "new 2032 notes",
+   "both converts out of the money at offer $28.76",
+   "warrants ignored"
+  ],
+  "period_end": "2026-03-31",
+  "period_close": 19.17
+ }
+}

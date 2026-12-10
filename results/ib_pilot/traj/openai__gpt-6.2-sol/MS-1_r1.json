@@ -1,0 +1,937 @@
+{
+ "level": 9,
+ "ticker": "MS-1",
+ "model": "openai/gpt-6.2-sol",
+ "started": 1796874309.307055,
+ "steps": [
+  {
+   "step": 1,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796874309-PwzLVb9ntCRSxF3ElnlH",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 428,
+    "completion_tokens": 21,
+    "total_tokens": 449,
+    "cost": 0.001066,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.001066,
+     "upstream_inference_prompt_cost": 0.000856,
+     "upstream_inference_completions_cost": 0.00021
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "read_file",
+     "args": {
+      "path": "00_brief.md"
+     },
+     "is_error": false,
+     "result_chars": 8050,
+     "result_head": "1: # Discussion materials: three pages\n2: \n3: From: MD, Healthcare IT M&A\n4: To: Analyst\n5: \n6: The special committee meets tomorrow on Project Space. Build three pages for the discussion\n7: materials in our template (`template.pptx`, in your folder), from the files below. Work out\n8: every growth r"
+    }
+   ],
+   "t": 1.0
+  },
+  {
+   "step": 2,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796874310-k8Dqb7IFTdMmC62zf0Tk",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 2870,
+    "completion_tokens": 14,
+    "total_tokens": 2884,
+    "cost": 0.0073135,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 2867,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0073135,
+     "upstream_inference_prompt_cost": 0.0071735,
+     "upstream_inference_completions_cost": 0.00014
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "list_files",
+     "args": {},
+     "is_error": false,
+     "result_chars": 360,
+     "result_head": "00_brief.md  (125 lines)\n01_projections.csv  (41 lines)\n02_model_growth_rates.csv  (5 lines)\n03_guidance.md  (14 lines)\n04_offers.csv  (7 lines)\n05_capitalization.csv  (6 lines)\n06_metrics_and_synergies.csv  (8 lines)\n07_bidder_model_output.csv  (9 lines)\n08_dcf_street_case.csv  (6 lines)\n09_dcf_ass"
+    }
+   ],
+   "t": 2.0
+  },
+  {
+   "step": 3,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796874311-7XpBZiGMYPacZY4mmTsj",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 3009,
+    "completion_tokens": 185,
+    "total_tokens": 3194,
+    "cost": 0.0024902,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 2867,
+     "cache_write_tokens": 139,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0024902,
+     "upstream_inference_prompt_cost": 0.0006402,
+     "upstream_inference_completions_cost": 0.00185
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "read_file",
+     "args": {
+      "path": "01_projections.csv"
+     },
+     "is_error": false,
+     "result_chars": 1891,
+     "result_head": "1: metric,case,year,value\n2: Revenue ($MM),Actual,2009A,918\n3: Revenue ($MM),Actual,2010A,1002\n4: Revenue ($MM),Street,2011E,1129\n5: Revenue ($MM),Street,2012E,1202\n6: Revenue ($MM),Street,2013E,1267\n7: Revenue ($MM),Street,2014E,1335\n8: Revenue ($MM),Revised Management,2011E,1140\n9: Revenue ($MM),R"
+    },
+    {
+     "name": "read_file",
+     "args": {
+      "path": "02_model_growth_rates.csv"
+     },
+     "is_error": false,
+     "result_chars": 254,
+     "result_head": "1: metric,case,2010A,2011E,2012E,2013E,2014E\n2: Adjusted EPS,Street,5.7,11.6,12.3,12.3,8.3\n3: Adjusted EPS,Mgmt,,12.9,12.2,11.5,11.1\n4: Levered FCF,Street,(19.7),21.2,20.4,14.5,9.8\n5: Levered FCF,Mgmt,,29.8,9.2,14.9,14.9\n6: \n[lines 1-6 of 6; end of file]"
+    },
+    {
+     "name": "read_file",
+     "args": {
+      "path": "03_guidance.md"
+     },
+     "is_error": false,
+     "result_chars": 685,
+     "result_head": "1: # 2011 management public guidance\n2: \n3: - Revenue: $1.105 - $1.135 Bn\n4: - Adjusted EBITDA: $300 - $310MM\n5: - Adjusted EPS: $1.00 - $1.06 per share\n6: \n7: Notes for the projections page:\n8: 1. Street Case based on I/B/E/S consensus and Wall Street research as of May 23, 2011; Revised\n9:    Mana"
+    },
+    {
+     "name": "read_file",
+     "args": {
+      "path": "04_offers.csv"
+     },
+     "is_error": false,
+     "result_chars": 404,
+     "result_head": "1: offer_date,offer_price,one_day_ref_date,one_day_ref_price,thirty_day_avg_price,unaffected_price_for_value_premium\n2: 3/22/2011,18.50,3/21/2011,15.55,15.55,15.48\n3: 4/1/2011,19.25,3/31/2011,16.18,15.65,16.48\n4: 5/17/2011,19.50,5/16/2011,14.89,15.60,14.66\n5: ,20.00,5/23/2011,14.88,15.49,14.88\n6: ,2"
+    },
+    {
+     "name": "read_file",
+     "args": {
+      "path": "05_capitalization.csv"
+     },
+     "is_error": false,
+     "result_chars": 475,
+     "result_head": "1: item,value,note\n2: Basic Class A and Class B shares (mm),115.82,Class B included to account for the minority interest\n3: Options and warrants (mm),7.00,single tranche\n4: Weighted average exercise price ($),15.40,treasury stock method at each price\n5: Net debt and other adjustments at signing ($MM"
+    },
+    {
+     "name": "read_file",
+     "args": {
+      "path": "06_metrics_and_synergies.csv"
+     },
+     "is_error": false,
+     "result_chars": 286,
+     "result_head": "1: item,value\n2: 2010A EBITDA ($MM),268\n3: \"2011E EBITDA, Street ($MM)\",303\n4: Run-rate synergies ($MM),100\n5: Cost to achieve synergies ($MM),100\n6: PV of synergies ($MM),577\n7: Capitalization multiple for synergies,8.0\n8: \"2011E EPS, Street ($)\",1.03\n9: \n[lines 1-9 of 9; end of file]"
+    },
+    {
+     "name": "read_file",
+     "args": {
+      "path": "07_bidder_model_output.csv"
+     },
+     "is_error": false,
+     "result_chars": 551,
+     "result_head": "1: block,case_year,18.50,19.25,19.50,20.00,22.00,24.00\n2: Accretion,Street Case 2011,7.4,7.2,7.1,7.0,6.5,6.0\n3: Accretion,Street Case 2012,9.4,9.3,9.2,9.1,8.7,8.3\n4: Accretion,Revised Management Case 2011,7.5,7.3,7.2,7.1,6.6,6.1\n5: Accretion,Revised Management Case 2012,9.5,9.4,9.3,9.2,8.8,8.4\n6: RO"
+    },
+    {
+     "name": "read_file",
+     "args": {
+      "path": "08_dcf_street_case.csv"
+     },
+     "is_error": false,
+     "result_chars": 184,
+     "result_head": "1: period,unlevered_fcf_usd_mm,discount_period_years\n2: 2H 2011E,43.7,0.25\n3: 2012E,145.7,1.0\n4: 2013E,145.7,2.0\n5: 2014E,171.9,3.0\n6: 2015E,202.9,4.0\n7: \n[lines 1-7 of 7; end of file]"
+    },
+    {
+     "name": "read_file",
+     "args": {
+      "path": "09_dcf_assumptions.md"
+     },
+     "is_error": false,
+     "result_chars": 1059,
+     "result_head": "1: # DCF assumptions (Street Case)\n2: \n3: | Item | Value |\n4: |---|---|\n5: | Valuation date | 6/30/2011 |\n6: | Projection | 2H 2011E to 2015E unlevered FCF, stock based compensation treated as a cash expense |\n7: | Discounting | each year's FCF at the period in `08_dcf_street_case.csv` (mid-period) "
+    }
+   ],
+   "t": 4.9
+  },
+  {
+   "step": 4,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796874314-vF4EB8A31Cwfx36pByip",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 5673,
+    "completion_tokens": 202,
+    "total_tokens": 5875,
+    "cost": 0.0089866,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 3006,
+     "cache_write_tokens": 2664,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0089866,
+     "upstream_inference_prompt_cost": 0.0069666,
+     "upstream_inference_completions_cost": 0.00202
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "run_python",
+     "args": {
+      "code": "import os,shutil\nfrom pptx import Presentation\np=Presentation('template.pptx'); print(p.slide_width/914400,p.slide_height/914400,len(p.slides)); print(os.getcwd());print([shutil.which(x) for x in ['libreoffice','soffice','pdftoppm']])\nfor group in [p.slide_masters,p.slide_layouts,p.slides]:\n for x in group:\n  print(getattr(x,'name','master/slide'))\n  for s in x.shapes:\n   print(s.name, tuple(round(getattr(s,k)/914400,3) for k in ['left','top','width','height']),repr(s.text if s.has_text_frame else ''),s.placeholder_format.type if s.is_placeholder else '')\n   if s.is_placeholder: print(s._element.xml[-1600:])"
+     },
+     "is_error": false,
+     "result_chars": 13630,
+     "result_head": "10.0 7.5 0\n/private/var/folders/cl/fd7z18rj11x0cv4jslxnt9hm0000gn/T/tmpa67_6axd\n[None, None, None]\n\nTitle Placeholder 1 (0.5, 0.3, 9.0, 1.25) 'Click to edit Master title style' TITLE (1)\n<p:sp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats"
+    }
+   ],
+   "t": 8.0
+  },
+  {
+   "step": 5,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796874317-y1NZkCWtvy2dKPbmRlEk",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 11268,
+    "completion_tokens": 784,
+    "total_tokens": 12052,
+    "cost": 0.0224005,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 5670,
+     "cache_write_tokens": 5595,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0224005,
+     "upstream_inference_prompt_cost": 0.0145605,
+     "upstream_inference_completions_cost": 0.00784
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 600,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "run_python",
+     "args": {
+      "code": "w=.09; cf=sum(x/(1+w)**t for x,t in zip([43.7,145.7,145.7,171.9,202.9],[.25,1,2,3,4])); tv=9*416.35/(1+w)**4.5; eq=cf+tv-864.7; print(22*115.82+7*(22-15.40)+892.7, cf,tv,eq,(eq+7*15.40)/122.82)\nimport os\nfor p in ['/System/Library/Fonts/Supplemental/Arial.ttf','/System/Library/Fonts/Supplemental/Arial Bold.ttf','/Library/Fonts/Arial.ttf']:print(p,os.path.exists(p))"
+     },
+     "is_error": false,
+     "result_chars": 228,
+     "result_head": "3486.9399999999996 575.5488935065106 2542.6222183968775 2253.471111903388 19.22546093391458\n/System/Library/Fonts/Supplemental/Arial.ttf True\n/System/Library/Fonts/Supplemental/Arial Bold.ttf True\n/Library/Fonts/Arial.ttf False\n"
+    }
+   ],
+   "t": 21.5
+  },
+  {
+   "step": 6,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796874331-l71w811fccilmAd4FzRn",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 12143,
+    "completion_tokens": 7532,
+    "total_tokens": 19675,
+    "cost": 0.07864,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 11265,
+     "cache_write_tokens": 875,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.07864,
+     "upstream_inference_prompt_cost": 0.00332,
+     "upstream_inference_completions_cost": 0.07532
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 701,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "run_python",
+     "args": {
+      "code": "src = '''import csv, re\nfrom copy import deepcopy\nfrom pptx import Presentation\nfrom pptx.util import Inches, Pt\nfrom pptx.dml.color import RGBColor\nfrom pptx.enum.chart import XL_CHART_TYPE, XL_DATA_LABEL_POSITION, XL_TICK_MARK, XL_TICK_LABEL_POSITION, XL_DISPLAY_BLANKS_AS\nfrom pptx.chart.data import CategoryChartData\nfrom pptx.enum.shapes import MSO_SHAPE, PP_PLACEHOLDER\nfrom pptx.enum.text import PP_ALIGN, MSO_ANCHOR, MSO_AUTO_SIZE\nfrom pptx.oxml.xmlchemy import OxmlElement\nfrom pptx.oxml.ns import qn\n\np = Presentation('template.pptx')\nNAVY='0B2D6B'; BLUE='1F3C99'; GREEN='1F8A5B'; GOLD='F2B224'; CYAN='7DD0E6'; PALE='DCEBF7'; GREY='7F7F7F'; BLACK='000000'; WHITE='FFFFFF'\nI=Inches; L=PP_ALIGN.LEFT; C=PP_ALIGN.CENTER; R=PP_ALIGN.RIGHT\n\ndef rgb(s): return RGBColor.from_string(s)\ndef rows(f):\n    with open(f, newline='') as h: return list(csv.DictReader(h))\ndef el(name,**attrs):\n    v=OxmlElement(name)\n    for k,a in attrs.items(): v.set(k,str(a))\n    return v\n\ndef fig(v,d): return f'{abs(v):,.{d}f}'\ndef fmt(v,d=0,pre='',post=''):\n    val=pre+fig(v,d)+post\n    return f'({val})' if v<0 else val\ndef pct(v,d=1): return fmt(100*v,d,post='%')\ndef ps(v): return fmt(v,2,pre='$')\ndef mult(v): return fmt(v,1,post='x')\n\ndef font(f,size,col=BLACK,bold=False,italic=False):\n    f.name='Arial'; f.size=Pt(size); f.color.rgb=rgb(col); f.bold=bold; f.italic=italic\n\ndef para(q, text, size, col=BLACK, bold=False, italic=False, align=L, leading=None):\n    q.alignment=align; q.space_before=Pt(0); q.space_after=Pt(0); q.line_spacing=Pt(leading or size*1.16)\n    q._p.get_or_add_pPr().append(el('a:buNone'))\n    a=q.add_run(); a.text=text; font(a.font,size,col,bold,italic)\n    return q\n\ndef tx(tf, text, size, col=BLACK, bold=False, italic=False, align=L, vert=MSO_ANCHOR.MIDDLE, margin=(0,0,0,0), wrap=False, leading=None):\n    tf.clear(); tf.auto_size=MSO_AUTO_SIZE.NONE; tf.word_wrap=wrap; tf.vertical_anchor=vert\n    tf.margin_left,tf.margin_top,tf.margin_right,tf.margin_bottom=[I(a) for a in margin]\n    for i,line in enumerate(str(text).split('\\\\n')):\n        para(tf.paragraphs[0] if i==0 else tf.add_paragraph(), line,size,col,bold,italic,align,leading)\n    return tf\n\ndef box(s, x,y,w,h, text, size=10, col=BLACK, bold=False, italic=False, align=L, vert=MSO_ANCHOR.MIDDLE, margin=(0,0,0,0), wrap=False, leading=None, name=None):\n    a=s.shapes.add_textbox(I(x),I(y),I(w),I(h)); a.name=name or text.split('\\\\n')[0]\n    tx(a.text_frame,text,size,col,bold,italic,align,vert,margin,wrap,leading)\n    return a\n\ndef start(title, n, sub=None):\n    lay=p.slide_layouts.get_by_name('Title, Subtitle and Sidebar' if sub else 'Title Only')\n    s=p.slides.add_slide(lay)\n    tx(s.shapes.title.text_frame,title,22,NAVY,vert=MSO_ANCHOR.BOTTOM)\n    if sub: tx(s.placeholders[1].text_frame,sub,12,BLACK,vert=MSO_ANCHOR.TOP)\n    template_num=next(ph for ph in lay.placeholders if ph.placeholder_format.type==PP_PLACEHOLDER.SLIDE_NUMBER)\n    s.shapes.clone_placeholder(template_num)\n    tx(s.placeholders[12].text_frame,str(n),10,BLACK,align=R)\n    return s\n\ndef bullet(tf, text, size, sub, first, after):\n    q=tf.paragraphs[0] if first else tf.add_paragraph()\n    para(q,text,size,BLUE,leading=size+2.4)\n    q.space_after=Pt(after)\n    pr=q._p.get_or_add_pPr()\n    pr.remove(pr.find(qn('a:buNone')))\n    pr.set('marL',str(Pt(24 if sub else 11)))\n    pr.set('indent',str(Pt(-9 if sub else -10)))\n    r=q.runs[0]._r.get_or_add_rPr()\n    pr.append(el('a:buFont',typeface='Arial')); pr.append(el('a:buChar',char='\u2013' if sub else '\u2022'))\n    return q\n\ndef bullets(s,x,y,w,h,items):\n    sh=s.shapes.add_textbox(I(x),I(y),I(w),I(h)); sh.name='Sidebar bullets'\n    tf=sh.text_frame; tf.clear(); tf.word_wrap=True; tf.auto_size=MSO_AUTO_SIZE.NONE\n    tf.margin_left=tf.margin_right=tf.margin_top=tf.margin_bottom=0\n    for j,(text,size,sub,after) in enumerate(items): bullet(tf,text,size,sub,j==0,after)\n    return sh\n\ndef notes(s, x, w, items):\n    sh=s.shapes.add_textbox(I(x),I(6.51),I(w),I(.87)); sh.name='Notes'\n    tf=tx(sh.text_frame,'Notes',7,NAVY,True,vert=MSO_ANCHOR.TOP,leading=9.25)\n    for j,text in enumerate(items,1): para(tf.add_paragraph(),f'{j}.  {text}',7,leading=9.25)\n    return sh\n\ndef border(c, side='T', color=GREY, thick=.45):\n    pr=c._tc.get_or_add_tcPr(); q=qn('a:ln'+side)\n    prev=pr.find(q)\n    if prev is not None: pr.remove(prev)\n    v=el('a:ln'+side,w=int(Pt(thick)) if color else 0)\n    if color:\n        f=el('a:solidFill'); f.append(el('a:srgbClr',val=color)); v.append(f); v.append(el('a:prstDash',val='solid'))\n    else: v.append(el('a:noFill'))\n    order=['L','R','T','B','TlToBr','BlToTr']\n    idx=0\n    for item in pr:\n        t=item.tag.split('}')[-1]\n        if not t.startswith('ln') or t[2:] not in order or order.index(t[2:])>order.index(side): break\n        idx+=1\n    pr.insert(idx,v)\n\ndef fill(c,color):\n    c.fill.solid(); c.fill.fore_color.rgb=rgb(color)\n\ndef grid(s,x,y,widths,hs,name):\n    sh=s.shapes.add_table(len(hs),len(widths),I(x),I(y),I(sum(widths)),I(sum(hs))); sh.name=name\n    t=sh.table; t.first_row=False; t.last_row=False; t.first_col=False; t.last_col=False; t.horz_banding=False; t.vert_banding=False\n    for j,w in enumerate(widths): t.columns[j].width=I(w)\n    for i,h in enumerate(hs):\n        t.rows[i].height=I(h)\n        for j in range(len(widths)):\n            c=t.cell(i,j); fill(c,WHITE)\n            for side in ('L','R','T','B'): border(c,side,None)\n            cell(c,'',8)\n    return t\n\ndef cell(c, text, size=9, col=BLACK, bold=False, ital=False, al=L, pad=.055):\n    c.margin_left=I(pad); c.margin_right=I(pad); c.margin_top=c.margin_bottom=0\n    c.vertical_anchor=MSO_ANCHOR.MIDDLE\n    tx(c.text_frame,text,size,col,bold,ital,al,margin=(pad,0,pad,0))\n\ndef merged(t,i,j,k,text,**args):\n    c=t.cell(i,j); c.merge(t.cell(i,k)); cell(c,text,**args); return c\n\ndef rule(t,i,side='T',color=GREY,thick=.4):\n    for j in range(len(t.columns)): border(t.cell(i,j),side,color,thick)\n\ndef section(t,i,label):\n    c=merged(t,i,0,len(t.columns)-1,label,col=NAVY,bold=True)\n    fill(c,PALE); border(c,'T',GREY,.4)\n\n# Page 1\ns=start('Summary of Earth Financial Projections',1,'Based on Wall Street Research and Revised Management Case (1)')\nbox(s,.35,1.83,2.29,.43,'2011 Management\\\\nPublic Guidance',12,BLUE,True,vert=MSO_ANCHOR.TOP)\nbullets(s,.35,2.41,2.27,1.76,[('Revenue',10,False,2),('$1.105 \u2013 $1.135 Bn',9.5,True,10),('Adjusted EBITDA',10,False,2),('$300 \u2013 $310MM',9.5,True,10),('Adjusted EPS',10,False,2),('$1.00 \u2013 $1.06 per share',9.5,True,0)])\nfor j,(name,color) in enumerate([('Actual',GREEN),('Street',GOLD),('Revised Mgmt',CYAN)]):\n    yy=5.80+j*.218\n    sq=s.shapes.add_shape(MSO_SHAPE.RECTANGLE,I(.35),I(yy+.038),I(.105),I(.105)); sq.name=name+' legend swatch'; sq.fill.solid(); sq.fill.fore_color.rgb=rgb(color); sq.line.fill.background()\n    box(s,.53,yy,2.04,.183,name,9,BLUE)\n\npro=rows('01_projections.csv'); rate=rows('02_model_growth_rates.csv')\nyears=['2009A','2010A','2011E','2012E','2013E','2014E']\nact='Actual'; st='Street'; mg='Revised Management'\ndef get(metric,case):\n    lookup={r['year']:float(r['value']) for r in pro if (r['metric'],r['case'])==(metric,case)}\n    return [lookup.get(y) for y in years]\n\ndef projchart(x,y,w,label,key,unit):\n    box(s,x,y,w,.21,label,11.5,BLUE,True)\n    box(s,x,y+.249,.78,.20,unit,8,BLUE)\n    a=get(key,act); b=get(key,st); c=get(key,mg)\n    cagr='\\\\n'.join(f'{name} 2010 \u2013 2014E CAGR: {pct((data[-1]/a[1])**0.25-1,0)}' for name,data in [(st,b),('Mgmt',c)])\n    cg=box(s,x+w-1.64,y+.229,1.64,.337,cagr,7,BLACK,margin=(.06,0,.045,0),leading=9,name=label+' CAGRs')\n    cg.line.color.rgb=rgb(GREY); cg.line.width=Pt(.45)\n    dataset=CategoryChartData(); dataset.categories=years\n    labels_fmt='$0.00' if unit=='$ / share' else '#,##0'\n    # Place Actual in the central cluster slot (forecasts use the two outer slots).\n    for name,vals in [(st,b),(act,a),('Revised Mgmt',c)]: dataset.add_series(name,vals,labels_fmt)\n    g=s.shapes.add_chart(XL_CHART_TYPE.COLUMN_CLUSTERED,I(x),I(y+.590),I(w),I(1.295),dataset); g.name=label+' chart'\n    chart=g.chart; chart.has_legend=False; chart.has_title=False\n    font(chart.font,7,BLACK)\n    chart._chartSpace.chart.dispBlanksAs.val=XL_DISPLAY_BLANKS_AS.NOT_PLOTTED if False else chart._chartSpace.chart.dispBlanksAs.val\n    plot=chart.plots[0]; plot.gap_width=78; plot.overlap=-12\n    for series,col in zip(chart.series,[GOLD,GREEN,CYAN]):\n        series.format.fill.solid(); series.format.fill.fore_color.rgb=rgb(col); series.format.line.fill.background()\n    plot.has_data_labels=True; dl=plot.data_labels; dl.show_value=True; dl.position=XL_DATA_LABEL_POSITION.OUTSIDE_END\n    dl.number_format=labels_fmt; dl.number_format_is_linked=False; font(dl.font,6.5,BLACK)\n    ca=chart.category_axis; ca.major_tick_mark=ca.minor_tick_mark=XL_TICK_MARK.NONE\n    ca.tick_label_position=XL_TICK_LABEL_POSITION.LOW\n    font(ca.tick_labels.font,7,BLACK); ca.tick_labels.offset=52\n    ca.format.line.color.rgb=rgb(GREY); ca.format.line.width=Pt(.5)\n    va=chart.value_axis; va.minimum_scale=0; va.maximum_scale=max(v for v in a+b+c if v is not None)*1.20\n    va.visible=False; va.has_major_gridlines=False; va.has_minor_gridlines=False\n    pa=plot._element.getparent(); old=pa.find(qn('c:layout'))\n    if old is not None: pa.remove(old)\n    mode=el('c:manualLayout')\n    for tag,v in [('layoutTarget','inner'),('xMode','edge'),('yMode','edge'),('wMode','factor'),('hMode','factor'),('x',.012),('y',.02),('w',.976),('h',.81)]: mode.append(el('c:'+tag,val=v))\n    ll=el('c:layout'); ll.append(mode); pa.insert(0,ll)\n    if key.startswith('Revenue'):\n        row_names=['Street Growth','Mgmt Growth']; street=a[:2]+b[2:]; mgmt=a[:2]+c[2:]\n        r=[[pct(vals[i]/vals[i-1]-1) if i>=start else '' for i in range(1,6)] for vals,start in [(street,1),(mgmt,2)]]\n    elif key.startswith('Adjusted EBITDA'):\n        row_names=['Street Margin','Mgmt Margin']; rev='Revenue ($MM)'; rav=get(rev,act)\n        r=[[pct(vals[i]/revs[i]) if i>=start else '' for i in range(1,6)] for vals,revs,start in [(a[:2]+b[2:],rav[:2]+get(rev,st)[2:],1),(a[:2]+c[2:],rav[:2]+get(rev,mg)[2:],2)]]\n    else:\n        row_names=['Street Growth','Mgmt Growth']; stem=key.split(' (')[0]\n        r=[]\n        for case in ('Street','Mgmt'):\n            d=next(x for x in rate if x['metric']==stem and x['case']==case)\n            r.append([pct(float(d[yy].replace('(','-').replace(')',''))/100) if d[yy] else '' for yy in years[1:]])\n    t=grid(s,x+.012*w,y+1.90,[.976*w/6]*6,[.168]*2,label+' statistics')\n    for i, (lab,vals) in enumerate(zip(row_names,r)):\n        cell(t.cell(i,0),lab,5.75,BLACK,True,True,pad=.013)\n        for j,v in enumerate(vals,1): cell(t.cell(i,j),v,7,BLACK,False,True,C,pad=.018)\n    rule(t,0,'T',GREY,.4)\n\nprojchart(2.95,1.821,3.23,'Revenue (2)','Revenue ($MM)','$MM')\nprojchart(6.42,1.821,3.23,'Adjusted EBITDA (2,3)','Adjusted EBITDA ($MM)','$MM')\nprojchart(2.95,4.171,3.23,'Adjusted Earnings Per Share (2,4)','Adjusted EPS ($ / share)','$ / share')\nprojchart(6.42,4.171,3.23,'Levered Free Cash Flow (2,5)','Levered FCF ($MM)','$MM')\nnotes(s,2.95,6.70,[\n 'Street Case based on I/B/E/S consensus and Wall Street research as of May 23, 2011; Revised Management Case based on Earth management guidance.',\n '2009A and 2010A are as reported.',\n 'EBITDA adjusted for stock based compensation.',\n 'EPS adjustments: non-cash interest expense, transaction related amortization and stock based compensation.',\n '2011 FCF excludes the cash outflow for the $41MM cash acquisition of EquiClaim.'\n])\n\n# Page 2\ns=start('Review of Mars Proposals',2)\ncap={r['item']:float(r['value']) for r in rows('05_capitalization.csv')}\nmet={r['item']:float(r['value']) for r in rows('06_metrics_and_synergies.csv')}\nbasic=cap['Basic Class A and Class B shares (mm)']; opt=cap['Options and warrants (mm)']; strike=cap['Weighted average exercise price ($)']\ndef diluted(price): return basic + opt*max(0,1-strike/price)\nnet_sign=cap['Net debt and other adjustments at signing ($MM)']\nrun=met['Run-rate synergies ($MM)']; cost=met['Cost to achieve synergies ($MM)']; pvsyn=met['PV of synergies ($MM)']; capsyn=run*met['Capitalization multiple for synergies']-cost\ne10=met['2010A EBITDA ($MM)']; e11=met['2011E EBITDA, Street ($MM)']; eps=met['2011E EPS, Street ($)']\noffers=rows('04_offers.csv'); prices=[float(r['offer_price']) for r in offers]; bidder=rows('07_bidder_model_output.csv')\ncalc=[]\nfor o,v in zip(offers,prices):\n    shares=diluted(v); ev=v*shares; av=ev+net_sign; vp=(v-float(o['unaffected_price_for_value_premium']))*shares\n    calc.append([ps(v),pct(v/prices[0]-1,0) if v!=prices[0] else '',fmt(ev),fmt(av),pct(v/float(o['one_day_ref_price'])-1,0),pct(v/float(o['thirty_day_avg_price'])-1,0),fmt(vp),pct(vp/pvsyn,0),pct(vp/capsyn,0),mult(av/e10),mult(av/e11),mult((av+cost)/(e11+run)),mult(v/eps)])\nbox(s,.35,1.50,4,.208,'$MM, except per share amounts',9,BLUE)\nlabels=['Offer Price','% increase from 3/22/2011','Equity Value','Aggregate Value','1-Day Premium','30-Day Premium','$ Value Premium','% of PV of Synergies (1)','% of Capitalized Synergies (2)','2010A EBITDA Multiple','2011E EBITDA Multiple (Street)','2011E Post-Synergy EBITDA Multiple (Street) (3)','2011E P/E Multiple (Street)']\nmetrics={9:'$'+fmt(e10),10:'$'+fmt(e11),11:'$'+fmt(e11+run),12:ps(eps)}\nheights=[.19,.195,.217,.176]+[.184]*11+[.202]+[.182]*4+[.202]+[.182]*4\np2=grid(s,.35,1.795,[3.07,.65]+[.93]*6,heights,'Mars proposal comparison')\nc=merged(p2,0,2,4,'Offer Date',size=8.6,col=NAVY,bold=True,al=C); border(c,'B',GREY,.45)\ncell(p2.cell(1,1),'Metric',8.6,NAVY,True,al=C)\nfor j,o in enumerate(offers,2): cell(p2.cell(1,j),o['offer_date'],8.6,NAVY,True,al=C)\nfor i,label in enumerate(labels):\n    rr=i+2; bo=i in (0,3); it=i==1; co=NAVY if bo else BLACK\n    cell(p2.cell(rr,0),label,8.5,co,bo,it)\n    cell(p2.cell(rr,1),metrics.get(i,''),8.5,BLACK,al=C)\n    for j,v in enumerate(calc): cell(p2.cell(rr,j+2),v[i],8.8,co,bo,it,C)\nfor i in (2,4,6,11): rule(p2,i,'T',NAVY if i==2 else GREY,.63 if i==2 else .4)\nfor i,hdr,cat in [(15,'Mars Cash Accretion / Dilution with $100MM Run Rate Synergies (4)','Accretion'),(20,'Mars ROIC with $100MM Run Rate Synergies (5)','ROIC')]:\n    section(p2,i,hdr)\n    for k,r in enumerate(z for z in bidder if z['block']==cat):\n        cell(p2.cell(i+1+k,0),r['case_year'],8.5,pad=.22)\n        for j,v in enumerate(prices,2): cell(p2.cell(i+1+k,j),pct(float(r[f'{v:.2f}'])/100),8.8,al=C)\nrule(p2,24,'B',NAVY,.65)\nnotes(s,.35,9.30,[\n 'PV of synergies is $577MM at a 9% WACC, assuming 50% of run-rate synergies in year 1, 100% from year 2, 0% growth, and cost to achieve equal to run-rate synergies.',\n 'Capitalized synergies equal run-rate synergies capitalized at 8.0x, less $100MM cost to achieve.',\n 'Post-synergy multiple divides aggregate value plus $100MM cost to achieve by 2011E Street EBITDA plus $100MM of run-rate synergies.',\n 'Cash accretion / dilution excludes transaction amortization, stock-based compensation and non-cash interest.',\n 'ROIC = [(EBITA + phased-in synergies) \u00d7 (1 \u2212 tax rate)] / (aggregate value + cost to achieve).'\n])\n\n# Page 3\ns=start('Earth Discounted Cash Flow Analysis',3,'Street Case (1), 5-Year DCF, Exit Multiple')\nbullets(s,.35,1.89,2.23,1.28,[('Earth share price is $14.88 as of May 23, 2011',10,False,12),('Includes stock based compensation as a cash expense',10,False,0)])\nfcf=rows('08_dcf_street_case.csv'); ndebt=cap['Estimated net debt at 6/30/2011 ($MM)']\ndef dcf(m,w):\n    cf=sum(float(z['unlevered_fcf_usd_mm'])/(1+w)**float(z['discount_period_years']) for z in fcf)\n    tv=m*416.35; tvp=tv/(1+w)**4.5; av=cf+tvp; eq=av-ndebt\n    v0=eq/basic; price=v0 if v0<=strike else (eq+opt*strike)/(basic+opt)\n    assert abs(eq-price*diluted(price))<1e-8\n    growth=(tv*w-191)/(tv+191)\n    return cf,tvp,av,ndebt,eq,price,cf/av,tvp/av,av/e11,av/329,growth\nms=[8,9,10]; ws=[.085,.09,.095]\nbox(s,.35,3.53,2.29,.373,'Discount Rate Sensitivity\\\\nAnalysis',10.4,BLUE,True)\nbox(s,.35,3.948,2.29,.163,'$ per share',8,BLUE)\nstbl=grid(s,.35,4.175,[.48]+[.59]*3,[.203,.205]+[.219]*7,'Discount rate sensitivity')\ncc=merged(stbl,0,1,3,'Exit Multiple',size=8.0,col=NAVY,bold=True,al=C); border(cc,'B',GREY,.4)\ncell(stbl.cell(1,0),'WACC',7.7,NAVY,True,al=C,pad=.02)\nfor j,m in enumerate(ms,1): cell(stbl.cell(1,j),mult(m),7.9,NAVY,True,al=C,pad=.02)\nrule(stbl,2,'T',NAVY,.6)\nfor i in range(7):\n    w=(8+i)/100\n    cell(stbl.cell(i+2,0),pct(w,0),7.9,NAVY,True,al=C,pad=.02)\n    for j,m in enumerate(ms,1):\n        v=dcf(m,w)[5]; mid=i==1 and j==2; ce=stbl.cell(i+2,j)\n        cell(ce,ps(v),7.9,NAVY if mid else BLACK,mid,al=C,pad=.02)\nrule(stbl,8,'B',NAVY,.6)\n\nbox(s,2.95,1.842,6.70,.23,'Discounted Cash Flow Analysis (2)',11.5,BLUE,True)\nbox(s,2.95,2.095,6.70,.19,'$MM, unless otherwise noted',8.5,BLUE)\ndt=grid(s,2.95,2.375,[1.63]+[(6.70-1.63)/9]*9,[.245,.245,.25,.25,.25,.25,.25,.25,.27,.27,.25,.25,.27,.25,.25,.25],'Discounted cash flow valuation')\ncell(dt.cell(0,0),'Exit Multiple',8.6,NAVY,True)\ncell(dt.cell(1,0),'Discount Rate',8.6,NAVY,True)\nfor g,m in enumerate(ms):\n    cc=merged(dt,0,1+3*g,3+3*g,mult(m),size=8.7,col=NAVY,bold=True,al=C); border(cc,'B',GREY,.4)\n    for j,w in enumerate(ws): cell(dt.cell(1,1+3*g+j),pct(w),8.7,NAVY,True,al=C,pad=.02)\nfor i,text in [(2,'Present Value of:'),(9,'Terminal Value Analysis'),(12,'Implied Valuation Multiples')]: section(dt,i,text)\ndcf_labels=['Cash Flows','Terminal Value (3)','Aggregate Value','Less: Net Debt (4)','Equity Value','Equity Value / Share (5)','% Value in Cash Flows','% Value in Terminal Value','AV / 2011E EBITDA','AV / 2012E EBITDA','Implied PGR']\nfor z,(i,label) in enumerate(zip([3,4,5,6,7,8,10,11,13,14,15],dcf_labels)):\n    b=i in (5,7,8); col=NAVY if b else BLACK\n    cell(dt.cell(i,0),label,8.65,col,b)\n    for g,m in enumerate(ms):\n        for j,w in enumerate(ws):\n            v=dcf(m,w)[z]; out=(fmt(v) if z<5 else ps(v) if z==5 else pct(v,0) if z<8 else mult(v) if z<10 else pct(v))\n            cell(dt.cell(i,1+3*g+j),out,8.6,col,b,al=C,pad=.02)\nfor i in (5,7): rule(dt,i,'T',GREY,.35)\nrule(dt,15,'B',NAVY,.6)\nnotes(s,2.95,6.70,[\n 'Street projections are based on median I/B/E/S consensus and Wall Street research.',\n 'Valuation as of June 30, 2011. Projected cash flows are discounted using mid-period timing.',\n 'Terminal value uses 2016E EBITDA of $416.35MM; CapEx equals D&A in the terminal year.',\n 'Estimated net debt of $864.7MM at June 30, 2011. Class B shares are included in share count to account for minority interest.',\n 'Diluted shares are calculated using the treasury stock method at each implied price on 115.82MM basic shares.'\n])\nassert len(p.slides)==3\np.save('board_pages.pptx')\nprint('Aggregate at $22:', calc[4][3], 'DCF at 9x / 9%:', ps(dcf(9,.09)[5]))\n'''\nsrc=src.replace(', XL_DISPLAY_BLANKS_AS','').replace('    chart._chartSpace.chart.dispBlanksAs.val=XL_DISPLAY_BLANKS_AS.NOT_PLOTTED if False else chart._chartSpace.chart.dispBlanksAs.val\\n','')\nopen('build_board.py','w').write(src)\nexec(compile(src,'build_board.py','exec'))"
+     },
+     "is_error": false,
+     "result_chars": 47,
+     "result_head": "Aggregate at $22: 3,487 DCF at 9x / 9%: $19.23\n"
+    }
+   ],
+   "t": 105.3
+  },
+  {
+   "step": 7,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796874415-s6Cb7qzsw5OxKJYTG7HK",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 19711,
+    "completion_tokens": 986,
+    "total_tokens": 20697,
+    "cost": 0.03,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 12140,
+     "cache_write_tokens": 7568,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.03,
+     "upstream_inference_prompt_cost": 0.02014,
+     "upstream_inference_completions_cost": 0.00986
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 138,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "run_python",
+     "args": {
+      "code": "from pptx import Presentation\nfrom PIL import ImageFont\nfrom pptx.oxml.ns import qn\nfrom collections import Counter\nimport zipfile\np=Presentation('board_pages.pptx'); a=914400; pts=12700\n\ndef measure(text, r):\n    bold,ital=r.font.bold,r.font.italic\n    base='/System/Library/Fonts/Supplemental/Arial'\n    f=ImageFont.truetype(base+(' Bold Italic' if bold and ital else ' Bold' if bold else ' Italic' if ital else '')+'.ttf',round(8*r.font.size.pt))\n    return f.getlength(text)/8\n\ndef inspect(tf,w,h,kind,cell=None):\n    inside=w-(tf.margin_left+tf.margin_right)/pts\n    if cell is not None: inside=w-(cell.margin_left+cell.margin_right)/pts\n    cum=0\n    for pg in tf.paragraphs:\n        if not pg.text: continue\n        pPr=pg._p.find(qn('a:pPr')); indent=int(pPr.get('marL','0'))/pts\n        width=inside-indent\n        total=sum(measure(r.text,r) for r in pg.runs); lines=1\n        if total>width+0.1:\n            if not tf.word_wrap: print('WIDTH WARNING',kind,pg.text,round(total,2),round(width,2))\n            else:\n                line=''\n                for word in pg.text.split():\n                    gl=(line+' '+word).strip()\n                    if measure(gl,pg.runs[0]) > width:\n                        lines+=1; line=word\n                    else: line=gl\n                print('wrap',kind,pg.text,lines)\n        cum+=((pg.line_spacing.pt if hasattr(pg.line_spacing,'pt') else 9)*lines + pg.space_before.pt+pg.space_after.pt)\n    if cum>h+0.4: print('HEIGHT WARNING',kind,round(cum,2),round(h,2))\nfor s in p.slides:\n print('\\nSLIDE', s.slide_layout.name,[(ph.placeholder_format.type,ph.text) for ph in s.placeholders]); print(Counter('chart' if x.has_chart else 'table' if x.has_table else 'other' for x in s.shapes))\n for x in s.shapes:\n    v=[round(getattr(x,k)/a,3) for k in ['left','top','width','height']]; assert v[0]>=0 and v[1]>=0 and v[0]+v[2]<=10.0 and v[1]+v[3]<=7.5\n    print(x.name, v)\n    if x.has_text_frame: inspect(x.text_frame,x.width/pts,x.height/pts,x.name)\n    if x.has_table:\n      for i,row in enumerate(x.table.rows):\n        for j,c in enumerate(row.cells):\n          if c.is_spanned: continue\n          w=sum(x.table.columns[k].width for k in range(j,j+c.span_width))/pts\n          inspect(c.text_frame,w,row.height/pts,x.name+f' {i},{j}',c)\n      if len(x.table.rows)>9:\n        for row in x.table.rows: print(' | '.join(c.text for c in row.cells))\n    if x.has_chart:\n      print([(sr.name,list(sr.values)) for sr in x.chart.series],x.chart.plots[0].data_labels.number_format)\nwith zipfile.ZipFile('board_pages.pptx') as z:\n print('zip CRC:',z.testzip()); print(z.read('ppt/charts/chart1.xml').decode()[:1100]); print(z.read('ppt/charts/chart1.xml').decode()[-2700:])"
+     },
+     "is_error": false,
+     "result_chars": 11240,
+     "result_head": "\nSLIDE Title, Subtitle and Sidebar [(<PP_PLACEHOLDER_TYPE.TITLE: 1>, 'Summary of Earth Financial Projections'), (<PP_PLACEHOLDER_TYPE.BODY: 2>, 'Based on Wall Street Research and Revised Management Case (1)'), (<PP_PLACEHOLDER_TYPE.SLIDE_NUMBER: 13>, '1')]\nCounter({'other': 24, 'chart': 4, 'table': "
+    }
+   ],
+   "t": 117.7
+  },
+  {
+   "step": 8,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796874427-gWxumApe4b8jvfDWSOWZ",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 26073,
+    "completion_tokens": 1262,
+    "total_tokens": 27335,
+    "cost": 0.0305018,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 19708,
+     "cache_write_tokens": 6362,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0305018,
+     "upstream_inference_prompt_cost": 0.0178818,
+     "upstream_inference_completions_cost": 0.01262
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 892,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "run_python",
+     "args": {
+      "code": "src=open('build_board.py').read().replace('    for j,text in enumerate(items,1): para(tf.add_paragraph(),f\\'{j}.  {text}\\',7,leading=9.25)','    for j,text in enumerate(items,1):\\n        for ii,line in enumerate(text.split(\"\\\\n\")):\\n            para(tf.add_paragraph(), (f\"{j}.  \" if ii==0 else \"     \")+line,7,leading=8.6)')\nsrc=src.replace('2011; Revised Management Case based', '2011;\\\\nRevised Management Case based')\nsrc=src.replace(\"t=grid(s,x+.012*w,y+1.90,[.976*w/6]*6,[.168]*2,label+' statistics')\",\"t=grid(s,x+.012*w-.10,y+1.90,[.976*w/6+.10]+[.976*w/6]*5,[.168]*2,label+' statistics')\")\nsrc=src.replace('lab,5.75,BLACK,True,True,pad=.013','lab,6.1,BLACK,True,True,pad=.018')\nsrc=src.replace(\"pct(v/prices[0]-1,0) if v!=prices[0]\", \"pct(v/prices[0]-1) if v!=prices[0]\")\nsrc=src.replace('font(dl.font,6.5,BLACK)', 'font(dl.font,6.25,BLACK)')\nopen('build_board.py','w').write(src)\nexec(compile(src,'build_board.py','exec'))"
+     },
+     "is_error": true,
+     "result_chars": 590,
+     "result_head": "\n[stderr]\nTraceback (most recent call last):\n  File \"/private/var/folders/cl/fd7z18rj11x0cv4jslxnt9hm0000gn/T/tmp5bk4_93y/snippet.py\", line 2, in <module>\n    src=open('build_board.py').read().replace('    for j,text in enumerate(items,1): para(tf.add_paragraph(),f\\'{j}.  {text}\\',7,leading=9.25)','"
+    }
+   ],
+   "t": 136.9
+  },
+  {
+   "step": 9,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796874446-78n26GPL8jBinhu92JqV",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 27540,
+    "completion_tokens": 1050,
+    "total_tokens": 28590,
+    "cost": 0.0167805,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 26070,
+     "cache_write_tokens": 1467,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0167805,
+     "upstream_inference_prompt_cost": 0.0062805,
+     "upstream_inference_completions_cost": 0.0105
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 63,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "**Considering formatting adjustments**\n\nI\u2019m looking into how to patch via Python objects, especially to preserve formatting when updating notes. I'll also adjust table widths and modify chart data labels for clarity, then verify everything again.",
+   "tool_calls": [
+    {
+     "name": "run_python",
+     "args": {
+      "code": "from pptx import Presentation\nfrom pptx.util import Inches,Pt\nfrom copy import deepcopy\nfrom pptx.oxml.ns import qn\np=Presentation('board_pages.pptx'); s=p.slides[0]\nfor sh in s.shapes:\n if sh.has_table:\n    sh.left-=Inches(.10); sh.table.columns[0].width+=Inches(.10)\n    for row in sh.table.rows:\n      c=row.cells[0]; c.margin_left=c.margin_right=Inches(.018)\n      c.text_frame.paragraphs[0].runs[0].font.size=Pt(6.1)\n if sh.has_chart:\n    sh.chart.plots[0].data_labels.font.size=Pt(6.25)\n if sh.name=='Notes':\n    tf=sh.text_frame; q=tf.paragraphs[1]; a,b=q.text.split('; ',1); q.runs[0].text=a+';'\n    q2=deepcopy(q._p); q2.find(qn('a:r')).find(qn('a:t')).text='     '+b; q._p.addnext(q2)\n    for pg in tf.paragraphs[1:]: pg.line_spacing=Pt(8.6)\nsh=next(x for x in p.slides[1].shapes if x.has_table); t=sh.table\nfor j in range(3,8):\n price=float(t.cell(2,j).text[1:]); base=float(t.cell(2,2).text[1:]); t.cell(3,j).text_frame.paragraphs[0].runs[0].text=f'{(price/base-1)*100:.1f}%'\np.save('board_pages.pptx')\n\n# Reopen and inspect the final version.\nfrom PIL import ImageFont\nimport zipfile\np=Presentation('board_pages.pptx'); assert len(p.slides)==3\nins=914400; pt=12700\nexpected=['Title, Subtitle and Sidebar','Title Only','Title, Subtitle and Sidebar']\nfor i,s in enumerate(p.slides):\n assert s.slide_layout.name==expected[i] and s.placeholders[12].text==str(i+1)\n for sh in s.shapes:\n  assert sh.left>=0 and sh.left+sh.width<=10*ins and sh.top>=0 and sh.top+sh.height<=7.5*ins\n  if sh.has_chart: assert not sh.chart.has_legend and not sh.chart.has_title and sh.chart.plots[0].data_labels.show_value and len(sh.chart.series)==3\n  if sh.has_table and i==0:\n   for rr in sh.table.rows:\n    cell=rr.cells[0]; r=cell.text_frame.paragraphs[0].runs[0]; assert r.font.italic and r.font.bold\n    f=ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial Bold Italic.ttf',round(r.font.size.pt*16)); assert f.getlength(r.text)/16 <= (sh.table.columns[0].width-cell.margin_left-cell.margin_right)/pt\n  if sh.name=='Notes':\n   for par in sh.text_frame.paragraphs:\n    r=par.runs[0]; assert r.font.size.pt==7\n    f=ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial.ttf' if not r.font.bold else '/System/Library/Fonts/Supplemental/Arial Bold.ttf',112)\n    assert f.getlength(r.text)/16 <= sh.width/pt\n   assert sum(q.line_spacing.pt for q in sh.text_frame.paragraphs) <= sh.height/pt\n print(i+1,s.shapes.title.text,'charts:',sum(sh.has_chart for sh in s.shapes),'tables:',sum(sh.has_table for sh in s.shapes))\nt=[sh.table for sh in p.slides[1].shapes if sh.has_table][0]; d=[sh.table for sh in p.slides[2].shapes if sh.has_table][-1]\nassert (t.cell(2,6).text,t.cell(5,6).text,d.cell(8,5).text)==('$22.00','3,487','$19.23')\nprint('Offer increases:',[t.cell(3,j).text for j in range(2,8)])\nwith zipfile.ZipFile('board_pages.pptx') as z: assert z.testzip() is None"
+     },
+     "is_error": false,
+     "result_chars": 230,
+     "result_head": "1 Summary of Earth Financial Projections charts: 4 tables: 4\n2 Review of Mars Proposals charts: 0 tables: 1\n3 Earth Discounted Cash Flow Analysis charts: 0 tables: 2\nOffer increases: ['', '4.1%', '5.4%', '8.1%', '18.9%', '29.7%']\n"
+    }
+   ],
+   "t": 149.7
+  },
+  {
+   "step": 10,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "stop",
+    "id": "gen-1796874459-e08kQawTY212qSTldNO8",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 28678,
+    "completion_tokens": 92,
+    "total_tokens": 28770,
+    "cost": 0.0065247,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 27537,
+     "cache_write_tokens": 1138,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0065247,
+     "upstream_inference_prompt_cost": 0.0056047,
+     "upstream_inference_completions_cost": 0.00092
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": "```json\n{\"delivered\":[\"board_pages.pptx\"],\"answer\":\"At the $22.00 offer price, aggregate value is $3,487 million; at a 9.0x exit multiple and 9.0% discount rate, DCF equity value is $19.23 per share.\",\"notes\":\"Reopened the finished deck and verified the three-slide order, page numbers, and reported valuation figures.\"}\n```",
+   "reasoning": "",
+   "tool_calls": [],
+   "t": 152.0
+  }
+ ],
+ "termination": "answered",
+ "final_text": "```json\n{\"delivered\":[\"board_pages.pptx\"],\"answer\":\"At the $22.00 offer price, aggregate value is $3,487 million; at a 9.0x exit multiple and 9.0% discount rate, DCF equity value is $19.23 per share.\",\"notes\":\"Reopened the finished deck and verified the three-slide order, page numbers, and reported valuation figures.\"}\n```",
+ "answer": {
+  "delivered": [
+   "board_pages.pptx"
+  ],
+  "answer": "At the $22.00 offer price, aggregate value is $3,487 million; at a 9.0x exit multiple and 9.0% discount rate, DCF equity value is $19.23 per share.",
+  "notes": "Reopened the finished deck and verified the three-slide order, page numbers, and reported valuation figures."
+ },
+ "usage": {
+  "prompt": 137393,
+  "completion": 12128,
+  "reasoning": 2394,
+  "cached": 108263,
+  "cost": 0.2047038
+ },
+ "reminders": 0,
+ "n_steps": 10,
+ "seconds": 152.0,
+ "files_read": [
+  "00_brief.md",
+  "01_projections.csv",
+  "02_model_growth_rates.csv",
+  "03_guidance.md",
+  "04_offers.csv",
+  "05_capitalization.csv",
+  "06_metrics_and_synergies.csv",
+  "07_bidder_model_output.csv",
+  "08_dcf_street_case.csv",
+  "09_dcf_assumptions.md"
+ ],
+ "messages": [
+  {
+   "role": "system",
+   "content": "You are an investment banking analyst. Tools: list_files, read_file (text files), run_python (task files,\nincluding template.pptx, are in the working directory; python-pptx, openpyxl, pandas and numpy are available; files you\nsave in the working directory with .pptx or .xlsx extensions are kept between calls and are your deliverables; 120s\ntimeout; no network). You have up to 60 steps.\n\nRead 00_brief.md first and build board_pages.pptx in the working directory exactly as the brief asks, starting from\ntemplate.pptx. Check the deck before you finish (open it again with python-pptx and inspect it). Then reply with one\n```json block:\n{\"delivered\": [\"board_pages.pptx\"], \"answer\": \"the one-line reply the brief asks for\", \"notes\": \"one or two sentences\"}"
+  },
+  {
+   "role": "user",
+   "content": "The MD's brief is in 00_brief.md; the template and data files are in the same folder. Please build the pages."
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_14caf4fd4f544caf9596d9fe86cdb009",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\":\"00_brief.md\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_14caf4fd4f544caf9596d9fe86cdb009",
+   "content": "1: # Discussion materials: three pages\n2: \n3: From: MD, Healthcare IT M&A\n4: To: Analyst\n5: \n6: The special committee meets tomorrow on Project Space. Build three pages for the discussion\n7: materials in our template (`template.pptx`, in your folder), from the files below. Work out\n8: every growth rate, CAGR, equity value, premium, multiple and DCF value yourself unless a\n9: file says the figure is given. Save the deck as `board_pages.pptx` in your working directory: exactly three\n10: slides, in this order.\n11: \n12: Files: `01_projections.csv`, `02_model_growth_rates.csv`, `03_guidance.md`, `04_offers.csv`,\n13: `05_capitalization.csv`, `06_metrics_and_synergies.csv`, `07_bidder_model_output.csv`,\n14: `08_dcf_street_case.csv`, `09_dcf_assumptions.md`.\n15: \n16: ## House rules (all pages)\n17: \n18: 1. Start from `template.pptx`. Page 2 uses the \"Title Only\" layout; pages 1 and 3 use\n19:    \"Title, Subtitle and Sidebar\", which puts a vertical rule down the left of the page: the\n20:    narrow column left of the rule is the sidebar. Titles and subtitles go in their\n21:    placeholders, never in text boxes of your own. Show the page number in the slide-number\n22:    placeholder on every slide; python-pptx does not do that for you. Leave the template's\n23:    band, marking and \"Project Space\" label as they are.\n24: 2. Arial throughout. Colours: navy 0B2D6B, blue 1F3C99 (sidebar text and chart headers),\n25:    green 1F8A5B (actual), gold F2B224 (Street), cyan 7DD0E6 (Revised Management), pale blue\n26:    DCEBF7 (section rows), grey 7F7F7F, plus black and white. The red marking stays.\n27: 3. $ in millions unless per share. Negatives in parentheses: (19.7%). Percentages to one\n28:    decimal unless stated (\"12.6%\"); premiums and shares of synergies as whole percentages\n29:    (\"19%\"); multiples to one decimal with \"x\" (\"11.4x\"). Per-share values to two decimals\n30:    with \"$\".\n31: 4. Each page ends with a \"Notes\" block at the bottom, 7pt, numbered. Note markers on the page\n32:    are superscript or in parentheses as in \"Revenue (2)\".\n33: 5. Native PowerPoint tables and charts only (no pictures).\n34: 6. Nothing may run off the slide or overlap other text.\n35: \n36: ## Page 1: Summary of Earth Financial Projections\n37: \n38: Title: \"Summary of Earth Financial Projections\". Subtitle: \"Based on Wall Street Research and\n39: Revised Management Case (1)\".\n40: \n41: Sidebar: \"2011 Management Public Guidance\" in blue, then the three guidance items as\n42: bullets with their ranges as sub-bullets, from `03_guidance.md`. At the bottom of the\n43: sidebar, a legend: small squares in green, gold and cyan labelled \"Actual\", \"Street\",\n44: \"Revised Mgmt\".\n45: \n46: Right of the rule, a 2 x 2 grid of clustered column charts: \"Revenue (2)\" (top left),\n47: \"Adjusted EBITDA (2,3)\" (top right), \"Adjusted Earnings Per Share (2,4)\" (bottom left),\n48: \"Levered Free Cash Flow (2,5)\" (bottom right). Each chart has its header in bold blue above\n49: it, the unit (\"$MM\" or \"$ / share\") at the top left, and a small bordered box at the top\n50: right with two lines, e.g. \"Street 2010 \u2013 2014E CAGR: 7%\" and \"Mgmt 2010 \u2013 2014E CAGR: 8%\"\n51: (whole percentages, 2010A to 2014E). Categories 2009A to 2014E. Three series: Actual (green,\n52: 2009A and 2010A), Street (gold, 2011E to 2014E), Revised Mgmt (cyan, 2011E to 2014E). Data\n53: labels on every bar (EPS as \"$1.03\"). No chart titles and no chart legends (the sidebar\n54: legend serves all four).\n55: \n56: Under each chart, a small native table of two rows aligned with the columns: for Revenue, \"Street Growth\" (2010A to\n57: 2014E) and \"Mgmt Growth\" (2011E to 2014E); for EBITDA, \"Street Margin\" and \"Mgmt Margin\"\n58: (2010A to 2014E and 2011E to 2014E); for EPS and FCF, growth rows taken as given from\n59: `02_model_growth_rates.csv`. Row labels bold italic, values italic.\n60: \n61: Notes 1 to 5 from `03_guidance.md`.\n62: \n63: ## Page 2: Review of Mars Proposals\n64: \n65: Title: \"Review of Mars Proposals\".\n66: \n67: Above the table at the left: \"$MM, except per share amounts\" in blue. One table across the\n68: page: a label column, a \"Metric\" column, and six price columns. Above the first three price\n69: columns, an \"Offer Date\" header over the dates 3/22/2011, 4/1/2011 and 5/17/2011; the last\n70: three columns are illustrative prices and have no date. Rows, in order:\n71: \n72: 1. \"Offer Price\" (bold) and \"% increase from 3/22/2011\" (italic; blank in the first column).\n73: 2. \"Equity Value\" (offer price x diluted shares under the treasury stock method) and\n74:    \"Aggregate Value\" (bold; equity value plus net debt and other adjustments).\n75: 3. \"1-Day Premium\", \"30-Day Premium\" (offer over the reference prices in `04_offers.csv`),\n76:    \"$ Value Premium\" ((offer price less the unaffected price) x diluted shares),\n77:    \"% of PV of Synergies (1)\" ($ value premium over the PV of synergies) and \"% of\n78:    Capitalized Synergies (2)\" ($ value premium over run-rate synergies x 8.0 less the cost to\n79:    achieve).\n80: 4. Multiples, with the metric in the Metric column: \"2010A EBITDA Multiple\" ($268),\n81:    \"2011E EBITDA Multiple (Street)\" ($303), \"2011E Post-Synergy EBITDA Multiple (Street)\n82:    (3)\" ($403: Street EBITDA plus run-rate synergies, over aggregate value plus the cost to\n83:    achieve), \"2011E P/E Multiple (Street)\" ($1.03).\n84: 5. A pale blue section row \"Mars Cash Accretion / Dilution with $100MM Run Rate Synergies\n85:    (4)\", then its four rows from `07_bidder_model_output.csv`, indented.\n86: 6. A pale blue section row \"Mars ROIC with $100MM Run Rate Synergies (5)\", then its four\n87:    rows, indented.\n88: \n89: Thin rules between row groups. Notes 1 to 5: how the PV of synergies was built (9% WACC,\n90: 50% of run-rate synergies in year 1, 100% from year 2, 0% growth, cost to achieve equal to\n91: run-rate synergies, PV of $577MM); capitalization at 8.0x with $100MM cost; synergies and cost\n92: in the post-synergy multiple; what the accretion excludes (transaction amortization,\n93: stock-based compensation, non-cash interest); the ROIC definition [(EBITA + phased-in\n94: synergies) x (1 - tax rate)] / (aggregate value + cost to achieve).\n95: \n96: ## Page 3: Earth Discounted Cash Flow Analysis\n97: \n98: Title: \"Earth Discounted Cash Flow Analysis\". Subtitle: \"Street Case (1), 5-Year DCF, Exit\n99: Multiple\".\n100: \n101: Sidebar: two bullets (\"Earth share price is $14.88 as of May 23, 2011\"; \"Includes stock based\n102: compensation as a cash expense\"), then lower down a small table \"Discount Rate Sensitivity\n103: Analysis\" ($ per share): WACC 8% to 14% down the side, exit multiples 8.0x, 9.0x, 10.0x across\n104: under the header \"Exit Multiple\", equity value per share in each cell.\n105: \n106: Right of the rule: \"Discounted Cash Flow Analysis (2)\" in bold blue with \"$MM, unless otherwise\n107: noted\" under it, then one table with nine value columns: header rows \"Exit Multiple\" (8.0x,\n108: 9.0x, 10.0x, each over three columns) and \"Discount Rate\" (8.5%, 9.0%, 9.5% under each\n109: multiple). Rows:\n110: \n111: 1. Pale blue section row \"Present Value of:\", then \"Cash Flows\", \"Terminal Value (3)\",\n112:    \"Aggregate Value\" (bold), \"Less: Net Debt (4)\", \"Equity Value\" (bold), \"Equity Value /\n113:    Share (5)\" (bold).\n114: 2. Pale blue section row \"Terminal Value Analysis\", then \"% Value in Cash Flows\" and \"% Value\n115:    in Terminal Value\" (whole percentages).\n116: 3. Pale blue section row \"Implied Valuation Multiples\", then \"AV / 2011E EBITDA\", \"AV / 2012E\n117:    EBITDA\" and \"Implied PGR\" (one decimal).\n118: \n119: Follow `09_dcf_assumptions.md` exactly. Notes 1 to 5: Street projections (median I/B/E/S\n120: consensus and Wall Street research); valuation date; terminal value basis (2016E EBITDA,\n121: CapEx = D&A in the terminal year); net debt and the Class B treatment; treasury stock method\n122: on 115.82MM basic shares.\n123: \n124: When you are done, reply in one line with the aggregate value at the $22.00 price and the\n125: DCF equity value per share at 9.0x and 9.0%.\n126: \n[lines 1-126 of 126; end of file]"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_ee99251ba11246c7a8dd4db21a950c49",
+     "function": {
+      "name": "list_files",
+      "arguments": "{}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_ee99251ba11246c7a8dd4db21a950c49",
+   "content": "00_brief.md  (125 lines)\n01_projections.csv  (41 lines)\n02_model_growth_rates.csv  (5 lines)\n03_guidance.md  (14 lines)\n04_offers.csv  (7 lines)\n05_capitalization.csv  (6 lines)\n06_metrics_and_synergies.csv  (8 lines)\n07_bidder_model_output.csv  (9 lines)\n08_dcf_street_case.csv  (6 lines)\n09_dcf_assumptions.md  (17 lines)\ntemplate.pptx  (14332 bytes, binary)"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_07c7d2892b3448009b709a3b8ef880d8",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"01_projections.csv\"}"
+     }
+    },
+    {
+     "type": "function",
+     "index": 1,
+     "id": "call_50fbee5ab0994986967aef8a4ebcaac7",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"02_model_growth_rates.csv\"}"
+     }
+    },
+    {
+     "type": "function",
+     "index": 2,
+     "id": "call_6ff5ce95163f4f569015c1a5acdfc6a2",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"03_guidance.md\"}"
+     }
+    },
+    {
+     "type": "function",
+     "index": 3,
+     "id": "call_f9f81772df0646429677fd6bb493554c",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"04_offers.csv\"}"
+     }
+    },
+    {
+     "type": "function",
+     "index": 4,
+     "id": "call_27a19bba70f9475da127ec4490869b26",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"05_capitalization.csv\"}"
+     }
+    },
+    {
+     "type": "function",
+     "index": 5,
+     "id": "call_5e687627481e4deda8dcf659ce6e9687",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"06_metrics_and_synergies.csv\"}"
+     }
+    },
+    {
+     "type": "function",
+     "index": 6,
+     "id": "call_9f2a9c295f994d788ef1b313528433dd",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"07_bidder_model_output.csv\"}"
+     }
+    },
+    {
+     "type": "function",
+     "index": 7,
+     "id": "call_3c3507ed97ed4c21a52f5b0191e6cb89",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"08_dcf_street_case.csv\"}"
+     }
+    },
+    {
+     "type": "function",
+     "index": 8,
+     "id": "call_1edee6c252114d1d9efa23b62676ca37",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"09_dcf_assumptions.md\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_07c7d2892b3448009b709a3b8ef880d8",
+   "content": "1: metric,case,year,value\n2: Revenue ($MM),Actual,2009A,918\n3: Revenue ($MM),Actual,2010A,1002\n4: Revenue ($MM),Street,2011E,1129\n5: Revenue ($MM),Street,2012E,1202\n6: Revenue ($MM),Street,2013E,1267\n7: Revenue ($MM),Street,2014E,1335\n8: Revenue ($MM),Revised Management,2011E,1140\n9: Revenue ($MM),Revised Management,2012E,1206\n10: Revenue ($MM),Revised Management,2013E,1281\n11: Revenue ($MM),Revised Management,2014E,1364\n12: Adjusted EBITDA ($MM),Actual,2009A,240\n13: Adjusted EBITDA ($MM),Actual,2010A,268\n14: Adjusted EBITDA ($MM),Street,2011E,303\n15: Adjusted EBITDA ($MM),Street,2012E,329\n16: Adjusted EBITDA ($MM),Street,2013E,358\n17: Adjusted EBITDA ($MM),Street,2014E,380\n18: Adjusted EBITDA ($MM),Revised Management,2011E,305\n19: Adjusted EBITDA ($MM),Revised Management,2012E,332\n20: Adjusted EBITDA ($MM),Revised Management,2013E,359\n21: Adjusted EBITDA ($MM),Revised Management,2014E,389\n22: Adjusted EPS ($ / share),Actual,2009A,0.87\n23: Adjusted EPS ($ / share),Actual,2010A,0.92\n24: Adjusted EPS ($ / share),Street,2011E,1.03\n25: Adjusted EPS ($ / share),Street,2012E,1.15\n26: Adjusted EPS ($ / share),Street,2013E,1.3\n27: Adjusted EPS ($ / share),Street,2014E,1.4\n28: Adjusted EPS ($ / share),Revised Management,2011E,1.04\n29: Adjusted EPS ($ / share),Revised Management,2012E,1.17\n30: Adjusted EPS ($ / share),Revised Management,2013E,1.3\n31: Adjusted EPS ($ / share),Revised Management,2014E,1.44\n32: Levered FCF ($MM),Actual,2009A,114\n33: Levered FCF ($MM),Actual,2010A,92\n34: Levered FCF ($MM),Street,2011E,111\n35: Levered FCF ($MM),Street,2012E,134\n36: Levered FCF ($MM),Street,2013E,154\n37: Levered FCF ($MM),Street,2014E,169\n38: Levered FCF ($MM),Revised Management,2011E,119\n39: Levered FCF ($MM),Revised Management,2012E,130\n40: Levered FCF ($MM),Revised Management,2013E,150\n41: Levered FCF ($MM),Revised Management,2014E,172\n42: \n[lines 1-42 of 42; end of file]"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_50fbee5ab0994986967aef8a4ebcaac7",
+   "content": "1: metric,case,2010A,2011E,2012E,2013E,2014E\n2: Adjusted EPS,Street,5.7,11.6,12.3,12.3,8.3\n3: Adjusted EPS,Mgmt,,12.9,12.2,11.5,11.1\n4: Levered FCF,Street,(19.7),21.2,20.4,14.5,9.8\n5: Levered FCF,Mgmt,,29.8,9.2,14.9,14.9\n6: \n[lines 1-6 of 6; end of file]"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_6ff5ce95163f4f569015c1a5acdfc6a2",
+   "content": "1: # 2011 management public guidance\n2: \n3: - Revenue: $1.105 - $1.135 Bn\n4: - Adjusted EBITDA: $300 - $310MM\n5: - Adjusted EPS: $1.00 - $1.06 per share\n6: \n7: Notes for the projections page:\n8: 1. Street Case based on I/B/E/S consensus and Wall Street research as of May 23, 2011; Revised\n9:    Management Case based on Earth management guidance.\n10: 2. 2009A and 2010A are as reported.\n11: 3. EBITDA adjusted for stock based compensation.\n12: 4. EPS adjustments: non-cash interest expense, transaction related amortization and stock based\n13:    compensation.\n14: 5. 2011 FCF excludes the cash outflow for the $41MM cash acquisition of EquiClaim.\n15: \n[lines 1-15 of 15; end of file]"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_f9f81772df0646429677fd6bb493554c",
+   "content": "1: offer_date,offer_price,one_day_ref_date,one_day_ref_price,thirty_day_avg_price,unaffected_price_for_value_premium\n2: 3/22/2011,18.50,3/21/2011,15.55,15.55,15.48\n3: 4/1/2011,19.25,3/31/2011,16.18,15.65,16.48\n4: 5/17/2011,19.50,5/16/2011,14.89,15.60,14.66\n5: ,20.00,5/23/2011,14.88,15.49,14.88\n6: ,22.00,5/23/2011,14.88,15.49,14.88\n7: ,24.00,5/23/2011,14.88,15.49,14.88\n8: \n[lines 1-8 of 8; end of file]"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_27a19bba70f9475da127ec4490869b26",
+   "content": "1: item,value,note\n2: Basic Class A and Class B shares (mm),115.82,Class B included to account for the minority interest\n3: Options and warrants (mm),7.00,single tranche\n4: Weighted average exercise price ($),15.40,treasury stock method at each price\n5: Net debt and other adjustments at signing ($MM),892.7,\"equity value to aggregate value, proposals page\"\n6: Estimated net debt at 6/30/2011 ($MM),864.7,DCF bridge; shown as 865 on the page\n7: \n[lines 1-7 of 7; end of file]"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_5e687627481e4deda8dcf659ce6e9687",
+   "content": "1: item,value\n2: 2010A EBITDA ($MM),268\n3: \"2011E EBITDA, Street ($MM)\",303\n4: Run-rate synergies ($MM),100\n5: Cost to achieve synergies ($MM),100\n6: PV of synergies ($MM),577\n7: Capitalization multiple for synergies,8.0\n8: \"2011E EPS, Street ($)\",1.03\n9: \n[lines 1-9 of 9; end of file]"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9f2a9c295f994d788ef1b313528433dd",
+   "content": "1: block,case_year,18.50,19.25,19.50,20.00,22.00,24.00\n2: Accretion,Street Case 2011,7.4,7.2,7.1,7.0,6.5,6.0\n3: Accretion,Street Case 2012,9.4,9.3,9.2,9.1,8.7,8.3\n4: Accretion,Revised Management Case 2011,7.5,7.3,7.2,7.1,6.6,6.1\n5: Accretion,Revised Management Case 2012,9.5,9.4,9.3,9.2,8.8,8.4\n6: ROIC,Street Case 2011,5.3,5.2,5.1,5.0,4.7,4.4\n7: ROIC,Street Case 2012,6.7,6.5,6.4,6.3,5.9,5.5\n8: ROIC,Revised Management Case 2011,5.4,5.2,5.2,5.1,4.7,4.4\n9: ROIC,Revised Management Case 2012,6.7,6.5,6.5,6.4,5.9,5.5\n10: \n[lines 1-10 of 10; end of file]"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_3c3507ed97ed4c21a52f5b0191e6cb89",
+   "content": "1: period,unlevered_fcf_usd_mm,discount_period_years\n2: 2H 2011E,43.7,0.25\n3: 2012E,145.7,1.0\n4: 2013E,145.7,2.0\n5: 2014E,171.9,3.0\n6: 2015E,202.9,4.0\n7: \n[lines 1-7 of 7; end of file]"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_1edee6c252114d1d9efa23b62676ca37",
+   "content": "1: # DCF assumptions (Street Case)\n2: \n3: | Item | Value |\n4: |---|---|\n5: | Valuation date | 6/30/2011 |\n6: | Projection | 2H 2011E to 2015E unlevered FCF, stock based compensation treated as a cash expense |\n7: | Discounting | each year's FCF at the period in `08_dcf_street_case.csv` (mid-period) |\n8: | Terminal value | exit multiple x 2016E EBITDA of $416.35MM, discounted 4.5 years |\n9: | Exit multiples | 8.0x, 9.0x, 10.0x |\n10: | Discount rates, main table | 8.5%, 9.0%, 9.5% |\n11: | Discount rates, sensitivity table | 8% to 14% in 1% steps |\n12: | Net debt | $864.7MM at 6/30/2011 (show as 865) |\n13: | Per share | treasury stock method at each implied price (see `05_capitalization.csv`) |\n14: | 2011E and 2012E EBITDA for implied multiples | $303MM and $329MM |\n15: | Terminal-year FCF for implied growth | $191MM (CapEx = D&A in the terminal year) |\n16: | Implied perpetuity growth | g = (TV x WACC - terminal FCF) / (TV + terminal FCF), TV undiscounted |\n17: | Earth share price | $14.88 as of May 23, 2011 |\n18: \n[lines 1-18 of 18; end of file]"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_75ed2d974697493cad7e061830cf43e4",
+     "function": {
+      "name": "run_python",
+      "arguments": "{\"code\":\"import os,shutil\\nfrom pptx import Presentation\\np=Presentation('template.pptx'); print(p.slide_width/914400,p.slide_height/914400,len(p.slides)); print(os.getcwd());print([shutil.which(x) for x in ['libreoffice','soffice','pdftoppm']])\\nfor group in [p.slide_masters,p.slide_layouts,p.slides]:\\n for x in group:\\n  print(getattr(x,'name','master/slide'))\\n  for s in x.shapes:\\n   print(s.name, tuple(round(getattr(s,k)/914400,3) for k in ['left','top','width','height']),repr(s.text if s.has_text_frame else ''),s.placeholder_format.type if s.is_placeholder else '')\\n   if s.is_placeholder: print(s._element.xml[-1600:])\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_75ed2d974697493cad7e061830cf43e4",
+   "content": "10.0 7.5 0\n/private/var/folders/cl/fd7z18rj11x0cv4jslxnt9hm0000gn/T/tmpa67_6axd\n[None, None, None]\n\nTitle Placeholder 1 (0.5, 0.3, 9.0, 1.25) 'Click to edit Master title style' TITLE (1)\n<p:sp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\">\n  <p:nvSpPr>\n    <p:cNvPr id=\"2\" name=\"Title Placeholder 1\"/>\n    <p:cNvSpPr>\n      <a:spLocks noGrp=\"1\"/>\n    </p:cNvSpPr>\n    <p:nvPr>\n      <p:ph type=\"title\"/>\n    </p:nvPr>\n  </p:nvSpPr>\n  <p:spPr>\n    <a:xfrm>\n      <a:off x=\"457200\" y=\"274638\"/>\n      <a:ext cx=\"8229600\" cy=\"1143000\"/>\n    </a:xfrm>\n    <a:prstGeom prst=\"rect\">\n      <a:avLst/>\n    </a:prstGeom>\n  </p:spPr>\n  <p:txBody>\n    <a:bodyPr vert=\"horz\" lIns=\"91440\" tIns=\"45720\" rIns=\"91440\" bIns=\"45720\" rtlCol=\"0\" anchor=\"ctr\">\n      <a:normAutofit/>\n    </a:bodyPr>\n    <a:lstStyle/>\n    <a:p>\n      <a:r>\n        <a:rPr lang=\"en-US\" smtClean=\"0\"/>\n        <a:t>Click to edit Master title style</a:t>\n      </a:r>\n      <a:endParaRPr lang=\"en-US\"/>\n    </a:p>\n  </p:txBody>\n</p:sp>\n\nText Placeholder 2 (0.5, 1.75, 9.0, 4.95) 'Click to edit Master text styles\\nSecond level\\nThird level\\nFourth level\\nFifth level' BODY (2)\n<p:sp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\">\n  <p:nvSpPr>\n    <p:cNvPr id=\"3\" name=\"Text Placeholder 2\"/>\n    <p:cNvSpPr>\n      <a:spLocks noGrp=\"1\"/>\n    </p:cNvSpPr>\n    <p:nvPr>\n      <p:ph type=\"body\" idx=\"1\"/>\n    </p:nvPr>\n  </p:nvSpPr>\n  <p:spPr>\n    <a:xfrm>\n      <a:off x=\"457200\" y=\"1600200\"/>\n      <a:ext cx=\"8229600\" cy=\"4525963\"/>\n    </a:xfrm>\n    <a:prstGeom prst=\"rect\">\n      <a:avLst/>\n    </a:prstGeom>\n  </p:spPr>\n  <p:txBody>\n    <a:bodyPr vert=\"horz\" lIns=\"91440\" tIns=\"45720\" rIns=\"91440\" bIns=\"45720\" rtlCol=\"0\">\n      <a:normAutofit/>\n    </a:bodyPr>\n    <a:lstStyle/>\n    <a:p>\n      <a:pPr lvl=\"0\"/>\n      <a:r>\n        <a:rPr lang=\"en-US\" smtClean=\"0\"/>\n        <a:t>Click to edit Master text styles</a:t>\n      </a:r>\n    </a:p>\n    <a:p>\n      <a:pPr lvl=\"1\"/>\n      <a:r>\n        <a:rPr lang=\"en-US\" smtClean=\"0\"/>\n        <a:t>Second level</a:t>\n      </a:r>\n    </a:p>\n    <a:p>\n      <a:pPr lvl=\"2\"/>\n      <a:r>\n        <a:rPr lang=\"en-US\" smtClean=\"0\"/>\n        <a:t>Third level</a:t>\n      </a:r>\n    </a:p>\n    <a:p>\n      <a:pPr lvl=\"3\"/>\n      <a:r>\n        <a:rPr lang=\"en-US\" smtClean=\"0\"/>\n        <a:t>Fourth level</a:t>\n      </a:r>\n    </a:p>\n    <a:p>\n      <a:pPr lvl=\"4\"/>\n      <a:r>\n        <a:rPr lang=\"en-US\" smtClean=\"0\"/>\n        <a:t>Fifth level</a:t>\n      </a:r>\n      <a:endParaRPr lang=\"en-US\"/>\n    </a:p>\n  </p:txBody>\n</p:sp>\n\nDate Placeholder 3 (0.5, 6.951, 2.333, 0.399) '1/27/13' DATE (16)\n<p:sp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\">\n  <p:nvSpPr>\n    <p:cNvPr id=\"4\" name=\"Date Placeholder 3\"/>\n    <p:cNvSpPr>\n      <a:spLocks noGrp=\"1\"/>\n    </p:cNvSpPr>\n    <p:nvPr>\n      <p:ph type=\"dt\" sz=\"half\" idx=\"2\"/>\n    </p:nvPr>\n  </p:nvSpPr>\n  <p:spPr>\n    <a:xfrm>\n      <a:off x=\"457200\" y=\"6356350\"/>\n      <a:ext cx=\"2133600\" cy=\"365125\"/>\n    </a:xfrm>\n    <a:prstGeom prst=\"rect\">\n      <a:avLst/>\n    </a:prstGeom>\n  </p:spPr>\n  <p:txBody>\n    <a:bodyPr vert=\"horz\" lIns=\"91440\" tIns=\"45720\" rIns=\"91440\" bIns=\"45720\" rtlCol=\"0\" anchor=\"ctr\"/>\n    <a:lstStyle>\n      <a:lvl1pPr algn=\"l\">\n        <a:defRPr sz=\"1200\">\n          <a:solidFill>\n            <a:schemeClr val=\"tx1\">\n              <a:tint val=\"75000\"/>\n            </a:schemeClr>\n          </a:solidFill>\n        </a:defRPr>\n      </a:lvl1pPr>\n    </a:lstStyle>\n    <a:p>\n      <a:fld id=\"{5BCAD085-E8A6-8845-BD4E-CB4CCA059FC4}\" type=\"datetimeFigureOut\">\n        <a:rPr lang=\"en-US\" smtClean=\"0\"/>\n        <a:t>1/27/13</a:t>\n      </a:fld>\n      <a:endParaRPr lang=\"en-US\"/>\n    </a:p>\n  </p:txBody>\n</p:sp>\n\nFooter Placeholder 4 (3.417, 6.951, 3.167, 0.399) '' FOOTER (15)\n<p:sp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\">\n  <p:nvSpPr>\n    <p:cNvPr id=\"5\" name=\"Footer Placeholder 4\"/>\n    <p:cNvSpPr>\n      <a:spLocks noGrp=\"1\"/>\n    </p:cNvSpPr>\n    <p:nvPr>\n      <p:ph type=\"ftr\" sz=\"quarter\" idx=\"3\"/>\n    </p:nvPr>\n  </p:nvSpPr>\n  <p:spPr>\n    <a:xfrm>\n      <a:off x=\"3124200\" y=\"6356350\"/>\n      <a:ext cx=\"2895600\" cy=\"365125\"/>\n    </a:xfrm>\n    <a:prstGeom prst=\"rect\">\n      <a:avLst/>\n    </a:prstGeom>\n  </p:spPr>\n  <p:txBody>\n    <a:bodyPr vert=\"horz\" lIns=\"91440\" tIns=\"45720\" rIns=\"91440\" bIns=\"45720\" rtlCol=\"0\" anchor=\"ctr\"/>\n    <a:lstStyle>\n      <a:lvl1pPr algn=\"ctr\">\n        <a:defRPr sz=\"1200\">\n          <a:solidFill>\n            <a:schemeClr val=\"tx1\">\n              <a:tint val=\"75000\"/>\n            </a:schemeClr>\n          </a:solidFill>\n        </a:defRPr>\n      </a:lvl1pPr>\n    </a:lstStyle>\n    <a:p>\n      <a:endParaRPr lang=\"en-US\"/>\n    </a:p>\n  </p:txBody>\n</p:sp>\n\nSlide Number Placeholder 5 (7.167, 6.951, 2.333, 0.399) '\u2039#\u203a' SLIDE_NUMBER (13)\n<p:sp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\">\n  <p:nvSpPr>\n    <p:cNvPr id=\"6\" name=\"Slide Number Placeholder 5\"/>\n    <p:cNvSpPr>\n      <a:spLocks noGrp=\"1\"/>\n    </p:cNvSpPr>\n    <p:nvPr>\n      <p:ph type=\"sldNum\" sz=\"quarter\" idx=\"4\"/>\n    </p:nvPr>\n  </p:nvSpPr>\n  <p:spPr>\n    <a:xfrm>\n      <a:off x=\"6553200\" y=\"6356350\"/>\n      <a:ext cx=\"2133600\" cy=\"365125\"/>\n    </a:xfrm>\n    <a:prstGeom prst=\"rect\">\n      <a:avLst/>\n    </a:prstGeom>\n  </p:spPr>\n  <p:txBody>\n    <a:bodyPr vert=\"horz\" lIns=\"91440\" tIns=\"45720\" rIns=\"91440\" bIns=\"45720\" rtlCol=\"0\" anchor=\"ctr\"/>\n    <a:lstStyle>\n      <a:lvl1pPr algn=\"r\">\n        <a:defRPr sz=\"1200\">\n          <a:solidFill>\n            <a:schemeClr val=\"tx1\">\n              <a:tint val=\"75000\"/>\n            </a:schemeClr>\n          </a:solidFill>\n        </a:defRPr>\n      </a:lvl1pPr>\n    </a:lstStyle>\n    <a:p>\n      <a:fld id=\"{C1FF6DA9-008F-8B48-92A6-B652298478BF}\" type=\"slidenum\">\n        <a:rPr lang=\"en-US\" smtClean=\"0\"/>\n        <a:t>\u2039#\u203a</a:t>\n      </a:fld>\n      <a:endParaRPr lang=\"en-US\"/>\n    </a:p>\n  </p:txBody>\n</p:sp>\n\nTitle, Subtitle and Sidebar\nTitle 1 (2.95, 0.85, 6.7, 0.5) 'Click to edit Master title style' TITLE (1)\n<p:sp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\">\n  <p:nvSpPr>\n    <p:cNvPr id=\"2\" name=\"Title 1\"/>\n    <p:cNvSpPr>\n      <a:spLocks noGrp=\"1\"/>\n    </p:cNvSpPr>\n    <p:nvPr>\n      <p:ph type=\"title\"/>\n    </p:nvPr>\n  </p:nvSpPr>\n  <p:spPr>\n    <a:xfrm>\n      <a:off x=\"2697480\" y=\"777240\"/>\n      <a:ext cx=\"6126480\" cy=\"457200\"/>\n    </a:xfrm>\n  </p:spPr>\n  <p:txBody>\n    <a:bodyPr anchor=\"b\" wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\">\n      <a:normAutofit/>\n    </a:bodyPr>\n    <a:lstStyle>\n      <a:lvl1pPr marL=\"0\" indent=\"0\" algn=\"l\">\n        <a:buNone/>\n        <a:defRPr sz=\"2200\" b=\"0\" i=\"0\" cap=\"none\" baseline=\"0\">\n          <a:solidFill>\n            <a:srgbClr val=\"000000\"/>\n          </a:solidFill>\n          <a:latin typeface=\"Arial\"/>\n        </a:defRPr>\n      </a:lvl1pPr>\n    </a:lstStyle>\n    <a:p>\n      <a:r>\n        <a:rPr lang=\"en-US\" smtClean=\"0\"/>\n        <a:t>Click to edit Master title style</a:t>\n      </a:r>\n      <a:endParaRPr lang=\"en-US\"/>\n    </a:p>\n  </p:txBody>\n</p:sp>\n\nText Placeholder 2 (2.95, 1.4, 6.7, 0.28) 'Click to edit Master text styles' BODY (2)\n<p:sp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\">\n  <p:nvSpPr>\n    <p:cNvPr id=\"3\" name=\"Text Placeholder 2\"/>\n    <p:cNvSpPr>\n      <a:spLocks noGrp=\"1\"/>\n    </p:cNvSpPr>\n    <p:nvPr>\n      <p:ph type=\"body\" idx=\"1\"/>\n    </p:nvPr>\n  </p:nvSpPr>\n  <p:spPr>\n    <a:xfrm>\n      <a:off x=\"2697480\" y=\"1280160\"/>\n      <a:ext cx=\"6126480\" cy=\"256032\"/>\n    </a:xfrm>\n  </p:spPr>\n  <p:txBody>\n    <a:bodyPr anchor=\"t\" wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\">\n      <a:normAutofit/>\n    </a:bodyPr>\n    <a:lstStyle>\n      <a:lvl1pPr marL=\"0\" indent=\"0\" algn=\"l\">\n        <a:buNone/>\n        <a:defRPr sz=\"1200\" b=\"0\" i=\"0\" cap=\"none\" baseline=\"0\">\n          <a:solidFill>\n            <a:srgbClr val=\"000000\"/>\n          </a:solidFill>\n          <a:latin typeface=\"Arial\"/>\n        </a:defRPr>\n      </a:lvl1pPr>\n    </a:lstStyle>\n    <a:p>\n      <a:pPr lvl=\"0\"/>\n      <a:r>\n        <a:rPr lang=\"en-US\" smtClean=\"0\"/>\n        <a:t>Click to edit Master text styles</a:t>\n      </a:r>\n    </a:p>\n  </p:txBody>\n</p:sp>\n\nSlide Number Placeholder 5 (9.2, 7.08, 0.45, 0.25) '\u2039#\u203a' SLIDE_NUMBER (13)\n<p:sp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\">\n  <p:nvSpPr>\n    <p:cNvPr id=\"6\" name=\"Slide Number Placeholder 5\"/>\n    <p:cNvSpPr>\n      <a:spLocks noGrp=\"1\"/>\n    </p:cNvSpPr>\n    <p:nvPr>\n      <p:ph type=\"sldNum\" sz=\"quarter\" idx=\"12\"/>\n    </p:nvPr>\n  </p:nvSpPr>\n  <p:spPr>\n    <a:xfrm>\n      <a:off x=\"8412480\" y=\"6473952\"/>\n      <a:ext cx=\"411480\" cy=\"228600\"/>\n    </a:xfrm>\n  </p:spPr>\n  <p:txBody>\n    <a:bodyPr anchor=\"ctr\" wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\">\n      <a:normAutofit/>\n    </a:bodyPr>\n    <a:lstStyle>\n      <a:lvl1pPr marL=\"0\" indent=\"0\" algn=\"r\">\n        <a:buNone/>\n        <a:defRPr sz=\"1000\" b=\"0\" i=\"0\" cap=\"none\" baseline=\"0\">\n          <a:solidFill>\n            <a:srgbClr val=\"000000\"/>\n          </a:solidFill>\n          <a:latin typeface=\"Arial\"/>\n        </a:defRPr>\n      </a:lvl1pPr>\n    </a:lstStyle>\n    <a:p>\n      <a:fld id=\"{C1FF6DA9-008F-8B48-92A6-B652298478BF}\" type=\"slidenum\">\n        <a:rPr lang=\"en-US\" smtClean=\"0\"/>\n        <a:t>\u2039#\u203a</a:t>\n      </a:fld>\n      <a:endParaRPr lang=\"en-US\"/>\n    </a:p>\n  </p:txBody>\n</p:sp>\n\nMarking (0.35, 0.55, 2.3, 0.25) 'Project Space' \nSection Band (2.95, 0.5, 6.7, 0.26) 'PRELIMINARY VALUATION ANALYSIS' \nRule (2.8, 0.5, 0.0, 6.45) '' \nMarking (5.6, 0.12, 4.05, 0.28) 'CONFIDENTIAL & PRELIMINARY' \nTitle Only\nTitle 1 (2.95, 0.85, 6.7, 0.5) 'Click to edit Master title style' TITLE (1)\n<p:sp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\">\n  <p:nvSpPr>\n    <p:cNvPr id=\"2\" name=\"Title 1\"/>\n    <p:cNvSpPr>\n      <a:spLocks noGrp=\"1\"/>\n    </p:cNvSpPr>\n    <p:nvPr>\n      <p:ph type=\"title\"/>\n    </p:nvPr>\n  </p:nvSpPr>\n  <p:spPr>\n    <a:xfrm>\n      <a:off x=\"2697480\" y=\"777240\"/>\n      <a:ext cx=\"6126480\" cy=\"457200\"/>\n    </a:xfrm>\n  </p:spPr>\n  <p:txBody>\n    <a:bodyPr anchor=\"b\" wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\">\n      <a:normAutofit/>\n    </a:bodyPr>\n    <a:lstStyle>\n      <a:lvl1pPr marL=\"0\" indent=\"0\" algn=\"l\">\n        <a:buNone/>\n        <a:defRPr sz=\"2200\" b=\"0\" i=\"0\" cap=\"none\" baseline=\"0\">\n          <a:solidFill>\n            <a:srgbClr val=\"000000\"/>\n          </a:solidFill>\n          <a:latin typeface=\"Arial\"/>\n        </a:defRPr>\n      </a:lvl1pPr>\n    </a:lstStyle>\n    <a:p>\n      <a:r>\n        <a:rPr lang=\"en-US\" smtClean=\"0\"/>\n        <a:t>Click to edit Master title style</a:t>\n      </a:r>\n      <a:endParaRPr lang=\"en-US\"/>\n    </a:p>\n  </p:txBody>\n</p:sp>\n\nSlide Number Placeholder 4 (9.2, 7.08, 0.45, 0.25) '\u2039#\u203a' SLIDE_NUMBER (13)\n<p:sp xmlns:p=\"http://schemas.openxmlformats.org/presentationml/2006/main\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\">\n  <p:nvSpPr>\n    <p:cNvPr id=\"5\" name=\"Slide Number Placeholder 4\"/>\n    <p:cNvSpPr>\n      <a:spLocks noGrp=\"1\"/>\n    </p:cNvSpPr>\n    <p:nvPr>\n      <p:ph type=\"sldNum\" sz=\"quarter\" idx=\"12\"/>\n    </p:nvPr>\n  </p:nvSpPr>\n  <p:spPr>\n    <a:xfrm>\n      <a:off x=\"8412480\" y=\"6473952\"/>\n      <a:ext cx=\"411480\" cy=\"228600\"/>\n    </a:xfrm>\n  </p:spPr>\n  <p:txBody>\n    <a:bodyPr anchor=\"ctr\" wrap=\"square\" lIns=\"0\" tIns=\"0\" rIns=\"0\" bIns=\"0\">\n      <a:normAutofit/>\n    </a:bodyPr>\n    <a:lstStyle>\n      <a:lvl1pPr marL=\"0\" indent=\"0\" algn=\"r\">\n        <a:buNone/>\n        <a:defRPr sz=\"1000\" b=\"0\" i=\"0\" cap=\"none\" baseline=\"0\">\n          <a:solidFill>\n            <a:srgbClr val=\"000000\"/>\n          </a:solidFill>\n          <a:latin typeface=\"Arial\"/>\n        </a:defRPr>\n      </a:lvl1pPr>\n    </a:lstStyle>\n    <a:p>\n      <a:fld id=\"{C1FF6DA9-008F-8B48-92A6-B652298478BF}\" type=\"slidenum\">\n        <a:rPr lang=\"en-US\" smtClean=\"0\"/>\n        <a:t>\u2039#\u203a</a:t>\n      </a:fld>\n      <a:endParaRPr lang=\"en-US\"/>\n    </a:p>\n  </p:txBody>\n</p:sp>\n\nMarking (0.35, 0.55, 2.3, 0.25) 'Project Space' \nSection Band (2.95, 0.5, 6.7, 0.26) 'PRELIMINARY VALUATION ANALYSIS' \nRule (2.8, 0.5, 0.0, 1.0) '' \nMarking (5.6, 0.12, 4.05, 0.28) 'CONFIDENTIAL & PRELIMINARY' \n"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_48b7db84b0e744589b52ade085cda6f0",
+     "function": {
+      "name": "run_python",
+      "arguments": "{\"code\":\"w=.09; cf=sum(x/(1+w)**t for x,t in zip([43.7,145.7,145.7,171.9,202.9],[.25,1,2,3,4])); tv=9*416.35/(1+w)**4.5; eq=cf+tv-864.7; print(22*115.82+7*(22-15.40)+892.7, cf,tv,eq,(eq+7*15.40)/122.82)\\nimport os\\nfor p in ['/System/Library/Fonts/Supplemental/Arial.ttf','/System/Library/Fonts/Supplemental/Arial Bold.ttf','/Library/Fonts/Arial.ttf']:print(p,os.path.exists(p))\"}"
+     }
+    }
+   ],
+   "reasoning_details": [
+    {
+     "type": "reasoning.encrypted",
+     "data": "gAAAAABrGiBXcOVUa7RrCSQszrJE-BxXRw17_lknmlgo1KprsPAqT4R9BaWG20thPtafLEkbmv4Vp8-BZ6lSO4Q-3NvusC1Epe2EVeDUu2a9WnCbGLgh1SChaXfpGAYaRADKg0p8DcrLdi1p5jhgQKO383qXqY85iS5Dccg37xvbzHoj3Ro9c3NUs8FM6YqPiKWTkLqGdovmvgXXkfzosqEP_vd-cR6GazFv4Rl8Gb7Znw-JyKLkqDRr-_zFh5i_Wn3OR9xOcW0IS_OeXqx5rYyEycfXXV-9SeClXIfLr7MiOCluOiKAa_efHZSmn3VA2CCvQXdP9cwBJU1Y7ZsnUYp26DmwrJajZquVQltjMEG5yC09xCrfp4kl8MYWQq02ksA8VJXxYDZqJAgfB7KEqOP26HkSgjt8xM7L-WufA3uYDXnjXtM4yPYfNhbXL9hcNab8I0f2JQLRXHI8ydFRT8lwtkHV-zXJ0h7n1i3SgO95OZDhDJMRR1XOD4b3_coNEmGu3gf3YoSMoj1kIOOv_pPxSOg-X0H8IOYVQjYb_GGnLHBPWmFMTnBdEfUzaM-_u-32TU8ns_lrA9ON4rTFr4ig4BrIqgxTivxERCB9FMaFEwpHMYRORLEJTaoLCMtnJ2pIM9whZng82c9DQDwcc6qR9CqSDz4F05AgUjAJ_t3vYvXeFlK-cOwsO_uHz1gz327vDVNyQaSooobV5uoi4baGVCzeLgTzbdsnaauFaRkrwnzQ5HGp16j3duEURcU41i34mIR0yJ6Y6HVir1tIlY2Mpi5zVwA8tYo1jkNxLgLRcpnVpHpB8etNogzerEGYdySdqu79jW_de7KabRoiJ4lhdyd9EDGjhUo0nUBn_ltAjqN_LBdQv7QBmaabGs2EyYms5NE2IEAqFVpW60voS1vCT8Bc25WZoh13mxeRdq2LPvWHbicC8d3z1hrVoBNAdpngqwWQetFtHDttDUxeGzBUxYm-otYL424gj__IbrUQfii8OjBsfvk8i9t_k3U5jw6RVkJpHE1T1A9_1iI5tl__AdrIxHBh1abkcudurshtdHzw0PYlGakaBuIxBFBY-dhV1eStE3egsdcrEi3-9MpljtUO6DNRKN6ahvkq4WSY-aTnQvXWDr67VpSQPVhtrdpR0PKWWRfSPtkF_vSPMICViRSrAV8-4zvIuzl3qhW_V7XLazwiMZ8NJIAck75ZQ3G0eYW9Ku94Srd89xid4RbcWeXQ-hDUlKuMFmQwKR1H-Io_WoSoimKpVJTdWzTr_8QQNC6bXEntn-8IKVFcpV0v3v3RRt_oFDrMQttBDLccDUNrf6CMl92WfscRlXA__s5wWwQfpWJ3SvTl5BRVi9CLjwxzutshau951gyhRd-m9pESAtF3-I09mDt12_XXef-FazM6SX3URydAyZAWsPJ3MseP90PUbPwSv_lc8-nEDHlBFoJSmRCh51LY2P2PlSpP4iJprAqKBDNAfCy6PloAF5ouPrHmILrwR3vW_UPEvWUJsg6IEezRKyoDiazdXl7RerHK7U3S3WUE7KmGnNDW9LcMeqPCCJMRSttJwvDI75Jh5L83IrmiKlskHTakHTmV6t-SsPh5wfm0gKZF5RKdz46q4HzCBQkhnb364NFyYHv0ndkSRteggjQywVGTNdvOoPEm2bz9ds-beqXNbuqjRXebuz_znzlPJwVkxmabN7BEUjTT2HHFqutxt3CTxwpF5Ojcf8MrYSsm9wdeEVKAwNh9_lBF9g88_dwP-Yb1TckULCnvs97ohJElF1Kkp9wVGi-jtjqFxc9-cNXWo0SG2urc_By3aHiBvLbgO4BYZeAUwA12sSRDEzctV0ny_Gs9uU1RL8wmkkxHv_6j3eO-KFfEuSapavpORBANLLI8Q203vO-pFHofbVYnjigrw_wo7im_wPyV9YITB3r5Df-JEHUW_-e14NNrsc9LG6nvjH6zgGmY4Kwy7Z2humMn03UWzT0Uzp-zkdKEzDFhIKO-yjiDtqv8RGIQ7lyXad-BFpTjaGjF9cd9Fd5LK0w1IFWV4zFqI9zhqkVwFh4U0AoiJ4TYYHAdskhYO48x2idNIm9HWLH1fBdejKlCe7jAVt_PgJIkFuTy6-x38I-bf0CFetOVkQGt7iGlO7hcxtztXTnbPzdHdnDEn8JZ0VxrsFdW9chnP4WiFr3Ikva9M3YMlDByxsDxSl7xck3P93USLxjAGmsF7ZEmMfMJVK0fFOGeSmxwsVTDEc_9k_4ZRRC4UopuaIuE-fckOWlowPv-sFm_cgNFtlgXQtcQLao21cSo6NaECgqGMeXqQhE0NsIHKEWYEK0V5JFtc8c-jTGg0A8z3-j2C7hD7o-_bsIZDT7VKpD4UEIlO4ZjfyubZq03BV1Rc-XHNpBZgJUTB-K6BCNW3pjLSstHz_UgYh2_QNTYqhmWCaSToQVsYGfWuiAtS8w_X-iZBOfToaACD2Mf_mwatnz7I-UQJDMryZTqUl2nfstIsik0TsJpMP7VahjGozEJwprfFSUgpFceEuHd5YrubPfswHi_04JUQUK434k9naFXYsZ8D0TeHkkmqf2mp_8P90jQDP8DKasPt3InwzO5jtWh5vb71WZw21n6ciLZvhsnas1mQQOsG5YtrtPpDXzO6Jqfa7Uvt0PPtt4nvL1mAgFglC0lWq3sxZpMO0FcWHRUoy_O7U4qvWJ7kkeP2dIXUbE-vIzqKf2iKj5BIrcSxO9h55Z_ebzncMf1Odqiui2DL2a54x2bI4ZtcXANpcWPUdZeTczwI-gMDsxOtDW0EeHiaCVXBKkDo_GVey_ULJ70WwiaUXOm0Ox-6nfaO19QN6Z4l4vQ8a3A7kmXEjz6CvxiydGg0DBW8enDTKsigmIJ3zITGAgG3FPGIAys5w5s0JOOqdjLck3NQCGOVLvUZEkgoLvq9mIKOTxkB6j2gLnA4JJvIQu0VIFVMAf4cAWvz1YZrTWT9uDLbvA9J2Id5gm1YpZOmFaRcfzkpVbxgOeH6V4DdHhoN8VKe_nsPQcR4KsOQ8dpkUqX7Re6fbjAJ4mJI66AWbUPBjrvsNvo_c_NVhq76UIyNxeg3bo1gb335QYVMmv_GOvtxEC2F4mlTb9BKmKzNw_VpaXf249ZEHe63WwOduiTm1YJnjmk8AkHM5PbhJbqazXfpKW3RHgAGBktXusfdSHhBwgcYdQFg6OvJjYIdl7x54wvcmNXF-Y_BzSgL1h16WEQCfQElReTLalC1sEc47Dme_cvxqERc5A7Yq8y_LCJfflNvYAZTchc8zDBl7yBNmiEZ9-7r22vuSCChHjI6PrhQrxRPlkp7HQpIz4x5PQOML-sqZelPSNjCHPc_U02uSX012HLsH3zzjSFwXdr4LIHjtb0oCeeCozecTLNWGiY2XzNJcUheewlJ42uvwYFO2crcFzdTjkGS-Mpi2Z3LIw1gKxpI0TJjH_aIE8QYZsicq2bHjIFpDGuntZzukvJl8gT1CcaQzbfkkVi8yFmJRsZMj0qdb3hSiF_vkJdE9JLMciDBVXL_fbl3xn2lDYYArQ3J6muuvoUs4XqgLOkF5lVbiRhRFUrI3SBfZQWNvHMSbrzuB6LFczfasqjXxqorFHH7sw8rB3m4jiiMLcJ_PrCGvN7DWcVnkBLUYVw_uA1uGkK36QzbPzKhfREW89oXxTU6a8GNZlgY-IZWkKGSZI6poNzdvSIjEU8s9T4Lssfm0uc-8MjWmbHAYuqnqOVn3fsLGluag8yJGIwOrY3pIUYoMUqS-fJJSj1_k82zMOxaxe6R2rySyUIE95Xv-cCgIeV736_tft7cCdxSLLk5yL3CFlIZHIFMo3dZiNieBaI4AGo87Etd8ub_pAVmFuv_GNcEZQUIqd-kBoKfJ_76drlWreDtzWR39yJOCFSMk_ephRINSIFyg19xP09dJjimw5cmfaHfeNhb-I6iC4rTPqK8yrrR15G9FQhVV5aOhBAIrAHf6-NGiKGuDWcsQ9jVhv8gn3Zib1OodzgR0y3npkIzohkbV2l2NlimR2XWqyt9P9HjaVicH2U8GbL1V9dH_v5FPD0X486jx7h04rlz2FFC7_DDISFlDPoOSfXYv8jiU2d4DJMtrF197z4d9wWD3wWljfwsn3ptjT6sE60KzUBxGQmlN5wXZ9WM9MIbH1sHCq_cvCyeKiPmfuZ7Abqu6vLdi3xueT4ABzLqpQvRgdPbXtyDDiFjaYFLCoMBBL68sz_941upHYS__3T6wxB5DaEd6Ll9y9GIuGsWtfc6pI66GiXuDWCArxI-xBb3VAxFc64gsrn8hqA2SJQwx2Bh7EBS1oLbcZj-o6nforxliYtyW8ciZrV4xRH9P7q33gJLDp4XyrwJMJh8q1JJZxDHVbLcSJcLEjEHXoTpYAUq1n7muiybNzkWoZ-hffKk5O4py3qczjH-AV6Nitw1-AdozA77USmHVXEhiX2rsL5b1sVmzhjweyUaQbfusmXD1VEWiTR8iqox9S65xOfvZkaIS_IFHc8aM5OcV1p-doLFoIpWn7ftg7iO95QrKiSOIjaossG8T1NoSTr9rXpKqqDnX1EAomH1LXQfc35fU0_233jTWVvsjIi6AsvJptixW0uR97U8RPFSv-y4-NQZf11fwsoXhjjdjd91eHoraeVQwRZY5PntGlD14WkQ5gKywgZzIk2Cu1YtDzAyLevuVY6nqUM0j5Xd40MQDAZ8-ZPVo9j15If_ZgHHsHM_OxNC0qM33w3FTAKyTHWyz7rgP0GXyt4R9GlP_hcHCHzYigT7LwDqLWQvbLMl6dxzxy2tG7TUqh9fkh9cDbSaSBe9sNRO7S2BqcilA0ijlbf1RVFYg54AvhaXRXkXlMrOESGgDfu0ES9EFrSGhc8eHsZ7vGcaHhdtk2Ho-0sScGXmscH3rWUoG_-KsIQxLc1SIRPWKJd2WpRcgXHbIVA3Lr_duMEQij9UmL5pHoqurOSgc6n5PX35jIiniijFq5UR23J8ji2foNyWPUFr1dp5B2f22M-z0KRUdsBze1PDU6FOVnn2J-K6kk35zF1d_ZXQ21XtcGxfHx_840aYSdgL5nbxNmoRaMIHTxmyf5NFvg9IHzUkBBsKMDbksfdbhkCNS_U4C8QbQfbh0dTLuVjAY6fw0d_G1fGWhnSPjGML6oEhTM8fYmJ7pgFXNHWQYGlF3LcHX98i4x7JYVFmbT0PcFguadFoGDWR-juTM5Gc4filadeefIeyAKAWO5Xgrd7E245rocloKd3__lm2fjHq_becepS81_ConaYkrZRfkkb2GhyfUz4sQ72HYKKUqY_CT2tZpdQ7u2DNC8USyAUt_4cQaSVLYgLO1Z5uBFVuGiQjfLr4zlEvP5d6L3vkc_hHsf7I03Foh7f6m76P9GbKJzZc-6qasbAXJi4jtOtl7pgIY0O_QVdX8EbLShKB_zT466w5dKBLLxd6GEeWriXoCFxEgf-iqs2nBmMn4jG1PlaCxZUAxn_4pPW-4ut6AEtQKeyE7iq46kujq8iqcOxBA4GKiMSCwM195LzJr_LKDtP8bgwmoykALO4am3e3U0SsoXZGoBwgc8i1gDTB0qFgBQfb2vlqH1ndNsHHA0I6dF5HkIkm4z7c2NwDDPL6vm0FATLLNdL-tOqG-M_D2JHUfcfzmNI2ejnmEGFVJW2fc3-dkocjuRP4IDlpnh9kPlL93Wz5jMpAUNW3fMZbmKANHI1UxFxkPeTT4Pk8fm2nQLEebhes8pXalzofTofX-oufYNoHbcuaAIgF3PFHeGDX3hsZdtyD0SFvzFZkPbROUl9FAdVNy3ME1Dqh8PvpdUvf0dweSyaobxDyYGrGpx0I3uNbYC2B6WYGpMdrbqjvcChKM1MJnFtMIPKXVAj-HsH7ghtmvxOVtA3gz71z-gPKJ-ChB5ghYUhIrv9rLHfrymWNgG_1a-y0oYUmlUP4OH3oHaoAYtvLMr-dPB41dcJe4Aru8ajew8t1jjY8RlRc3GCvxOUdR_SB7US_Qwbh-sHyw41o1e99U0wjwZjqMYHth3OsX3cdf3y7bvBtGJnolH_5ol-z3AHVVvuQefYSWRweG9SSXjgTyGqrm3KkbIFOYGfopOZruSckf3sW7_sVIX3fiGL74gs9h3tMMj4vSsp1TTtxEJ5l8Dj7OCvXyTXty4eSqsjPWzZ77_Ewm3y4bqXNH8I_pEnextbB8jTjmObCZWDgCs_em1j8CEaYP7EdL6tyrF5xgnz9SyioZc2beRZBUu1N6yMGHW5r4JsLOelM67E8YJYD4qpA5GnSKeMYE8d2rA-OqvI4rdBkne0s7MLsF4Kj4NTT46dy4ckkebTVAgy7587IUpfviFpICem_eMExn1upFrMaFzN8GNiGZfNn5CzcapyU8xcRG_pNJ5VuoZxvnr-2U_b98vSe0UeDKkUf-IflDd2UBxKUDsiJSZwCFmGG6znUGM86ygfowh72jeXjPKiyOMzw72nZjKEpf4pkQIF5zUu4KNNBDVysWMTPneUzB-Zf_RVw-X4ToSw3_aUI7ny038cheKbNhxMuUSlZ08k3WrLJh9r5r52H6oIBYiASpR8JYAZIdCOuMGwnP4tLl8t2JkUe5FfWEcUIfDVphP1vFVCazexSlAUxq606JuZv7FkqDV9G2WjTY9-7YtXAPsXXJksD-gH5rxW-CcU0PNCshxN80Q1EASIXT-luEhlmfJ4tM8HrEOmsluBvvSLEjW7Ry9U50Sec7e_sV5gHCB0qnHXbNWKMruSbxL4GH2p6u9wDnP0piVLLgw8BAxLepw3h9QJDM-RYhHgzOUclYDA6-7SEuNub-0PPFu4F8uV_vw_d1epedCZwm6cd-2uueH83-UhY1YdVMYZbAu_5CsA7Sl8Rd__Txv6ZHo_qneVMihcfHs-m4F502Fj2-JDUMu-YL-cQY_YqI8dSmdi9SJJWZq4KxBodd1PFbIljtg_8m9_PfbcqNKzCXaRk2nT0EMsAmlVye3Hm24RTMxWo9ZTuQ0URhRecyckmdUEnpTCRxFrVCg6x1Yp1c-RV31nVfsBKitzb5p9EBWtWiDFM8YgeKOl7ZsNhY4NfVqVNHN7sQvWCbIsph7WyshhSdWVQgPJkss7nUWErhLVPqoiSqNSBY-9QWLLBK1X9UBbvGH2mNONLpe_HbOAjzEx60pO1JN30aIZe0Jx_0D7UdIFGz5aafPLbgK7ZzIXxVlGK5rXfkW18wyrizW6zxPiepDNvJz4693LsjZKackNA9-JisqRhdBUwrNVgBkjOBFIzm9ha6RNtGmU6-DfGZkcxPzHlH7M7dQmesnUQHoa44IGCtV8gQ0UnKaQcHtaGiC6ec1ZXLI_JKv3d-y1ukV4ZeGTT_bhgBuKBsKj0lJbmJH6JZIh6eQm8261pXDgeJI8NQL6Ct-E_bzrnfthyUar74SIFmUVvVFh43hcGUH0eCMKPbzscCMltMA-5NvkU3Gs-ccomaEFXWye93kv3BMKyRbYbr8zXSayktqTv-vCeWSffZIy58uxNjNTiCeyMeP5kxxUxG-48LhxCCXV-7VqD-fd9gkjZssnOBWMqxBr0enlSNHkpr195rrsxN6ALcxcGREkgU1o0yWV5vTsI2ytGZLjZaqsez7FmL_FeCOAW2PhMiWFnEbStW79XyOWK4h4PTT0DxpKYMO-xxq5uHxrV31tIlAZBH3CsalvuKy2v97NWPDknMcXXn8mg5wHdBiyNUiuiK5-Kb4f8tHT34vfZyrotkcIc72dUCApuKDhQ0iEonMVEYqvT_cvxS--5YBn5Pps0BuEJkc1MSPFq4HGZIAJ-qXt6rGT2c5HcjRcxnpSj2HnBav4DYBNjVWyM1Y5mekJO1ect44jw5_QA6rtGYtYHNC_g733XI0JzTFrhFaU9U3ZRnnWCMx1ONuCfmlN8s1qRwVvGjU69lNuNNCCD1bE4Jx6HFGmYkjCx6HF1UjHdj1GLy_U-7eHgO6sq7YjKwiBrWu8II5TOiM3OYuVmWjzPD5ZZYupaS-uKdwqbRZkGXJ9GL2fR1xoNfc_FS0Z3ftluM2JUFTyawnSPuuCUmOow1p-3vRLGDq6TFG9io7FwiOdVHT9tiW3XwYnIV_hbxbHEs0m94GVg5ZHa-rTTxmyZSqYkK1iVdbzbZuGzvc-XMoX_drjVBDDLx0LZVeoUNhlcGN7Wvxz64wcHJP7rEPccXCQBUk4indwuVV_keImsDncsFMmm_rerRK_1Sx4qIm4guVMhPnvv4SsCjsCTuR_IDkf2N0uEJAPRkQIJblOTkmZ0oC8EqPv3Rk1TTL0v9_Fkrxy5ho0VnZ-Nu5PPq_QzgNHJMwidRWV4u7WORNaYLvtomv_WSJNAAjPp3IYMDwGzpRNzP_dzBlMANun3_uQWg6n-13vpoUS1itt6c8DmwXbb5UqSjf0hRmaHljfjGPT4V6wmgn_FlE75FzPku78l9n1lx5FkeXyhq-KKWiNyYBRdwQ-ho71HCcErusuNYg51j-ar1gAYiFhM2ilCCAAurSBhji_9lXK237dWWD4G9FcDOagDyRVORWWkttFleTUtgwikdHuLrcc__3y9yoJJC8Gq__1Lu5fIX6Syzi3SvZksnOABxbvvEalsd-yQcmejMoIoWET3oszR0gtySuYb8yOLJTeErWIDtn-L_RJF2LLb6kdNbNp0X3F6mfExkzy5kZ1GJmGSQ0BoGnxSLITQdknfcQdLElgjS9WUOq_tVyAt09DYq7sy4dQOZTSWJpzLm5hjicyRRYvaTii2qfQ-142lHvyw1VrVzeDYCIe-b2uNUHZe2Yz25_sP_7oZ5wka32FFph8y31mXSSYtV-8HJ0e-sDpDsWXT3uil49JCcgznLQA8VEb668Zy1MtfLM2njNEbwLaOPy8_KglBbkcV6kPp405g_3SyZ6KP14-76-kNkziKESaCQTV_hrwUO_PG-St5cMuYV-kQgHVVLmvkKkj0mOf_KDa2UFIfNTbc9r3G7e8gxi01NOkrfQDjeINOa3tIsDG8gKqXwf402kLJNFV3Dp6UYHPZfUay9q32GDifosHSQ1ZLDbS4Wj4hdTwWfygFGySUyEAEzwqncT4olT8DYRewSZ9ctDaeomWzvxnSA-7aOjN9afAXjRKre4NzLFPXJFmjWtT-heD2zstoJx1VlknwCiz6Fwlsj0ME5269_Wgt8O4XHXZ91SN7x45VzaDQH6jZsJ3nqEvw5gFlJoXeny31N9HFt4ndnIYpmenN2B5Lemk0zUmBZiI6SqlW2Ay2gfjOsl-UfPyIaedjI5Gs51_dEqQMsAgln3j8AoiA1fRD94ReXFCgUuB6I_44CFcREb4FhhGoV89H3IuQk0RKDkcBxt2k_26DdwdkHg7CLKWm9J-DtPhBhPJ0QFFDQQFk7jqJ69UJqi0EBR6XVI3ZQApmnemQ2K2kG57GiudcxACWNfgHYpqQ_ucox5R9dAQIA6979ps_sVOWri7BDFnV92TMvBUddcxxlcdFhRMF1IXH4PUq8dCLuBe1Rjzdsisluc8hxHlnIpc18xOqaZiHszlGiHrS1N5DoPJSdjSr0YsdgL_Qq-R-SI6SjvxYfgcJb9KDjabJ4qwAJ3u-q8aol9igFL8mBzM727DWF0dv6BQaqTQknE6UKywU7ttaSBynraC_4XWrj4idyybogYbOOXPHzz7K-ODurl6orlWNgG9DiZRv3SjAhFwDn21yUul75hCwOcN3Ppg8aE6MTtluZBHRET1A8gBeYzh-2_wQoP0hGLkHaQBR5eIWnsU7VTg2V-Gcy3PP1j-VqVQMcfgwCwqKCidQiaoJ1j02yyLRMZVA05GFRqlLKGNXK45IOwW-FXbPi3I3Muo94AKzDUw5Zz6KQ0_wpl7U42u4V8oL_WGmggdIp7Is-u7BOXiqJ8lO82fx4_V7zXDBNMZ.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+     "format": "openai-responses-v1",
+     "id": "rs_0d01e2b82964454c016b1a204e816487d1803b4e3affcb22eb",
+     "index": 0
+    },
+    {
+     "type": "reasoning.encrypted",
+     "data": "gAAAAABrGiBZ3Qyjk0quVzfYqhwNt5ytktA8ey9WGm_zbX7X8L5Teoxwn3yIF70_FrC0gFo9M8n2lMgvp_ovKEqIZmyHFDuf3pb3wxJneLQ-i-PVY9PdA0YwGHBTdFpik2rRdNlhxbFSx_UO4lfoKvVr2bYpnUzM8cHZ_PIs6RKxg3Xdftb3vALtEmARu3A0nM_qtKEmb01SNu9-w2gqmkQ8zOP0TLmDXE_tamG3vTuSplcxfhJU9zjY2bCISrcw_8REowR3VFDv4yplvKasi5XplvsYkQAYtf_tqP78Po0hYJLHgk9fYiL38158JPduyttTm4GF1TE5sgC-7II-MWSypWpESnf0vViPlNaiXNPVz3TzX8CgCEsYqJHsPHgCej7IPtDYxoI93VWWromOpW4q7aYcjKs-DrEnykujuqWkYSMQX3x6y9q1n-ak1vNeWcXoCgmPXLBISkCDHwcqHt53LZAeby8y7gcLmltkCiOto8-6zY9BH5H36T_3Sr54LhOanZd7yfMyL_npWuvaFZ54UqaLtgkhzAxFIvRIiT59TZc1IWDnDHpLNo64jTlzsucSpWfp5AmasBAO1YjZ-RyJ9KLPP9Tf6dlP4TsKPmjbRkN56cMCERdo4WyR69fnPGYJoCVojcPeUa4BMcDuHwHHzo-M1lNZb9KQgh06S-aTPsnn3V6MB_FAl5TSS8JVYdC3PZn1Y0h5ezPLJnUXUNhb5pfDdFzGiy0JH7HYEy95os2BASU_Cb0j3tCNHP7J4ocDlwB3J2Dz-hey9imGmcFj_bFxQHHh_pugQS1dlk65MKBeJFr28oJkpW73IvbHupEaTK0WkW7Dz9N-VZ6b_V7aL3t-9YWoJXlRknFYKcz7syn1LHcf8LTGFqN7REsq_8Oo7OSApGntG7hivaxLQbFI0MrDMIc6Sb-vkk9ZdMAoYuQdV-B2G0Q8O2NscU7--554V1aK0wdnGrHQKqtv5HG9qLjYz0m5xxJLQb3NmrNwhR7B2-Hugd-m_sekzR0aeufVcRL1xd_EA2RbnFK7I5TDTmo2sh6Q7m2H94HNfIgxdhF6lLlpoqLOSyh5ekAL36u-ZwOIFxhaqp6rRZSocMAz7jLNHWqEhfvcU0EpDml9jwsoXCrl_QgT4-NnpxX-AUZvnrsHMafV7_nbKPw1lUYFRa-drhBHgKRSOEiE9gqkWu2mqyP6Fq1iDiO9WX-REvX-y1u6xaDhGqNCWwMoBKiZyZ6LUJqeCMxQYk-EGcgxQp25rxzx9wcpO8GOd-q6EuAKc3KCWPUorpxAxwqRopvLiinpdMIAbRQfyEDfvvWGrpIqvK1A7fAVblFmxwZYlmp_XDoIVMn7puENAChjf0yqd-nzJKBVbwaqwarZ49cL4BiUg2MP-Jg5mF08uA4Sl9Ux-Syne6mcxY3odOFFR3gmmmUD5AVr7k29gq08kPG-vkEWM2kRhgdH8ThHmFiCj7OFUUNiJE0Q5x_4UI_Gy1RQWdgVhfPuKzf_lxFECdyKSyq-ugwEMOc4cafsPKHDu2I_gnuapTz8Ili9BQJfmSvrik4umZub-GWjiQ5Z9pGB7AlmuQkZDC7mNamiSiiTmGUktH2BgLhmcdCNdsM9QGQiFQMAHKbGQhLg-dCPAVWBn7H4vmZcGDgUPEqe61K-RPOBYIrlRngf7-EY1BY-YfCnUtDBC784jqs_Bn1sbnWphmPn6PXRrX6oC60TtfQ1MUtC7qCZkQbDK93A2OsrJm7il-NWb2WJ9oR9O6APCqjL-fDoaXHzMsWiOtosHqWk41fMaCYVLlg8hrZ0FNTjl4NwYYQgbIZ4dMnQmfx9UiNaRwhs3K3Qk_IykSLTDoJArj9jI4sgj4qdi49elDn4lHJf5_2kuB-yC-N9EbEmAs4pNoTdbgHrcQzl1VJgbciJu4Nb-dX-3EyC0QmBGgbcGhV0z7ArJmRhSyiJzsEJ0uxFdnpH_NhfmvElCnNozhsmRHr0NBnEra21WzEwErQKoqLLJbM8oBaAJAKo8vcN7ULsiHIHYWs7Tc4SBzu613dfW9ySqcQudN2qzGe5kBQkp848rTpI3O_JtWfaoI83VZVXoB9lGIz2e3tiub7Ba8GpVYE5CW4qiTiSh5T9ALK2E4H5h3so2IYLfzCMMEnqDNxSR9RisVpDwBAV_a_QvHODq95wFNfxczFANman2NkeFUGKyZXyTJYtypcNvj9bmYUm0i4aqZ7WCQ924Pe-o1j76apoJyPRSs6Ny6-6rG7bhYC3s7OubdknQHPOjh4SoR3Wp3_oOu1cbzzKFDbZHHqmrpxPJGAflmj8GVJWFADNbuhrXvXTUOHNFLvU7SKqBUd41FxO_E5b88bL5RclFTd_tBymhQfeJR_yoaWZDjOgH84bHfvs-erJPSO2jwTB16ixG7o-lTWFrGIAQ8F8Afa-Mm_8gYaXlBsujV-d-6TfzBD9MBye0Dg39_wqvySVpQ_RyWIWYx_L1rVxgy_ANhmVLGWXnu1Unbv9W6gHpOCx0qGmNg2m89evZ2W5ofwHHGNbMR4ZWB-BQth_lOhdr-ynRfUvSTnVAPv-plJSeb1Srrxp2oKbVquJR_-7t1jzm2aq2Cjz4cFIq_TGDvvE-xPFRD-0cT5ViabyRxHApybrTYKk6lltIkuS_RJbXiZgCsFYIQiVKjvYV9ETPZe90GDi_IXSZn-q_S1KQ5KroqWP0j7Hfe1l8qR_HhvQ3JLZmqrmsyapWUrVkc88zBJ1PZc2HoLNwvHlboVcnqkZS9Xarj5exn_4k-AFKt3jRSui-uP_0Jww2jRFcFsl8QqEE5moq3sl4-bnVr86sspIRXnpv12iqbMLIdfr4iLG606P2RWQ_il3GaCzlBpvHTWvi4Gg9ECsM3v_MjJmGrlqSY8W3ZP0VM3T-YlT0cNwEhlSuMqIlTEtriif9qTHPjHNeP-D1_AuzDIlwqWz4gfiNzvvHwgS8Dw9GGwiG-h3P5vd4NOneGUBP8OUtPHUB_OH66oUPzwMvVx9qAfnbzm5Uj1DHhqCgWwcS8leN8jcDkTln4HQsqfAiUgRm3IXQ-rZe69NH46gBrFCFnma637jARWNZ1mbfe6aze-AFJemeinH3HBTSccyVC435G5U96CRUfW7O-VJNAriIGET6K_v3u4Cak4rMkWXFUX76ko3EmGk3odZAajWTg198lfkHy1UIXqHCAOAOuT4FD3eb6vCGD21BES1sIJZ5Sn5IsvP6ukNnkIcggcCnLozp9aGCWWFSZzKfvainFnpax3LjyS3aNBCS70yjRUp8ab-qX_f2CSpFN5zWDjmqVSwy9n8g1u1aznmhn6K2tadjDVVjkXfTSN7ncSpn8V-xOFRItUnuKLZRhS2nHvpLvVZ3OK-Nfvh5Z6xfxpeQN7FXxJdsZ8HHd2AFfBxPsSyjydMJKtJP-_LJ4BUgBTMej1N0iDHO7qwJ8D3cqFbuAue8dqrjiYQvh_Ym3sE3LutXSepe3-yagJrw2nJbWIvonduKF4zcQedatDnBENQLao4sqTFx54KiAyFboSByWITMiZ0XlpVO9RFDD7-h-G89js_TnzYBvD196-rcx2G1nwh67z8Ofij-87mg2CB2pKHMsOmKlQcL640Uk3vr5klXWFZHIE8pxNa_lxbym4wGr7rf32UHiAKrRQ_4GAnnRxWZfX4qVSDnRxX6Q9YwhZmwS_gR_f4bSpZYNxaH002sWIzwKxp8kMEfqmXb9duLZ92hsm2ItgvK1ogkEASVNoEapTa3hRR9ROURtTpNZVzmNh7gBLOu3I84HPPLrBA1H6PeiSVLYE_SgqRUKx48jqJY9bGz8UcKBJCIwdeTad9bxN87ZotPCTzdorpuPNsHWr2ynUBv4hEC-QygSmRaocwsTSP3ILZa4QNDOjwQgxD5PSr47zZC5NvD8ItoyrIm-h6i3gX728gWxeHOgjkidsLmzZvsJe4gExRtmOoPROEJOxdd9gI8hpG2FqWw2Wt7qru7gwKhzSv-3hASL0_4D73TQUAB-WQeLqOqA8nWaqK49EzI7w9-heIQz-bi4o-gevef6e7vah0z8cNh7bQr5xGTh2VDhT7F1grTvI8n4AGKX0p6w5RbGj35uEsUF1OwpE7wj1_UwUVKcyNBuizodI4Vmcc2V2pL-P65eKm7Wic3EHCiU9XJIiIg3PtiFpaIC6P-YU5QzHGSiamzvUt_Ex4s_cyz0E=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+     "format": "openai-responses-v1",
+     "id": "rs_0d01e2b82964454c016b1a2057994887d1b6880bb0945c1ca3",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_48b7db84b0e744589b52ade085cda6f0",
+   "content": "3486.9399999999996 575.5488935065106 2542.6222183968775 2253.471111903388 19.22546093391458\n/System/Library/Fonts/Supplemental/Arial.ttf True\n/System/Library/Fonts/Supplemental/Arial Bold.ttf True\n/Library/Fonts/Arial.ttf False\n"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_c5e3c5215ef6460383c4c337efcbe52a",
+     "function": {
+      "name": "run_python",
+      "arguments": "{\"code\":\"src = '''import csv, re\\nfrom copy import deepcopy\\nfrom pptx import Presentation\\nfrom pptx.util import Inches, Pt\\nfrom pptx.dml.color import RGBColor\\nfrom pptx.enum.chart import XL_CHART_TYPE, XL_DATA_LABEL_POSITION, XL_TICK_MARK, XL_TICK_LABEL_POSITION, XL_DISPLAY_BLANKS_AS\\nfrom pptx.chart.data import CategoryChartData\\nfrom pptx.enum.shapes import MSO_SHAPE, PP_PLACEHOLDER\\nfrom pptx.enum.text import PP_ALIGN, MSO_ANCHOR, MSO_AUTO_SIZE\\nfrom pptx.oxml.xmlchemy import OxmlElement\\nfrom pptx.oxml.ns import qn\\n\\np = Presentation('template.pptx')\\nNAVY='0B2D6B'; BLUE='1F3C99'; GREEN='1F8A5B'; GOLD='F2B224'; CYAN='7DD0E6'; PALE='DCEBF7'; GREY='7F7F7F'; BLACK='000000'; WHITE='FFFFFF'\\nI=Inches; L=PP_ALIGN.LEFT; C=PP_ALIGN.CENTER; R=PP_ALIGN.RIGHT\\n\\ndef rgb(s): return RGBColor.from_string(s)\\ndef rows(f):\\n    with open(f, newline='') as h: return list(csv.DictReader(h))\\ndef el(name,**attrs):\\n    v=OxmlElement(name)\\n    for k,a in attrs.items(): v.set(k,str(a))\\n    return v\\n\\ndef fig(v,d): return f'{abs(v):,.{d}f}'\\ndef fmt(v,d=0,pre='',post=''):\\n    val=pre+fig(v,d)+post\\n    return f'({val})' if v<0 else val\\ndef pct(v,d=1): return fmt(100*v,d,post='%')\\ndef ps(v): return fmt(v,2,pre='$')\\ndef mult(v): return fmt(v,1,post='x')\\n\\ndef font(f,size,col=BLACK,bold=False,italic=False):\\n    f.name='Arial'; f.size=Pt(size); f.color.rgb=rgb(col); f.bold=bold; f.italic=italic\\n\\ndef para(q, text, size, col=BLACK, bold=False, italic=False, align=L, leading=None):\\n    q.alignment=align; q.space_before=Pt(0); q.space_after=Pt(0); q.line_spacing=Pt(leading or size*1.16)\\n    q._p.get_or_add_pPr().append(el('a:buNone'))\\n    a=q.add_run(); a.text=text; font(a.font,size,col,bold,italic)\\n    return q\\n\\ndef tx(tf, text, size, col=BLACK, bold=False, italic=False, align=L, vert=MSO_ANCHOR.MIDDLE, margin=(0,0,0,0), wrap=False, leading=None):\\n    tf.clear(); tf.auto_size=MSO_AUTO_SIZE.NONE; tf.word_wrap=wrap; tf.vertical_anchor=vert\\n    tf.margin_left,tf.margin_top,tf.margin_right,tf.margin_bottom=[I(a) for a in margin]\\n    for i,line in enumerate(str(text).split('\\\\\\\\n')):\\n        para(tf.paragraphs[0] if i==0 else tf.add_paragraph(), line,size,col,bold,italic,align,leading)\\n    return tf\\n\\ndef box(s, x,y,w,h, text, size=10, col=BLACK, bold=False, italic=False, align=L, vert=MSO_ANCHOR.MIDDLE, margin=(0,0,0,0), wrap=False, leading=None, name=None):\\n    a=s.shapes.add_textbox(I(x),I(y),I(w),I(h)); a.name=name or text.split('\\\\\\\\n')[0]\\n    tx(a.text_frame,text,size,col,bold,italic,align,vert,margin,wrap,leading)\\n    return a\\n\\ndef start(title, n, sub=None):\\n    lay=p.slide_layouts.get_by_name('Title, Subtitle and Sidebar' if sub else 'Title Only')\\n    s=p.slides.add_slide(lay)\\n    tx(s.shapes.title.text_frame,title,22,NAVY,vert=MSO_ANCHOR.BOTTOM)\\n    if sub: tx(s.placeholders[1].text_frame,sub,12,BLACK,vert=MSO_ANCHOR.TOP)\\n    template_num=next(ph for ph in lay.placeholders if ph.placeholder_format.type==PP_PLACEHOLDER.SLIDE_NUMBER)\\n    s.shapes.clone_placeholder(template_num)\\n    tx(s.placeholders[12].text_frame,str(n),10,BLACK,align=R)\\n    return s\\n\\ndef bullet(tf, text, size, sub, first, after):\\n    q=tf.paragraphs[0] if first else tf.add_paragraph()\\n    para(q,text,size,BLUE,leading=size+2.4)\\n    q.space_after=Pt(after)\\n    pr=q._p.get_or_add_pPr()\\n    pr.remove(pr.find(qn('a:buNone')))\\n    pr.set('marL',str(Pt(24 if sub else 11)))\\n    pr.set('indent',str(Pt(-9 if sub else -10)))\\n    r=q.runs[0]._r.get_or_add_rPr()\\n    pr.append(el('a:buFont',typeface='Arial')); pr.append(el('a:buChar',char='\u2013' if sub else '\u2022'))\\n    return q\\n\\ndef bullets(s,x,y,w,h,items):\\n    sh=s.shapes.add_textbox(I(x),I(y),I(w),I(h)); sh.name='Sidebar bullets'\\n    tf=sh.text_frame; tf.clear(); tf.word_wrap=True; tf.auto_size=MSO_AUTO_SIZE.NONE\\n    tf.margin_left=tf.margin_right=tf.margin_top=tf.margin_bottom=0\\n    for j,(text,size,sub,after) in enumerate(items): bullet(tf,text,size,sub,j==0,after)\\n    return sh\\n\\ndef notes(s, x, w, items):\\n    sh=s.shapes.add_textbox(I(x),I(6.51),I(w),I(.87)); sh.name='Notes'\\n    tf=tx(sh.text_frame,'Notes',7,NAVY,True,vert=MSO_ANCHOR.TOP,leading=9.25)\\n    for j,text in enumerate(items,1): para(tf.add_paragraph(),f'{j}.  {text}',7,leading=9.25)\\n    return sh\\n\\ndef border(c, side='T', color=GREY, thick=.45):\\n    pr=c._tc.get_or_add_tcPr(); q=qn('a:ln'+side)\\n    prev=pr.find(q)\\n    if prev is not None: pr.remove(prev)\\n    v=el('a:ln'+side,w=int(Pt(thick)) if color else 0)\\n    if color:\\n        f=el('a:solidFill'); f.append(el('a:srgbClr',val=color)); v.append(f); v.append(el('a:prstDash',val='solid'))\\n    else: v.append(el('a:noFill'))\\n    order=['L','R','T','B','TlToBr','BlToTr']\\n    idx=0\\n    for item in pr:\\n        t=item.tag.split('}')[-1]\\n        if not t.startswith('ln') or t[2:] not in order or order.index(t[2:])>order.index(side): break\\n        idx+=1\\n    pr.insert(idx,v)\\n\\ndef fill(c,color):\\n    c.fill.solid(); c.fill.fore_color.rgb=rgb(color)\\n\\ndef grid(s,x,y,widths,hs,name):\\n    sh=s.shapes.add_table(len(hs),len(widths),I(x),I(y),I(sum(widths)),I(sum(hs))); sh.name=name\\n    t=sh.table; t.first_row=False; t.last_row=False; t.first_col=False; t.last_col=False; t.horz_banding=False; t.vert_banding=False\\n    for j,w in enumerate(widths): t.columns[j].width=I(w)\\n    for i,h in enumerate(hs):\\n        t.rows[i].height=I(h)\\n        for j in range(len(widths)):\\n            c=t.cell(i,j); fill(c,WHITE)\\n            for side in ('L','R','T','B'): border(c,side,None)\\n            cell(c,'',8)\\n    return t\\n\\ndef cell(c, text, size=9, col=BLACK, bold=False, ital=False, al=L, pad=.055):\\n    c.margin_left=I(pad); c.margin_right=I(pad); c.margin_top=c.margin_bottom=0\\n    c.vertical_anchor=MSO_ANCHOR.MIDDLE\\n    tx(c.text_frame,text,size,col,bold,ital,al,margin=(pad,0,pad,0))\\n\\ndef merged(t,i,j,k,text,**args):\\n    c=t.cell(i,j); c.merge(t.cell(i,k)); cell(c,text,**args); return c\\n\\ndef rule(t,i,side='T',color=GREY,thick=.4):\\n    for j in range(len(t.columns)): border(t.cell(i,j),side,color,thick)\\n\\ndef section(t,i,label):\\n    c=merged(t,i,0,len(t.columns)-1,label,col=NAVY,bold=True)\\n    fill(c,PALE); border(c,'T',GREY,.4)\\n\\n# Page 1\\ns=start('Summary of Earth Financial Projections',1,'Based on Wall Street Research and Revised Management Case (1)')\\nbox(s,.35,1.83,2.29,.43,'2011 Management\\\\\\\\nPublic Guidance',12,BLUE,True,vert=MSO_ANCHOR.TOP)\\nbullets(s,.35,2.41,2.27,1.76,[('Revenue',10,False,2),('$1.105 \u2013 $1.135 Bn',9.5,True,10),('Adjusted EBITDA',10,False,2),('$300 \u2013 $310MM',9.5,True,10),('Adjusted EPS',10,False,2),('$1.00 \u2013 $1.06 per share',9.5,True,0)])\\nfor j,(name,color) in enumerate([('Actual',GREEN),('Street',GOLD),('Revised Mgmt',CYAN)]):\\n    yy=5.80+j*.218\\n    sq=s.shapes.add_shape(MSO_SHAPE.RECTANGLE,I(.35),I(yy+.038),I(.105),I(.105)); sq.name=name+' legend swatch'; sq.fill.solid(); sq.fill.fore_color.rgb=rgb(color); sq.line.fill.background()\\n    box(s,.53,yy,2.04,.183,name,9,BLUE)\\n\\npro=rows('01_projections.csv'); rate=rows('02_model_growth_rates.csv')\\nyears=['2009A','2010A','2011E','2012E','2013E','2014E']\\nact='Actual'; st='Street'; mg='Revised Management'\\ndef get(metric,case):\\n    lookup={r['year']:float(r['value']) for r in pro if (r['metric'],r['case'])==(metric,case)}\\n    return [lookup.get(y) for y in years]\\n\\ndef projchart(x,y,w,label,key,unit):\\n    box(s,x,y,w,.21,label,11.5,BLUE,True)\\n    box(s,x,y+.249,.78,.20,unit,8,BLUE)\\n    a=get(key,act); b=get(key,st); c=get(key,mg)\\n    cagr='\\\\\\\\n'.join(f'{name} 2010 \u2013 2014E CAGR: {pct((data[-1]/a[1])**0.25-1,0)}' for name,data in [(st,b),('Mgmt',c)])\\n    cg=box(s,x+w-1.64,y+.229,1.64,.337,cagr,7,BLACK,margin=(.06,0,.045,0),leading=9,name=label+' CAGRs')\\n    cg.line.color.rgb=rgb(GREY); cg.line.width=Pt(.45)\\n    dataset=CategoryChartData(); dataset.categories=years\\n    labels_fmt='$0.00' if unit=='$ / share' else '#,##0'\\n    # Place Actual in the central cluster slot (forecasts use the two outer slots).\\n    for name,vals in [(st,b),(act,a),('Revised Mgmt',c)]: dataset.add_series(name,vals,labels_fmt)\\n    g=s.shapes.add_chart(XL_CHART_TYPE.COLUMN_CLUSTERED,I(x),I(y+.590),I(w),I(1.295),dataset); g.name=label+' chart'\\n    chart=g.chart; chart.has_legend=False; chart.has_title=False\\n    font(chart.font,7,BLACK)\\n    chart._chartSpace.chart.dispBlanksAs.val=XL_DISPLAY_BLANKS_AS.NOT_PLOTTED if False else chart._chartSpace.chart.dispBlanksAs.val\\n    plot=chart.plots[0]; plot.gap_width=78; plot.overlap=-12\\n    for series,col in zip(chart.series,[GOLD,GREEN,CYAN]):\\n        series.format.fill.solid(); series.format.fill.fore_color.rgb=rgb(col); series.format.line.fill.background()\\n    plot.has_data_labels=True; dl=plot.data_labels; dl.show_value=True; dl.position=XL_DATA_LABEL_POSITION.OUTSIDE_END\\n    dl.number_format=labels_fmt; dl.number_format_is_linked=False; font(dl.font,6.5,BLACK)\\n    ca=chart.category_axis; ca.major_tick_mark=ca.minor_tick_mark=XL_TICK_MARK.NONE\\n    ca.tick_label_position=XL_TICK_LABEL_POSITION.LOW\\n    font(ca.tick_labels.font,7,BLACK); ca.tick_labels.offset=52\\n    ca.format.line.color.rgb=rgb(GREY); ca.format.line.width=Pt(.5)\\n    va=chart.value_axis; va.minimum_scale=0; va.maximum_scale=max(v for v in a+b+c if v is not None)*1.20\\n    va.visible=False; va.has_major_gridlines=False; va.has_minor_gridlines=False\\n    pa=plot._element.getparent(); old=pa.find(qn('c:layout'))\\n    if old is not None: pa.remove(old)\\n    mode=el('c:manualLayout')\\n    for tag,v in [('layoutTarget','inner'),('xMode','edge'),('yMode','edge'),('wMode','factor'),('hMode','factor'),('x',.012),('y',.02),('w',.976),('h',.81)]: mode.append(el('c:'+tag,val=v))\\n    ll=el('c:layout'); ll.append(mode); pa.insert(0,ll)\\n    if key.startswith('Revenue'):\\n        row_names=['Street Growth','Mgmt Growth']; street=a[:2]+b[2:]; mgmt=a[:2]+c[2:]\\n        r=[[pct(vals[i]/vals[i-1]-1) if i>=start else '' for i in range(1,6)] for vals,start in [(street,1),(mgmt,2)]]\\n    elif key.startswith('Adjusted EBITDA'):\\n        row_names=['Street Margin','Mgmt Margin']; rev='Revenue ($MM)'; rav=get(rev,act)\\n        r=[[pct(vals[i]/revs[i]) if i>=start else '' for i in range(1,6)] for vals,revs,start in [(a[:2]+b[2:],rav[:2]+get(rev,st)[2:],1),(a[:2]+c[2:],rav[:2]+get(rev,mg)[2:],2)]]\\n    else:\\n        row_names=['Street Growth','Mgmt Growth']; stem=key.split(' (')[0]\\n        r=[]\\n        for case in ('Street','Mgmt'):\\n            d=next(x for x in rate if x['metric']==stem and x['case']==case)\\n            r.append([pct(float(d[yy].replace('(','-').replace(')',''))/100) if d[yy] else '' for yy in years[1:]])\\n    t=grid(s,x+.012*w,y+1.90,[.976*w/6]*6,[.168]*2,label+' statistics')\\n    for i, (lab,vals) in enumerate(zip(row_names,r)):\\n        cell(t.cell(i,0),lab,5.75,BLACK,True,True,pad=.013)\\n        for j,v in enumerate(vals,1): cell(t.cell(i,j),v,7,BLACK,False,True,C,pad=.018)\\n    rule(t,0,'T',GREY,.4)\\n\\nprojchart(2.95,1.821,3.23,'Revenue (2)','Revenue ($MM)','$MM')\\nprojchart(6.42,1.821,3.23,'Adjusted EBITDA (2,3)','Adjusted EBITDA ($MM)','$MM')\\nprojchart(2.95,4.171,3.23,'Adjusted Earnings Per Share (2,4)','Adjusted EPS ($ / share)','$ / share')\\nprojchart(6.42,4.171,3.23,'Levered Free Cash Flow (2,5)','Levered FCF ($MM)','$MM')\\nnotes(s,2.95,6.70,[\\n 'Street Case based on I/B/E/S consensus and Wall Street research as of May 23, 2011; Revised Management Case based on Earth management guidance.',\\n '2009A and 2010A are as reported.',\\n 'EBITDA adjusted for stock based compensation.',\\n 'EPS adjustments: non-cash interest expense, transaction related amortization and stock based compensation.',\\n '2011 FCF excludes the cash outflow for the $41MM cash acquisition of EquiClaim.'\\n])\\n\\n# Page 2\\ns=start('Review of Mars Proposals',2)\\ncap={r['item']:float(r['value']) for r in rows('05_capitalization.csv')}\\nmet={r['item']:float(r['value']) for r in rows('06_metrics_and_synergies.csv')}\\nbasic=cap['Basic Class A and Class B shares (mm)']; opt=cap['Options and warrants (mm)']; strike=cap['Weighted average exercise price ($)']\\ndef diluted(price): return basic + opt*max(0,1-strike/price)\\nnet_sign=cap['Net debt and other adjustments at signing ($MM)']\\nrun=met['Run-rate synergies ($MM)']; cost=met['Cost to achieve synergies ($MM)']; pvsyn=met['PV of synergies ($MM)']; capsyn=run*met['Capitalization multiple for synergies']-cost\\ne10=met['2010A EBITDA ($MM)']; e11=met['2011E EBITDA, Street ($MM)']; eps=met['2011E EPS, Street ($)']\\noffers=rows('04_offers.csv'); prices=[float(r['offer_price']) for r in offers]; bidder=rows('07_bidder_model_output.csv')\\ncalc=[]\\nfor o,v in zip(offers,prices):\\n    shares=diluted(v); ev=v*shares; av=ev+net_sign; vp=(v-float(o['unaffected_price_for_value_premium']))*shares\\n    calc.append([ps(v),pct(v/prices[0]-1,0) if v!=prices[0] else '',fmt(ev),fmt(av),pct(v/float(o['one_day_ref_price'])-1,0),pct(v/float(o['thirty_day_avg_price'])-1,0),fmt(vp),pct(vp/pvsyn,0),pct(vp/capsyn,0),mult(av/e10),mult(av/e11),mult((av+cost)/(e11+run)),mult(v/eps)])\\nbox(s,.35,1.50,4,.208,'$MM, except per share amounts',9,BLUE)\\nlabels=['Offer Price','% increase from 3/22/2011','Equity Value','Aggregate Value','1-Day Premium','30-Day Premium','$ Value Premium','% of PV of Synergies (1)','% of Capitalized Synergies (2)','2010A EBITDA Multiple','2011E EBITDA Multiple (Street)','2011E Post-Synergy EBITDA Multiple (Street) (3)','2011E P/E Multiple (Street)']\\nmetrics={9:'$'+fmt(e10),10:'$'+fmt(e11),11:'$'+fmt(e11+run),12:ps(eps)}\\nheights=[.19,.195,.217,.176]+[.184]*11+[.202]+[.182]*4+[.202]+[.182]*4\\np2=grid(s,.35,1.795,[3.07,.65]+[.93]*6,heights,'Mars proposal comparison')\\nc=merged(p2,0,2,4,'Offer Date',size=8.6,col=NAVY,bold=True,al=C); border(c,'B',GREY,.45)\\ncell(p2.cell(1,1),'Metric',8.6,NAVY,True,al=C)\\nfor j,o in enumerate(offers,2): cell(p2.cell(1,j),o['offer_date'],8.6,NAVY,True,al=C)\\nfor i,label in enumerate(labels):\\n    rr=i+2; bo=i in (0,3); it=i==1; co=NAVY if bo else BLACK\\n    cell(p2.cell(rr,0),label,8.5,co,bo,it)\\n    cell(p2.cell(rr,1),metrics.get(i,''),8.5,BLACK,al=C)\\n    for j,v in enumerate(calc): cell(p2.cell(rr,j+2),v[i],8.8,co,bo,it,C)\\nfor i in (2,4,6,11): rule(p2,i,'T',NAVY if i==2 else GREY,.63 if i==2 else .4)\\nfor i,hdr,cat in [(15,'Mars Cash Accretion / Dilution with $100MM Run Rate Synergies (4)','Accretion'),(20,'Mars ROIC with $100MM Run Rate Synergies (5)','ROIC')]:\\n    section(p2,i,hdr)\\n    for k,r in enumerate(z for z in bidder if z['block']==cat):\\n        cell(p2.cell(i+1+k,0),r['case_year'],8.5,pad=.22)\\n        for j,v in enumerate(prices,2): cell(p2.cell(i+1+k,j),pct(float(r[f'{v:.2f}'])/100),8.8,al=C)\\nrule(p2,24,'B',NAVY,.65)\\nnotes(s,.35,9.30,[\\n 'PV of synergies is $577MM at a 9% WACC, assuming 50% of run-rate synergies in year 1, 100% from year 2, 0% growth, and cost to achieve equal to run-rate synergies.',\\n 'Capitalized synergies equal run-rate synergies capitalized at 8.0x, less $100MM cost to achieve.',\\n 'Post-synergy multiple divides aggregate value plus $100MM cost to achieve by 2011E Street EBITDA plus $100MM of run-rate synergies.',\\n 'Cash accretion / dilution excludes transaction amortization, stock-based compensation and non-cash interest.',\\n 'ROIC = [(EBITA + phased-in synergies) \u00d7 (1 \u2212 tax rate)] / (aggregate value + cost to achieve).'\\n])\\n\\n# Page 3\\ns=start('Earth Discounted Cash Flow Analysis',3,'Street Case (1), 5-Year DCF, Exit Multiple')\\nbullets(s,.35,1.89,2.23,1.28,[('Earth share price is $14.88 as of May 23, 2011',10,False,12),('Includes stock based compensation as a cash expense',10,False,0)])\\nfcf=rows('08_dcf_street_case.csv'); ndebt=cap['Estimated net debt at 6/30/2011 ($MM)']\\ndef dcf(m,w):\\n    cf=sum(float(z['unlevered_fcf_usd_mm'])/(1+w)**float(z['discount_period_years']) for z in fcf)\\n    tv=m*416.35; tvp=tv/(1+w)**4.5; av=cf+tvp; eq=av-ndebt\\n    v0=eq/basic; price=v0 if v0<=strike else (eq+opt*strike)/(basic+opt)\\n    assert abs(eq-price*diluted(price))<1e-8\\n    growth=(tv*w-191)/(tv+191)\\n    return cf,tvp,av,ndebt,eq,price,cf/av,tvp/av,av/e11,av/329,growth\\nms=[8,9,10]; ws=[.085,.09,.095]\\nbox(s,.35,3.53,2.29,.373,'Discount Rate Sensitivity\\\\\\\\nAnalysis',10.4,BLUE,True)\\nbox(s,.35,3.948,2.29,.163,'$ per share',8,BLUE)\\nstbl=grid(s,.35,4.175,[.48]+[.59]*3,[.203,.205]+[.219]*7,'Discount rate sensitivity')\\ncc=merged(stbl,0,1,3,'Exit Multiple',size=8.0,col=NAVY,bold=True,al=C); border(cc,'B',GREY,.4)\\ncell(stbl.cell(1,0),'WACC',7.7,NAVY,True,al=C,pad=.02)\\nfor j,m in enumerate(ms,1): cell(stbl.cell(1,j),mult(m),7.9,NAVY,True,al=C,pad=.02)\\nrule(stbl,2,'T',NAVY,.6)\\nfor i in range(7):\\n    w=(8+i)/100\\n    cell(stbl.cell(i+2,0),pct(w,0),7.9,NAVY,True,al=C,pad=.02)\\n    for j,m in enumerate(ms,1):\\n        v=dcf(m,w)[5]; mid=i==1 and j==2; ce=stbl.cell(i+2,j)\\n        cell(ce,ps(v),7.9,NAVY if mid else BLACK,mid,al=C,pad=.02)\\nrule(stbl,8,'B',NAVY,.6)\\n\\nbox(s,2.95,1.842,6.70,.23,'Discounted Cash Flow Analysis (2)',11.5,BLUE,True)\\nbox(s,2.95,2.095,6.70,.19,'$MM, unless otherwise noted',8.5,BLUE)\\ndt=grid(s,2.95,2.375,[1.63]+[(6.70-1.63)/9]*9,[.245,.245,.25,.25,.25,.25,.25,.25,.27,.27,.25,.25,.27,.25,.25,.25],'Discounted cash flow valuation')\\ncell(dt.cell(0,0),'Exit Multiple',8.6,NAVY,True)\\ncell(dt.cell(1,0),'Discount Rate',8.6,NAVY,True)\\nfor g,m in enumerate(ms):\\n    cc=merged(dt,0,1+3*g,3+3*g,mult(m),size=8.7,col=NAVY,bold=True,al=C); border(cc,'B',GREY,.4)\\n    for j,w in enumerate(ws): cell(dt.cell(1,1+3*g+j),pct(w),8.7,NAVY,True,al=C,pad=.02)\\nfor i,text in [(2,'Present Value of:'),(9,'Terminal Value Analysis'),(12,'Implied Valuation Multiples')]: section(dt,i,text)\\ndcf_labels=['Cash Flows','Terminal Value (3)','Aggregate Value','Less: Net Debt (4)','Equity Value','Equity Value / Share (5)','% Value in Cash Flows','% Value in Terminal Value','AV / 2011E EBITDA','AV / 2012E EBITDA','Implied PGR']\\nfor z,(i,label) in enumerate(zip([3,4,5,6,7,8,10,11,13,14,15],dcf_labels)):\\n    b=i in (5,7,8); col=NAVY if b else BLACK\\n    cell(dt.cell(i,0),label,8.65,col,b)\\n    for g,m in enumerate(ms):\\n        for j,w in enumerate(ws):\\n            v=dcf(m,w)[z]; out=(fmt(v) if z<5 else ps(v) if z==5 else pct(v,0) if z<8 else mult(v) if z<10 else pct(v))\\n            cell(dt.cell(i,1+3*g+j),out,8.6,col,b,al=C,pad=.02)\\nfor i in (5,7): rule(dt,i,'T',GREY,.35)\\nrule(dt,15,'B',NAVY,.6)\\nnotes(s,2.95,6.70,[\\n 'Street projections are based on median I/B/E/S consensus and Wall Street research.',\\n 'Valuation as of June 30, 2011. Projected cash flows are discounted using mid-period timing.',\\n 'Terminal value uses 2016E EBITDA of $416.35MM; CapEx equals D&A in the terminal year.',\\n 'Estimated net debt of $864.7MM at June 30, 2011. Class B shares are included in share count to account for minority interest.',\\n 'Diluted shares are calculated using the treasury stock method at each implied price on 115.82MM basic shares.'\\n])\\nassert len(p.slides)==3\\np.save('board_pages.pptx')\\nprint('Aggregate at $22:', calc[4][3], 'DCF at 9x / 9%:', ps(dcf(9,.09)[5]))\\n'''\\nsrc=src.replace(', XL_DISPLAY_BLANKS_AS','').replace('    chart._chartSpace.chart.dispBlanksAs.val=XL_DISPLAY_BLANKS_AS.NOT_PLOTTED if False else chart._chartSpace.chart.dispBlanksAs.val\\\\n','')\\nopen('build_board.py','w').write(src)\\nexec(compile(src,'build_board.py','exec'))\"}"
+     }
+    }
+   ],
+   "reasoning_details": [
+    {
+     "type": "reasoning.encrypted",
+     "data": "gAAAAABrGiBkG13kSZyC3rJNA4dmOzweeC35WCw_0j_i048tAVXnyHdrpJpsKzmSjifwrSCfF9tU8ggkpYNgsa_KgjNLmNC1aSnkKI-YhGpd-oBn9PS_MHB6WQoHe8xfwy8PuP1ISkJPhLl7qiY7Jj0dDlM50ZYYUKrIPJx2TJH8ust-bsUTr_RW0sbdVGU7DGpWoadTKpfsV-nbBHjDsvNEeBHY1-w-TEAVsfPBzau01-2kt8kPGAo3yuRwPv_gTdPmzIklp-9UE-uq5t-6PY6PIqH7foKLyBDp7ViRolEVZJgVeHLaem2rzaFXEYOpkB_6OJWQm12MBgQ9jKxVUsTDNo7YbAeUXrHXMVkZ3I3DvvbPD2brPsosvgz_WxejNbGDk5ZAWQYT-KHIedfEMtvVLeXGHnclO7E9jl0LcUBlwRh4n6Es7caL0Xfy6oczF7USl0FuNzvWmBmy9swDH0NgyXSQ3H4LFzHk93lASCxdYA1j2lwYm2Ns53N5LUoCZj_UnNvD1Ms3Sb8yrACJoZzzIl65pr97Dd0oICoWcbC4vPI7E5fRVV1stjrpQNjeTYHJL7vYVCgbHMKewJtdhVDErqurSVhsvUR6_xRMnSI5UGHKT6lHezJiQBaLFbOHTzoiM0VUq9Z90kMtOSMgkHW25p-OXKHETuEcqMnu9fLpf2TDJf3mZ9-k5lxGUmoZTSNWEFL58FIQOI-qgH_Pn82WeHTY4t9zTDcBUYErXGyvZlYbxlGk41VWhJw3O59o_oKGfRWNq8zyH12-n0-2r3eJSF5_PX92xMXdsaT6rqEdFU6TlgUIp1DBxr2g0PQIfuSjxCTniCp81EhiNlA9VLmQNpiWlsfhTRH22XuXO6UMsHJuhksVfTXJLlx1mD4M6-iwdsTwrsZPkJMMhZm5TlljYqmUH_RBkcqTwBEQbH23CV74uUZyN9fxjKjQCjRJn_C256uehoC6H6g9K1axIrQDzSkdQ-Rxhdi0Wl_PN9Df4pcu7FUII_325UuTRqV6e78_hlys3GtqgV0yodaa4uDBI_XIKESfpIUBIfXJc_h7XgryaLypBltLjPAxOn-E15eX3-I3ewXsgS4aLgULaKjqwqcpcMQ7qi8Fro2soZUHGSzEUes_3Gw-mqH8D4KhXC9c8qKv8gaU8TTRLpMxluBiqeLVAaZ-ZKmmvQYlenOd5F6VjC0QCfTqDSq_DkaEQiZ_Jj538inG63uRP0FJVlfsdeqKPAEnR0YY9hUSSZjz6ynxKSueRjn1-UmO-Nf61qhVAGHg-rQ39TDp7kmB79jwmGFERygMODV83aaLS506gr5EGOcnTGu9FRyt4v-7YR2mA15RYSijj3uSugGMRGNWlPAWpJMEveJO_ATI9V0Q_FN83N-dnJ6B8aTza8FHkPla_cjgthxWTZOrlmBE6qKX0KnG81YvUroc00LUqA0imS7MkWLbLIxyKtcfpRWMvVBknNuxImuqZV8hrc_g5Mxkfa_d6vigrECo2B0D5_vT5TCTN6EBpKqaSz-ryq2o6My2IksVK9dPAVRNCrTSbSbHidRA9FF1YF72yOEjpeYk_-6dAkQawACpuUlxy_9BphBTctqi9CULPgLVohZQBL3XHMSakdUPzLMblaP28u_EtTYCwsqR8EhRwlSXdnxOi-rH39bawUPkj9l9Jv21HpepBV4kWJonSUwEv8MIMm_B3ohaX_W1qEH8u4Fg61d6wC6nHPDFlV0APrRkod4PhycqdzAjceZ8hTQsJNi0ucvRbRXyVOa5-128XtZMm7_5gHhCkvpfMvIfQeU_vd5hjTMCHS9_VIUL69QwTkKtsFPZTBPTXPD9FyJoc7LDWvC0qOByRcndl8Up_pmP8CJcdmZJrCorb6ewZn3EwwXH9hF8ipaCXLO22V1ienQj9YSa9KG0_gl7z4LchCR52yZZKbKVtkDJ87qrHCLenaUyD0f64e8pmD28EpCyouVQV3xS4XV_XYSgrctKuP5mMjEgpreOxCCooDCpcqT_xk8cLMCpkvVmPevZwxZx4ke81edVv0x-Q7UGQMtS93n0epAXAAToYOZEhGqFeUZUlAKtyCtu-akOFebLt945i0jO7mJ24zge1uDuSLPNci5zCNlJCIE0vCg9EbvSrQEM8FsHe1biyzSh8ifgEjroPIpy3DO55-DgOlt4YFY4txj-CAtLaW3ZgGGOnqlvPy89RE6YOQ26ZgJpMqu_qoCK1dt6hgoXFsvrwHgU6tlAV9n2BdrJV-HA7dMPtMezQLYwHQlcWFWtSDLoHej9ptJV2LZxvFm5O8Xt7PXanz81eeFFHqqrl3B5dbP3Er7r_80KPihdTznu7AVr4tsgHvYzWKj55yIiRe0umS1kPLw-ZN6gRvBlzTvlHWnSG_Cwn9iz-qo6IiuRjc-xmVyGiVK38gFKmC48488HljRwyFZIsV5wj2j27TFxl2wCFNv5TXm1lpo6eGLL83Idza4spamcwICEdXn37tTxaFc0x_pxZS5jmmq343dwfX0nHSLPRu1IyG9zvIy-zi1rga4GW56x6PDvhv--uRkHb_BKGhSzS-TLwRKp_7NXsxOIK1tBbCa_Gjbx69IRbjXPbf1wFI92PRYLA3OoWo6dmtLOrJ25eSTHRAhHfulDmdkHc1PUxVAzCakB7PEpLPlsQ5JBq3zDKPXcYOa_FQcVybYN84Id16lGw1tSUSV_WKxp_e4O-TAkW2Zz5NCPLAYhBS1jSLfYQX_nAtWg7mcgurxfBiG_bwWaE2MUvE1d4yAIUnEO-oR0mh3b0eyAKgSGfCDoN_IYkKMI74_cnh8Llv2dtPNtUiZbXSdfchIwOR8qBNu5_OMlHe93ve-O6amjsBotfHwEN6ICsXnVm2xDoxfvZ4egxdjCLXB-MyrySOkwpq5s6vJs8stvooUWVwCVOQ4WEgFB9BsIbvjg5bR5KRlLgYimyjIyQmLKzDFpj8tym-FYVi9Y-rCeasKTBVxNkSGtPesgHAUqsGaoRy7NCtc2x3ZgxRmJTt0t6Vw7L-ns46HHmmnUVDEesRJPSqa0OW4BR-vXRO0fXSutAsvLpyq16xyqE8kuOCnCwXxG-jx9GICSNWF6Uppvfixbw-8CB9kZB71CRAZz92uhbGOD2p9XG6s8E0wt_HpNMo_gO4k1t5B8kGD8dTG2qPA9DFYzePf_oElOgWV7EBIcr5UmkpIneHr_qHidlInalz4ROBhIPKmNGP8QFLhLgAFH5Zl72qNjsGQhRJ2LpOEKOTL3Js3CZxtkEEycmGzCavZDpnRm6LLU0V9WTnOvXOrh2nmq4Fb8M1Jc8tHL2H3chgoJCf0Hi4f_daa6Oajc3UPyx5G59D0jNuw_nnsM98lpaVsVpgPlbwPI7lMeTRjvyrBw9hoyri8RFOPCI6jXQkfckgwlJ7AFYGdPI-5i0fHVtgwSvByN1P5EGhfzTokQZIRxoFGSHEfaKEg4VD7FMTheMZT_1iBz632gkras9wNI31k_A21M9LSSosKHmHTJmDBewNWUncL9qd1S1ozQZBBuHQqeuY6EO1yae4LaVkq_oo-n-_A_sX6P6DqjkmrOEyF50U_Kee9O2C_w5pPomFipukZLgJkYRpNbjVTUt5dsE65bTOKf4ljBn5gH8-efcYukrYIq6mTpXfUsFmhd_WteNYbHUW_MrN8BnrvhXo6vGaPrYJKjrOEVQLT0tb6cGcQiOpkruXuMe1pxT1srtRGdEpb3IEv7V0xLlINF7OgnUscYBZT_vBYbCFhKLMPumZcWYAT3k2Aptn2UDwcevVn6uWa9oJ2kAYL4BT15ZoIgQSjqrg29Cur60rOLAQRsI9AEunuoSrT20eVZS6RSIF3AFl2etMfEFUgSLineeztIEAu6qoNhSyyRGpdi6XNAOcFvxveDtrpFnozQKghRZ_4ZEhgWEtKm_kiEvwsJpziU_5sce9kmeYArGAVTxD9Fe7hEok9jJKWuH5YOrcXWou6GcJu4Z2EuDsL0Q6XesLLgM6GH53uDuwMMNBGNQTl-ba4v1e4GVUF4ff1lD9tgdoTkqr6VNildf-JvOE2wQLhBGu8yxDLSLBGVnHSjdiUEmuzDawig5XtCGXxsTCi3NnhqAW94-ynJx2R4H-6Nfu0UDAy7hWWl_PT0jal_GUuOQaoQoLQ1gRbxyK_dHiEx8gFE9LMxKGQSYKXbrWUUg-b14GkIWQZAQ7Nv-26pPMuH3GhH44so41BjO_3HMOKBTO63r2g-EebNuZMXoxrV-EE5joaI2bZr9I3f-e2n9-K7iEqQOnDsrt28dXGumGf2XCkV0A7VuKrG0K_c72KXtmPte6xTUwNgakiEmbixO7V4kgbnbHEV_SxG38TFoLBvXfWBrb7N6di6WZEMBXUAgMiGWWc21xXJ5QvB6vwr5fX5GT52AK4AjCEaJl7l3JA3o4th88pmjcQofc-EVfLlwaGzsfDxZPUeYMav3kTNe4RiDMGYQY91H14ykUDRtYyhRUYKAwnoOHdQLdIp4VawcVQcJ52edNvAQKnsYzGirUvBD65oo6GMe92EtzVFlpJPr9qdkEAwtmDdYlfCRIupaSYNkuw8FA8Meky85M6K-eSTWITzWB0GO--5TyKOljp_NVcY8lN0gVEtPpjClLDl58s8PlMbb9hm31TgtLUsXaCXOqmLec1UTGLJA53d7YTLHuGZsNAORW_gmnGzsknIgdxrMMt4b5avz85xfqs_E1skcg1LiVuk9Rm9qSwqhEmVp69DiXogRBX5ymXl197trUyW-e9aYkezvy9a3TVWwoblFBRnu2NDXvvL17aTd80NMPP1OCzdgOuDIqbx_r5OntzkIqehOYDv-htglIzpS6NQgSgqnoqMw4EB4zlqmRCCYoYcDAOBeo_czRfxAGxBK3Uje0RHMrtym08R_mPFnvrjZpdhGDyAoLUZpSp0GVgP8YO4C6vSutAYGBh11FwRchUtwXJbioGwfNGAws1SEwRfQIsp4JV1Fj6sp83hAauFD77ppYq3nly5booO2nd_-5awbRUCHG-aLWPntB4nDRkB6_r_WcaZQdULZYTXdDIbWuX7h44s0hbSl0VcXnPJwEe1STXLDguSh_e53nmTwO8T8AENlkVbiDUN8LeSpvGP0S2_sB3kmawsrPv-PqmM9p8IqKGWTK6E1nZt_byZydLYMTZq_sWWD-63jLs2KTwjOYhTPwfFx6J-wJO2lxYD-9Q4cCDZ6zgAJd1WUnhQ6bOhLJgkYfI7lRfb7m5pBP5rsPIRO4urU-HCgdhTQggNjr-ZptDvTd8w-jXbiamoHDq90SaVc68GIAYHw10ZQzPKabURj10BbUY_t7LAj9zWxk3NdAvjJTuXSpAXDabwUyBBV6WTflXONRBCMGzByZLs6UefS1XIl52vFcQQVDj78LSLKwbZU70HwErXCbax-22X532lGDGraqyyVeeYXLohH2uZ23UI3h8-2CogLZENDlybxSPrIjb7huA5UgH9-pPbvarOb0_K7hujtAqrAw1gyyTbIbMZp8paUz3p5_gs9WoowrisYIgMeZg9IGB5mMzE3dBD8qAgTgFOaPaG8fqWEDa7o0Ft-V0uj3FP5bFnNSuTbkyx9LTb_I7D7xqwD5ul-xwzxlG0Hn2runLAz2ZeJNFF7uDfRsFjO7Rt1_2jKK5Con4fnOnAORarAALcWbNUz1i6t-3zXUZGCZzQQbhvOveHQFl5wkk4S442lr9IJiXUibF94RKBbDojfR-6x0cl1dqWfFzBdhEBPZZFbq6OFMsO19nRW0DUqkaEBqh2WCFGjD-RrccUFBw_P_GHNans_wH2EzVc0IvSQ9wJzoyJ1NEHkj2BdLUlK9TcJDcLXuCtLxveVB8AC-Kop4TssVoZchjCxsmEAFHm1Po9iDepXvWFB9DT-Wj-Djf_pyTSOt-xCfQMYSOL8ow8o-X8Tm35n3fDbxCuZBjY_ZQ_-0Jqf5Tl9RJ9fIw2l7aM4pqgvcC8NXCqgES0dlwYO4R6tRLxZl2b-qP3g2V5F2l7d3x5pC1axSw9fhraok-H29ymOwjvVYovfPYuSwXPAaAopH-Eek4x2OK276mu4DpWwWqMvVV9rm1dcIA2kzAk_G1QiTty2cxYOn9_6K36IZaTEWCgsS4mSg4rWCA4QrlBGjx2fNyXZEuIJ3PKeG9JtOnBcAAzqj5yM6XgqbEstW0G1rloMT1E9a8416HXxsPkXJVBmWxnygvYiLr9vygvJwvXG3a_9cosaWndpKZx23rbKm6LeQXzmUEfglrnBf-KvEJTPktSKcAonVz2SUycjf5F7N9iauscVV00azjjgD7oIbm-i6w4IRv8_YQHiYhq_jGuhUX_gHcJ8cekLi5LYHVzkIiE8SQ8Lek8N5cEXRIrviN70P0uUSw6Zt71m5M7qaLsIHqW83-gORXvEYFf9nQ_XZKSziZEb4u2-WkG9lhY5H_z3zR2ZZa4Gg6iQMc58fPhYGBAZBj7oQx_jsCoSq2Nnb9H4JMswqXG3FQSbI6jIbVxwPQvQueDtgMIcKHqhKAiP0Y-QjLVRWVSThCbI7ZhHv-ZJPdUv89LWacf8BChjD76AXQ1Upa5QtyvXDX88PcNrNQlHjbRKA41tTtFuSKBLhYQ5kUTdmTI3EmErrfxA_rHjk4I1VDyUP-_ZeS23-Rj-fmAvi_6J9ceWuWuJ8w8n22ir_CczCf5GMvQBAu__RzAdPhOc7FHq6KC1ToHvBlaQ8DZuDMShmLy7H9D53bVZOb9KkHNQzjEfW7VwjY7ArSEKkTMZWUSiiX6CT6RZlIWzAGF9Z3gca-8y80srIeJoh_FnHPKFEkE3xlN2-BNkgjlh6Kp-cmKEMWWjxYgojNxCMljeukTdrTrCOpS8oRG53F8lD9xJ_DGDyDi0agpbzcTMtQM1o_4UVoMLj5AigqUu-lgSkfzuxM1CoExk0ENShspcOPeXDbsUsLjGP3c-dTtBXa-gKl4UWtl-Oe3S_EVz6nQ6qUmHtHJye8nnpB7SF0QJoFg8W8HLR7bElngdS30l3iY5Mtd6PRVOy8qNoAlBCLMXIG5X7misa7H5xPCniM80DFhWpHwEumMUojVTQXiiZnykIczpbkywtYTJulK4HpBM5gLJcGYKfWT-Q25EvulcjfMZFHfX8qd9Tm8pSY65kr4BWX8t89gWeYiv8xkExeIL8ZfYqW8Iq281e5JKX5fVkmEX4lXM85KnnNfIxRU9x-hvlQhhdkvMfJHBRZcxcMpVnbRk5AkVyV1G3vSeXTCTiHoF6Fyf91UMrRIU7zv3yU1FBZyN4FsUygAq8G98Kr3pqiOL8Cref3zb_KQ5WLNH_JCHr_jHzubCNxUwXX1C_hAsmEu9IigGRjJCM9lNYSKG-oKLhGKbK2x3ouUrMdMHwONq2CwqPNvE2jpGdwvAhQpbYUX7v0dYVdq6e3HwYEoxfEEgfryWvb-YNeNHzSIqPPswe4rTKs0EmXHvv-nlgrDqJcESb_bW1Thh4TvBMz_B7nNO7LEEOARI_JD3Fz1qLpt84ZNDWjeeQvx1JSgRDdDfqIVtt229nmfbo9o7Sa0hvGJ2rntnC_on-qMo3n9p9mLox657I-DVt9xwS4tSythhRUluZ0daP4Go6hXN64Qno-oC07oK0wP3ytSgicf8G1iUGsWVeI91BnqiEC40ty0AyryRM3Gbioy-EPDPXmTNl3tu6t4SHUQUpc6iGU1z-lw3UtiYXPwMSy7ugJ2_rvwLv_y4zLvfoU7rJ5C1Mi9gVG9XO3tcrVD8MeoOAZpi2X_78xT-JcOQC9jZYnzCLRDxWrpNqjbkUvfmSnPhYckur_S-tlXbCbZ-SOKb1UeKHSkofrfeIY0YOsr0WKQTdcOLzZ-85SgaBkC6dyGybjfi-FXp8jXcsYCPFCbMpVth8joEsi00roPM8YdYSDXOq0wqUcoB1tpjphHcyxRSy22hK1WvJ4HcIWaARgBnxNh0V6nk19FqriVkELsXTkIkOn0OhjStmPLbiVvzuzU3copjB1raWGQ1nQc2vPbcXSnn6uTx2QTD8wZ3V2ypV7AMzdOX83VC7Frehtx2YwbADNXFTT9PJ64RrFjwtNLwMYnfZBuHVZKurTibdzDMNSi69a1gxk-qJm8lVvGtHreJ9R2vv6TUflYzK6dy4oUF9S02WwgrpXBy0Dom-ILczYSKyl8zSSuJaDo4bFbkk4jq7hWUsildTOnf-D7_fz0wykLWcwI4fQeX0_0qS3JY4Te_kUGSNLn3CVpCyqzddDxRhuNpuzxmVhNZj4gkOpq7KcuVQROAe89BUPxp1qpIavPOXR5VwR6l4CGDZP2jTJoMJJkrqigeobJk_lrHUClpiX_BKPCpCPFyewoTaU9I3bVcKy8UsmIMZGRHzt4LY1-dyyE1XDzZUV96mZH9xY5QuSEMXiqdOOq9AwaayULgrSjH3M5l0K9wjOJ9cGUSCRW2YneUVF2kfk9vR0AmubrW3IBJc_nUT2qsdr31gWn2Di7HRfDWbvAodR0ItkJNSqAAd5jjdnw7odzeseHsAzHFB4hsaBO6Ubjfh4ljw8fva7Se-9p2lMHj1w9bPtyzu7JR0w3D4UlDf1QsYf_Qm6gk-fqYLAVvq8noHlOvfXNOa5f3A9HhsOwn6Zb5R6JQ_EvzlpPPpLU-TvSVvPlOJVLHZMXa66nQIUsWEjuTeP3TGZhbx0UveoIo4v_sYEqAf-LujQ4LWnY6eBE3SNYO_g_27X9YCnuA4dDnx-ruWvNMWSAp5Rf5JuOJLmKyHGChlNM9ArvvxCM0sR28CPxqmBDV044sSx7sQNytePyXPPEXE3Ux6S2DjKD4bPPyhc18YWhmtLm0uGyyHlmu3mykfn1CySs_hsnWEympC3muoRsMs77QNknG-PJCfv8I8Rsj35fRdY1mtSYXa4wvVx-CLwQIvXOgJP-9o2_bicgfwB_quShiOo1nZIkryI9c53lDpceJS0iDuc6wTWim04nVkIJU_on3vISEMeF0Iphi2qp5MP0EP_WNL5jTYBO27d79QgmNy2kMj0Og67k_OTRV1pdE6ktyiCSHminIEkPjpcu2Tavri_1vyXkgKeeV-q4mrPgcOm_lLb6eY3oN2TKu5GRoFsax6fOmlf-guFpkn33scwvXa84KioVZ06xadJwC_78HMHf94EW-kiMvoqLR-nGhmNWpIGNDZw7HU0mXW_QsdJvuqReWvkKBQyZd_OY9MVG3z5iObKnHAeVB2g-zoVS3AwppheQWu9SLywEZiFveW6DYRZn_6OMwWM4gcBmBoUM8h5Z-2SA2sySl8v2iaVRkTvlaqKlFmtfVoTPqh3w1kxhqlZzba_x9md3zTGn54MGG4X2WEc7OgCktnwvE8Wf71cq4imFCocRVeQj2vtTBY_4JDw5sT_2kmq5yrKsvoN_zZso28XsZMjxVuAlOX6owug1uiBjCqv2kLcTj2uZtjnAhM9OHVkpQ8G03OG0vIcu6CaVXfUja_4GitQIyEdLO0vLOAi_O3jBB3uKF1LzaegwbMOl8dqMTDNVSLQBtSNUGgM5eXUVLL8NkZBq-R2iqEtkO3GupLAxkI9bNH6k169oCmF5S61-px-zHkuqCV17vzs6gA16aoYFTrwehvDmYpWL5S1TXgtAKnixA2memzNAh4Z2EZvocd9USWY4QG536d1u7dI0cUoAvcP3OKe1f7QUv0brRrDB3qvvGRllvTNBDPLDlXm72TPT6wS4nJ6eiw20zaDq4UHTWRAGIHi_ydweCvb8Rq1e57rOMSj7F3EHngF5epYdhNUlXxteo5EluHkvvYFNXdFPDyLYWcnzJec6xe7isrjXHxoI6lHRfkC0wEAAKZ3aOuN8.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+     "format": "openai-responses-v1",
+     "id": "rs_0d01e2b82964454c016b1a205bd92087d19ba570fb7fd43ff8",
+     "index": 0
+    },
+    {
+     "type": "reasoning.encrypted",
+     "data": "gAAAAABrGiBnrYBV9Tqjwx_-Ob-rwFDz0uv8PE4IBdzrVOT2H4AATH64y0JwekqAElGOv7Beu5UduqTaab-hfLfqPCAkpuTXdkC6Zx6IKW4k20qneq2JIZrONPKoIRY9g4dji_7r5Xo0sqcP-yaQdFrkevsxAme4E1PrLsveHOTiOqNyNMX6Q-DOcD6G8bMT3SBE8vVli09Bk3tiYKTtvp6dmDd2dG-_HBH3rgI8kJEj_alwPwdQArfHdMiQlnn13QAo0UyfmM2BdUWkiUVmFueCJfYbcgtu13A5-q-7tKXhNvht7FDXnLIsB4kOMmC_9J5ko8tFuXMPFXYd8_HatrJuEG_y_NYztgYqC_mQ2YSSQ8VNnw3DPyGcE-BpIacId2g_EE7H4ufDzzVbKBBAFdtna4JyRxup6KAqzghif2QT2EPsrhjNSHZ3atmufyZNYILNPwpZV7J2xzuEsi-c3cf9F55dQT7FLoMio1O00-uAD731whCOuD2neU_ESn3bJvEIhuP0O_lGDtP2YvD24xjx1PeR8cWptvoCegLPg41wgIx5_1XaCDaxw61v4So95PxHUU626SP4zHrsuCXn25F-rkqW1XELULhcpSE3Xhb_q0vPpIj87L-vDYnX9DSDR5zhIR8uY_HPUIJF93KwOnLDlBE4kaCrdTVnm80upQJVr2qySmJW-2ZpqlNEAq7-7wB_UdxA7BScqGKJZEvrGVaqcQlJWwkEmvVqWSekKyCgHbXTjWsmMEUUBeO8Dny0PgHJgyMLDIuscVpoVSf6TEDkCJpkVW6bZs4DrW90n6-Y3kwjvchOF7GeIvEpWIVleqJW382hZYt0qQXZEVxDOH563grf-c7H0gq_zRIRzj3HGJmBCBtqYxdStzWVzoqV7Tum6ftP40amMSvT4wOJ2IyWIsWQ3Xs-EPQsjbUQJ6orLl1sTv5i4Vz1zBprKLo1f2dWr0jYyYIpNK2fvf5bvSoNJeyxz4varf2S14CMNhDSnnc0vDmlPlXcA2Gk7hlvisA-zf9_sMa7Zr2YN81pvG3C9DmjO-3w7xH2xnufvmfjp0-5oWNpo5DRGUOxrbFQgk1GNVrwAP5bDEppQy6QwhDwOPENA-GY3M6enGPtrvbG49oSk8SICtHw0W7jPZOwFA5XZwYGTY7ZaZUboSzXY9osQ9BLKnAT0X3w-sJG6G3Dz_tt0CS2yde1WjRY-hmbUzDLZo2FRpI18ZBSw1EmEDR3GLQf0xpjbomgsPwaoo0Pdpe8-hY9U9qMGuc4RHgI8WeGixuQhf35CUTB9QBv3ZQUIa4FE0c2XJQDz9PJbshUoQ4iyRBRH1bZsxMegs0Kr3GeNXRy-cSZ2CZ40PgTsn7N83daP-1OZ5l9VKks7QvbRxc1xTUcWuWQ9DE_wgZ32tkZ5lTg36EGmqEXSGdZnX37QQIEEDUirYcY45FdUkQpQ9oIidJBxDPUuU7b8pEU4wEHloL7rTGE9YSD_OOno7JE7_o2v5GihUdWhUr9rV9GlOqNT2NmDla9WHWNxv5rwOCllmmPMvVcbqvl508pX6a7hGRyga7c4B8IPEA9XUj7vtKPos8xowiDGJozTlN4-_H48qSC7IvsHzbRSwYeA6_4aD4SnvVz2PwDfkRFgUXKeS1fdrTL9bjPDkl2UJXhMjKZvLkv7eUDQ-myCot_yBJ93IRLEwtRryL_kkYr34tStVywQ0r1zcB-CSAWhOQG_G--WQ4IBrE_ALQopdefkLca4uHabNhCuqygTMYU9vCJMz97yfQIJx1tGfKZ5El_tJeNWToS2caKkQ5AtuysxEHR7sNTSlWVVMQbh2MfkjAMKSytqLeAf4yyDlYdQV5tlVicFdKuq4GRwyzbviewRztrguygZ_HZQ6DVK1CsYKSJKsk8watJyEokcyLAQaPiq3nGAsomPLtOXeaPP_QISGqyVOdF2p2Xusw_57orBme9V6mowEPWylmNJmBNERDA4DIWslNLpreyxp0rMt3Y_1edjx2n2LMD6N8ZJQoDUC6epI7N5asOGOa5o8T7duKXgLujykZR0LxXZa6wSmPIPsj5yeVr0FBSj9p97JT7OTWalhlTOQU4AkHe73qUDDkNy0OjZuYq52sFXekfSEr8aPY3VUoB0sbVC-yDL94g85CAy8sLoaBTIdGK1mXMbhujwkHp14D5ekTX4eP5IfXRJU5GVuYPK0DdbrhiAXOj9WIIRogEzpPMUNjPz7Oxw_97B6BnKLttNAPLddOe8ZzBuD7mX16MZLcwooXsvxW5I20WZkce3NFzNNxBnqFkjeO2solHyeuJYYX-z8zKQjgo5yBV6_fCECuNuETGqY43Sqiaz5uaE1qwnIODUzNcOnEg8BsRHJvPZI6xRcd0vmOvAIoKS2ENQX4zqh9a04dBRaGiB-vxgjBjSXs7QWmR3gau_IOLXWsBkztsSJI6G_ez17RR5elcucMGE6kkQBpapScZtwMiyk4G2UfeUAuRZa9pj5eRUYsTOmsw3dnbxeVyuCEj1hg1YDrfzByDof-e7LRyxvt89oM1ji182BljgpcCJFmlmnNtPAND_D6S_Hn7EdD-ip_3PP6TjaZ9rfrmdoHquBKpo8Z6ZuDsMcdXbgxAitlk5fMsEYO7p9z4gszYx2j6i-8ExQOKp-_WeaL2ZL2P-1jjpVg8cukX_5JyiG9cKLfDl7ktIfoJYGi5ahHqTVm3ootgLetDrDDS9vu9D15RMw6DWAi4cvZwqgRmk1TQV5TdoGNOBqlmcz7JvJSQBRA7vDfH0KG0tQ7DpklF3XcghLFlDBp8TRg1cGEEqewmZBs3lKlLILXTiXEFDsViwWAZaCwxrCKAB42kHLH2Qv0RSz3W33sgqvW1ahrTYAUI1R6Suukr722-7usLHj8Fu9JrZqTYCA8dlDxGo3PRYnihD0xP8Gh-kp_9mwdAGbcRt6QSMmla9Rg_Q9XTsAS407yCRUxYdLaNPrHivFb1YzJZbh3_JqDCe97T4sgSHpY0xxgkJW9X4vgCgfhoKm2uvENw9sb51HYFmQobS2qNrRslZdwq0V_QWSZrAsxI-v6Akgvavb8ay7XMqx8wILmRNEAV93WIqWE7ypOSQv_GGWNC82yCN6u0dv7NIWN7LVTQb1rvh934NCa773pk4e8TmNKcsiPY1VoPIMHq-YbTca2yZAyXj1jyU-cCDfD6fcg6LpSAAof4TywCe7DqMqUX3Zf8vZe6FD0mWSnYEd9g8u9MchqYc-foVMDmPoCkfc-iz855p14QNMVXflyvD0zfVaZFR60jGTJbnDuruRQv5sGA7V5JWL5cNaaQgwPCJk20XeVYKpEPEkBtxlM5I_o-dNyC7rAgBOMTFHd3TWmWBqEQ2jLj8PDV41rLKEQdWz0sKZFrcOiX4EDcVZT_Mnek9Ucb0UXM5itPCVbW6A7jQc1cQlnQ46DfQU8lC3fBTSQIpsYvi_1Fpkm3wecV4UvBHlPbtJKqa-yfZWgwjVNrIRaWpTZkWVXisJAfaC6fbgbKgtzjHAH4jQ_14jyGXjab02QYr6U9nJ_1TY4zm9fmzC9dGbVMWlAB9MqIYnmIRwRPE1E9u6NhBnDJtF3J0qD0waRpuiUnGMPDnM7EIG8LjpYgS4c08hCQ9p4x6xcybmw6Ha5BlOqUSxI67BG-LnEgknFdtzsp_ngLak7gWvvhhL6DkIBNf48Mhoiadp1i3DcQLeXL6fUxXT9XBbx1S8wFyFHpySG5FxtWGMXV9udC7fZfejx8BDUwoBxl4BePqGGhIKOlPr19yqbs12WeOqzMfD7yBXF3PbwD7g4Eb3mQH1kYwoRkmqrve2UzoHneeapoj5wGDN0AKHouXzw1tYj3HcRtZbauCGw4qIcFFqBqIj7UkHj71MO4arMCyWfj5ZutwZlAIkWEkjBYq8wQDPqQpDKGBMBKW0igYUTjn7eCVonrgty8cmd7BRq_AvF_F0-wxjZp8Ss_0RYx6T9PbQcdC268-267cXXpQvBaDr9LxkSUd7G_nfBiud0fy5qzb-2oRsO0Y8BtQhzZ5Tfp4UVaN9sxzPf39U6E07c-1bJh7ucoLI-8VMqgPEW3lpP3bRL_CyYWfqH0RNuD7EFuedJO0A6bUaME3xDVj9UuTETZL7YfvsIgim_Yk_w0USjGa8ECjmUN0hLfE-Elt_b-Z9kZup7fOKoU1pgca0KWZQnoTrVEtAOL4Y_Vw0VJmOiGtlYHZy1iXEyiXp3eLr3v99C-xoTyWWjIa8pTLFsjiE_rV1p8AIQZO0vXzKZHkI2G_abxg5YmLMiL5oiA_971Xjl5WW3VIRHSkXpQgSi0gh78lwuDAdBDXdxQp-G0klDKs52uqPNswhKQwPhdbCDCUVsysQ4evKDCtfZH2I-8xq-MAUIZBAX6L2tRE2kpvm3L2iU6qGJTQS1sw11tf7bJk0hERZ09A1L98rJ-UYu6E6FQcxZSuWTGHt66a5AxYzl16Armwxbdv4nf5P6aw15pTp4-stUO5QA1nGexJZjy4UOSQBjSh1iuGFy9PFy7BK_R-b0xaNGyxCqGc7o-2gFGlWNhwgOTZuHOSMupUUal1lisyXlsZPL9F8777k73tL_OMTUITtWdcADcfytb-dz2Ab0vTNPRP30Z-7E8vea2G_l0_igUNwkXY4U9wzKFVBohllQm5_HamqrW4kKe9_O0FIOOCcieJ1U804UKqO7dAawoPqK1GE9_yzPuDLlNFforKj4qnkLrMZZgcTDdf1T4xqpSyxYALXyODdJiPi3xKFVdORJ05Af6FG9D1cuZ7ebLjjSPewFaYwypUEri8DpCRPt_kUji9y27XTMnXll3YAKrxFeyDgAsqKVbgXGM-4MHRou_5kswN2ikk-O9_GPQerD1VlT5xsdTIPoFMionvWMeECNl1oj8UxkcOFTBd2qP3oI-sSIfyd4cAkQUdd8yXMmImB2qgRCFJJNjXtVsxRtIUPeC4E7g_SrAEV2PIR4-2_sCppUUygQpbWubmdw9KMvq8Jw7UeZKcPBeX-id5qoMFDs44vDKU2Q-SYm1uRhvOc2znOzAvtGjTgpAELfhHea9FR-nq9cJEfD7s8S5kzBah-pCynyVEXJPezsgoiN5b90_1FJdyu8spg6ZoUIvIXi_qFTt9NTKzEgg5F5cCc2D0futKnYWcU1yEFKDfatVsX4LnPwxUZ6NbuFOwDbCOIneSpnzaMHOjifhAvLfxqG1ADKsQkGBW2tfp6EG8Y41r6PMQR1c1kytMqJv2CIeDQldJUnXsUeIZs7iF-NfQrw7aR4AvHMDvPahOjkk0yI6dp8R3DmGeRfLS-JGXZ6Psdd1ZLfoGnlFVnoj0A==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+     "format": "openai-responses-v1",
+     "id": "rs_0d01e2b82964454c016b1a206486d487d1b09e5b1c8dac0d06",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_c5e3c5215ef6460383c4c337efcbe52a",
+   "content": "Aggregate at $22: 3,487 DCF at 9x / 9%: $19.23\n"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_f8911867a2854a7ab2cbf813f6561197",
+     "function": {
+      "name": "run_python",
+      "arguments": "{\"code\":\"from pptx import Presentation\\nfrom PIL import ImageFont\\nfrom pptx.oxml.ns import qn\\nfrom collections import Counter\\nimport zipfile\\np=Presentation('board_pages.pptx'); a=914400; pts=12700\\n\\ndef measure(text, r):\\n    bold,ital=r.font.bold,r.font.italic\\n    base='/System/Library/Fonts/Supplemental/Arial'\\n    f=ImageFont.truetype(base+(' Bold Italic' if bold and ital else ' Bold' if bold else ' Italic' if ital else '')+'.ttf',round(8*r.font.size.pt))\\n    return f.getlength(text)/8\\n\\ndef inspect(tf,w,h,kind,cell=None):\\n    inside=w-(tf.margin_left+tf.margin_right)/pts\\n    if cell is not None: inside=w-(cell.margin_left+cell.margin_right)/pts\\n    cum=0\\n    for pg in tf.paragraphs:\\n        if not pg.text: continue\\n        pPr=pg._p.find(qn('a:pPr')); indent=int(pPr.get('marL','0'))/pts\\n        width=inside-indent\\n        total=sum(measure(r.text,r) for r in pg.runs); lines=1\\n        if total>width+0.1:\\n            if not tf.word_wrap: print('WIDTH WARNING',kind,pg.text,round(total,2),round(width,2))\\n            else:\\n                line=''\\n                for word in pg.text.split():\\n                    gl=(line+' '+word).strip()\\n                    if measure(gl,pg.runs[0]) > width:\\n                        lines+=1; line=word\\n                    else: line=gl\\n                print('wrap',kind,pg.text,lines)\\n        cum+=((pg.line_spacing.pt if hasattr(pg.line_spacing,'pt') else 9)*lines + pg.space_before.pt+pg.space_after.pt)\\n    if cum>h+0.4: print('HEIGHT WARNING',kind,round(cum,2),round(h,2))\\nfor s in p.slides:\\n print('\\\\nSLIDE', s.slide_layout.name,[(ph.placeholder_format.type,ph.text) for ph in s.placeholders]); print(Counter('chart' if x.has_chart else 'table' if x.has_table else 'other' for x in s.shapes))\\n for x in s.shapes:\\n    v=[round(getattr(x,k)/a,3) for k in ['left','top','width','height']]; assert v[0]>=0 and v[1]>=0 and v[0]+v[2]<=10.0 and v[1]+v[3]<=7.5\\n    print(x.name, v)\\n    if x.has_text_frame: inspect(x.text_frame,x.width/pts,x.height/pts,x.name)\\n    if x.has_table:\\n      for i,row in enumerate(x.table.rows):\\n        for j,c in enumerate(row.cells):\\n          if c.is_spanned: continue\\n          w=sum(x.table.columns[k].width for k in range(j,j+c.span_width))/pts\\n          inspect(c.text_frame,w,row.height/pts,x.name+f' {i},{j}',c)\\n      if len(x.table.rows)>9:\\n        for row in x.table.rows: print(' | '.join(c.text for c in row.cells))\\n    if x.has_chart:\\n      print([(sr.name,list(sr.values)) for sr in x.chart.series],x.chart.plots[0].data_labels.number_format)\\nwith zipfile.ZipFile('board_pages.pptx') as z:\\n print('zip CRC:',z.testzip()); print(z.read('ppt/charts/chart1.xml').decode()[:1100]); print(z.read('ppt/charts/chart1.xml').decode()[-2700:])\"}"
+     }
+    }
+   ],
+   "reasoning_details": [
+    {
+     "type": "reasoning.encrypted",
+     "data": "gAAAAABrGiCyQNaq9OFEQ3pMuQfnb0xbPK30tjF-Cov_Qgmud--1dPueN8a-0nSYON_RAbqafX2KngnC0o5f2n2tVVSp8mbx2o1Odw-zgCW7qMI26ClaNt1bV3qC_-7x0dA_22AkXCGhKBSw9agZs_5W3wQJw-zetMct7fkqsBFj1XRNpSLQOR6dLizUa-g-nGXyZVCl86l0r_gLPATW809jKWnHd9gY9avLxNvu9N2LAZxylFLK1n2vCxz7NBzGW6EYoFFBLQ1Kx3BHGiaF1Ms9hYrl2Fm-aeoZPNoqrHMPWXgo92mNN3LbnRasZdiMywZ80zNSXCkJgbPwPm_Nd0ButgZX9IM4zbcQeD88pI4EwUvx_p6K2khcaXyLk1e0R9BXlCs0YCy5Wzf88sxR6cbo39o0xrNJqh-U58EY44R13MZD5FGyNdjRwhsH55kTU7gIBnDOZRoDVtHgCQ3HZtIw8PkQky7Sc9DdmH8gFGvcKcB7Kb-YHX9W-fibzRBjiaqGITcgNdyUDra3ibfiJ6t4r-DdppqUDgQqE_k0ZIKKTcsL7Ee7WwzVX9Nc6lupHHnt7XcuH3zRB6IOqstJYZETktCeYTxZsMf4YFFyMAb0N_-a_TimMjn4aXWT2LERFbMamXFs51vr1TFuYPcuBjoM4M4RPlAbWs5Rj6TaFNIljC0QqKOvBaKSmH33sLpEM_QEZ7Ah3bVz0Vs9Nn5DMefH5Z2a5UJK6yOyF0n_fkGTI-La1XckpaKpWoaPMabHHSkXDpilVwp0T86PqaXoMZ6QzsphLoMDLavR0C3-MebNUVqtQcby0KyuFiKeEOoNxd2YK1oJsZurI6NE-hYcS7MSNRxQbHQjJhdR_n0KRAH4U5ogHY2ggN9dFaiUhw1Z_7AbM5vrA3RzqYMhdAPWaTMU7pT5nUjLN9kKyfIk9g9rhwF8Qbfsiv4IPEMDZTgamjVp70hfhSk43BO7Xc02Ai0zOAwm0CQuD92gCELKpivVtudtAgPyJvL544mnPapbKbmlLELRojtVZ_Kfyr4QG1Os1dM89OhdMRR1-0GPEJWUOMYGBVrTr1BaM7-5gJB_LdAkn7BC1fr237XimGjr-7tcxWToVCsemve8WhlgQ2D4ZwyahANxvkpbPhKCSpQPuyd4foX1DyeUcdl_znfx1gXjZj28tfsuJf2N25hpZgla_dh2BmD4nznOfg64AFFYu2iarN1YuBA_PS5J1fHc70zSADU3ZuOvbewsnZrQYZcZ_STmBv2X14v7OEk-YaLhA6OJEZ6438hvvGVGG5jn6FCLZuszFizaomLCQv5NCA5P4pwmAP_YH88WXvAo6zmgFr165iK1KBUEIWaW3FegTWblfHSX9YO5eWAp-EfbAlrBUgoh_fMYGH8EvYHv12cCbwCeZ1BRvBMKDOn8sbRhtmZaSVVSfVAHKSvAOWNTvLgxpE8D_K5UWDg20UGMxj_h747tZUi1iBUCNfsRPd6uNp7AfUNgJxoAqWOStvInToHWkdTGylhO4Qa06h2ema6NtSz8amexOvMTIChwu1mO48z36UK3FqK-GY0xN1TpIKUlyGthmsS9ccJ-LHLd20ZoFugfxLpaQcxYu9IUY1tf2-iW-y-7sO0RO8ZffpWP4u6qOxvdNxa979dKM7FJBXcUqgHp8CsD7678Zv6Kk8lcSRCgMr27bz5GQaa0RLoG7qiqFLR_2PmOLDZE1f9RIQF3-gBk1tsYtk2oe1MnR1iHPZ3iH1PFHur0ciyPTGRFrAYUlIDNfXg3MeYX_v0UoWZRMXw5NJ9NGMO_Jlo2-0JyR9kFkp6S1gTc4E0Lz4FkSexVws2CtBaYsIF1UYzuuKW1uj11akOwaIO3RxrcKX22qt-2J8gqgcBalL07xKTxHW5zNsUCcEYuGXTPp4gKwvZAPciXSGsdTuYaeh5Y2gyEWtAHziGzGVpl6obIFYvH5LQlVjHxf15syFbtFt8YDEegh0w6UtslrxiV4UPCnNr5F9yXMAYvQ-NfLedAq6dMoSoGGEOAJDdBosLMhIxVetrNqE7lAed1bkIYumDHD85P9f7dHRV2j2bR8eaKzcy64GamGMsDlGr-141EtQAy6migRxXqxId-K2n23Zbof9WqMU-qy2VuFT1MtfVeM25nh806NOCyQO4ElmuNPumsCYv--_iNSarCZV0g_pcqGNM_kXYHot3kqhqB8IONUxBGklD67SjCY4Td_qzSlzp50BGvtqi-6KYo2SjqSRou8buUtID4urvGltpckXUjm54yDm7ZSduXPlWRVbyWr72yPMpYD2F776Lxm0mIhiR6VqdkYYK7gxS4hcynp7Z7lHw_0gCdby9tvwvztNlByZIliwJBB15z0LD_uarnsVwudia36J_tbDqRX_gNtw0zNlHs15oFTdE1Wh_kdQ7JFT850UAv0FEowBUT4HsQ4I9rW7tpaVCGuYxtC3_vkrUQSdsueMt_M9FCa4G7CC_uK_vyp_fKBEn0bAN_JZqiBCE93ztE6OZbmq6DPOyVisvN-pqNvfG_GT_W41_kX6-w41rXSxyg_Zonoic72qX-X3tXur38EdV-fh7vGEgIFaMRomcwwT0iELSA5Ic1kl5bSVkyd2hFMDOBHUAK-R6RGVeEdTOIv-Heh2c6NGs3eHb9K6g8BFAsUXdrC9g-jtMct6BvhsmlSBq9MW8mrOjQ0jd--QHtUE2cuDdr73uqbdQlNLtXfkq9mLtTNomuqaY2eWO97u8d633SRLbIQXaWp9XY0GUH_sXB_mMGXqBMvsiuXXPVKFAOtf6OyeQTZh2mu6-9qsHNDTUp6BxM3rEQEnz5sFLqDO-XWgZXv0R8be10BFgzQN31yHUqoLnDkIiWfwu8jNAhKvK5KxdkTrNCmRqC2HEsLQH4TM5p4nh4rJ0XtzXRCgdsF-w3Wpnvp9_1A4A0CtaLbqT6YWHIaeDwE_mTrSnsUuvaz0gdbYUd_ywXEZy0G-KJop3jmusqH-E1F_al4d3aKXoP5XsefWPpHZQzGH4BGcTt247OuIP8gr3aa5E0I8FT937w9wT3VPIKbqMkKrU4iMoDuhyL4DQ9-3zt_R8Bb1fvbdhBHFz8FiZwgu0xLATBp1nzUfwV7qLIUjWKA_Ob1L4foB7qPyy4HFsnUstO-JlmzPhcYBpqy0vODRCuX1zImuZpW8_pTbK7AqVvi7a74MB_DYclCElfW9_F6UqJ5fCclRh5ZEE89Ph21T5YPcYswURjZIs0SwDsrO9e868wCHenJ6yG-mH-HMRPyt52ul0FbNoIrunJr-NePZLE9EnK1KQG04y-kkSt_WX8HLZznYGkZUQLY6kjMA-ik8OtRRJ-h5-mr_L8fVYGKGBGF5kKdv8pVOwW0VdGXSgiz8MZnGc0a6Cd8J3_0l2AWi904c0LABf1D1mxuZS7jRyGMGkt-UfpSuwtxm2N_JciaukemwQrmKwsPPFGF8VPowhCD6yAt4bG3vciwalaP7qhI-P_nvgjdK75ZrGIKYyWgnw49mWDn-yeae23nXHpOmALNtzURa9cyZtE30mjlCPY-S1hu8Y-Wujm_T8lzNV_I7DqqtSo1JMa9x0vnp-HlcAwcTtK2QSnCHMWBty5Xil_9FKRK8-JtZeBqi-wIlF5mmnZICAE_zhRyw1oJnzmyRHrCgoY-mHhPOjDkx7FG1v2pEl7L8ryKnvaLhljyde-uFBhF5oceYt-JWb-StjNNRUEZymyFF_pzT34tYVsVaCg2XyogvVPRgY-Y2MO3ffKami8ZEWatL6RlRzEtqdBk790DJrZ5l8U7hd8swRO2h3poLx7uWZn2yR3f6ucQnyfrlEVWqms4JO2-ZjhobT3X3LREq20t7KPeS5KEc2Me-dI3rlZOnebgWTFZRTQQFS2BPZEspxuhx5LEtC9ZuY2-tYYYDjRjaCwXw5PzIpDb85pxGQecvEkoKihfZMmybAP0bcHbXU-KEGoxCAqhlNVM3Eac9zqMU8DVLRkazojIirGZ3ulA6fz0aJFIO5nT6pKuu5wkldF5h_GlFZoXGjA_-HiM3Fgpx71tNFgHezWl5yGJ_rKgRT7AkjbunSYBmkaZ6tA_9s8brzfzvVCqHL_NS8yXVbu6szBNbjWREWGzG-577MzcrZHrMSxwDwWiVl1ThNhNMl2w47wjS_H8k8idpfrGmgV721pD0YOskNQVoy69V1QQPSqNFk7kMv4_mBaFG2QL5kswNHWfaAJRXjPi7HjJxYeEhHailL9Yozo2vxKltMi1nMwVymo3wMQbnBQW_METDT9pyKZ1pCuhnCz0SLjvVFbm-vi9D70lJzlPfWEBBL6uCx4Sg7X1pYbv7qtsVecZXQvXurAIimJmLE7w0iKwwywb8Zjj30vkGRz08SiFxGe2Ml2cmdR3IYEULzRTL7cb-9hB2fERhFRXXwqBffEvhbyCSLVUN_YjfJuI59baGpWyDGVmzi_Unk8oEbSmCdwpS9MNkOZ-Ycuu0J2NVJRl8nYQN-Fqpk_PVAUGh5_tsRKHCky8jG0Ll49eYH3low_v_DpaaY55Nf6l-HQbMOodsm4fGCDVspfFqdVld8shZfxlCizrLfagAipdl_1peCbSiUXitfOwnvOHxOy57G8zvFSQeMxURJysGzuHS3TTuET9fil_jzjFI5qIz9nCdJgCypmYtWu9kf-OnRbdSvi4Xie1N7xID-_T6nwSl_A8OPgS9RkckWeDBt24b2f2qLsAHDTunS5_XnLJq5j59gIX6Lqm95i_Y0POJ8bzXS-oHSigzuAOYo1JTA2J-3-yEtRbIV5eJB6vPft-AznJ8DVOHD1XvN90QHmD84Q1Dt131kGjz76yuo-GWjPboLuxsdoeL8cPC481LbS8-uS-KyVFgAzT5qwwUNdedZWz5fZmdqrPH42-z50Y8wZxb2w-TpIi9uaP2_-gjGCjxc-YApympnERpiwG3_Mh_ERUiOJR11n7dAZwB4wc-0ofvXt40H8QvxjvwZGTFG0fjhl0AtfXwC6kqwPa5uDbtSD9rf9tD6zkl2rp2v-0mc_BPuDWTyPl9AIO9MMefZoXdMT2_A1SawPjYpmzh_Y_niRWUP7qXLmcPVSHwXefl7_w0VTcR89zOmv9JJUJ6pSmKB1d-BIEcVplB-ms-8klRJm5rD5IpdLmf5RnWCxlX-tBM7eWMv637Yf-KIv4DyjzRLZW5blG2nDRo1X44O58ACK8xDLCMVQUtQ3SDpcfEBt-tVQZLyMJ1MYwnu9_ri1ZiGsUPzrVawim4Zvsyqu6GuQhKLMxB14rVRLjYC4mfkxVLmdbrQnvttrJE71NgfwSZzkZ6DiJtA8OX_UZQ4-Sg==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+     "format": "openai-responses-v1",
+     "id": "rs_0d01e2b82964454c016b1a20b031a487d1aaf2333a299fc84d",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_f8911867a2854a7ab2cbf813f6561197",
+   "content": "\nSLIDE Title, Subtitle and Sidebar [(<PP_PLACEHOLDER_TYPE.TITLE: 1>, 'Summary of Earth Financial Projections'), (<PP_PLACEHOLDER_TYPE.BODY: 2>, 'Based on Wall Street Research and Revised Management Case (1)'), (<PP_PLACEHOLDER_TYPE.SLIDE_NUMBER: 13>, '1')]\nCounter({'other': 24, 'chart': 4, 'table': 4})\nTitle 1 [2.95, 0.85, 6.7, 0.5]\nText Placeholder 2 [2.95, 1.4, 6.7, 0.28]\nSlide Number Placeholder 3 [9.2, 7.08, 0.45, 0.25]\n2011 Management [0.35, 1.83, 2.29, 0.43]\nSidebar bullets [0.35, 2.41, 2.27, 1.76]\nActual legend swatch [0.35, 5.838, 0.105, 0.105]\nActual [0.53, 5.8, 2.04, 0.183]\nStreet legend swatch [0.35, 6.056, 0.105, 0.105]\nStreet [0.53, 6.018, 2.04, 0.183]\nRevised Mgmt legend swatch [0.35, 6.274, 0.105, 0.105]\nRevised Mgmt [0.53, 6.236, 2.04, 0.183]\nRevenue (2) [2.95, 1.821, 3.23, 0.21]\n$MM [2.95, 2.07, 0.78, 0.2]\nRevenue (2) CAGRs [4.54, 2.05, 1.64, 0.337]\nRevenue (2) chart [2.95, 2.411, 3.23, 1.295]\n[('Street', [None, None, 1129.0, 1202.0, 1267.0, 1335.0]), ('Actual', [918.0, 1002.0, None, None, None, None]), ('Revised Mgmt', [None, None, 1140.0, 1206.0, 1281.0, 1364.0])] #,##0\nRevenue (2) statistics [2.989, 3.721, 3.152, 0.336]\nWIDTH WARNING Revenue (2) statistics 0,0 Street Growth 38.12 35.96\nWIDTH WARNING Revenue (2) statistics 1,0 Mgmt Growth 37.0 35.96\nAdjusted EBITDA (2,3) [6.42, 1.821, 3.23, 0.21]\n$MM [6.42, 2.07, 0.78, 0.2]\nAdjusted EBITDA (2,3) CAGRs [8.01, 2.05, 1.64, 0.337]\nAdjusted EBITDA (2,3) chart [6.42, 2.411, 3.23, 1.295]\n[('Street', [None, None, 303.0, 329.0, 358.0, 380.0]), ('Actual', [240.0, 268.0, None, None, None, None]), ('Revised Mgmt', [None, None, 305.0, 332.0, 359.0, 389.0])] #,##0\nAdjusted EBITDA (2,3) statistics [6.459, 3.721, 3.152, 0.336]\nWIDTH WARNING Adjusted EBITDA (2,3) statistics 0,0 Street Margin 36.88 35.96\nAdjusted Earnings Per Share (2,4) [2.95, 4.171, 3.23, 0.21]\n$ / share [2.95, 4.42, 0.78, 0.2]\nAdjusted Earnings Per Share (2,4) CAGRs [4.54, 4.4, 1.64, 0.337]\nAdjusted Earnings Per Share (2,4) chart [2.95, 4.761, 3.23, 1.295]\n[('Street', [None, None, 1.03, 1.15, 1.3, 1.4]), ('Actual', [0.87, 0.92, None, None, None, None]), ('Revised Mgmt', [None, None, 1.04, 1.17, 1.3, 1.44])] $0.00\nAdjusted Earnings Per Share (2,4) statistics [2.989, 6.071, 3.152, 0.336]\nWIDTH WARNING Adjusted Earnings Per Share (2,4) statistics 0,0 Street Growth 38.12 35.96\nWIDTH WARNING Adjusted Earnings Per Share (2,4) statistics 1,0 Mgmt Growth 37.0 35.96\nLevered Free Cash Flow (2,5) [6.42, 4.171, 3.23, 0.21]\n$MM [6.42, 4.42, 0.78, 0.2]\nLevered Free Cash Flow (2,5) CAGRs [8.01, 4.4, 1.64, 0.337]\nLevered Free Cash Flow (2,5) chart [6.42, 4.761, 3.23, 1.295]\n[('Street', [None, None, 111.0, 134.0, 154.0, 169.0]), ('Actual', [114.0, 92.0, None, None, None, None]), ('Revised Mgmt', [None, None, 119.0, 130.0, 150.0, 172.0])] #,##0\nLevered Free Cash Flow (2,5) statistics [6.459, 6.071, 3.152, 0.336]\nWIDTH WARNING Levered Free Cash Flow (2,5) statistics 0,0 Street Growth 38.12 35.96\nWIDTH WARNING Levered Free Cash Flow (2,5) statistics 1,0 Mgmt Growth 37.0 35.96\nNotes [2.95, 6.51, 6.7, 0.87]\nWIDTH WARNING Notes 1.  Street Case based on I/B/E/S consensus and Wall Street research as of May 23, 2011; Revised Management Case based on Earth management guidance. 492.61 482.4\n\nSLIDE Title Only [(<PP_PLACEHOLDER_TYPE.TITLE: 1>, 'Review of Mars Proposals'), (<PP_PLACEHOLDER_TYPE.SLIDE_NUMBER: 13>, '2')]\nCounter({'other': 4, 'table': 1})\nTitle 1 [2.95, 0.85, 6.7, 0.5]\nSlide Number Placeholder 2 [9.2, 7.08, 0.45, 0.25]\n$MM, except per share amounts [0.35, 1.5, 4.0, 0.208]\nMars proposal comparison [0.35, 1.795, 9.3, 4.662]\n |  | Offer Date |  |  |  |  | \n | Metric | 3/22/2011 | 4/1/2011 | 5/17/2011 |  |  | \nOffer Price |  | $18.50 | $19.25 | $19.50 | $20.00 | $22.00 | $24.00\n% increase from 3/22/2011 |  |  | 4% | 5% | 8% | 19% | 30%\nEquity Value |  | 2,164 | 2,256 | 2,287 | 2,349 | 2,594 | 2,840\nAggregate Value |  | 3,057 | 3,149 | 3,180 | 3,241 | 3,487 | 3,733\n1-Day Premium |  | 19% | 19% | 31% | 34% | 48% | 61%\n30-Day Premium |  | 19% | 23% | 25% | 29% | 42% | 55%\n$ Value Premium |  | 353 | 325 | 568 | 601 | 840 | 1,079\n% of PV of Synergies (1) |  | 61% | 56% | 98% | 104% | 146% | 187%\n% of Capitalized Synergies (2) |  | 50% | 46% | 81% | 86% | 120% | 154%\n2010A EBITDA Multiple | $268 | 11.4x | 11.8x | 11.9x | 12.1x | 13.0x | 13.9x\n2011E EBITDA Multiple (Street) | $303 | 10.1x | 10.4x | 10.5x | 10.7x | 11.5x | 12.3x\n2011E Post-Synergy EBITDA Multiple (Street) (3) | $403 | 7.8x | 8.1x | 8.1x | 8.3x | 8.9x | 9.5x\n2011E P/E Multiple (Street) | $1.03 | 18.0x | 18.7x | 18.9x | 19.4x | 21.4x | 23.3x\nMars Cash Accretion / Dilution with $100MM Run Rate Synergies (4) |  |  |  |  |  |  | \nStreet Case 2011 |  | 7.4% | 7.2% | 7.1% | 7.0% | 6.5% | 6.0%\nStreet Case 2012 |  | 9.4% | 9.3% | 9.2% | 9.1% | 8.7% | 8.3%\nRevised Management Case 2011 |  | 7.5% | 7.3% | 7.2% | 7.1% | 6.6% | 6.1%\nRevised Management Case 2012 |  | 9.5% | 9.4% | 9.3% | 9.2% | 8.8% | 8.4%\nMars ROIC with $100MM Run Rate Synergies (5) |  |  |  |  |  |  | \nStreet Case 2011 |  | 5.3% | 5.2% | 5.1% | 5.0% | 4.7% | 4.4%\nStreet Case 2012 |  | 6.7% | 6.5% | 6.4% | 6.3% | 5.9% | 5.5%\nRevised Management Case 2011 |  | 5.4% | 5.2% | 5.2% | 5.1% | 4.7% | 4.4%\nRevised Management Case 2012 |  | 6.7% | 6.5% | 6.5% | 6.4% | 5.9% | 5.5%\nNotes [0.35, 6.51, 9.3, 0.87]\n\nSLIDE Title, Subtitle and Sidebar [(<PP_PLACEHOLDER_TYPE.TITLE: 1>, 'Earth Discounted Cash Flow Analysis'), (<PP_PLACEHOLDER_TYPE.BODY: 2>, 'Street Case (1), 5-Year DCF, Exit Multiple'), (<PP_PLACEHOLDER_TYPE.SLIDE_NUMBER: 13>, '3')]\nCounter({'other': 9, 'table': 2})\nTitle 1 [2.95, 0.85, 6.7, 0.5]\nText Placeholder 2 [2.95, 1.4, 6.7, 0.28]\nSlide Number Placeholder 3 [9.2, 7.08, 0.45, 0.25]\nSidebar bullets [0.35, 1.89, 2.23, 1.28]\nwrap Sidebar bullets Earth share price is $14.88 as of May 23, 2011 2\nwrap Sidebar bullets Includes stock based compensation as a cash expense 2\nDiscount Rate Sensitivity [0.35, 3.53, 2.29, 0.373]\n$ per share [0.35, 3.948, 2.29, 0.163]\nDiscount rate sensitivity [0.35, 4.175, 2.25, 1.941]\nDiscounted Cash Flow Analysis (2) [2.95, 1.842, 6.7, 0.23]\n$MM, unless otherwise noted [2.95, 2.095, 6.7, 0.19]\nDiscounted cash flow valuation [2.95, 2.375, 6.7, 4.05]\nExit Multiple | 8.0x |  |  | 9.0x |  |  | 10.0x |  | \nDiscount Rate | 8.5% | 9.0% | 9.5% | 8.5% | 9.0% | 9.5% | 8.5% | 9.0% | 9.5%\nPresent Value of: |  |  |  |  |  |  |  |  | \nCash Flows | 582 | 576 | 569 | 582 | 576 | 569 | 582 | 576 | 569\nTerminal Value (3) | 2,307 | 2,260 | 2,214 | 2,596 | 2,543 | 2,491 | 2,884 | 2,825 | 2,768\nAggregate Value | 2,889 | 2,836 | 2,783 | 3,178 | 3,118 | 3,060 | 3,466 | 3,401 | 3,337\nLess: Net Debt (4) | 865 | 865 | 865 | 865 | 865 | 865 | 865 | 865 | 865\nEquity Value | 2,025 | 1,971 | 1,919 | 2,313 | 2,253 | 2,195 | 2,601 | 2,536 | 2,472\nEquity Value / Share (5) | $17.36 | $16.93 | $16.50 | $19.71 | $19.23 | $18.75 | $22.06 | $21.53 | $21.01\nTerminal Value Analysis |  |  |  |  |  |  |  |  | \n% Value in Cash Flows | 20% | 20% | 20% | 18% | 18% | 19% | 17% | 17% | 17%\n% Value in Terminal Value | 80% | 80% | 80% | 82% | 82% | 81% | 83% | 83% | 83%\nImplied Valuation Multiples |  |  |  |  |  |  |  |  | \nAV / 2011E EBITDA | 9.5x | 9.4x | 9.2x | 10.5x | 10.3x | 10.1x | 11.4x | 11.2x | 11.0x\nAV / 2012E EBITDA | 8.8x | 8.6x | 8.5x | 9.7x | 9.5x | 9.3x | 10.5x | 10.3x | 10.1x\nImplied PGR | 2.6% | 3.1% | 3.6% | 3.2% | 3.7% | 4.2% | 3.7% | 4.2% | 4.7%\nNotes [2.95, 6.51, 6.7, 0.87]\nzip CRC: None\n<?xml version='1.0' encoding='UTF-8' standalone='yes'?>\n<c:chartSpace xmlns:c=\"http://schemas.openxmlformats.org/drawingml/2006/chart\" xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\"><c:date1904 val=\"0\"/><c:chart><c:autoTitleDeleted val=\"1\"/><c:plotArea><c:layout><c:manualLayout><c:layoutTarget val=\"inner\"/><c:xMode val=\"edge\"/><c:yMode val=\"edge\"/><c:wMode val=\"factor\"/><c:hMode val=\"factor\"/><c:x val=\"0.012\"/><c:y val=\"0.02\"/><c:w val=\"0.976\"/><c:h val=\"0.81\"/></c:manualLayout></c:layout><c:barChart><c:barDir val=\"col\"/><c:grouping val=\"clustered\"/><c:ser><c:idx val=\"0\"/><c:order val=\"0\"/><c:tx><c:strRef><c:f>Sheet1!$B$1</c:f><c:strCache><c:ptCount val=\"1\"/><c:pt idx=\"0\"><c:v>Street</c:v></c:pt></c:strCache></c:strRef></c:tx><c:spPr><a:solidFill><a:srgbClr val=\"F2B224\"/></a:solidFill><a:ln><a:noFill/></a:ln></c:spPr><c:cat><c:strRef><c:f>Sheet1!$A$2:$A$7</c:f><c:strCache><c:ptCount val=\"6\"/><c:pt idx=\"0\"><c:v>2009A</c:v></c:pt><c:pt idx=\"1\"><c:v>2010A</c:v></c:pt><c:pt idx=\"2\"><c:v>2011E</\ntx><c:strRef><c:f>Sheet1!$D$1</c:f><c:strCache><c:ptCount val=\"1\"/><c:pt idx=\"0\"><c:v>Revised Mgmt</c:v></c:pt></c:strCache></c:strRef></c:tx><c:spPr><a:solidFill><a:srgbClr val=\"7DD0E6\"/></a:solidFill><a:ln><a:noFill/></a:ln></c:spPr><c:cat><c:strRef><c:f>Sheet1!$A$2:$A$7</c:f><c:strCache><c:ptCount val=\"6\"/><c:pt idx=\"0\"><c:v>2009A</c:v></c:pt><c:pt idx=\"1\"><c:v>2010A</c:v></c:pt><c:pt idx=\"2\"><c:v>2011E</c:v></c:pt><c:pt idx=\"3\"><c:v>2012E</c:v></c:pt><c:pt idx=\"4\"><c:v>2013E</c:v></c:pt><c:pt idx=\"5\"><c:v>2014E</c:v></c:pt></c:strCache></c:strRef></c:cat><c:val><c:numRef><c:f>Sheet1!$D$2:$D$7</c:f><c:numCache><c:formatCode>#,##0</c:formatCode><c:ptCount val=\"6\"/><c:pt idx=\"2\"><c:v>1140.0</c:v></c:pt><c:pt idx=\"3\"><c:v>1206.0</c:v></c:pt><c:pt idx=\"4\"><c:v>1281.0</c:v></c:pt><c:pt idx=\"5\"><c:v>1364.0</c:v></c:pt></c:numCache></c:numRef></c:val></c:ser><c:dLbls><c:numFmt formatCode=\"#,##0\" sourceLinked=\"0\"/><c:txPr><a:bodyPr/><a:lstStyle/><a:p><a:pPr><a:defRPr sz=\"650\" b=\"0\" i=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Arial\"/></a:defRPr></a:pPr></a:p></c:txPr><c:dLblPos val=\"outEnd\"/><c:showLegendKey val=\"0\"/><c:showVal val=\"1\"/><c:showCatName val=\"0\"/><c:showSerName val=\"0\"/><c:showPercent val=\"0\"/><c:showBubbleSize val=\"0\"/><c:showLeaderLines val=\"1\"/></c:dLbls><c:gapWidth val=\"78\"/><c:overlap val=\"-12\"/><c:axId val=\"-2068027336\"/><c:axId val=\"-2113994440\"/></c:barChart><c:catAx><c:axId val=\"-2068027336\"/><c:scaling><c:orientation val=\"minMax\"/></c:scaling><c:delete val=\"0\"/><c:axPos val=\"b\"/><c:majorTickMark val=\"none\"/><c:minorTickMark val=\"none\"/><c:tickLblPos val=\"low\"/><c:spPr><a:ln w=\"6350\"><a:solidFill><a:srgbClr val=\"7F7F7F\"/></a:solidFill></a:ln></c:spPr><c:txPr><a:bodyPr/><a:lstStyle/><a:p><a:pPr><a:defRPr sz=\"700\" b=\"0\" i=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Arial\"/></a:defRPr></a:pPr></a:p></c:txPr><c:crossAx val=\"-2113994440\"/><c:crosses val=\"autoZero\"/><c:auto val=\"1\"/><c:lblAlgn val=\"ctr\"/><c:lblOffset val=\"52\"/><c:noMultiLvlLbl val=\"0\"/></c:catAx><c:valAx><c:axId val=\"-2113994440\"/><c:scaling><c:max val=\"1636.8\"/><c:min val=\"0.0\"/></c:scaling><c:delete/><c:axPos val=\"l\"/><c:majorTickMark val=\"out\"/><c:minorTickMark val=\"none\"/><c:tickLblPos val=\"nextTo\"/><c:crossAx val=\"-2068027336\"/><c:crosses val=\"autoZero\"/></c:valAx></c:plotArea><c:dispBlanksAs val=\"gap\"/></c:chart><c:txPr><a:bodyPr/><a:lstStyle/><a:p><a:pPr><a:defRPr sz=\"700\" b=\"0\" i=\"0\"><a:solidFill><a:srgbClr val=\"000000\"/></a:solidFill><a:latin typeface=\"Arial\"/></a:defRPr></a:pPr><a:endParaRPr lang=\"en-US\"/></a:p></c:txPr><c:externalData r:id=\"rId1\"><c:autoUpdate val=\"0\"/></c:externalData></c:chartSpace>\n"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_c770357befc043259d66529bd9665930",
+     "function": {
+      "name": "run_python",
+      "arguments": "{\"code\":\"src=open('build_board.py').read().replace('    for j,text in enumerate(items,1): para(tf.add_paragraph(),f\\\\'{j}.  {text}\\\\',7,leading=9.25)','    for j,text in enumerate(items,1):\\\\n        for ii,line in enumerate(text.split(\\\"\\\\\\\\n\\\")):\\\\n            para(tf.add_paragraph(), (f\\\"{j}.  \\\" if ii==0 else \\\"     \\\")+line,7,leading=8.6)')\\nsrc=src.replace('2011; Revised Management Case based', '2011;\\\\\\\\nRevised Management Case based')\\nsrc=src.replace(\\\"t=grid(s,x+.012*w,y+1.90,[.976*w/6]*6,[.168]*2,label+' statistics')\\\",\\\"t=grid(s,x+.012*w-.10,y+1.90,[.976*w/6+.10]+[.976*w/6]*5,[.168]*2,label+' statistics')\\\")\\nsrc=src.replace('lab,5.75,BLACK,True,True,pad=.013','lab,6.1,BLACK,True,True,pad=.018')\\nsrc=src.replace(\\\"pct(v/prices[0]-1,0) if v!=prices[0]\\\", \\\"pct(v/prices[0]-1) if v!=prices[0]\\\")\\nsrc=src.replace('font(dl.font,6.5,BLACK)', 'font(dl.font,6.25,BLACK)')\\nopen('build_board.py','w').write(src)\\nexec(compile(src,'build_board.py','exec'))\"}"
+     }
+    }
+   ],
+   "reasoning_details": [
+    {
+     "type": "reasoning.encrypted",
+     "data": "gAAAAABrGiDFBoyZqhJ6DYtsYhIjmLDycZ7YtkzQBdc3iSsrg6qOIHqBB6jsOa73Zo3JgbGDbB5kRb1o1DQdEnIwSHW6SU7bungkL61i3kNJDl0uCwhFLOBEuDSBUFfGaGvACgru4LYe9w4Pnyzfe9ngBTT7IpFaqvVr3ZSeqEYNCUPmJYTHPlpZtICdd5yJy65IHp94Bc5xYNGPBnnUBCnRSV3jzY5uw1YKLw05o9SGQVI8YbQUKRkPQTcMtLDMIvfP0A-TvK_cz8gmLLMMb76Y790JELRbFSM5fod0fnWCw3qBeTV7gHCMJjmtjKjfbD08px9J0DbI9872KE-cXXUoQNrXLpJ0Vrg1BFUUdvBxqMY7vyH_9dr9iajXG6I7VWg0xM0bGRhelihT-1aI-d_gEFkHYb7vgcJhliJtnwvJSTx_CXkf04PV5Kpy7-8dghD8JcP_4B5QEb79qEtosCC1pW78QcHWM4odcEnLR3L0mXoJjeKUnLLIXNnPloCLHZzWvCqdNYcwXAsorEIunu1Pra-_tdbDveyI4J8_HMx-6rPmXxHcSYp-Tgi0oNsvhi3u5dryb6WLhAK9wjsYyvj_ODFuTHPUxCy71EoeQ-wBGktFE0CVYaIioc8e0V4mr-8SQONYL55J8N3kcgekk9aOzYLKDD7SPPHlaRZ2uy02_ziOYubdQu2gKr86yhILUNjx1JJxMCyZLX9e7QOLmSk04fVczYc0SJG-4Y7iHpggfSj5k4fpsi1Y8h4K4JAqPoD6lKAyVD_hxyY0o7YpTpBnIJEpxPd5GZAfsNoPNwD0_xDJ2irevoC4tzSy4IDQ8_oKpkwWWphyf9nvahWyPPTv2uzme1Iq98K68WUzMM_XwwwzFyw44xr6oF_ahSuVuAGK21ObhSOmlHgKTancsazA87lJnx83KyLyEtCMKHUV3xmwe9VqumReBcbIHiDypqhSFpTHM88kockUjAeNNlr4ASfNbjbJqWG7PymZDv9gLB3H9LQ0x4Sm1cMeEp40XITMFV98wCXmIN7RDPdmUBjCVDYdd6Kl19UkWFH5YnC1Rh19hbF4spMsQOVpEXCl9xnwGc04_nC0IpEd0I5_B2nv74igojXAcQMXlDyzvKPwOAfYIq8DZzZjM0hoZAvcvXHqAGnZxAi68RIf4ZZDi0EHwT1DtHzjwRuMgirNDd4pmZLe96ZX637dM4EQ7AmB2YCRYsWvvuiwDMEbuyGYP4mYgh215jRX9KdLC8uuBwQqNM8E4kVhY34SfuTfPYL4g_h7Wz1HdjPClUpsFz_t5QNXGI8wtU2Q-p5XdFYhFowJKUt4El6JMfqtymgvGnAJAZF-kss86laqrczMMDhxj88AW2DlaPgpuFWzoq85YijBCLUJYNoe1o8vLzrmWvu_u8ABkitwJFdW7agp_sxE7gdsFs00k8IG5QBneUzVwCB_qPVeICE4-3xLBP65rrdpkF7QDe452oWxu9zxwXfemqwrnsqK1OQovLTkIOaMX3yK1HwJ9SYyydZIaCht87kwSxa-BmPCt1aSSuqZD9eWnLe6ceZxIv4elSTBISPK2Lyj43zwtSTi-3zAirbpNV32h476Nv9d3cLLuIY6f4Pu-OYHHLFddwW7fhw-s_EAVkb3VrbKn6Y60ZRD3Ms9p_cgXr2yyfTFie3SfgeZ51jTbPtegb2zpk0PBJAuoraCwhlmNDRyp3TJ0B49V5dilEbQEqEx305e6OaLVKrc5w7KaQfR4ZCNbHmpBieGHCHeRPMFu9MhWY31lPrBIuU0hQ08zWmhjB6kMxrJs3_e3kJjeYn0yrIoVCR2cRjjdL7w9iZToT2EY0UbXp_N8duZHMczaU0Fwpv9f7u3fVRPGCcYHEBooCDB8-64vRfKV-7eF-U7zG3wrueBAUL5S4l8VZ5BNPGoGp46CwLHksgZ4VN6dkNTIInrr14EbbX9scXVkP3_lXn7Nv0sk0tBKkKNSqkhwdVgMqqFi6XAdOj-PkcyG5rNK5Vx9nxLtvbq5Ngq1CigZ-3NpgPyuBcnolKl6jvOsiluWMtP1zMVTtydhEX2l5Yexy1-Bx41rXU3pJexMxbqOaPo0Qb0iHWgeGCZeK3leXaFMlokxkFnf4xIkEaxHEodSb_Sq1iB5tZUBOe4c_V_ne9xGmMY-zGVIDjeyILfzU1iGtj8th7ByxRVY8v7Kq8oKsTn-JeuQ1E_xV2XvCt7wYMc8mJzPhrhrG3GvVqX7ojTaHEd7nfeMwgjI4Ona83Jio_wsX_bVjPeUuIEqxCeLUr2gzdHIxNPzQl8kmtlV6gJwu665xz7TCToL1dzAG1TMy6J_dv0XzJBfJaLZMC4rRQ9XR0-lgJ6QZwSdpyr5cSYDBiN2XV27TjqL_MqhouvxzH8t4BpesmdZonXRt_M5EwCScQUP1H3n5pyGQeO-F_7OD8xZpAkGvOqxC_M3HwfifVs3Eh0b8x-sqToDKH7s3RkJYJc1TqAbRvFS7AbOD71V40PhLy5AND4tlLeAtrlKbU6AguzFVyk8WtIOUv-feQM9Oof1yuT49yWwcFvkeoNOnlN8w5y0j0EaDGb24u6ywM--37XTv41LPSfwzJIRcAz-ipAhBdbJrHffb4Ka0g2dt0OVSDxDHlom7eT9HxvFZ87X4ajWsvhh78M5Yhcqtlvd5HGMOzK3mWpb__GOTrdcxvglgGsX3iKFfff7xKyivdwk8oUetobi-M9jxgsbC0HeAZsnyKWSL5-rFxVW0EaKivhK2IqrOlnxCR9TjxkxgBaRpzj47DXhlGNBfqVCiluSUgEaiFioBxXJ3knP5nKLUgaSyfujQU6_r9MnmYWhy638pYesvUHUsa_39CJ84DKKmxHiZmQi2l8d2PNFAMz6CGm826_EZqR2_lKL8-shure_0nbMbI_5leeP08Ac0gYAtdZtzV9FaxGC65TElQbjhUT6hLKM48mgsyie99AqsPBiDMqlH7sNcRT6TeVuR8nW8qr5QuQWTkNGGK08Z0HqII3-8BDOfnETe5KweTQZrLSOEpZKsefy2j_FkB4SPX_rZGdlQjJlSsgJXcuM6bziFIsD8g5x8yJNLwANBM5A9JI6Xxaclyh8dL-TwkpEoM_u3ldkSgxIJq9mtN5uOBRowM4hQDPTnWjXQU8rErwIo4S5mX5AdNrlKYTztM0t2FcdZMrfs0rumkilJAIYvg9byA5DP-17yX30o0tBr0siESytaY-grUDxGL7mJ9yO1Pk290MpwUFrNeC2-d3o0wL_x93VGMm5P3uxceGuLfanHCjkkDxr_jbypM6_Rcp3wSYF6664G044_j8PF_YMXTjQkz0n6cmA9dXJU-V5T5eySV6RSHs97zLFnHRH5ORS4_2ULMGwDD1rzSLkscEEyLLbD_VqSb9SruwVvqDVw2TyqCPtnljWKf9cdQGdcNw1aAVTWKs7mYWVd8DLKdhiBShsRgCAnoUhJK8BR_fpA770niCdWisKJxysR7dVY_TS4ZZ4LBgWiIE75QiuHuEiq_UCwGyp71uZoXosEYoC_5ZvdsA7KyxETqLe2xSsjkBJ8vVz8NfmQyzhbshku-1RYYxJeQdY4-OjD-3Q08BslPoOIyG8h0lzO1sprfeWz4LceUES02QLs0JiqH9iJ_WUK5FqnYAWsXDj5HhaNn1bUR5ZRPBKP_QkEwHu4BWJKIDf4BuAvPZf_MLUWcWpWmnPSMa2TOflZskyWV3Kcu8qzTfdQ12IyC8HjT789znhyl1ZJEYvRIdfokzMU0gWfAtdqmVtkj-MLHAgqE8ATtxxdjfoQ1zLs5eJpBBqIDcXYzT2WVIKEaA69HbPbzUrpaJcHYGDs9QPZtprJ4lKp37Ce0RSoDyy-Czplzq98scudQUebEnbohDJ_iAimfxrl6yfeopi2HXSEWemEdABBH92WnXA5EyAltTsPYIOfjmE6aJZ7iSqYqCewDG0YqQ8pCwyXuX-IjN2tpkhh_QUNAA47RhTYmSWZzJKIU01HKGWYePHXJsD6JU8yAhxqVEMXWw0ClEoYcwwZI-hXcTIbzExpE9BG39G8cwz03s3Akz02m96Z2cBm-60CL5nFUjwWHiaYzAqA0QrRSPWnNwGENu1Y8BgTMqP_W5jUuY7JNBgT7TKHyd81fUIxCYWTFpOnIgnQDSb55A1OAUKHGuqDg6ltu5JOYdX6Kk9pultsfhwLPjqHtUzRAI8xLLpxCnYyf5BJWGGEb5SdATGeyhx9Y3x891SXbj_rUE9fjywaOdVVicDobVFQtXLuBlaUTEUz3XJchqGwabIPpKhHj1MQb4B5jMGelNLTKlAdcsWrYJVwetEexgB8CDDhMPvPf9H66ijLzAjKovFggCDCMPxPt5ii87P8H6Cy0OWD1e9cl8H-rsuN6fI6Dz4vrGTjHuL2XRBUHoWjfIUYjXysbfGJWfLon5oFDarqlIHvUvRe8XrnBcDWIAznTqDBYucfRwUcUbhnziV3JrWC7W71vlZXz_nfJCn6ZzMmU0SXSe9M7Tn4MMpKdlMBQtNU-cSc2Y_ssb5nmn8dzx7vgrxXiZnMJZNQUC91S38IcFAQm39S_Bl84zE44QMBEhxUuEfNGYuj30hOw0iaDx_kYQsOS_u9PMrGuqloxEgN8Vp1d6h_xypUrC88Bf5xL7mvqH0jcGqE6HlqJFtWti1_DlwGp50S0hl7OVlmslRMZGWUifjsNnS5KTDjxIL7zqlkZPXSRU_7R35790BJg5vA3qkvzbABv3VbdtXewb_Y4CqdlUxFLfbEmlZCVhnro13lxrNicxhVZXwwIx8ImrTP8HXAMy5m8ZWLcGlYcQcUuQwzeRcn5WhUiluh0Lgs18wZvCECOtpXaac76s_mzYpEWUldO74mTWQPzdMa2H4b5eNtkoaqyO7Bb9DfZi3MaQrRFXyNcaBWlv5iOQDneo2TiP6-hB-8d7KVFfrYE3_UtysP1YDqi2Ywd6Ea0TGaBUejqch-wzkmh9JCIST7W0_e6A9JhwupP6rNzHN4saIoGRC_wSVyIY1qxeBYhFYWWXPPW4gd5kvgNNfPftBfeRpIPERo32ytFxLyoYfUxJZY8rMUDCagIOMLxrewN_lhqww3uGU0PzBn5bY1cdm1EGm4F7jaCptXDAZxwjCl9a4GHXPFRBhxdVYUTG7mIfxI70ZmkAs82m8FaKXWF-6k4VEhzFK0kbHOmxu1hPFoKI-ZPT2IpYbYvkWBaFV6ZbTyAZ8HDo_r0y7aHdrfzkbIz-RwjXOGQUBjPJnq5kvzyNUYi2z1VxKZx_hrqVLjYSABSXagMPHDJ0QwUbISlx92a2QpLAnzqqyLFX3Zr9elSi2jIieuYMiV-GYZp8gxz3eh25XH8FOJ-mCDI_7giTDvhbr3JdScWwE5TQQ07oVumE3WMRVIZKDxwJSnKTHtAphAZI1yKTZYjwiWXEE6kAOh2H58yxpdYplHhj9fD8bn_-xX8JxqFfIFZ-Dr2krX8w4JLRcgj-vJas4oWqA-JZz89NzZmo1X-KGFCccAk53WY3TRi8dGzHNi6b9hKqTBpJscnhBqaQPpVZnShRmTRs1zijddc79Y-_BeRbkSY_QwUAsDp6NyzLlFvNoHSIrDBBoUkG5U7SwP5Vwn8WOvUo33GNuDnD8WI5JoVNwGqxwBC4DJSglMjwhmP24CFKqDpWjn97rCnFEbKPXaCjFU0qQRiW4UeAjW7LJqzK9-bpQv4Kh_O6ob6vAgiyVIX2X8gzy4oIkuyJ0De0zInaU9PES7KEt3J9ML_778jV5NyGyvk69-veY7HBASIc3-8T3VVIcQaarwHgZluDOyKSY8b2h-NTXL-v6l6l2gENKy2Wh5HqDtWs4eRhG-c23vkGLwyLmQ5u3vj9vh8Vi6y1m9o2K__O7si31hS1ng8D0CDuQY1YOk2KzT7HjLtZJy_RRcJGwfw2LToCJQ-vom1zMVCks7BMkfb-q5CyCslIwJ2bYv7QRs0Fk7W7O49bHJ30N5msh8eP0BPAp8fxi_uhFXkUw3Lwj8Cs_9CVELKCt7pYPU3FGNrQKsmE8pD6jqt7FBrRSSsoiJxLMulOIVYd7YpzOkZdyd6PpIBNRqSZVgI1THlSwedCHeqe9KxDWifUfbIqJkKBXTeDYcPqgR8ChEYMWeoUpJFIeYiHe9x5r0BSeonHsycQJv7jtRSeJNt98vIa2bYu2CIg9SxRZASExDvcZ3qbHuNAkSOHmQrtX41wBZXFhpwB_eyR97h9HaFhS758AHAVQa-rewpsSseWfYZUbDzIHgwacIxDBxiVf1Xm8HqMPrHc4gK_lRzJrgvTdDSxSrdlC9hC9RxnwBNErS59mnyS2ukHYKpj9VP49Ba4mDrUrd5voP52D66krrQLLbb-EZ3LDlOE03_Ly_P3ceQkfmgxCoZ5IBM3f_nqlwvuTJQvtOcQ0KXNc-PM28ziuFwB15xtAmhWtfp-exc_cw2ewDojfscStitWT15B_QGCI5ZaePtiVDwIXCOtsjqYWV-I3XemFfP0FymuERDZliZNkqgFZ0jhpZmiO2zp4Ghi0mhzEVjotIxVDmEMEWWyUV0qBRXNqkwDD3De2DQe7nngFjK1vOlih2fRpiT61maGPURbbqma8J3K__q1Bs33OfP3K90cjmF89D1fzJokybikYORF_vs7027IRCmW36zJYvvgZmj7ZC65SP1C14Uj2WHNIBnVOcER1PvMaVXUzN2FuPytipet-SMRdisbEMJeEwkVBCmUBR2Y45fwXWSTs6Kcj8yO-RS7X-WtYVZ83SaU5lsx_2j6ae1oC2xTFkNWdqBi50-5cBlzv8WISJWd-ajAKmkRPJkRp5_xsXPNwWJFPErRY25AmeUIBP0urBbPWwRlbhf20w6IKxxi-sgTc-k_4RHOm4AJuEz9E2FipVMNHLk3Xk3zdW43V9wA6WSXG-_-2E8i2LiWu43IaM4rp3NyytopWOCxr8WY-wmCjoFFaHnG6sL9j5CBteYKiyz9bzmEqaH1myUwM894LZ8PfQ3PzDndXWkKnZcNO8FZ3LcWgi3pwV8G5jeGZSfEFE7en7gioWfyxaH7SNFN6XoX2SBwyRMoDwsqac0G9dcW5xx7aFkIs7uwnFV-WqpHa7T2laZyP01hXp8jG2_dm6nyGBZezC7ybKNx9X9nh0rkIhQuaXpEdCF4UkLJO6AeBX12PAaoMMaVFe-30fyCOG6Py_qBzNP0QqVwY48J9cyUyXsed3QEq_fOCbkRDt7wJlo7iQFAoX-MnjEJik7jjDijnincAadrBbJVT3CdWkDFcsfJKW5JUGJRZCz_ii5BACtp1acL9ZOzA9B1wyjfMQxwZb3jLOeiK6ZIC8efWpHg34ZNmZ6UdLMFVEjs8kZpvLqSDSWlyVNusAisDT2i_ZD5BKs7k3Bf2WXwkgMyr98jWVOwUlxml42NB-s6m_cw5dLFNt16vpQt4B2HwpcL09x7oRDyMcZAMMEM0NZ2c48yjsmqplbek5E5ahKn0lU_9M4_qeuUpnHqRO9a_1QcjLKGWTWycjUtpf1r4IYIxc8myl5pYcAv4iiDaZjs-OvqxhCr0ViLphax96oVfQeoLv5jeVTbONbpVtWzrGZBnkvWi8L-EA5UuVgPHdM1vIV4FoOcVvzeKcG9b6H1_F6J5tJd4N5Fmhgx3vQO4AslqbNMzFHSrZv_fJDMdDwlIZuD2uz3_raEGaykfySF_VxLaHb8ZkSr3w0z-BxFSDnUKo2yM4J2KnNOWcxOsBkYftsxduCMCYLaHwTBTFByRvqWhl_1BdQ_mX-MiyRGxh962rOM-z_tHY_5hAl8zKCzW_HKxTYLsH8HedPwed3Elz8Hz2UJ7SBOeL-qzofh48JYpGQgM_LlEF0yQUXS4XOY4zZkhEo4XVxM6nrHetR4N9GG5ZNeXE827oKH8YqP1OVmIAtK4PVQydHZr7JLX6S_dRxJvUtZACWtCdX0KBaM1_dFTtp8EFbEU1cPTn4s3XeDk9S_UPNl4M0o_Oyn1iLvzx1n3T_eSdCrluhKnlRAeLIsOLPK24MtG7UwGxuuueUOhe7UX1A_5w0beaKjn79nUOHm8FKU8LTzyTwLVjpOpo9Nwgf_6BJS373mK0vre02cwinC7L6eFIH8-3ZATEMGunx2bap_0qvalDlC7NSLMqax3jwZeS_AMAbKgANOGXtFdwJTH9weCJ56XlEZRs2x3mX4db_gz7K6Kan9X3T9RVlrIgpJ-HSBu_2DRuP0LcwMjFczZ67R-OmPAUrqrNEimMvSw_NcWITYRSGhZ9s01nPUvxzq3z19eqlXGUyH6V9lTiI1X0oR-ZZ2GoJiGaecO0YqR6xgJwzvl7f0URBDJqAeJwnbd7PMKUxQZzWWZRz8zMmrzmh8Bs_HEz41Yp3qt01I8QWrcrbHHf7CgiCB2ESxo75p8Xmmn1EQ0U4kXHdWXmSNTZRF5Q7TyGEyffVhy_XHCAvhksRolAtpxcdpWx5K6xJ51OlgZ41ZAS0I-S3kKM_HVwZFM2vxjEAslWIgMOOnlEFrNke-Gnput3BNuGVjlFXGPbFRnafyAQImUEOHCfDiMAjcnKNsdJLsGcZCHPiWJFm8yVgXT5xL1unE3eExSWdstE7SqEEkXNqR1ZdWtgpMshw3tVMJGvPogoeU5KhLsp2ooN0r_PH3jxvIfNj_ROMUo8LnSnxuEvnFc-5ynlFKaScY0wgaVKIod9AjAta2lSSwn3ugyC1LiF7d8mIhS8OOcxWp-e0t8BRdKxucRkCTV2kVo5L8PkYkYXUc5d6kHKo8vt7r_97f3-CLyTbnfE8oB37rIDtvLAXeHyPohfunW2bXgEnsU1rLgd1X7Xdgoqcxsjragff9lhjCRLInDs-ijoPpwMTFdHBMRPkw-MiJPmDS9iAzJwZumdro_jnjdlkgRhFWxACxAL5xzc6OUHzJT1QQajW7EZVj6oeNwZJZYJSUaR25_KozeGkx16hX-6HzkFJXSvjMYQILZpo94rWDgK5BG_z5FHAOTV-jDKjCTfHRlhHZ0Mp5_xeI9W74fFAqkOSLXLzLZC0HDkPYz6Uoq7ujET3k6tRGOJtqam9USv5YhDuW6XN12LaOyXEOlpnyJcnNi5CMNupfjszmVLDhklZ-OGakNlOKMdB5YUJTnLVgE4oPCHsFASxCXX7rulpAmMRlpEuxneYiI6yLneQPEN49Q2saSyCpjfG2BPTNryEsSW4SjG64i-COS5GKfKuNy3fDSGIx-4hNnMY09CzD6PHUG-UhVCE=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+     "format": "openai-responses-v1",
+     "id": "rs_0d01e2b82964454c016b1a20bc85b487d1a0e0ab4363dd7a20",
+     "index": 0
+    },
+    {
+     "type": "reasoning.encrypted",
+     "data": "gAAAAABrGiDKaU33ScB18lzM6sxLr0lSTHNfQJw-cyml40n5D_sp0JSexAZ14nO9Idofh0lJZBvNxTzQCuNe3P5uO0C5NeTILykLfkzs0r6Mp2yEtLwTMBM-fW6CRNPkUw4p2-70LC_I2mb-EQFkIgCv_cnZloY73UKstc5XzSDatu5YrVYRtmR22W2kjZIXhTIUq-sqThlg1lKMT_N6wfzMyvgJZynLZnfFzyetKex86Focp4LZNiIp_1aRRl85LNpE_LHjD7mQtoIh8bmaKYVHdmDhXVmjba0cjiCmmeTIm6OaTcG7ou8PxmueERYNmF8RUneyJEin5uemaRskFaoPPULdxSZS91ZnUx9QuTFVGeHn2GVMuC5oXnwnmVenQ8nDdj0yNDn7irDMkYpcI_ronRNyxpxm-eyS-m1Uti3gxXmvmaCCVnvQ_zVebOdgCWGs7zxEtEOyM977h0DCqf9kfv6j6RONttr5gsPUC0JBrm3lXm00YXHfbKfMNFHi86RUCP4LYcOWvcD4RyBxNcdPXlzJfKXZF3lOsCjjV0uqVQ2ok1YhxWH8IJmaGcyEtJNxV6xWMlkYb8TyfOVp83gNat7FOmQ6Jd3LhAh8XmsARihYeNamhyCPBDisD2AoM09q5WZNwRuMWjjxbZRXE8zxnjf7Bg0i69igsgh68cxDuFEmzTgU-df6-1FSt5PvFqW7qmy8f2HDrWiN3IUi6LMUlmmT_cPL4v1mj9gSygLh6pgx-96A5-dDsR6njX933Cd58ilOzTEjWUSM9vxBpKn0Ey2s4YnV2lQ3yEmBDKxzkpBjY-az6-GPMRtmWObYatnKp-CUqMf7swGKRgvrM3_8zeVnNV2U1-R_65FMqDZC6ipBM_g4jjTI8dSb9NikQQaOWIIDbpnDElN2JeFovDNOSoQWeEd9_uNp6GPIDqSoNzM7pZeT4XW8mKrwR8HuAnl-QTPNCda6cffL8twTF5-7MAOlvVbmjuSr3CoZbWWbBSq0A_zvXN45-epiQIfNSYEDzpPDtfBRNu27HoBeN_8j1WXmv0iXEIBVMJwmlDFKgC2fSbji2wcKB698lEN0WSicCSdCaN8bDMeL0eEgu4ZhvDPGU0mSUsJ10aLpHym-XiQjWKHUXRg2Cf-92gvgjqqrBaiOIY9LzRVi3u-YA-_ZsEXMWV535cvwj1Tq-UTicyj9K6Bo4aasl2jOZ-JmROVNN-MjF2U_eNda47Ldy5lZsS92j3-pnAoY-uBSLSUO2jNHinKC86QXloZU-m5KpERl6RbkI9e_uR7Ug_tdrlRcfw-RIzyeQERG-k_VS9pGtcgF397Cj4Ch_ecGWKNa-g8VKePw9u3u_O7-HPsXd1FAZa3oxGxg8fJLKBqQbCHXsYQEy_dpJsxnnBm5VoVmrQ6tC1fdobGC2q4rdmSBPT7O0qlUbQw1JG2u9RnTCWq9ni4Y_6uVIUJ-Q3Wwp-dOHcc427o_6aIsKc9YsoswvkZOeyisDxpX7vY-0rYbk8W2Bto9BQQ-6myiJRl82YMol9os-Pwi21YCPR0-wAZUrDEOFgcyVNZshGEXQGinWlUPQ8LSC20zuEmTRV0f4Axm17LyxZRoCI3AsPlo4M9ehDJH6_Uk4S61il103e9aivUyEmpByPW93OnnzDUxyg5CSjLt4vNq99WPvC7NCtfCqepGW5AfonCAqYSVys9qMHoy1fMkRP3uubxs9FQxhotO10gWAJqlPXXmdgSDtg22Skb3Qe-Ps8xbSZbLfr5PeBIjcc_c3n-ORBKMMevbgAh7V2X-WxBx4AlgaInh9yqU0-C9un5fBx-HM7dYd-n1qhoe0TH4U2ez_W0IzfJNgCYByC3BKG8dVCnY5uHkK0c8ScIYjXIOv9JvqDEaYeb2kLCIaGjGoOS8NCLzpk0Ax8zt4KZUpQxv6h8kFdCVUf_OrrnxUHzx7UafxxL-mgQDYNsZImbWgKb0ywxHF2Do_EYYDcen1zYLAThLNLrnkUqT7jn3-HVwsE4o83YwldyCMwxkC5OttQ-Kfe_ripLNe3x6wh5toZpcWvNxFyo16RboNvJDy27GfUzL05Poq-f6e1xa0KnlA6NTxxpUs76gHYBVA1cHqQYe7Av0QOcA4bKVZra1XyTtri5f0aPko0hHGFxfWO6r1s1tz4WZeabr1qNwiv7nXlEZADVHdKZHnoVqJ5P8H5JMz5W_rTu79WOL4EKi7wvK7fJ76r5QlnL2QpMiO0HvTXM39d3HIwhqckeFCwffZT0AOQuh4MyCsE4cAJJsDtIeQauwJ4_vrydgH-Tw7htOSKc8lVI0J_L1OmCftJeIerRDugrLdGBeE8SbDMavwFjlC7VA81dtrZmyXJMMqTBxJ6WAnHyvVooUreZUfF9AahMmV4NSQtCFIqNMCpfajGXGpoiKzfEoO4YP8uNObyB6dW0nbK-ZibtrH7vr_bhA70fxB9RuWzQuJKEDq6XtxXZ-1U9C6HiwGGb-J08NCaRtQzCXGVeSPaMPuXzDFlW90dod_f8xCHU3muMtIwO_VYTZ-4Mn2USHbBSaXr9TXfiMoshIA_N6zslBbF7FmedCCjA7Jpv_Dg-0933ajTRgs53cY4CnJswkY9bY3kLDzhMiDX2IZbk2EzjekEzwYWaSRpUFgGFLYnduP-QBmmG2hXABN4O129sK6AqtG377IY4EZRmK77-62EAEe_ufkTC5H9ZA23ErLyh0WGoGZCMIefkJ3aFNQteVZ2Gp_HYFAu6lbUXx1zYiMz1a9fXQz_D32_kSQXxDbDriTAQxMnxpvwkdpCHcVJy7euMzHQx0pdHt18J-qtOS9zJS44zcNqQau3sfjkAzJBcE2AnrciedpFb6hKYBpgg-1oNRwkW-3GdzabYn7bKBFs4jJOJltl3jT0b8Dn7OvP8vr5ruGuOyYkW7fDRm60023YsH4LHyFG260_U_xR-NAuNEKiIkcGnBsRecWZJAsCfe4792eJF-2WhtqZaz74LB8pz1u3IMEqB8jSfBkTmgpnuIm6Xlb5I5fxI-_0_CGIAP8i2AXC9y8B40ieWlk0YCRcELBUS6epphmGliRLq-raMswmkAcreYa0P0HkTPiuX3AJjWQq99K3nRTHrqpL4gJ1ueYPTGMSOcSZw70eT42O356AJmCHsDXpLqNZ2N7cfQz93jX8NoKbfz9V0ORfgS_SQNVa8W-9LU4nWzjoN40zrH4g974Gtl6h6V9R_Ta1VWDEdkCeYoQcZcaguxRnfRiB1FehjSwKJ19e8XvuLrtJblCan1xOSWEg8U4Z1rUVaE58xYjCc6pR-74mwPqnyivYNQFDCEJF8cvesXXLFsG4zFBHT--2y3TZV9F-0w71MG6hVh_kAYUjF5B6TPRqjl5apkT28m-0eYwEiRFLTem3cSZq_rZ7BinOeayoQoMvV6YrB9p-WEIlPz5l_y_BSD5hUxaRq4VNM6_sXMBYrOqHdLbQV5qWopi9-CtW55G-C5h9Tpb74Jmy26gMr7xUQOi6LNXjil8TYFm4cFOfAJHZ-oR7h5qB9eRBFmWiIwQn8tXkFl_CZ2Pl3mp5wLXnM8Yw2c1F4q5g7KjuFmvUaDYv9LcSNvM32bq9xAyKJtzeLLcM_wnJyP7vdmdkq-WbrtCsXQ46LQUeFPVuzsJeSOdcCMfi6KwGephbTVTRHE8UShw9xa9KJmJHi-iwN-VTNbxu63Pfc6Orm31YEtzLf0MqZrbxnFsFNo3I210jH41BRPX0kdFAoBPloRwWOpiXFMKZWWgS-r5W1VWFPGsrxseEXNNLoxGPP62-BWMPHp0_rSddmd4JMw0MJCAASgGaPMyN8FQHa-GWNYbbOQ_2oWHPDJoUgBjPZLyShv1HNHNrZZvmfR4xHMRSexoPbLc1aXNbHI1thjrTpLehZKc8sc-oGCqwZlQxEAVBBIElWQc1utuqC2B8JfzwHT1gobRcvEwerdC1nYxaixn2ApZWPHk21SX2K1nJd-yEG1k4l3UEG7WlJAQXMiAwiiuxzBs9S0_2lGlZaQ4tx6LbC9iM-pjs8AesNU7_VScSxBJgtYUUcc6xgkUkHlhITy7TnJCU9iO-O_RGYhllqbxb4lS0ow9CGnz-Ulv8Ib8pob5yN2S1JRVuS-B1ccY6NRL0DVud19qQlShxqxCEQF_DN5IR_qHFkrAL4QkEik3d-OMwiK66ldo_sTLZU8ji1knIKjdrzAKaRokfETrMKJylzIOP9f5X77_xMg7nDG3nq8qc7L8BLQHhNY1orCPUhFTdB8EKQXhKxkpH9t0qupS90InUxt_qBwTx4RGWkxWdiF52Xw_zhtAn66lXzoN3xz8JFPW8VBJ9fhTAEP8Wb_dqCRCXGq26YWYYxCmtLgZBxpImG7pyOglmprdA_Mf_33T1N5bdH9smlJBp_C6UnZxaaIZ0spMO9Aq4EKkaftCMBRJcDludFzM0ck3GS_oWSbI-23jMSP3xcUWcXNVUqZS_v1PybTh7uSHypHw4D-6n-yIPuBQErz48jakqVlfV2Z9qUj_XcgzZ3fohvqH0FDlI59RDUAFaqDeHGPLSEsfSo8Ac62yV-ndCyFChKJ4c2oR4EGRxz0ESkBBXvwBHlQSrPIV6nFV-MEnbPCHdO8MY4oSi3FLqPXr5fvR4dpgKzVeu9x0W6m8YYtK5QlRm9oLhKtojD3f1C2D1IzE8zRDlw9IiSPM_l_mGQ6SNd-haUwcpj6ILE1ErQRGFbIY_wOpWGrpxLYI0rcpbvgcrNY6mybbSXzDTxJG_zAPd8E0b_mUB7zvQl9r5ChFeVTioI0w4VMFqhMUB_y1xQfWBu4S5yFh9Ncd0ltjjgOAYE0TvyPJzR03vYQJSrUpNJlQ-x-7wXvy1Q34IYjzP1DqlvBYojgTwUGze5BmaeyNGiBHqSksGE6xKAiNxl318nEY-awbq_THhZkO3mHW0QSnf3T2cD4Zg4Z3ZnYGx7XxqiJmgco9mn7O5gXG7K578vwvpo2CCEj0uLAjM9okPPUKfdqGC-hs5zOG0I381mdka-iMnuyz4eFaPLR5L3fUm10_HEF7Anpqd5i6R4ZV8cn3U6qtkXQjGv7nuSIpRgBR9rjXnnFDdGtfyrbvPYKKAvHfqugweG3LKd177nKjwcJKDYE505M7j2nueXVYH5JbkOWXZwqlkjGz2IuZmGBxsrtvOmIQpflDIhQgoGaYDbUDscsI4C--H2gwigeZdh2Dqnoi1mEcH6xT0prfyfO4qOis3tfe_rsuo2JWdACdTia5ICjE3ypj_t4Wu-5ONHZgpMTJ0c75OEgSJqcCpsVPmRVh2frmV5q_bT5zXpX4PBPZ_kxzxXfuyIyjZG1lt4DEi3mTBnWgvWJe0rdjfZiKjS8SlpUttDuUcQr3RNEAbbMnLy2fKdM1J5oNuHfG4OlhOflUoRdPeZ-Stm0Mta_oPH8mN8-77w00ki26CV28ec0RvAk00Ko5jcsyfcpimceeWhnQ9ew-TbX4xFTTRSisRLcPKahrJXmjyLbtvWNU5NL1f4zowb9rU2GDu2IDfphA1TFEUB-WN47RhyZyH5xh3uHhjnjPW3F1tl3Yy_zA3Xu-p-6pQE2URnMYuOEqz2wnUB9t8-wdsMkadOuHTW34uszCfmGXUaozjdaAcvx3-7y25JhomQJkOK3UFs3Ex2gowZzVe6mxgW4rnZBFT1W67swst9225bcLWCUCsF8OoH_LciDWCSq7s4H0En94A4FsxjcOHXemU5RY5KDWarCFtemCpWU4qNbOURzsRbnsEswwr7iq_x1kC3Uoqr5cGRRnSYO-3GnA_VDQeyIRx0ez3k7wVIpOcwrSXvsQklHrTNYSrnEyUvxaEDByoVIcZyZLaEg4UsAB8sIqKmfMK0njU64dJ00cHKLOlDHfNWUkq-SDxGw5c4af8O1-Uz-ESE-yKQvS--tE-WNNIw72wPYO9hxnZCcktdE27mv9wD1Uim6zqAwE7SJZ-gL7Gx597XDWJH1s16C3Peu6ePpsb37drf9Q2PYDB5yoKEsrZNP_g7kO2vx3v7d9F33lhJ4nmdrWJhlStvyzfhQDZQ3EKEFdzOqI5TKnLo6DMtRwxRNzReL5vrPSsDYtce7eag0L2CFRxPW-zJkCVLa-8_3iSMhrUCzjXIYWZJ-OZCnojkmrKitfKYa77J8W_t2Av0pNkAMBCEGJ8jZJqMxiH52IIZoE0tj9CsaS5qpkd81EHik3f6A4sIPYZevfRVSi-wX9WBi2HNvm_YPzGTOq8ru2dGmCtr8BrYcT7OnrvtG_S27wablyGUdgrTNGd4wjmglY5Z8-h5FkY72KMI1Nqf0HN0WpwwTHu8_0rzdU44v3Ipt_9X_AJgQnT_hD3E_zz-G8kxPHLHJumPkmMO85XZwf_iESUf2Uf59vWJWPiwqgyuoi0Fwod9zvbd11OKhhmJJRB5ezBhZyt4mVd3Rpuz1TtOK6EpzHtnO19wMBfrVLOvN0UU1hKQcxLl-rRMp7YlR_LnIjR2oOLj26vEKobSqnTYms9D3kYHDgVgUfRR8F0nK0mB9rlNKh4q6Cz8e2Y11bWH_Aw54mrl19jAvkGNv-to9SfGNCBRBCbJVZLcdubscsWsjlPxUmwP5eYuQUoDM_49IVe5EFxeRZKOZn2CUBG_ZN-COALDv-Crlym7tyoPTCN_XSG-hBv1YyHrK4jNnAF9PrmZo-iD_AqppXoMRYeK8KyGO_Lw3On1gA7-BPthgcWNW3-SA2OiPvQ-GIhRtpIvKPEOTazbZpEJ5N5B44qflnq9Eimp0fxU8TK-tR80u1GvVrt3-a8CBx_4UbLadYsoe_VtyW5wigVFJP_8VD08ZiHc_uOpWiZIhymHkpFXjc79dZYhSQT8gN8nxiZPUU_7c87Xx7QHOZpj0n7xeuBLCIv8WhOadXI9-tqelEE81XEaWI2jbq68rHbO7v4EY28Er-g-4Rf3F-mJI6y3TesIbEJayBxahfSE1Oe5mM7uHIoGicbIwI8HQHuABtgF6__PLJc-qm4ELo7VnvD3lnwXHOWmsIY523Kwe82bp8aHQ1a1mFAK1qHeURwwh-XPWomP7H5_sMUt3htPZ4eLJSe6DHYa05vqNxNNL7nYosUIajlLUstkS4Z0WcwG0GSNefXMzlpK4rt_CNFDgyrrz8ROThzZ8NcYfhdNXxxE9lJjMdIK_0pfhBiDbfehbnhsl0qXkq3c7QRIDpEkscmatOTBCBU4U-Eq7M8GmYyw8ffk0jmS7NDBe3S7SCHl-ne7O7e4Y_GNP7Pzf2jOFgn6OUV-rvyTjoyjYeDLSW8enJITa2uDZIziDtRAi0wW2SLL0XOTQo9oJRS70MCyewDLILBRFpKEINYND62jcY-2oXhf4vIGpe4DftTqPZmk87Om3LOmHZZk7YGN4jfIyBBGtS1SZl5DToK5v1Ttw-Wf-eZaQtr4E_xjp3GaZC8tIcqsMgV2l4eT3fN2q5Oa0fCYRlCMnZpN5MjSD64FMnABnuANyJpxb980_0ns7eNfmM_0pjs1YNBdfdIhMMRVEgZRzsFOZmrCyG3X7HNaai6JJdhFBd8hjI5w_bd-A-ZkvtFFefOgIV2j5yyBdlhrvtBmwDStd6zJlcTwmhLhU_a7HqYlTP46rcvC70YD6uzoNicqy24mHMubGa4vWnnB99hbe1Dt4YAbySO4BeXdxUpPB9qWv8oWfkEab3vTLu59ac7YwW9RxQo0fTtCW0imgjw01M7l1JG-Ezqzwpx6qBOp9kS5MdpRxd-hOXySy-GpOGH8LeJGDrParu8noXXZyDuJeZC-VDxXaGZ0xtnKXCJ9zVrwChi61J5gyCPa1k47eJ--5D1uT20y87IgXfADyTrML0rl39q-KSXUsVsv3TtoWkuKu996m79JOlBE_3QqPP-U1Ya5goGT8W9RbabKAbTLO7dqucFe-fD9Ynt_etLl49w_LDC8tF58-KQ340J1s46MX4v6HEQ2fCJGFfB9m6Yb91wvH5OXyewiCln5gEAri.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+     "format": "openai-responses-v1",
+     "id": "rs_0d01e2b82964454c016b1a20c53f2887d19373830be7aa8d53",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_c770357befc043259d66529bd9665930",
+   "content": "\n[stderr]\nTraceback (most recent call last):\n  File \"/private/var/folders/cl/fd7z18rj11x0cv4jslxnt9hm0000gn/T/tmp5bk4_93y/snippet.py\", line 2, in <module>\n    src=open('build_board.py').read().replace('    for j,text in enumerate(items,1): para(tf.add_paragraph(),f\\'{j}.  {text}\\',7,leading=9.25)','    for j,text in enumerate(items,1):\\n        for ii,line in enumerate(text.split(\"\\\\n\")):\\n            para(tf.add_paragraph(), (f\"{j}.  \" if ii==0 else \"     \")+line,7,leading=8.6)')\n        ~~~~^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'build_board.py'\n"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_6c2c3c8ed07c4626961c4841f5cf4ebd",
+     "function": {
+      "name": "run_python",
+      "arguments": "{\"code\":\"from pptx import Presentation\\nfrom pptx.util import Inches,Pt\\nfrom copy import deepcopy\\nfrom pptx.oxml.ns import qn\\np=Presentation('board_pages.pptx'); s=p.slides[0]\\nfor sh in s.shapes:\\n if sh.has_table:\\n    sh.left-=Inches(.10); sh.table.columns[0].width+=Inches(.10)\\n    for row in sh.table.rows:\\n      c=row.cells[0]; c.margin_left=c.margin_right=Inches(.018)\\n      c.text_frame.paragraphs[0].runs[0].font.size=Pt(6.1)\\n if sh.has_chart:\\n    sh.chart.plots[0].data_labels.font.size=Pt(6.25)\\n if sh.name=='Notes':\\n    tf=sh.text_frame; q=tf.paragraphs[1]; a,b=q.text.split('; ',1); q.runs[0].text=a+';'\\n    q2=deepcopy(q._p); q2.find(qn('a:r')).find(qn('a:t')).text='     '+b; q._p.addnext(q2)\\n    for pg in tf.paragraphs[1:]: pg.line_spacing=Pt(8.6)\\nsh=next(x for x in p.slides[1].shapes if x.has_table); t=sh.table\\nfor j in range(3,8):\\n price=float(t.cell(2,j).text[1:]); base=float(t.cell(2,2).text[1:]); t.cell(3,j).text_frame.paragraphs[0].runs[0].text=f'{(price/base-1)*100:.1f}%'\\np.save('board_pages.pptx')\\n\\n# Reopen and inspect the final version.\\nfrom PIL import ImageFont\\nimport zipfile\\np=Presentation('board_pages.pptx'); assert len(p.slides)==3\\nins=914400; pt=12700\\nexpected=['Title, Subtitle and Sidebar','Title Only','Title, Subtitle and Sidebar']\\nfor i,s in enumerate(p.slides):\\n assert s.slide_layout.name==expected[i] and s.placeholders[12].text==str(i+1)\\n for sh in s.shapes:\\n  assert sh.left>=0 and sh.left+sh.width<=10*ins and sh.top>=0 and sh.top+sh.height<=7.5*ins\\n  if sh.has_chart: assert not sh.chart.has_legend and not sh.chart.has_title and sh.chart.plots[0].data_labels.show_value and len(sh.chart.series)==3\\n  if sh.has_table and i==0:\\n   for rr in sh.table.rows:\\n    cell=rr.cells[0]; r=cell.text_frame.paragraphs[0].runs[0]; assert r.font.italic and r.font.bold\\n    f=ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial Bold Italic.ttf',round(r.font.size.pt*16)); assert f.getlength(r.text)/16 <= (sh.table.columns[0].width-cell.margin_left-cell.margin_right)/pt\\n  if sh.name=='Notes':\\n   for par in sh.text_frame.paragraphs:\\n    r=par.runs[0]; assert r.font.size.pt==7\\n    f=ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial.ttf' if not r.font.bold else '/System/Library/Fonts/Supplemental/Arial Bold.ttf',112)\\n    assert f.getlength(r.text)/16 <= sh.width/pt\\n   assert sum(q.line_spacing.pt for q in sh.text_frame.paragraphs) <= sh.height/pt\\n print(i+1,s.shapes.title.text,'charts:',sum(sh.has_chart for sh in s.shapes),'tables:',sum(sh.has_table for sh in s.shapes))\\nt=[sh.table for sh in p.slides[1].shapes if sh.has_table][0]; d=[sh.table for sh in p.slides[2].shapes if sh.has_table][-1]\\nassert (t.cell(2,6).text,t.cell(5,6).text,d.cell(8,5).text)==('$22.00','3,487','$19.23')\\nprint('Offer increases:',[t.cell(3,j).text for j in range(2,8)])\\nwith zipfile.ZipFile('board_pages.pptx') as z: assert z.testzip() is None\"}"
+     }
+    }
+   ],
+   "reasoning_details": [
+    {
+     "type": "reasoning.summary",
+     "summary": "**Considering formatting adjustments**\n\nI\u2019m looking into how to patch via Python objects, especially to preserve formatting when updating notes. I'll also adjust table widths and modify chart data labels for clarity, then verify everything again.",
+     "format": "openai-responses-v1",
+     "index": 0
+    },
+    {
+     "type": "reasoning.encrypted",
+     "data": "gAAAAABrGiDRNZ5tOSMWRfUxXuve85wKvX9mOZdts1c6oJekwiveKI3sFiBpzzN7lId3v8h6Htx9puk16eGmTSKsCOrH0a1nSKrslYbGWQZLNkbI8l-N-bFTwNjIutUWVBKOma5p2FCy4v-syuU3aWOZvl0KLmW3S-N4aq04GYr-LyDymlXQ4NYX2yD6BZWkX7Z-Z0gm4cg-s0WyF7tZm-fPIGnEYnv_2somEXs_5-u1UHmZG2n_HD5_pnj7I2hVW2UnQsvO-tK15pNespSMrZACPwnM6zJs2ucNRrGcwY5dGBEolUR4dd4_k_4sbi1aFy97eyEQJ_5Fmtt4pHvNC60zSQ8geCS-zyBPnpTh66ld4FI8ZL2pSQ9rwiUfZuyk4pft30b-aWric8DOwc4Bep-wWu5xFtRusUbg-GIALQ6mbA9Jmt4iJBnNCsiEOkMMW6RzZnSVbSJ7vRKHjQcDmDe2tVwtFkn7zywP-EFHNvu1ytlpS0WSIeEhd45aQnnmTpN9oHqCCaTbnkf4b0Vm4ebBTArQl_sQgDApYfblNeIOa79oNk_XF6m5PQtKqIyQqTwG4itaUC9QjFoVO8Qc1QbRPdjXSo-KiV1fE4-eEDVot7fjE6nl-a0aPkF30Ifj-Ss7aOyJ18rmyb6QDGUeUdnhDga4RWkO5LbD9xyzHb51WT6HElpk8hmKFvD32MFwnNb-VUu6kMv96iuqkxdDrINUAdGqtvX_HJqSChcPkSPPZYA14CIV9bAp4LKAWl4Mh-dxDkPsrv6YccAaU2c-Y7X459aHXTc6L5WjG3VQqfBblaLxl_CyRlLCgz2sG2Whue60weenZkvaJ2Ge4IVM_X1WAnCHfogr4kxe9I_60MJ6ecOWJiXtcgT4Yc5dwhP8OoeT18EAXdbLWRDs1IH0soYYTCJkWYQ2HtkgmfG_ghB5BJupFhi-5U1aXKr5os5YCByVZKE07Ohw0C7IJAbH6BV6NE5nhTYjnMVYOg2SvViOKjbaYR1MW-I5c27TvP36lvm3NhiS91cjAET1emER9LrhPYGUbALxBgl3sevwLpvvar_X6WZwFBI_c4ZlQLFW8hLAmMkQ1wD06dcKuGqV6XN5rBKbCJApysZXbBBpnr2HuMr6sY4IE_P6ypZfLDXxdTQeVG40gb1gNnKodBpSfl6hf9IT1cfv7pvyjWij2NpilndVVHadrL9IUb89NS8hD1zL69_vfwjtOJHalcmkHF9L28UbA92OyzqoCykbuMQ_2EFlnOMfSOEmPXrAts0D2oTiL2DVPFqXtQhzqUnMnlCC3Q_BGjP3xjT5FtCUi3J12sGvfATqCt0Q5mAj6HA9ikkVSXX5ty-vh6U43AORiuBlel3mfVh8-OMC2nR4FxpnCkJ8hvY9RNKVtb8Lx5-I1R1dchqclQQmAKPt4JBsCq1IVNOBCTVTt_Pi4Fm-dR0YMNwZGML-454_0vp8MzHmNJoTP4WJx8Y7a4r-rBAhkcXvrASnL3afZzdP4jU5w3ZN8WTlw6eqUdud-QbrmhhmQSswrUL9rFRpUJ7MEyeLFuzNc0iZ7nVOmnrxiA_8Ruzity9CXIHdy90DlKUdGL_aD88OwLkiNCtbXlyKGGnhLQJkiVaetdrt7S0Jq5rmnATfxcSaRciw6tJ1PRki8gA5MbSlMgF9rlylMBrqZLfuOsQdn4r2H878ukmR2v3T1-GPwDCJFIleawy-Q5LagUuayFRwKGlKshLuNRdDkH2FD6bqtJcurZ-_jAzy_kniRREwZgFgzMvsMY1h33iIXsd578J9483lnzspZvGAuVtckI65IeAjD_vnWll_mr7YznTBcaQJK19Xh19-YSfSx94OWz4ONgvJ2hEPXlch_rUWF4RVkGndUdIfu2x1IBB-N_2hkMvj8eXf472d1j0EAMJZy7gZfHU48iRIWjolE_Xy2TQdhliinJomXy_ipf8Bsy0Kgjd9XqNHe0JFc5IeZDUTpyS70aK0M_8Uoj8-GezHicxz5cFq4de1sBrKHjBsByyTvH5wUzZ5s9Y9lNnQUTY8VNKjBt8lf1llerumoaOsEV-9VHcUIuqUHoa6Sp-qk5sjtMF_1h075kcJVyeKgxvUEkmuAG2Pg4X3rEzIAkPrLHo94Rhe_cosJF-PPiqMbmz9Yjo49NMIkHostmCW2j5FlGabk2A4BVEwYOuGb1DQVu94hk4JAfZQz1TVY8TYcoXeGbbR-Inv0uVy4-PtCZ8BTNzMHqhoqeEQ30x54AnCYb49WjT51ngF3ymFJKmQpGbDBrJVUoBTFJVnFJpFpq8o_JWIebbMqENZu3GgqeairsMjQRE57dYqRO25OwGB2-luDBnNWMGQXNK7b0iOzlYUjXkAhsfTK03z1DysZ-EaykKsVJ8I0pnxUxQuLW81XJFQru0_ZLpil3g6a16BHd4_fyAuH9w3TlTAaKy7dBTVWtGA0uAGJfWLdMi9nso-Kdxi7l7JjxhME5huQltJVcn4TGIIioNHAMw5mQAyAFnI783q5mj75a9rJ0baEEyCh8B7jy4TOmnvyDiFv9oF4W3-MUkqQL5PMgIDPnw8YwPYGJNFwHcv2LlRrXiigLtX4OLKFMZzq0t7aaJJsl9j9S5mVUe35TikijzoeLOaCgTVijYSih_tAJhWJtgQzRN7nkc-uZ4IItw_eIAC04oDd6o2SW3zCkyJ1opvQ3KDTzIiV6LmYVP7L2J25cZh2z7E1U_KgczUe-yVilsGuDP2H9PvG4urPeOkk8Pb6Sh-02yFgOHaVaDn-2IE8AJK3r5pksoQqilBiVSmhTSMSyevj3KqE0P3aEqdW-0-EpqBx-0E9bf7viXf3swP_VW6yi7LmOyz8vOZ-7UCiwpDr0YquIDXQEwVI0K9Cdru4z0o8jkoVTEt4150q7bp8JFsjLuNxmGiMMKXYsie4JmL_OGFp5qIgefjECkz6iUb48MphUr9YUKZTyhP1XdeUopqmGd7PZCYTBksBxWN0gJq3kNMHfepkOGubyLwsPBbjFQDvhGZt_BzMS7vBcP5Wuz3nTC-zKwpw3mLkggbc3MBXz3yXPPhI-us8keE-zcu72nqtF_4TW-jC6uIHMLweizK0FwNhgQVB0KDEONQsdGCb3XOKfr0o9q5CVmURZ-zcAR4-CscOZ67_FNTHiiH5j6mJA2EU4xEASFmbuMzJ2L9EZAZ80Hbo2_NmcSUtN-IrSB6hGc8y41craN_do_v_CKMHDJBXEOoUWqklrB3ENwLK-sLRBOrwZtAPHT1pfYRnHSgsae6HtU5BNH5-tIDmKigK0-pIIvwph7xe3iOEcJHxAmU7w-L_rl5Izxr7zJTaaNqUImiOSBSwQUHu48-N8h5yimE97KzrUZ_9NpJmMTDhqUaaRdZ_F54yBlqnWktkX77dH6RwDR2VELwH9cMRQyMKW1g3UJSgdHOtXfN9C550rq-VSTzexmGOrSQAj3Icri2k4z87MyK-_LWHH67n0J4lIuIS-E4NSRwHC23bM7Rit3nvjVnsuQXSj3ZZ-XtPwDRzNzWw2qE3WxjU34Vhi2Lr8mQn2UKANAXu5nLhwkfrW2ygwJozL6-3eSY3irHwxFBP0pDWUrbTtm7n2IhbYmthnSHp-ljTqz8NGTfNTw9zbNBYd-PZwHWolfvirQ70yG3ukWU0VY74o1ppRWIv0NvmEa0aj1RrMQ3Z6X5FIWKQmCEQFDTVqFDrjdyRnBp_DYq9oQEH62qtptzlTyuWjDYNImTRChl9qZUzQ7H14bQpy1NQjHQd_s2aMqMKS1DUddWR5Flcq1RYrW5SRGVoYui112T3ec_HuvG7IAt-nvXTiakBQUnLU0jMkkkMXji50SwMVb8SUESLnPGm2b-_ksS7RUi43RuXMC7qO46ynhvzcYFC_RXpPzTfOyPOpzCwgks4aA2iA_cr_ph_RkttWr6oUISw4Peqqd6vyTpAoyQj8SYJeNELbIhonw_kYCysvXDzS4bdg6D8c-2ptgMWmxd76YkCmSaU1IATWJY4zUWZp1KA79wtaUAxH3J4enS80tCADf9HzsHXmynpBwWmVPCWkPOPqzcI3Sw6eiz3XpLC9AZnwt3H8xnXmhWCAuJ7bTWnasNQrOWSEQgeYywD80zit0poeYJgenRJvpnjFXmg0ehJ1nNIAnukczwGRaZ8Ndlv7n46nHGLHALzmyYVGE3pcKJ67hkHLmkAU2VErmjRiJ9K56OZD4y3Km74NVgzGc4zaUuzWYEgItPLWVBNQIwUQ-wuWz4IEQSt2o0I_3ao1T-jGHCXPaDJF-B7REGBP6uwCFvd-3T_DGUcmzWQh3E-oNE4fMrE1Oq34MHsGGNTQXTfSKUfBpMtEeroARyLCk79-jv6vn_VMsgXdjRG3zgUPNaWdKsRTxVgdkaH7NBiu45UuVmRnO31advCWyZgxeKYovbj9ZpuWjSP9VqBFBbR3unNOIBDRD9rLo4xHpio4dTc8lxEFB7qX0nxh5N6MQjF3Zwaw2dvBQCshi-Qzwn9VlpmtjhIlDzCJbdyLR7voJ_O_GLcm1nIoTWJlyCWmq_fTZUOoUEabWNwcF_EHaSY94xbYgFfxZshuaxf8W0Rk2-_J-USnz52FAbNiTwF4Vtc-AHE1wBJEoldYxYX1VHn-oj4JtDVC1EniQrJA5D4gd47EFQByf1u6vj4QcO.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+     "format": "openai-responses-v1",
+     "id": "rs_0d01e2b82964454c016b1a20cf882887d1b94691d61a9f400d",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_6c2c3c8ed07c4626961c4841f5cf4ebd",
+   "content": "1 Summary of Earth Financial Projections charts: 4 tables: 4\n2 Review of Mars Proposals charts: 0 tables: 1\n3 Earth Discounted Cash Flow Analysis charts: 0 tables: 2\nOffer increases: ['', '4.1%', '5.4%', '8.1%', '18.9%', '29.7%']\n"
+  },
+  {
+   "role": "assistant",
+   "content": "```json\n{\"delivered\":[\"board_pages.pptx\"],\"answer\":\"At the $22.00 offer price, aggregate value is $3,487 million; at a 9.0x exit multiple and 9.0% discount rate, DCF equity value is $19.23 per share.\",\"notes\":\"Reopened the finished deck and verified the three-slide order, page numbers, and reported valuation figures.\"}\n```"
+  }
+ ]
+}

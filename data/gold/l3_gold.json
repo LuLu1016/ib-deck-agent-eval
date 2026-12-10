@@ -1,0 +1,57 @@
+{
+ "ADTN": {
+  "offer_price": 18.87,
+  "basic_shares_m": 80.546,
+  "option_dilution_m": 1.068,
+  "rsu_dilution_m": 1.516,
+  "convert_dilution_m": 6.808,
+  "fully_diluted_shares_m": 89.938,
+  "total_debt_musd": 251.19,
+  "cash_and_sti_musd": 122.08,
+  "ev_musd": 2195.24
+ },
+ "GH": {
+  "offer_price": 138.56,
+  "basic_shares_m": 131.514,
+  "option_dilution_m": 3.307,
+  "rsu_dilution_m": 8.772,
+  "convert_dilution_m": 5.72,
+  "fully_diluted_shares_m": 149.314,
+  "total_debt_musd": 1694.24,
+  "cash_and_sti_musd": 1102.76,
+  "ev_musd": 21279.7
+ },
+ "HALO": {
+  "offer_price": 96.94,
+  "basic_shares_m": 118.523,
+  "option_dilution_m": 3.1,
+  "rsu_dilution_m": 2.238,
+  "convert_dilution_m": 5.826,
+  "fully_diluted_shares_m": 129.687,
+  "total_debt_musd": 2211.99,
+  "cash_and_sti_musd": 318.62,
+  "ev_musd": 14465.84
+ },
+ "LMAT": {
+  "offer_price": 163.75,
+  "basic_shares_m": 22.848,
+  "option_dilution_m": 0.418,
+  "rsu_dilution_m": 0.165,
+  "convert_dilution_m": 0.391,
+  "fully_diluted_shares_m": 23.822,
+  "total_debt_musd": 193.45,
+  "cash_and_sti_musd": 367.23,
+  "ev_musd": 3727.22
+ },
+ "TNDM": {
+  "offer_price": 28.75,
+  "basic_shares_m": 68.504,
+  "option_dilution_m": 0.0,
+  "rsu_dilution_m": 3.272,
+  "convert_dilution_m": 0.0,
+  "fully_diluted_shares_m": 71.776,
+  "total_debt_musd": 753.92,
+  "cash_and_sti_musd": 570.26,
+  "ev_musd": 2247.58
+ }
+}

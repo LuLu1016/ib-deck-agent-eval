@@ -1,0 +1,16 @@
+{
+ "freeze_date": "2026-12-04",
+ "source": "Yahoo Finance daily close",
+ "prices": {
+  "ASAN": 9.14,
+  "BOX": 50.13,
+  "DOCU": 88.28,
+  "FRSH": 12.74,
+  "FIVN": 26.17,
+  "CRUS": 111.99,
+  "SYNA": 115.25,
+  "MTSI": 226.35,
+  "RMBS": 77.62,
+  "SLAB": 222.04
+ }
+}

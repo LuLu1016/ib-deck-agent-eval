@@ -1,0 +1,24 @@
+{
+ "company": "Northvale Energy",
+ "as_of": "2026-06-30",
+ "units": {
+  "oil": "MMbbl",
+  "gas": "Bcf"
+ },
+ "reserves": {
+  "proved_1P": {
+   "oil_mmbbl": 393.1,
+   "gas_bcf": 1675.4
+  },
+  "proved_plus_probable_2P": {
+   "oil_mmbbl": 550.2,
+   "gas_bcf": 2471.5
+  }
+ },
+ "prior_year_2025-06-30": {
+  "proved_1P": {
+   "oil_mmbbl": 383.2,
+   "gas_bcf": 1708.2
+  }
+ }
+}

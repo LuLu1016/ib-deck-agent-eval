@@ -1,0 +1,41 @@
+metric,case,year,value
+Revenue ($MM),Actual,2009A,918
+Revenue ($MM),Actual,2010A,1002
+Revenue ($MM),Street,2011E,1129
+Revenue ($MM),Street,2012E,1202
+Revenue ($MM),Street,2013E,1267
+Revenue ($MM),Street,2014E,1335
+Revenue ($MM),Revised Management,2011E,1140
+Revenue ($MM),Revised Management,2012E,1206
+Revenue ($MM),Revised Management,2013E,1281
+Revenue ($MM),Revised Management,2014E,1364
+Adjusted EBITDA ($MM),Actual,2009A,240
+Adjusted EBITDA ($MM),Actual,2010A,268
+Adjusted EBITDA ($MM),Street,2011E,303
+Adjusted EBITDA ($MM),Street,2012E,329
+Adjusted EBITDA ($MM),Street,2013E,358
+Adjusted EBITDA ($MM),Street,2014E,380
+Adjusted EBITDA ($MM),Revised Management,2011E,305
+Adjusted EBITDA ($MM),Revised Management,2012E,332
+Adjusted EBITDA ($MM),Revised Management,2013E,359
+Adjusted EBITDA ($MM),Revised Management,2014E,389
+Adjusted EPS ($ / share),Actual,2009A,0.87
+Adjusted EPS ($ / share),Actual,2010A,0.92
+Adjusted EPS ($ / share),Street,2011E,1.03
+Adjusted EPS ($ / share),Street,2012E,1.15
+Adjusted EPS ($ / share),Street,2013E,1.3
+Adjusted EPS ($ / share),Street,2014E,1.4
+Adjusted EPS ($ / share),Revised Management,2011E,1.04
+Adjusted EPS ($ / share),Revised Management,2012E,1.17
+Adjusted EPS ($ / share),Revised Management,2013E,1.3
+Adjusted EPS ($ / share),Revised Management,2014E,1.44
+Levered FCF ($MM),Actual,2009A,114
+Levered FCF ($MM),Actual,2010A,92
+Levered FCF ($MM),Street,2011E,111
+Levered FCF ($MM),Street,2012E,134
+Levered FCF ($MM),Street,2013E,154
+Levered FCF ($MM),Street,2014E,169
+Levered FCF ($MM),Revised Management,2011E,119
+Levered FCF ($MM),Revised Management,2012E,130
+Levered FCF ($MM),Revised Management,2013E,150
+Levered FCF ($MM),Revised Management,2014E,172

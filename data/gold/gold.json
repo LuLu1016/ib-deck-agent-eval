@@ -1,0 +1,167 @@
+{
+ "TVTX": {
+  "offer_price": 57.31,
+  "basic_shares_m": 92.242,
+  "option_dilution_m": 5.379,
+  "rsu_dilution_m": 4.801,
+  "convert_dilution_m": 4.404,
+  "fully_diluted_shares_m": 106.825,
+  "total_debt_musd": 316.25,
+  "cash_and_sti_musd": 322.8,
+  "ev_musd": 6116.15
+ },
+ "TMDX": {
+  "offer_price": 182.47,
+  "basic_shares_m": 34.302,
+  "option_dilution_m": 1.955,
+  "rsu_dilution_m": 0.606,
+  "convert_dilution_m": 2.373,
+  "fully_diluted_shares_m": 39.237,
+  "total_debt_musd": 520.0,
+  "cash_and_sti_musd": 488.37,
+  "ev_musd": 7191.33
+ },
+ "NET": {
+  "offer_price": 295.73,
+  "basic_shares_m": 351.98,
+  "option_dilution_m": 5.057,
+  "rsu_dilution_m": 10.33,
+  "convert_dilution_m": 3.699,
+  "fully_diluted_shares_m": 371.066,
+  "total_debt_musd": 3293.75,
+  "cash_and_sti_musd": 4101.25,
+  "ev_musd": 108925.99
+ },
+ "ALKT": {
+  "offer_price": 34.6,
+  "basic_shares_m": 106.148,
+  "option_dilution_m": 0.615,
+  "rsu_dilution_m": 5.941,
+  "convert_dilution_m": 0.542,
+  "fully_diluted_shares_m": 113.246,
+  "total_debt_musd": 360.0,
+  "cash_and_sti_musd": 99.09,
+  "ev_musd": 4179.8
+ },
+ "PD": {
+  "offer_price": 15.9,
+  "basic_shares_m": 84.979,
+  "option_dilution_m": 1.293,
+  "rsu_dilution_m": 7.022,
+  "convert_dilution_m": 0.0,
+  "fully_diluted_shares_m": 93.295,
+  "total_debt_musd": 402.5,
+  "cash_and_sti_musd": 469.84,
+  "ev_musd": 1433.12
+ },
+ "CMRC": {
+  "offer_price": 6.18,
+  "basic_shares_m": 82.2,
+  "option_dilution_m": 0.0,
+  "rsu_dilution_m": 6.329,
+  "convert_dilution_m": 0.0,
+  "fully_diluted_shares_m": 88.529,
+  "total_debt_musd": 154.06,
+  "cash_and_sti_musd": 141.1,
+  "ev_musd": 560.07
+ },
+ "BL": {
+  "offer_price": 82.94,
+  "basic_shares_m": 59.542,
+  "option_dilution_m": 0.302,
+  "rsu_dilution_m": 4.116,
+  "convert_dilution_m": 1.719,
+  "fully_diluted_shares_m": 65.679,
+  "total_debt_musd": 905.2,
+  "cash_and_sti_musd": 778.21,
+  "ev_musd": 5613.21
+ },
+ "ADTN": {
+  "offer_price": 13.04,
+  "basic_shares_m": 80.66,
+  "option_dilution_m": 0.738,
+  "rsu_dilution_m": 1.967,
+  "convert_dilution_m": 2.033,
+  "fully_diluted_shares_m": 85.398,
+  "total_debt_musd": 226.25,
+  "cash_and_sti_musd": 130.87,
+  "ev_musd": 1581.87
+ },
+ "SMCI": {
+  "offer_price": 43.99,
+  "basic_shares_m": 656.965,
+  "option_dilution_m": 16.859,
+  "rsu_dilution_m": 18.21,
+  "convert_dilution_m": 0.0,
+  "fully_diluted_shares_m": 692.035,
+  "total_debt_musd": 8781.15,
+  "cash_and_sti_musd": 7521.47,
+  "ev_musd": 35932.17
+ },
+ "RBRK": {
+  "offer_price": 83.92,
+  "basic_shares_m": 202.276,
+  "option_dilution_m": 5.849,
+  "rsu_dilution_m": 21.481,
+  "convert_dilution_m": 0.0,
+  "fully_diluted_shares_m": 229.606,
+  "total_debt_musd": 1150.0,
+  "cash_and_sti_musd": 1675.78,
+  "ev_musd": 18743.91
+ },
+ "BMRN": {
+  "offer_price": 89.14,
+  "basic_shares_m": 192.323,
+  "option_dilution_m": 0.467,
+  "rsu_dilution_m": 6.209,
+  "convert_dilution_m": 0.0,
+  "fully_diluted_shares_m": 198.999,
+  "total_debt_musd": 600.0,
+  "cash_and_sti_musd": 1560.61,
+  "ev_musd": 16779.14
+ },
+ "LMAT": {
+  "offer_price": 121.65,
+  "basic_shares_m": 22.778,
+  "option_dilution_m": 0.321,
+  "rsu_dilution_m": 0.165,
+  "convert_dilution_m": 0.025,
+  "fully_diluted_shares_m": 23.29,
+  "total_debt_musd": 172.5,
+  "cash_and_sti_musd": 359.12,
+  "ev_musd": 2646.62
+ },
+ "TNDM": {
+  "offer_price": 32.97,
+  "basic_shares_m": 68.326,
+  "option_dilution_m": 0.0,
+  "rsu_dilution_m": 3.656,
+  "convert_dilution_m": 0.0,
+  "fully_diluted_shares_m": 71.982,
+  "total_debt_musd": 320.95,
+  "cash_and_sti_musd": 292.67,
+  "ev_musd": 2401.54
+ },
+ "GH": {
+  "offer_price": 153.21,
+  "basic_shares_m": 131.17,
+  "option_dilution_m": 3.514,
+  "rsu_dilution_m": 7.596,
+  "convert_dilution_m": 6.719,
+  "fully_diluted_shares_m": 149.0,
+  "total_debt_musd": 1493.16,
+  "cash_and_sti_musd": 1201.6,
+  "ev_musd": 23119.88
+ },
+ "HALO": {
+  "offer_price": 100.95,
+  "basic_shares_m": 118.017,
+  "option_dilution_m": 3.17,
+  "rsu_dilution_m": 2.238,
+  "convert_dilution_m": 6.718,
+  "fully_diluted_shares_m": 130.142,
+  "total_debt_musd": 2179.57,
+  "cash_and_sti_musd": 142.82,
+  "ev_musd": 15174.63
+ }
+}

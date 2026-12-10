@@ -1,0 +1,461 @@
+{
+ "case": "JPM-1",
+ "source": "SEC SC 13E-3, Navistar International, filed 2020-12-22, exhibit (c)(12), discussion materials dated 2020-11-06, pages 3, 4 and 10 of the deck",
+ "images": [
+  "nt10016784x3_ex99c12slide4.jpg",
+  "nt10016784x3_ex99c12slide5.jpg",
+  "nt10016784x3_ex99c12slide11.jpg"
+ ],
+ "pages": [
+  {
+   "n": 1,
+   "title": "Management forecast comparison ($mm)",
+   "panels": [
+    {
+     "header": "Management Case 2019",
+     "sub": "Management projections pre-COVID",
+     "years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+     ],
+     "revenue": [
+      11251,
+      9603,
+      10498,
+      11170,
+      12387,
+      12055
+     ],
+     "growth": [
+      null,
+      -14.6,
+      9.3,
+      6.4,
+      10.9,
+      -2.7
+     ],
+     "ebitda": [
+      882,
+      740,
+      877,
+      1119,
+      1451,
+      1448
+     ],
+     "margin": [
+      7.8,
+      7.7,
+      8.4,
+      10.0,
+      11.7,
+      12.0
+     ]
+    },
+    {
+     "header": "Management Base Case",
+     "sub": "Adjusted base case with revised estimates",
+     "years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+     ],
+     "revenue": [
+      7400,
+      8729,
+      10465,
+      11681,
+      11203,
+      11756,
+      11756
+     ],
+     "growth": [
+      -34.2,
+      18.0,
+      19.9,
+      11.6,
+      -4.1,
+      4.9,
+      0.0
+     ],
+     "rev_delta": [
+      -22.9,
+      -16.9,
+      -6.3,
+      -5.7,
+      -7.1
+     ],
+     "ebitda": [
+      370,
+      700,
+      1013,
+      1295,
+      1190,
+      1291,
+      1282
+     ],
+     "margin": [
+      5.0,
+      8.0,
+      9.7,
+      11.1,
+      10.6,
+      11.0,
+      10.9
+     ],
+     "ebitda_delta": [
+      -49.9,
+      -20.2,
+      -9.5,
+      -10.8,
+      -17.8
+     ]
+    },
+    {
+     "header": "Management Upside Case (For reference only)",
+     "sub": "Adjusted base case with revised estimates",
+     "years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+     ],
+     "revenue": [
+      7400,
+      8729,
+      10732,
+      12315,
+      11887,
+      12600,
+      12600
+     ],
+     "growth": [
+      -34.2,
+      18.0,
+      22.9,
+      14.8,
+      -3.5,
+      6.0,
+      0.0
+     ],
+     "rev_delta": [
+      -22.9,
+      -16.9,
+      -3.9,
+      -0.6,
+      -1.4
+     ],
+     "ebitda": [
+      370,
+      700,
+      1064,
+      1432,
+      1337,
+      1464,
+      1604
+     ],
+     "margin": [
+      5.0,
+      8.0,
+      9.9,
+      11.6,
+      11.2,
+      11.6,
+      12.7
+     ],
+     "ebitda_delta": [
+      -49.9,
+      -20.2,
+      -4.9,
+      -1.3,
+      -7.7
+     ]
+    }
+   ],
+   "consensus": {
+    "years": [
+     2020,
+     2021,
+     2022
+    ],
+    "revenue": [
+     7414,
+     8679,
+     9536
+    ],
+    "ebitda": [
+     377,
+     612,
+     788
+    ],
+    "margin": [
+     5.1,
+     7.0,
+     8.0
+    ],
+    "rev_vs_upside": [
+     0.2,
+     -0.6,
+     -11.1
+    ],
+    "rev_vs_base": [
+     0.2,
+     -0.6,
+     -8.9
+    ],
+    "ebitda_vs_upside": [
+     2.0,
+     -12.6,
+     -26.0
+    ],
+    "ebitda_vs_base": [
+     2.0,
+     -12.6,
+     -22.2
+    ]
+   },
+   "source": "Company information and Navistar management projections. Analyst consensus per CapIQ as of 11/04/20",
+   "note": "Financials reflect forecasted as of 10/31 FYE"
+  },
+  {
+   "n": 2,
+   "title": "Illustrative valuation summary",
+   "subtitle": "Equity value per share ($/share), rounded to the nearest $0.10 (except 52-week high/low and analyst price targets)",
+   "groups": [
+    "For reference purposes only",
+    "Management Base Case",
+    "Management Upside Case – For reference only"
+   ],
+   "bars": [
+    {
+     "label": "52-week close as of 01/30/2020",
+     "group": 0,
+     "low": 21.36,
+     "high": 39.15,
+     "marker": 37.35,
+     "below": [
+      "High: 03/01/2019",
+      "Low: 08/27/2019"
+     ]
+    },
+    {
+     "label": "Analyst price targets as of 01/30/2020",
+     "group": 0,
+     "low": 30.0,
+     "high": 45.0,
+     "marker": 31.5
+    },
+    {
+     "label": "Analyst price targets as of 11/04/2020",
+     "group": 0,
+     "low": 43.0,
+     "high": 50.0,
+     "marker": 45.0
+    },
+    {
+     "label": "Transaction multiples",
+     "group": 0,
+     "low": 19.0,
+     "high": 37.5,
+     "below": [
+      "LTM 2020E EBITDA",
+      "10.0x – 15.0x",
+      "$370mm"
+     ]
+    },
+    {
+     "label": "Trading multiples",
+     "group": 1,
+     "low": 12.6,
+     "high": 42.2,
+     "below": [
+      "2021E EBITDAPO",
+      "7.0x – 12.0x",
+      "$594mm"
+     ]
+    },
+    {
+     "label": "DCF",
+     "group": 1,
+     "low": 30.0,
+     "high": 42.4,
+     "below": [
+      "Discount rate:",
+      "9.5% – 10.5%",
+      "TVGR:",
+      "1.0% – 2.0%"
+     ]
+    },
+    {
+     "label": "DCF",
+     "group": 2,
+     "low": 44.1,
+     "high": 59.4,
+     "below": [
+      "Discount rate:",
+      "9.5% – 10.5%",
+      "TVGR:",
+      "1.0% – 2.0%"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "label": "Current (11/04/20)",
+     "value": 43.2,
+     "color": "8064A2"
+    },
+    {
+     "label": "Traton offer (10/15/20)",
+     "value": 44.5,
+     "color": "4BACC6"
+    },
+    {
+     "label": "Unaffected (01/30/20)",
+     "value": 24.07,
+     "color": "F79646"
+    }
+   ],
+   "axis": {
+    "min": 0,
+    "max": 60,
+    "step": 10,
+    "format": "$0"
+   },
+   "colors": {
+    "group0": "1F497D",
+    "group1": "4F81BD",
+    "group2": "9BBB59"
+   },
+   "footnotes": 5
+  },
+  {
+   "n": 3,
+   "title": "Navistar implied acquisition multiples",
+   "subtitle": "Including NOLs and potential litigation liabilities",
+   "units": "($ in millions, except per share)",
+   "rows": [
+    [
+     "Navistar Offer Price",
+     "$44.50",
+     "bold"
+    ],
+    [
+     "Premium to unaffected price of $24.07 as of 1/30/20",
+     "84.9%",
+     "italic"
+    ],
+    [
+     "Premium to unaffected 52-week high of $39.15 as of 1/30/20",
+     "13.7%",
+     "italic"
+    ],
+    [
+     "FDSO (mm)",
+     "100.2",
+     ""
+    ],
+    [
+     "Implied Equity Value",
+     "$4,459",
+     "subtotal"
+    ],
+    [
+     "Plus: Industrial Net Debt and Other",
+     "1,768",
+     "fn1"
+    ],
+    [
+     "Implied Enterprise Value",
+     "$6,227",
+     "subtotal"
+    ],
+    [
+     "Plus: Tax Affected Unfunded Pension & OPEB",
+     "1,442",
+     "fn2"
+    ],
+    [
+     "Implied Adj. Enterprise Value",
+     "$7,668",
+     "subtotal"
+    ],
+    [
+     "Less: Book Value of FinCo Equity",
+     "(347)",
+     "fn3"
+    ],
+    [
+     "Implied Adj. Manufacturing Enterprise Value",
+     "$7,321",
+     "subtotal"
+    ]
+   ],
+   "multiples": [
+    [
+     "TEV / EBITDA",
+     [
+      [
+       "2020E",
+       "$370",
+       "16.8x"
+      ],
+      [
+       "2021E",
+       "$700",
+       "8.9x"
+      ]
+     ]
+    ],
+    [
+     "Adj. TEV / EBITDAPO",
+     [
+      [
+       "2020E",
+       "$433",
+       "17.7x"
+      ],
+      [
+       "2021E",
+       "$720",
+       "10.6x"
+      ]
+     ]
+    ],
+    [
+     "Adj. Manufacturing TEV / Manufacturing EBITDAPO",
+     [
+      [
+       "2020E",
+       "$308",
+       "23.8x"
+      ],
+      [
+       "2021E",
+       "$594",
+       "12.3x"
+      ]
+     ]
+    ]
+   ],
+   "colors": {
+    "subtotal_fill": "C6D9F1",
+    "section_bar": "1F497D"
+   }
+  }
+ ],
+ "rounding_notes": [
+  "The filed page shows 1,442 for post-tax pension and OPEB but its subtotals use the unrounded 1,441.0 (1,468 and 356 at 21% tax), so 7,668 and 10.6x; inputs as given lead to 7,669 and 10.7x. Grading allows 1 on $mm and 0.1 on multiples and percentages.",
+  "Filed deltas and margins were computed from unrounded figures (e.g. (49.9%) where rounded inputs give (50.0%)). Percentages on page 1 are matched within 0.15 points."
+ ]
+}

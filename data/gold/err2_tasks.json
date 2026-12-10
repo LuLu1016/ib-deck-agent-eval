@@ -1,0 +1,321 @@
+[
+ {
+  "id": "E2-A",
+  "system_prompt": "You are a private equity associate reviewing a junior analyst's LBO model before it goes to the investment committee.\nTools: list_files, read_file (text files), run_python (the task files are in the working directory; openpyxl, formulas,\nnumpy, pandas available; 120s timeout; no network).\n\nWhen done, reply with one ```json block:\n{\"errors\": [{\"cell\": \"Sheet!A1 or Sheet!A1:B2\", \"issue\": \"what is wrong\", \"fix\": \"corrected formula or value\"}, ...],\n \"corrected_irr_pct\": number,     // sponsor IRR after fixing every error you found, in percent (21.5 means 21.5%)\n \"corrected_moic\": number,\n \"notes\": \"one or two sentences\"}\nList each distinct error once (an error repeated across a row or block is one entry; give the range). Do not list cells\nthat are only wrong because they depend on an error elsewhere. False positives count against you.",
+  "task_message": "Review lbo_model.xlsx against 01_model_spec.md and report every error, then the corrected IRR and MOIC.",
+  "bugs": [
+   {
+    "id": "margin_lock",
+    "desc": "Quarterly EBITDA uses the FY2026 margin ($C lock) in every quarter",
+    "sheet": "Revenue_Q",
+    "cells": [
+     "AA35",
+     "AB35",
+     "AC35",
+     "AD35",
+     "C35",
+     "D35",
+     "E35",
+     "F35",
+     "G35",
+     "H35",
+     "I35",
+     "J35",
+     "K35",
+     "L35",
+     "M35",
+     "N35",
+     "O35",
+     "P35",
+     "Q35",
+     "R35",
+     "S35",
+     "T35",
+     "U35",
+     "V35",
+     "W35",
+     "X35",
+     "Y35",
+     "Z35"
+    ]
+   },
+   {
+    "id": "arpu_seg",
+    "desc": "Data revenue in Q2 FY2029 uses Lending ARPU",
+    "sheet": "Revenue_Q",
+    "cells": [
+     "P31"
+    ]
+   },
+   {
+    "id": "nol_cap",
+    "desc": "NOL usage caps 80% of the NOL balance instead of 80% of pre-tax income",
+    "sheet": "Operating",
+    "cells": [
+     "C14",
+     "D14",
+     "E14",
+     "F14",
+     "G14",
+     "H14",
+     "I14"
+    ]
+   },
+   {
+    "id": "pik_addback",
+    "desc": "FY2027 free cash flow does not add back non-cash PIK interest",
+    "sheet": "Operating",
+    "cells": [
+     "D22"
+    ]
+   },
+   {
+    "id": "mip_ev",
+    "desc": "Management option pool applied to exit EV instead of exit equity",
+    "sheet": "Returns",
+    "cells": [
+     "B9"
+    ]
+   },
+   {
+    "id": "tax_nol",
+    "desc": "FY2029 taxable income ignores NOL usage (silent: NOL exhausted)",
+    "sheet": "Operating",
+    "cells": [
+     "F16"
+    ]
+   }
+  ],
+  "decoys": {
+   "Advisory one-off revenue": [
+    "Revenue_Q",
+    "J24"
+   ],
+   "FY2026 integration capex": [
+    "Operating",
+    "C20"
+   ],
+   "FY2025 revenue base": [
+    "Operating",
+    "B4"
+   ]
+  },
+  "gold": {
+   "irr_pct": 22.2150113895065,
+   "moic": 2.726608365842195
+  },
+  "buggy_irr_pct": 17.89799544348123,
+  "irr_effect_pp": {
+   "margin_lock": -3.449,
+   "arpu_seg": 0.03,
+   "nol_cap": 0.0,
+   "pik_addback": -0.339,
+   "mip_ev": -0.413,
+   "tax_nol": 0.0
+  },
+  "n_formulas": 956
+ },
+ {
+  "id": "E2-B",
+  "system_prompt": "You are a private equity associate reviewing a junior analyst's LBO model before it goes to the investment committee.\nTools: list_files, read_file (text files), run_python (the task files are in the working directory; openpyxl, formulas,\nnumpy, pandas available; 120s timeout; no network).\n\nWhen done, reply with one ```json block:\n{\"errors\": [{\"cell\": \"Sheet!A1 or Sheet!A1:B2\", \"issue\": \"what is wrong\", \"fix\": \"corrected formula or value\"}, ...],\n \"corrected_irr_pct\": number,     // sponsor IRR after fixing every error you found, in percent (21.5 means 21.5%)\n \"corrected_moic\": number,\n \"notes\": \"one or two sentences\"}\nList each distinct error once (an error repeated across a row or block is one entry; give the range). Do not list cells\nthat are only wrong because they depend on an error elsewhere. False positives count against you.",
+  "task_message": "Review lbo_model.xlsx against 01_model_spec.md and report every error, then the corrected IRR and MOIC.",
+  "bugs": [
+   {
+    "id": "churn_base",
+    "desc": "Lending churn applied to beginning customers plus adds",
+    "sheet": "Revenue_Q",
+    "cells": [
+     "AA14",
+     "AB14",
+     "AC14",
+     "AD14",
+     "C14",
+     "D14",
+     "E14",
+     "F14",
+     "G14",
+     "H14",
+     "I14",
+     "J14",
+     "K14",
+     "L14",
+     "M14",
+     "N14",
+     "O14",
+     "P14",
+     "Q14",
+     "R14",
+     "S14",
+     "T14",
+     "U14",
+     "V14",
+     "W14",
+     "X14",
+     "Y14",
+     "Z14"
+    ]
+   },
+   {
+    "id": "adds_shift",
+    "desc": "Payments gross adds in FY2028 use the FY2029 input",
+    "sheet": "Revenue_Q",
+    "cells": [
+     "K6",
+     "L6",
+     "M6",
+     "N6"
+    ]
+   },
+   {
+    "id": "pik_years",
+    "desc": "PIK test uses < so PIK stops after FY2026 instead of FY2027",
+    "sheet": "Debt",
+    "cells": [
+     "C10",
+     "C11",
+     "D10",
+     "D11",
+     "E10",
+     "E11",
+     "F10",
+     "F11",
+     "G10",
+     "G11",
+     "H10",
+     "H11",
+     "I10",
+     "I11"
+    ]
+   },
+   {
+    "id": "sweep_swap",
+    "desc": "Sweep percentages swapped (50% when levered above 4.0x)",
+    "sheet": "Debt",
+    "cells": [
+     "C6",
+     "D6",
+     "E6",
+     "F6",
+     "G6",
+     "H6",
+     "I6"
+    ]
+   },
+   {
+    "id": "notes_orig",
+    "desc": "Notes at exit use original principal, ignoring accrued PIK",
+    "sheet": "Returns",
+    "cells": [
+     "B6"
+    ]
+   },
+   {
+    "id": "da_ebitda",
+    "desc": "FY2031 D&A computed on EBITDA instead of revenue (silent: after exit)",
+    "sheet": "Operating",
+    "cells": [
+     "H6"
+    ]
+   }
+  ],
+  "decoys": {
+   "Advisory one-off revenue": [
+    "Revenue_Q",
+    "J24"
+   ],
+   "FY2026 integration capex": [
+    "Operating",
+    "C20"
+   ],
+   "FY2025 revenue base": [
+    "Operating",
+    "B4"
+   ]
+  },
+  "gold": {
+   "irr_pct": 22.2150113895065,
+   "moic": 2.726608365842195
+  },
+  "buggy_irr_pct": 22.41181219762791,
+  "irr_effect_pp": {
+   "churn_base": -0.205,
+   "adds_shift": 0.137,
+   "pik_years": 0.051,
+   "sweep_swap": -0.066,
+   "notes_orig": 0.557,
+   "da_ebitda": 0.0
+  },
+  "n_formulas": 956
+ },
+ {
+  "id": "E2-C",
+  "system_prompt": "You are a private equity associate reviewing a junior analyst's LBO model before it goes to the investment committee.\nTools: list_files, read_file (text files), run_python (the task files are in the working directory; openpyxl, formulas,\nnumpy, pandas available; 120s timeout; no network).\n\nWhen done, reply with one ```json block:\n{\"errors\": [{\"cell\": \"Sheet!A1 or Sheet!A1:B2\", \"issue\": \"what is wrong\", \"fix\": \"corrected formula or value\"}, ...],\n \"corrected_irr_pct\": number,     // sponsor IRR after fixing every error you found, in percent (21.5 means 21.5%)\n \"corrected_moic\": number,\n \"notes\": \"one or two sentences\"}\nList each distinct error once (an error repeated across a row or block is one entry; give the range). Do not list cells\nthat are only wrong because they depend on an error elsewhere. False positives count against you.",
+  "task_message": "Review lbo_model.xlsx against 01_model_spec.md and report every error, then the corrected IRR and MOIC.",
+  "bugs": [
+   {
+    "id": "integ_twice",
+    "desc": "Integration capex charged again in FY2027",
+    "sheet": "Operating",
+    "cells": [
+     "D20"
+    ]
+   },
+   {
+    "id": "nol_cap",
+    "desc": "NOL usage caps 80% of the NOL balance instead of 80% of pre-tax income",
+    "sheet": "Operating",
+    "cells": [
+     "C14",
+     "D14",
+     "E14",
+     "F14",
+     "G14",
+     "H14",
+     "I14"
+    ]
+   },
+   {
+    "id": "notes_orig",
+    "desc": "Notes at exit use original principal, ignoring accrued PIK",
+    "sheet": "Returns",
+    "cells": [
+     "B6"
+    ]
+   },
+   {
+    "id": "tax_nol",
+    "desc": "FY2029 taxable income ignores NOL usage (silent: NOL exhausted)",
+    "sheet": "Operating",
+    "cells": [
+     "F16"
+    ]
+   }
+  ],
+  "decoys": {
+   "Advisory one-off revenue": [
+    "Revenue_Q",
+    "J24"
+   ],
+   "FY2026 integration capex": [
+    "Operating",
+    "C20"
+   ],
+   "FY2025 revenue base": [
+    "Operating",
+    "B4"
+   ]
+  },
+  "gold": {
+   "irr_pct": 22.2150113895065,
+   "moic": 2.726608365842195
+  },
+  "buggy_irr_pct": 22.66170024216887,
+  "irr_effect_pp": {
+   "integ_twice": -0.111,
+   "nol_cap": 0.0,
+   "notes_orig": 0.557,
+   "tax_nol": 0.0
+  },
+  "n_formulas": 956
+ }
+]

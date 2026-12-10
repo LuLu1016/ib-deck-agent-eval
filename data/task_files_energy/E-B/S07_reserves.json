@@ -1,0 +1,24 @@
+{
+ "company": "Ridgeline Energy",
+ "as_of": "2026-06-30",
+ "units": {
+  "oil": "MMbbl",
+  "gas": "Bcf"
+ },
+ "reserves": {
+  "proved_1P": {
+   "oil_mmbbl": 359.8,
+   "gas_bcf": 1140.6
+  },
+  "proved_plus_probable_2P": {
+   "oil_mmbbl": 505.2,
+   "gas_bcf": 1613.5
+  }
+ },
+ "prior_year_2025-06-30": {
+  "proved_1P": {
+   "oil_mmbbl": 351.9,
+   "gas_bcf": 1098.0
+  }
+ }
+}

@@ -1,0 +1,392 @@
+{
+ "NET": {
+  "cash": {
+   "CashAndCashEquivalentsAtCarryingValue": 943536000
+  },
+  "sti": {
+   "AvailableForSaleSecuritiesDebtSecuritiesCurrent": 3157715000
+  },
+  "opt_n": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber": 5661000
+  },
+  "opt_px": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingWeightedAverageExercisePrice": 31.56
+  },
+  "rsu_n": null,
+  "conv_carry": {
+   "ConvertibleDebtNoncurrent": 1974120000,
+   "ConvertibleDebtCurrent": 1291281000
+  },
+  "nci": null,
+  "pref": null,
+  "cover_shares": null
+ },
+ "ALKT": {
+  "cash": {
+   "CashAndCashEquivalentsAtCarryingValue": 63457000
+  },
+  "sti": null,
+  "opt_n": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber": 889447
+  },
+  "opt_px": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingWeightedAverageExercisePrice": 10.68
+  },
+  "rsu_n": null,
+  "conv_carry": {
+   "ConvertibleDebtNoncurrent": 336230000
+  },
+  "nci": null,
+  "pref": {
+   "PreferredStockValue": 0
+  },
+  "cover_shares": [
+   [
+    "2026-02-20",
+    106148144
+   ]
+  ]
+ },
+ "PD": {
+  "cash": {
+   "CashAndCashEquivalentsAtCarryingValue": 237402000
+  },
+  "sti": {
+   "MarketableSecuritiesCurrent": 232436000
+  },
+  "opt_n": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber": 3613436
+  },
+  "opt_px": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingWeightedAverageExercisePrice": 10.21
+  },
+  "rsu_n": null,
+  "conv_carry": {
+   "ConvertibleDebtNoncurrent": 395729000,
+   "ConvertibleDebtCurrent": 0
+  },
+  "nci": {
+   "RedeemableNoncontrollingInterestEquityCarryingAmount": 17072000
+  },
+  "pref": null,
+  "cover_shares": [
+   [
+    "2026-03-10",
+    84979482
+   ]
+  ]
+ },
+ "CMRC": {
+  "cash": {
+   "CashAndCashEquivalentsAtCarryingValue": 44258000
+  },
+  "sti": {
+   "MarketableSecuritiesCurrent": 96838000
+  },
+  "opt_n": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber": 3066000
+  },
+  "opt_px": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingWeightedAverageExercisePrice": 7.37
+  },
+  "rsu_n": null,
+  "conv_carry": {
+   "ConvertibleDebtNoncurrent": 153012000,
+   "ConvertibleDebtCurrent": 4037000
+  },
+  "nci": null,
+  "pref": null,
+  "cover_shares": [
+   [
+    "2026-02-27",
+    82200000
+   ]
+  ]
+ },
+ "BL": {
+  "cash": {
+   "CashAndCashEquivalentsAtCarryingValue": 390034000
+  },
+  "sti": {
+   "AvailableForSaleSecuritiesDebtSecuritiesCurrent": 388178000
+  },
+  "opt_n": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber": 746000
+  },
+  "opt_px": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingWeightedAverageExercisePrice": 49.41
+  },
+  "rsu_n": null,
+  "conv_carry": {
+   "ConvertibleDebtNoncurrent": 666046000,
+   "ConvertibleDebtCurrent": 230023000
+  },
+  "nci": {
+   "RedeemableNoncontrollingInterestEquityCarryingAmount": 39121000
+  },
+  "pref": null,
+  "cover_shares": [
+   [
+    "2026-02-19",
+    59542335
+   ]
+  ]
+ },
+ "ADTN": {
+  "cash": {
+   "CashAndCashEquivalentsAtCarryingValue": 95696000
+  },
+  "sti": null,
+  "opt_n": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber": 2012000
+  },
+  "opt_px": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingWeightedAverageExercisePrice": 8.86
+  },
+  "rsu_n": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsNonvestedNumber": 1967000
+  },
+  "conv_carry": {
+   "ConvertibleLongTermNotesPayable": 193038000
+  },
+  "nci": {
+   "RedeemableNoncontrollingInterestEquityCarryingAmount": 373328000
+  },
+  "pref": null,
+  "cover_shares": [
+   [
+    "2026-02-19",
+    80659651
+   ]
+  ]
+ },
+ "SMCI": {
+  "cash": {
+   "CashAndCashEquivalentsAtCarryingValue": 7521474000
+  },
+  "sti": {
+   "MarketableSecuritiesCurrent": 23110000
+  },
+  "opt_n": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber": 34704277
+  },
+  "opt_px": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingWeightedAverageExercisePrice": 25.67
+  },
+  "rsu_n": null,
+  "conv_carry": {
+   "ConvertibleLongTermNotesPayable": 4664139000
+  },
+  "nci": {
+   "MinorityInterest": 164000
+  },
+  "pref": null,
+  "cover_shares": [
+   [
+    "2026-07-31",
+    656965384
+   ]
+  ]
+ },
+ "RBRK": {
+  "cash": {
+   "CashAndCashEquivalentsAtCarryingValue": 380196000
+  },
+  "sti": {
+   "AvailableForSaleSecuritiesDebtSecuritiesCurrent": 1295579000
+  },
+  "opt_n": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber": 8970353
+  },
+  "opt_px": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingWeightedAverageExercisePrice": 29.2
+  },
+  "rsu_n": null,
+  "conv_carry": {
+   "ConvertibleLongTermNotesPayable": 1130721000
+  },
+  "nci": null,
+  "pref": {
+   "PreferredStockValue": 0
+  },
+  "cover_shares": null
+ },
+ "BMRN": {
+  "cash": {
+   "CashAndCashEquivalentsAtCarryingValue": 1311679000
+  },
+  "sti": {
+   "AvailableForSaleSecuritiesDebtSecuritiesCurrent": 248930000
+  },
+  "opt_n": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber": 5643450
+  },
+  "opt_px": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingWeightedAverageExercisePrice": 81.77
+  },
+  "rsu_n": null,
+  "conv_carry": {
+   "ConvertibleDebtNoncurrent": 597176000,
+   "ConvertibleDebt": 597176000
+  },
+  "nci": null,
+  "pref": null,
+  "cover_shares": [
+   [
+    "2026-02-19",
+    192323359
+   ]
+  ]
+ },
+ "LMAT": {
+  "cash": {
+   "CashAndCashEquivalentsAtCarryingValue": 28244000
+  },
+  "sti": {
+   "AvailableForSaleSecuritiesDebtSecuritiesCurrent": 330876000
+  },
+  "opt_n": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber": 697973
+  },
+  "opt_px": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingWeightedAverageExercisePrice": 65.72
+  },
+  "rsu_n": null,
+  "conv_carry": {
+   "ConvertibleDebtNoncurrent": 168645000
+  },
+  "nci": null,
+  "pref": null,
+  "cover_shares": [
+   [
+    "2026-02-19",
+    22778363
+   ]
+  ]
+ },
+ "TNDM": {
+  "cash": {
+   "CashAndCashEquivalentsAtCarryingValue": 90634000
+  },
+  "sti": {
+   "ShortTermInvestments": 202032000
+  },
+  "opt_n": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber": 2788987
+  },
+  "opt_px": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingWeightedAverageExercisePrice": 52.7
+  },
+  "rsu_n": null,
+  "conv_carry": {
+   "ConvertibleDebtNoncurrent": 310036000,
+   "ConvertibleDebtCurrent": 0
+  },
+  "nci": null,
+  "pref": null,
+  "cover_shares": [
+   [
+    "2026-02-16",
+    68325927
+   ]
+  ]
+ },
+ "TVTX": {
+  "cash": {
+   "CashAndCashEquivalentsAtCarryingValue": 93035000
+  },
+  "sti": {
+   "AvailableForSaleSecuritiesDebtSecuritiesCurrent": 145384000
+  },
+  "opt_n": null,
+  "opt_px": null,
+  "rsu_n": null,
+  "conv_carry": {
+   "ConvertibleDebtNoncurrent": 311724000,
+   "ConvertibleDebt": 311724000,
+   "ConvertibleDebtCurrent": 0
+  },
+  "nci": null,
+  "pref": {
+   "PreferredStockValue": 0
+  },
+  "cover_shares": [
+   [
+    "2026-02-13",
+    92241550
+   ]
+  ]
+ },
+ "GH": {
+  "cash": {
+   "CashAndCashEquivalentsAtCarryingValue": 378203000
+  },
+  "sti": {
+   "AvailableForSaleSecuritiesDebtSecuritiesCurrent": 823395000
+  },
+  "opt_n": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber": 4548494
+  },
+  "opt_px": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingWeightedAverageExercisePrice": 34.83
+  },
+  "rsu_n": null,
+  "conv_carry": {
+   "ConvertibleDebtNoncurrent": 1504000000
+  },
+  "nci": null,
+  "pref": null,
+  "cover_shares": [
+   [
+    "2026-02-13",
+    131170441
+   ]
+  ]
+ },
+ "TMDX": {
+  "cash": null,
+  "sti": null,
+  "opt_n": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber": 2594430
+  },
+  "opt_px": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingWeightedAverageExercisePrice": 44.99
+  },
+  "rsu_n": null,
+  "conv_carry": {
+   "ConvertibleDebtNoncurrent": 452804000
+  },
+  "nci": null,
+  "pref": null,
+  "cover_shares": [
+   [
+    "2026-01-30",
+    34302451
+   ]
+  ]
+ },
+ "HALO": {
+  "cash": {
+   "CashAndCashEquivalentsAtCarryingValue": 133820000
+  },
+  "sti": null,
+  "opt_n": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingNumber": 4859133
+  },
+  "opt_px": {
+   "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingWeightedAverageExercisePrice": 35.1
+  },
+  "rsu_n": null,
+  "conv_carry": null,
+  "nci": null,
+  "pref": {
+   "PreferredStockValue": 0
+  },
+  "cover_shares": [
+   [
+    "2026-02-10",
+    118017000
+   ]
+  ]
+ }
+}

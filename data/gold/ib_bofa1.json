@@ -1,0 +1,480 @@
+{
+ "case": "BOFA-1",
+ "source": {
+  "filing": "SEC SC 13E-3, Navistar, accession 0001140361-20-029101, exhibit (c)(2)",
+  "url": "https://www.sec.gov/Archives/edgar/data/808450/000114036120029101/",
+  "issuer_role": "buyer's financial adviser; code names Dawn (target) and Dusk (buyer)"
+ },
+ "images": [
+  "data/sec_navistar/raw/img/nt10016784x3_ex99c2slide3.jpg",
+  "data/sec_navistar/raw/img/nt10016784x3_ex99c2slide6.jpg",
+  "data/sec_navistar/raw/img/nt10016784x3_ex99c2slide7.jpg"
+ ],
+ "house": {
+  "layouts": [
+   "Title Only",
+   "Title Only",
+   "Title Only"
+  ],
+  "fonts": [
+   "Calibri",
+   "Calibri Light"
+  ],
+  "palette": [
+   "012169",
+   "81A1B6",
+   "857464",
+   "007749",
+   "355482",
+   "D21F3F",
+   "000000",
+   "FFFFFF"
+  ],
+  "source_pt": [
+   5.5,
+   6.5
+  ],
+  "title_pt": [
+   24,
+   32
+  ]
+ },
+ "answer": {
+  "all_of": [
+   [
+    "100.22"
+   ],
+   [
+    "7,745",
+    "7,746"
+   ]
+  ]
+ },
+ "rounding_notes": [
+  "Filed diluted shares 100.224; the stated method gives 100.225. Accepts +/-0.002.",
+  "Filed implied pension adj. EV 7,746 and DD adj. EV 7,959; summing the rounded bridge gives 7,745 and 7,959. Accepts +/-1.",
+  "Filed FY2020E multiple 47.0x; 7,745 / 165 = 46.9x. Multiples accept +/-0.1.",
+  "Filed medians use unrounded inputs in places (CV Suppliers 2022E 8.4x, EBITDA % 25.8%; all-peer revenue CAGR (7.4%); precedent mean 9.9x). Accept +/-0.1."
+ ],
+ "pages": [
+  {
+   "kind": "table",
+   "title": "Transaction Summary",
+   "strings": [
+    "Premium / (Discount) to:",
+    "Pension",
+    "Adj. EBITDA",
+    "Median of",
+    "Selected",
+    "Publicly Traded Companies",
+    "Precedent Transactions",
+    "For Reference: Additional Adjustments"
+   ],
+   "rows": [
+    {
+     "label": "Offer Price per Share",
+     "vals": [
+      "44.50"
+     ],
+     "tol": 0.005,
+     "fill": "012169",
+     "bold": true
+    },
+    {
+     "label": "One-Day Prior to Initial Offer",
+     "vals": [
+      "85"
+     ],
+     "tol": 0.5,
+     "italic": true
+    },
+    {
+     "label": "30-Day VWAP",
+     "vals": [
+      "58"
+     ],
+     "tol": 0.5,
+     "italic": true
+    },
+    {
+     "label": "52-Week High",
+     "vals": [
+      "14"
+     ],
+     "tol": 0.5,
+     "italic": true
+    },
+    {
+     "label": "Diluted Shares Outstanding",
+     "vals": [
+      "100.224"
+     ],
+     "tol": 0.0021,
+     "sup": true
+    },
+    {
+     "label": "Implied Equity Value",
+     "vals": [
+      "4,460"
+     ],
+     "tol": 0.5,
+     "bold": true
+    },
+    {
+     "label": "Industrial Financial Debt",
+     "vals": [
+      "3,532"
+     ],
+     "tol": 0.5
+    },
+    {
+     "label": "Non-Controlling Interest",
+     "vals": [
+      "220"
+     ],
+     "tol": 0.5
+    },
+    {
+     "label": "Industrial Cash and Cash Equivalents",
+     "vals": [
+      "(1,610)"
+     ],
+     "tol": 0.5
+    },
+    {
+     "label": "Financial Services Book Equity",
+     "vals": [
+      "(647)"
+     ],
+     "tol": 0.5
+    },
+    {
+     "label": "Equity Investments",
+     "vals": [
+      "(30)"
+     ],
+     "tol": 0.5
+    },
+    {
+     "label": "Pension Underfunding / OPEB Liabilities",
+     "vals": [
+      "2,013"
+     ],
+     "tol": 0.5
+    },
+    {
+     "label": "Utilization of Pension-Related Tax Benefits",
+     "vals": [
+      "(222)"
+     ],
+     "tol": 0.5,
+     "sup": true
+    },
+    {
+     "label": "Cash-Settled RSUs",
+     "vals": [
+      "8"
+     ],
+     "tol": 0.5
+    },
+    {
+     "label": "2021E Cash-Settled Grants",
+     "vals": [
+      "21"
+     ],
+     "tol": 0.5
+    },
+    {
+     "label": "Implied Pension Adj. Enterprise Value",
+     "vals": [
+      "7,746"
+     ],
+     "tol": 1.01,
+     "bold": true
+    },
+    {
+     "label": "Illustrative Present Value of U.S. NOLs",
+     "vals": [
+      "(407)"
+     ],
+     "tol": 0.5,
+     "sup": true
+    },
+    {
+     "label": "Due Diligence Findings",
+     "vals": [
+      "621"
+     ],
+     "tol": 0.5
+    },
+    {
+     "label": "Implied Due Diligence Adj. Enterprise Value",
+     "vals": [
+      "7,959"
+     ],
+     "tol": 1.01,
+     "bold": true
+    }
+   ],
+   "multiples": [
+    [
+     "Standalone",
+     [
+      [
+       "FY 2019A",
+       "719",
+       "10.8"
+      ],
+      [
+       "FY 2020E",
+       "165",
+       "47.0"
+      ],
+      [
+       "FY 2021E",
+       "448",
+       "17.3"
+      ],
+      [
+       "FY 2022E",
+       "707",
+       "11.0"
+      ]
+     ]
+    ],
+    [
+     "Management",
+     [
+      [
+       "FY 2019A",
+       "719",
+       "10.8"
+      ],
+      [
+       "FY 2020E",
+       "165",
+       "47.0"
+      ],
+      [
+       "FY 2021E",
+       "481",
+       "16.1"
+      ],
+      [
+       "FY 2022E",
+       "830",
+       "9.3"
+      ]
+     ]
+    ]
+   ],
+   "medians": {
+    "LTM": "9.7",
+    "FY 2021E": "9.0",
+    "FY 2022E": "7.7"
+   },
+   "dashed_box": "D21F3F",
+   "min_sup": 5
+  },
+  {
+   "kind": "bofa_comps",
+   "title": "Selected Publicly Traded Companies",
+   "strings": [
+    "Price as of",
+    "11/06/2020",
+    "52-Wk High",
+    "Market",
+    "Adj. Enterprise",
+    "EV / Pen. Adj. EBITDA",
+    "CAGR",
+    "Net Debt"
+   ],
+   "groups": [
+    [
+     "Truck OEMs",
+     "81A1B6"
+    ],
+    [
+     "Capital Goods",
+     "857464"
+    ],
+    [
+     "CV Suppliers",
+     "007749"
+    ]
+   ],
+   "companies": [
+    "PACCAR",
+    "Volvo",
+    "Dusk",
+    "CNH Industrial",
+    "Deere",
+    "Caterpillar",
+    "Allison",
+    "Cummins",
+    "Dawn (Consensus)",
+    "Dawn (Dusk Mgmt. Forecast)"
+   ],
+   "company_vals": {
+    "PACCAR": [
+     "9.6",
+     "8.0",
+     "-7.7",
+     "12.0",
+     "-2.2"
+    ],
+    "Volvo": [
+     "8.4",
+     "7.3",
+     "-7.2",
+     "11.3",
+     "-1.2"
+    ],
+    "Dusk": [
+     "4.6",
+     "3.5",
+     "-6.7",
+     "7.6",
+     "0.4"
+    ],
+    "CNH Industrial": [
+     "7.6",
+     "6.1",
+     "-20.2",
+     "11.1",
+     "2.3"
+    ],
+    "Deere": [
+     "16.8",
+     "14.8",
+     "-3.6",
+     "15.0",
+     "1.0"
+    ],
+    "Caterpillar": [
+     "13.3",
+     "11.6",
+     "-10.1",
+     "16.8",
+     "0.4"
+    ],
+    "Allison": [
+     "8.0",
+     "7.2",
+     "-8.7",
+     "36.2",
+     "2.9"
+    ],
+    "Cummins": [
+     "10.9",
+     "9.7",
+     "-6.0",
+     "15.5",
+     "0.4"
+    ],
+    "Dawn (Consensus)": [
+     "10.8",
+     "8.7",
+     "-13.1",
+     "6.3",
+     "5.8"
+    ],
+    "Dawn (Dusk Mgmt. Forecast)": [
+     "12.7",
+     "8.0",
+     "-13.9",
+     "5.5",
+     "11.7"
+    ]
+   },
+   "medians": {
+    "Truck OEMs": [
+     "8.4",
+     "7.3",
+     "(7.2)",
+     "(13.2)",
+     "11.3",
+     "9.2",
+     "(1.2)"
+    ],
+    "Capital Goods": [
+     "13.3",
+     "11.6",
+     "(10.1)",
+     "(13.0)",
+     "15.0",
+     "11.7",
+     "1.0"
+    ],
+    "CV Suppliers": [
+     "9.5",
+     "8.4",
+     "(7.4)",
+     "(9.4)",
+     "25.8",
+     "20.1",
+     "1.6"
+    ],
+    "All": [
+     "9.0",
+     "7.7",
+     "(7.4)",
+     "(13.1)",
+     "13.5",
+     "10.5",
+     "0.4"
+    ]
+   },
+   "median_all_fill": "355482",
+   "tol": 0.11,
+   "min_sup": 3
+  },
+  {
+   "kind": "bofa_precedents",
+   "title": "Selected Precedent Transactions",
+   "strings": [
+    "Announcement",
+    "Acquiror",
+    "Target",
+    "EV (€bn)",
+    "LTM EBITDA",
+    "Mean",
+    "Median"
+   ],
+   "deals": [
+    [
+     "Sep-2016",
+     "Volkswagen AG",
+     "Navistar (16.6% Stake)",
+     "5.6",
+     "11.9"
+    ],
+    [
+     "May-2011",
+     "Volkswagen AG",
+     "MAN SE (Majority Stake)",
+     "13.0",
+     "8.7"
+    ],
+    [
+     "Mar-2008",
+     "Volkswagen AG",
+     "Scania AB (Majority Stake)",
+     "16.8",
+     "10.6"
+    ],
+    [
+     "Oct-2006",
+     "MAN SE",
+     "Scania AB (Cancelled)",
+     "10.0",
+     "8.6"
+    ]
+   ],
+   "mean": "9.9",
+   "median": "9.7",
+   "tol": 0.11,
+   "header_fill": "012169"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "NET": {
+  "cik": 1477333,
+  "accn": "0001477333-26-000016",
+  "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm",
+  "filed": "2026-02-26",
+  "period": "2025-12-31"
+ },
+ "ALKT": {
+  "cik": 1529274,
+  "accn": "0001529274-26-000009",
+  "url": "https://www.sec.gov/Archives/edgar/data/1529274/000152927426000009/alk-20251231.htm",
+  "filed": "2026-02-26",
+  "period": "2025-12-31"
+ },
+ "PD": {
+  "cik": 1568100,
+  "accn": "0001568100-26-000012",
+  "url": "https://www.sec.gov/Archives/edgar/data/1568100/000156810026000012/pd-20260131.htm",
+  "filed": "2026-03-12",
+  "period": "2026-01-31"
+ },
+ "CMRC": {
+  "cik": 1626450,
+  "accn": "0001193125-26-085687",
+  "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526085687/bigc-20251231.htm",
+  "filed": "2026-03-02",
+  "period": "2025-12-31"
+ },
+ "BL": {
+  "cik": 1666134,
+  "accn": "0001628280-26-011915",
+  "url": "https://www.sec.gov/Archives/edgar/data/1666134/000162828026011915/bl-20251231.htm",
+  "filed": "2026-02-26",
+  "period": "2025-12-31"
+ },
+ "ADTN": {
+  "cik": 926282,
+  "accn": "0001193125-26-073878",
+  "url": "https://www.sec.gov/Archives/edgar/data/926282/000119312526073878/adtn-20251231.htm",
+  "filed": "2026-02-26",
+  "period": "2025-12-31"
+ },
+ "SMCI": {
+  "cik": 1375365,
+  "accn": "0001375365-26-000022",
+  "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm",
+  "filed": "2026-08-31",
+  "period": "2026-06-30"
+ },
+ "RBRK": {
+  "cik": 1943896,
+  "accn": "0001943896-26-000013",
+  "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000013/rbrk-20260131.htm",
+  "filed": "2026-03-19",
+  "period": "2026-01-31"
+ },
+ "BMRN": {
+  "cik": 1048477,
+  "accn": "0001048477-26-000004",
+  "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000004/bmrn-20251231.htm",
+  "filed": "2026-02-26",
+  "period": "2025-12-31"
+ },
+ "LMAT": {
+  "cik": 1158895,
+  "accn": "0001193125-26-073360",
+  "url": "https://www.sec.gov/Archives/edgar/data/1158895/000119312526073360/ck0001158895-20251231.htm",
+  "filed": "2026-02-26",
+  "period": "2025-12-31"
+ },
+ "TNDM": {
+  "cik": 1438133,
+  "accn": "0001438133-26-000010",
+  "url": "https://www.sec.gov/Archives/edgar/data/1438133/000143813326000010/tndm-20251231.htm",
+  "filed": "2026-02-19",
+  "period": "2025-12-31"
+ },
+ "TVTX": {
+  "cik": 1438533,
+  "accn": "0001438533-26-000014",
+  "url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000014/tvtx-20251231.htm",
+  "filed": "2026-02-19",
+  "period": "2025-12-31"
+ },
+ "GH": {
+  "cik": 1576280,
+  "accn": "0001576280-26-000013",
+  "url": "https://www.sec.gov/Archives/edgar/data/1576280/000157628026000013/gh-20251231.htm",
+  "filed": "2026-02-19",
+  "period": "2025-12-31"
+ },
+ "TMDX": {
+  "cik": 1756262,
+  "accn": "0001193125-26-067032",
+  "url": "https://www.sec.gov/Archives/edgar/data/1756262/000119312526067032/tmdx-20251231.htm",
+  "filed": "2026-02-24",
+  "period": "2025-12-31"
+ },
+ "HALO": {
+  "cik": 1159036,
+  "accn": "0001159036-26-000024",
+  "url": "https://www.sec.gov/Archives/edgar/data/1159036/000115903626000024/halo-20251231.htm",
+  "filed": "2026-02-17",
+  "period": "2025-12-31"
+ }
+}

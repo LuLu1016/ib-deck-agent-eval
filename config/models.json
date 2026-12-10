@@ -1,0 +1,90 @@
+{
+ "note": "IDs and prices from the OpenRouter /models endpoint on 2026-12-08. Provider default settings; no per-model tuning. Each model is pinned to its own first-party provider with no fallback (fairness: no third-party quantized hosts).",
+ "main": [
+  {
+   "label": "DeepSeek V4 Pro",
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "price_in": null,
+   "price_out": null,
+   "provider": {
+    "quantizations": [
+     "fp8",
+     "bf16"
+    ],
+    "sort": "price",
+    "allow_fallbacks": true
+   },
+   "provider_note": "DeepSeek first-party endpoint is excluded by the account's 'no training on inputs' privacy setting; use fp8/bf16 hosts only (DeepSeek's native precision is fp8), never fp4."
+  },
+  {
+   "label": "Claude Sonnet 5.5",
+   "id": "anthropic/claude-sonnet-5.5",
+   "price_in": 2.0,
+   "price_out": 10.0,
+   "provider": {
+    "order": [
+     "anthropic"
+    ],
+    "allow_fallbacks": false
+   }
+  },
+  {
+   "label": "GPT-6.2 Sol",
+   "id": "openai/gpt-6.2-sol",
+   "price_in": 2.0,
+   "price_out": 10.0,
+   "provider": {
+    "order": [
+     "openai"
+    ],
+    "allow_fallbacks": false
+   }
+  },
+  {
+   "label": "Gemini 4 Hydrogen",
+   "id": "google/gemini-4-hydrogen",
+   "price_in": 1.5,
+   "price_out": 7.5,
+   "provider": {
+    "order": [
+     "google-ai-studio"
+    ],
+    "allow_fallbacks": false
+   }
+  },
+  {
+   "label": "Qwen4 Max",
+   "id": "qwen/qwen4-max",
+   "price_in": 1.42,
+   "price_out": 4.27,
+   "provider": {
+    "order": [
+     "alibaba"
+    ],
+    "allow_fallbacks": false
+   }
+  }
+ ],
+ "cheap_extra": [
+  {
+   "label": "DeepSeek V4.1 Flash",
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "price_in": 0.02,
+   "price_out": 0.2,
+   "provider": {
+    "order": [
+     "deepseek"
+    ],
+    "allow_fallbacks": false
+   }
+  }
+ ],
+ "dry_run": [
+  {
+   "label": "Gemma 4 31B (free)",
+   "id": "google/gemma-4-31b-it:free",
+   "price_in": 0,
+   "price_out": 0
+  }
+ ]
+}

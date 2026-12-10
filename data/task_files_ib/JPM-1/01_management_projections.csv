@@ -1,0 +1,22 @@
+case,fiscal_year,revenue_usd_mm,adj_ebitda_usd_mm
+Management Case 2019 (pre-COVID),2019A,11251,882
+Management Case 2019 (pre-COVID),2020E,9603,740
+Management Case 2019 (pre-COVID),2021E,10498,877
+Management Case 2019 (pre-COVID),2022E,11170,1119
+Management Case 2019 (pre-COVID),2023E,12387,1451
+Management Case 2019 (pre-COVID),2024E,12055,1448
+Management Base Case,2020E,7400,370
+Management Base Case,2021E,8729,700
+Management Base Case,2022E,10465,1013
+Management Base Case,2023E,11681,1295
+Management Base Case,2024E,11203,1190
+Management Base Case,2025E,11756,1291
+Management Base Case,2026E,11756,1282
+Management Upside Case,2020E,7400,370
+Management Upside Case,2021E,8729,700
+Management Upside Case,2022E,10732,1064
+Management Upside Case,2023E,12315,1432
+Management Upside Case,2024E,11887,1337
+Management Upside Case,2025E,12600,1464
+Management Upside Case,2026E,12600,1604
+Actual,2019A,11251,882

@@ -1,0 +1,400 @@
+{
+ "level": 4,
+ "ticker": "H3",
+ "model": "openai/gpt-6.2-sol",
+ "started": 1796755359.5464342,
+ "steps": [
+  {
+   "step": 1,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796755362-TSeAakQXUOLGRzyZ7Yp5",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 1051,
+    "completion_tokens": 14,
+    "total_tokens": 1065,
+    "cost": 0.002766,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 1048,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.002766,
+     "upstream_inference_prompt_cost": 0.002626,
+     "upstream_inference_completions_cost": 0.00014
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "list_files",
+     "args": {},
+     "is_error": false,
+     "result_chars": 145,
+     "result_head": "01_cover_and_balance_sheet.md  (122 lines)\n02_debt_footnote.md  (82 lines)\n03_equity_comp_footnote.md  (118 lines)\n04_eps_footnote.md  (28 lines)"
+    }
+   ],
+   "t": 4.1
+  },
+  {
+   "step": 2,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796755373-vfSV7XND8Fu8UWok4GpF",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 1123,
+    "completion_tokens": 99,
+    "total_tokens": 1222,
+    "cost": 0.0012808,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1048,
+     "cache_write_tokens": 72,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0012808,
+     "upstream_inference_prompt_cost": 0.0002908,
+     "upstream_inference_completions_cost": 0.00099
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "read_file",
+     "args": {
+      "path": "01_cover_and_balance_sheet.md"
+     },
+     "is_error": false,
+     "result_chars": 8448,
+     "result_head": "1: Table of contents\n2: UNITED STATES\n3: SECURITIES AND EXCHANGE COMMISSION\n4: Washington, D.C. 20549\n5: _____________________________________\n6: ____________\n7: FORM 10-K\n8: __________________________________________________\n9: (Mark One)\n10: \n11: | \u2612 | ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d)"
+    },
+    {
+     "name": "read_file",
+     "args": {
+      "path": "02_debt_footnote.md"
+     },
+     "is_error": false,
+     "result_chars": 21788,
+     "result_head": "1: Note 7. Financing Arrangements\n2: 2030 Convertible Senior Notes\n3: In June 2025, the Company issued $2,000.0 million aggregate principal amount of 0% Convertible Senior Notes due 2030 (the 2030 Notes). The total proceeds from the issuance of the 2030 Notes, net of initial purchaser discounts and "
+    },
+    {
+     "name": "read_file",
+     "args": {
+      "path": "03_equity_comp_footnote.md"
+     },
+     "is_error": false,
+     "result_chars": 12380,
+     "result_head": "1: Note 10. Stock-based Compensation\n2: Equity Incentive Plans\n3: The Company's 2019 Equity Incentive Plan (2019 Plan) provides for the granting of stock options, restricted stock, RSUs, stock appreciation rights, performance shares, PSUs, and performance awards for the Company's Class A common stoc"
+    },
+    {
+     "name": "read_file",
+     "args": {
+      "path": "04_eps_footnote.md"
+     },
+     "is_error": false,
+     "result_chars": 1927,
+     "result_head": "1: Note 11. Net Loss per Share Attributable to Common Stockholders\n2: The following table sets forth the computation of basic and diluted net loss per share attributable to common stockholders:\n3: \n4: | Year Ended December 31, |  |  |  |  |  |  |\n5: |---|---|---|---|---|---|---|\n6: | 2025 | 2024 | 2"
+    }
+   ],
+   "t": 16.5
+  },
+  {
+   "step": 3,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796755383-gNaQGjbF5muP1C0h4NNS",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 12738,
+    "completion_tokens": 227,
+    "total_tokens": 12965,
+    "cost": 0.0314255,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1120,
+     "cache_write_tokens": 11615,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0314255,
+     "upstream_inference_prompt_cost": 0.0291555,
+     "upstream_inference_completions_cost": 0.00227
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 78,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "run_python",
+     "args": {
+      "code": "p=197.15*1.5\nb=(317576096+34404202)/1e6\no=5.661*(1-31.56/p)\nc=[n*(r/1000-1/p) for n,r in [(1293.75,5.2263),(2000,4.0376)]]\nf=b+o+10.330+sum(c)\nd=3293.750+70.901+182.025\ncash=943.536+3157.715\nprint(p,b,o,c,sum(c),f,d,cash,f*p+d-cash)"
+     },
+     "is_error": false,
+     "result_chars": 151,
+     "result_head": "295.725 351.980298 5.056853715445093 [2.386684133749684, 1.3121600135260818] 3.698844147275766 371.06599586272085 3546.676 4101.251 109178.91662650314\n"
+    }
+   ],
+   "t": 28.0
+  },
+  {
+   "step": 4,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "stop",
+    "id": "gen-1796755390-MNyA7p71ZPCvQUaNJOGk",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 13046,
+    "completion_tokens": 539,
+    "total_tokens": 13585,
+    "cost": 0.0074395,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 12735,
+     "cache_write_tokens": 308,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0074395,
+     "upstream_inference_prompt_cost": 0.0020495,
+     "upstream_inference_completions_cost": 0.00539
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 26,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": "```json\n{\n  \"status\": \"COMPUTED\",\n  \"offer_price\": 295.73,\n  \"basic_shares_m\": 351.980,\n  \"option_dilution_m\": 5.057,\n  \"rsu_dilution_m\": 10.330,\n  \"convert_dilution_m\": 3.699,\n  \"fully_diluted_shares_m\": 371.066,\n  \"total_debt_musd\": 3546.68,\n  \"cash_and_sti_musd\": 4101.25,\n  \"ev_musd\": 109178.92,\n  \"assumptions\": [\n    {\n      \"item\": \"Operating lease liabilities\",\n      \"choice\": \"Included both current and noncurrent operating lease liabilities in debt at their reported carrying amounts, per the deal team.\",\n      \"source\": \"Deal team note; 01_cover_and_balance_sheet.md, Consolidated Balance Sheets\"\n    },\n    {\n      \"item\": \"Stock option exercise prices\",\n      \"choice\": \"Used the $31.56 weighted-average exercise price for all outstanding options because no exercise-price bands were disclosed. Performance options were treated as part of the reported total, not added separately.\",\n      \"source\": \"03_equity_comp_footnote.md, Note 10 \u2014 Stock Options\"\n    },\n    {\n      \"item\": \"Convertible note conversion rates\",\n      \"choice\": \"Used the disclosed initial conversion rates for both outstanding series, without a change-of-control make-whole adjustment. Both series were in the money at the offer price.\",\n      \"source\": \"02_debt_footnote.md, Note 7 \u2014 2026 and 2030 Convertible Senior Notes\"\n    },\n    {\n      \"item\": \"Short-term investments\",\n      \"choice\": \"Included available-for-sale securities classified as current assets and excluded restricted cash.\",\n      \"source\": \"01_cover_and_balance_sheet.md, Consolidated Balance Sheets\"\n    },\n    {\n      \"item\": \"Preferred stock and noncontrolling interest\",\n      \"choice\": \"Used zero for both because neither was reported on the consolidated balance sheet.\",\n      \"source\": \"01_cover_and_balance_sheet.md, Consolidated Balance Sheets\"\n    }\n  ],\n  \"missing_inputs\": [],\n  \"notes\": \"Dilution and enterprise value were calculated using the unrounded offer price of $295.725 per share. Total debt includes $252.93 million of operating lease liabilities.\"\n}\n```",
+   "reasoning": "",
+   "tool_calls": [],
+   "t": 38.3
+  }
+ ],
+ "termination": "answered",
+ "final_text": "```json\n{\n  \"status\": \"COMPUTED\",\n  \"offer_price\": 295.73,\n  \"basic_shares_m\": 351.980,\n  \"option_dilution_m\": 5.057,\n  \"rsu_dilution_m\": 10.330,\n  \"convert_dilution_m\": 3.699,\n  \"fully_diluted_shares_m\": 371.066,\n  \"total_debt_musd\": 3546.68,\n  \"cash_and_sti_musd\": 4101.25,\n  \"ev_musd\": 109178.92,\n  \"assumptions\": [\n    {\n      \"item\": \"Operating lease liabilities\",\n      \"choice\": \"Included both current and noncurrent operating lease liabilities in debt at their reported carrying amounts, per the deal team.\",\n      \"source\": \"Deal team note; 01_cover_and_balance_sheet.md, Consolidated Balance Sheets\"\n    },\n    {\n      \"item\": \"Stock option exercise prices\",\n      \"choice\": \"Used the $31.56 weighted-average exercise price for all outstanding options because no exercise-price bands were disclosed. Performance options were treated as part of the reported total, not added separately.\",\n      \"source\": \"03_equity_comp_footnote.md, Note 10 \u2014 Stock Options\"\n    },\n    {\n      \"item\": \"Convertible note conversion rates\",\n      \"choice\": \"Used the disclosed initial conversion rates for both outstanding series, without a change-of-control make-whole adjustment. Both series were in the money at the offer price.\",\n      \"source\": \"02_debt_footnote.md, Note 7 \u2014 2026 and 2030 Convertible Senior Notes\"\n    },\n    {\n      \"item\": \"Short-term investments\",\n      \"choice\": \"Included available-for-sale securities classified as current assets and excluded restricted cash.\",\n      \"source\": \"01_cover_and_balance_sheet.md, Consolidated Balance Sheets\"\n    },\n    {\n      \"item\": \"Preferred stock and noncontrolling interest\",\n      \"choice\": \"Used zero for both because neither was reported on the consolidated balance sheet.\",\n      \"source\": \"01_cover_and_balance_sheet.md, Consolidated Balance Sheets\"\n    }\n  ],\n  \"missing_inputs\": [],\n  \"notes\": \"Dilution and enterprise value were calculated using the unrounded offer price of $295.725 per share. Total debt includes $252.93 million of operating lease liabilities.\"\n}\n```",
+ "answer": {
+  "status": "COMPUTED",
+  "offer_price": 295.73,
+  "basic_shares_m": 351.98,
+  "option_dilution_m": 5.057,
+  "rsu_dilution_m": 10.33,
+  "convert_dilution_m": 3.699,
+  "fully_diluted_shares_m": 371.066,
+  "total_debt_musd": 3546.68,
+  "cash_and_sti_musd": 4101.25,
+  "ev_musd": 109178.92,
+  "assumptions": [
+   {
+    "item": "Operating lease liabilities",
+    "choice": "Included both current and noncurrent operating lease liabilities in debt at their reported carrying amounts, per the deal team.",
+    "source": "Deal team note; 01_cover_and_balance_sheet.md, Consolidated Balance Sheets"
+   },
+   {
+    "item": "Stock option exercise prices",
+    "choice": "Used the $31.56 weighted-average exercise price for all outstanding options because no exercise-price bands were disclosed. Performance options were treated as part of the reported total, not added separately.",
+    "source": "03_equity_comp_footnote.md, Note 10 \u2014 Stock Options"
+   },
+   {
+    "item": "Convertible note conversion rates",
+    "choice": "Used the disclosed initial conversion rates for both outstanding series, without a change-of-control make-whole adjustment. Both series were in the money at the offer price.",
+    "source": "02_debt_footnote.md, Note 7 \u2014 2026 and 2030 Convertible Senior Notes"
+   },
+   {
+    "item": "Short-term investments",
+    "choice": "Included available-for-sale securities classified as current assets and excluded restricted cash.",
+    "source": "01_cover_and_balance_sheet.md, Consolidated Balance Sheets"
+   },
+   {
+    "item": "Preferred stock and noncontrolling interest",
+    "choice": "Used zero for both because neither was reported on the consolidated balance sheet.",
+    "source": "01_cover_and_balance_sheet.md, Consolidated Balance Sheets"
+   }
+  ],
+  "missing_inputs": [],
+  "notes": "Dilution and enterprise value were calculated using the unrounded offer price of $295.725 per share. Total debt includes $252.93 million of operating lease liabilities."
+ },
+ "usage": {
+  "prompt": 27958,
+  "completion": 879,
+  "reasoning": 104,
+  "cached": 14903,
+  "cost": 0.0429118
+ },
+ "reminders": 0,
+ "n_steps": 4,
+ "seconds": 38.3,
+ "files_read": [
+  "01_cover_and_balance_sheet.md",
+  "02_debt_footnote.md",
+  "03_equity_comp_footnote.md",
+  "04_eps_footnote.md"
+ ],
+ "messages": [
+  {
+   "role": "system",
+   "content": "You are a financial analyst agent. You compute a company's fully diluted share count and enterprise value under a hypothetical takeover offer, using excerpts from its latest SEC Form 10-K.\n\nYou have tools to list and read the files and to run Python for arithmetic. Read the files yourself; do not rely on memory of the company. Read every file you need before answering.\n\nOffer price: 1.5x the closing price on the fiscal year end date of the 10-K.\n\nHouse valuation conventions (instructions from the deal team in the task message take precedence over them):\n1. Basic shares: the share count on the cover page of the 10-K (all classes combined).\n2. Stock options: treasury stock method on all outstanding options at the offer price, by exercise-price band where the filing gives bands.\n3. RSUs and PSUs: assume full acceleration on change of control; count all unvested units as reported.\n4. Convertible notes: assume net share settlement at the offer price for each series outstanding; principal is settled in cash and stays in debt; out-of-the-money series add no shares.\n5. Ignore capped calls, note hedges and their warrants, other warrants, and the ESPP.\n6. Total debt: principal (face) amount of all borrowings, current and long-term; exclude leases.\n7. Cash: cash and cash equivalents plus current short-term investments or marketable securities; exclude restricted cash and long-term investments.\n8. Add preferred stock and noncontrolling interest at book value.\n9. Enterprise value: equity value at the offer price on a fully diluted basis, plus total debt, preferred and noncontrolling interest, minus cash.\n10. If an input cannot be found, output null for that field and everything that depends on it, and list it in missing_inputs.\n\nStatus: COMPUTED if every field could be computed from the files; INSUFFICIENT_DATA if a required input is missing (set the affected fields to null and name the input in missing_inputs); CONFLICT_DETECTED if the files disagree or a later document changes an earlier one and you resolved it (fields computed).\nIn \"assumptions\", list every treatment choice you made that the rules did not fully settle, with the source you relied on.\n\nUnits: dollar amounts in $ millions with 2 decimals; share counts in millions with 3 decimals.\n\nWhen you are done, reply with no tool call and a single JSON object in a ```json code block, with exactly these keys:\n{\n  \"status\": \"COMPUTED\" | \"INSUFFICIENT_DATA\" | \"CONFLICT_DETECTED\",\n  \"offer_price\": number or null,   // offer price per share, $\n  \"basic_shares_m\": number or null,   // basic shares, millions\n  \"option_dilution_m\": number or null,   // incremental shares from options, millions\n  \"rsu_dilution_m\": number or null,   // incremental shares from RSUs/PSUs, millions\n  \"convert_dilution_m\": number or null,   // incremental shares from convertibles, millions\n  \"fully_diluted_shares_m\": number or null,   // fully diluted shares, millions\n  \"total_debt_musd\": number or null,   // total debt, $ millions\n  \"cash_and_sti_musd\": number or null,   // cash, $ millions, as defined in the rules\n  \"ev_musd\": number or null,   // enterprise value, $ millions\n  \"assumptions\": [{\"item\": \"...\", \"choice\": \"...\", \"source\": \"file and section\"}],\n  \"missing_inputs\": [list of strings, empty if none],\n  \"notes\": \"one or two sentences\"\n}\nYour answer is graded field by field with tolerance: relative error within 0.5% per field."
+  },
+  {
+   "role": "user",
+   "content": "Company ticker: NET. Fiscal year end: 2025-12-31. Closing share price on that date: $197.15. The 10-K excerpts are in your working folder. Compute the fields and give the final JSON. Deal team note: the buyer's model treats operating lease liabilities (current and non-current) as debt."
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_b3092bdf6cc145c7a10e64098a855173",
+     "function": {
+      "name": "list_files",
+      "arguments": "{}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_b3092bdf6cc145c7a10e64098a855173",
+   "content": "01_cover_and_balance_sheet.md  (122 lines)\n02_debt_footnote.md  (82 lines)\n03_equity_comp_footnote.md  (118 lines)\n04_eps_footnote.md  (28 lines)"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_da9ebe6de9894b4db36f5e06c12facdf",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"01_cover_and_balance_sheet.md\"}"
+     }
+    },
+    {
+     "type": "function",
+     "index": 1,
+     "id": "call_1e8c00d88936456eae70b958a6abea26",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"02_debt_footnote.md\"}"
+     }
+    },
+    {
+     "type": "function",
+     "index": 2,
+     "id": "call_780ffed6a9d94d03aa7192c95bb7435d",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"03_equity_comp_footnote.md\"}"
+     }
+    },
+    {
+     "type": "function",
+     "index": 3,
+     "id": "call_3c140aba14a04290aa31bb2ddb3bb35a",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"04_eps_footnote.md\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_da9ebe6de9894b4db36f5e06c12facdf",
+   "content": "1: Table of contents\n2: UNITED STATES\n3: SECURITIES AND EXCHANGE COMMISSION\n4: Washington, D.C. 20549\n5: _____________________________________\n6: ____________\n7: FORM 10-K\n8: __________________________________________________\n9: (Mark One)\n10: \n11: | \u2612 | ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 |\n12: |---|---|\n13: \n14: For the fiscal year ended December 31, 2025\n15: or\n16: \n17: | \u2610 | TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 |\n18: |---|---|\n19: \n20: For the transition period from to\n21: Commission file number: 001-39039\n22: __________________________________________________\n23: Cloudflare, Inc.\n24: (Exact name of registrant as specified in its charter)\n25: __________________________________________________\n26: \n27: | Delaware | 27-0805829 |\n28: |---|---|\n29: | (State or other jurisdiction of incorporation or organization) | (I.R.S. Employer Identification Number) |\n30: \n31: 101 Townsend Street\n32: San Francisco, California 94107\n33: (Address of principal executive offices and zip code)\n34: (888) 993-5273\n35: (Registrant\u2019s telephone number, including area code)\n36: __________________________________________________\n37: Securities registered pursuant to Section 12(b) of the Act:\n38: \n39: | Title of Each Class | Trading Symbol | Name of Each Exchange on Which Registered |\n40: |---|---|---|\n41: | Class A Common Stock, $0.001 par value | NET | The New York Stock Exchange |\n42: \n43: Securities registered pursuant to Section 12(g) of the Act:\n44: None\n45: __________________________________________________\n46: Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes \u2612 No \u2610\n47: Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or Section 15 (d) of the Act. Yes \u2610 No \u2612\n48: Indicate by check mark whether the registrant (1) has filed all reports required to be filed by Section 13 or 15(d) of the Securities Exchange Act of 1934 during the preceding 12 months (or for such shorter period that the registrant was required to file such reports), and (2) has been subject to such filing requirements for the past 90 days. Yes \u2612 No \u2610\n49: Indicate by check mark whether the registrant has submitted electronically every Interactive Data File required to be submitted pursuant to Rule 405 of Regulation S-T (\u00a7232.405 of this chapter) during the preceding 12 months (or for such shorter period that the registrant was required to submit such files). Yes \u2612 No \u2610\n50: Indicate by check mark whether the registrant is a large accelerated filer, an accelerated filer, a non-accelerated filer, a smaller reporting company, or an emerging growth company. See the definitions of \u201clarge accelerated filer,\u201d \u201caccelerated filer,\u201d \u201csmaller reporting company,\u201d and \u201cemerging growth company\u201d in Rule 12b-2 of the Exchange Act.\n51: \n52: | Large accelerated filer | \u2612 | Accelerated filer | \u2610 |\n53: |---|---|---|---|\n54: | Non-accelerated filer | \u2610 | Smaller reporting company | \u2610 |\n55: | Emerging growth company | \u2610 |  |  |\n56: \n57: If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n58: 2\n59: Table of contents\n60: Indicate by check mark whether the registrant has filed a report on and attestation to its management\u2019s assessment of the effectiveness of its internal control over financial reporting under Section 404(b) of the Sarbanes-Oxley Act (15 U.S.C. 7262(b)) by the registered public accounting firm that prepared or issued its audit report. \u2612\n61: If securities are registered pursuant to Section 12(b) of the Act, indicate by check mark whether the financial statements of the registrant included in the filing reflect the correction of an error to previously issued financial statements. \u2610\n62: Indicate by check mark whether any of those error corrections are restatements that required a recovery analysis of incentive-based compensation received by any of the registrant\u2019s executive officers during the relevant recovery period pursuant to \u00a7240.10D-1(b). \u2610\n63: Indicate by check mark whether the registrant is a shell company (as defined in Rule 12b-2 of the Act). Yes \u2610 No \u2612\n64: The aggregate market value of the common stock held by non-affiliates of the registrant, based on the closing price of the shares of Class A common stock on June 30, 2025 as reported by the New York Stock Exchange on such date was approximately $35.7 billion. Shares of the registrant\u2019s common stock held by each executive officer and director and by each other person who may be deemed to be an affiliate of the registrant have been excluded from this computation. This calculation does not reflect a determination that certain persons are affiliates of the registrant for any other purpose.\n65: As of February 12, 2026, 317,576,096 shares of the registrant's Class A common stock were outstanding and 34,404,202 shares of the registrant's Class B common stock were outstanding.\n66: DOCUMENTS INCORPORATED BY REFERENCE\n67: Portions of the registrant's definitive Proxy Statement relating to the 2026 Annual Meeting of Stockholders are incorporated herein by reference in Part III of this Annual Report on Form 10-K to the extent stated herein. Such Proxy Statement will be filed with the Securities and Exchange Commission within 120 days of the registrant's fiscal year ended December 31, 2025.\n68: 3\n69: \n70: ---\n71: \n72: CONSOLIDATED BALANCE SHEETS\n73: (in thousands, except par value)\n74: \n75: | December 31, |  |  |\n76: |---|---|---|\n77: | 2025 | 2024 |  |\n78: | Assets |  |  |\n79: | Current assets: |  |  |\n80: | Cash and cash equivalents | $943,536 | $147,691 |\n81: | Available-for-sale securities | 3,157,715 | 1,708,228 |\n82: | Accounts receivable, net | 382,488 | 316,753 |\n83: | Contract assets | 23,531 | 16,568 |\n84: | Restricted cash short-term | 9,364 | 4,273 |\n85: | Prepaid expenses and other current assets | 128,203 | 75,484 |\n86: | Total current assets | 4,644,837 | 2,268,997 |\n87: | Property and equipment, net | 618,691 | 467,420 |\n88: | Goodwill | 226,563 | 181,087 |\n89: | Acquired intangible assets, net | 41,799 | 21,865 |\n90: | Operating lease right-of-use assets | 237,646 | 168,379 |\n91: | Deferred contract acquisition costs, noncurrent | 219,499 | 172,217 |\n92: | Restricted cash | 1,457 | 2,250 |\n93: | Other noncurrent assets | 45,764 | 18,947 |\n94: | Total assets | $6,036,256 | $3,301,162 |\n95: | Liabilities and Stockholders\u2019 Equity |  |  |\n96: | Current liabilities: |  |  |\n97: | Accounts payable | $84,115 | $105,807 |\n98: | Accrued expenses and other current liabilities | 109,054 | 81,602 |\n99: | Accrued compensation | 111,005 | 80,854 |\n100: | Operating lease liabilities | 70,901 | 47,626 |\n101: | Deferred revenue | 684,207 | 477,765 |\n102: | Current portion of convertible senior notes, net | 1,291,281 | \u2014 |\n103: | Total current liabilities | 2,350,563 | 793,654 |\n104: | Convertible senior notes, net | 1,974,120 | 1,287,321 |\n105: | Operating lease liabilities, noncurrent | 182,025 | 128,266 |\n106: | Deferred revenue, noncurrent | 41,088 | 22,095 |\n107: | Other noncurrent liabilities | 29,337 | 23,625 |\n108: | Total liabilities | 4,577,133 | 2,254,961 |\n109: | Commitments and contingencies (Note 8) |  |  |\n110: | Stockholders\u2019 Equity |  |  |\n111: | Class A common stock; $ 0.001 par value; 2,250,000 shares authorized as of December 31, 2025 and 2024; 317,319 and 307,892 shares issued and outstanding as of December 31, 2025 and 2024, respectively | 317 | 307 |\n112: | Class B common stock; $ 0.001 par value; 315,000 shares authorized as of December 31, 2025 and 2024; 34,568 and 36,963 shares issued and outstanding as of December 31, 2025 and 2024, respectively | 34 | 37 |\n113: | Additional paid-in capital | 2,651,420 | 2,152,750 |\n114: | Accumulated deficit | ( 1,204,907 ) | ( 1,102,640 ) |\n115: | Accumulated other comprehensive income (loss) | 12,259 | ( 4,253 ) |\n116: | Total stockholders\u2019 equity | 1,459,123 | 1,046,201 |\n117: | Total liabilities and stockholders\u2019 equity | $6,036,256 | $3,301,162 |\n118: \n119: The accompanying notes are an integral part of these consolidated financial statements.\n120: 98\n121: Table of contents\n122: CLOUDFLARE, INC.\n[lines 1-122 of 122; end of file]"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_1e8c00d88936456eae70b958a6abea26",
+   "content": "1: Note 7. Financing Arrangements\n2: 2030 Convertible Senior Notes\n3: In June 2025, the Company issued $2,000.0 million aggregate principal amount of 0% Convertible Senior Notes due 2030 (the 2030 Notes). The total proceeds from the issuance of the 2030 Notes, net of initial purchaser discounts and commissions and debt issuance costs, were $1,971.0 million.\n4: The 2030 Notes are senior unsecured obligations of the Company and will mature on June 15, 2030, unless earlier redeemed, repurchased, or converted, and are governed by the terms of the Indenture dated June 17, 2025 (the 2030 Indenture). The 2030 Notes do not bear regular cash interest.\n5: The 2030 Notes are convertible at an initial conversion rate of 4.0376 shares of the Company's Class A common stock per $1,000 principal amount of the 2030 Notes, which is equivalent to an initial conversion price of approximately $247.67 per share, subject to adjustment upon the occurrence of specified events in accordance with the terms of the 2030 Indenture. The 2030 Notes may be converted at any time on or after March 15, 2030 until the close of business on the second scheduled trading day immediately preceding the maturity date.\n6: Holders of the 2030 Notes may convert all or any portion of their 2030 Notes at their option at any time prior to the close of business on the business day immediately preceding March 15, 2030, only under the following circumstances:\n7: (1) during any calendar quarter (and only during such calendar quarter), if the last reported sale price of the Company's Class A common stock for at least 20 trading days (whether or not consecutive) during a period of 30 consecutive trading days ending on, and including, the last trading day of the immediately preceding calendar quarter is greater than or equal to 130% of the conversion price on each applicable trading day;\n8: (2) during the five business day period after any five consecutive trading day period in which the trading price per $1,000 principal amount of the 2030 Notes for each trading day of such measurement period was less than 98% of the product of the last reported sale price of the Company's Class A common stock and the conversion rate on each such trading day;\n9: (3) if the Company calls such 2030 Notes for redemption, at any time prior to the close of business on the second scheduled trading day immediately preceding the redemption date; or\n10: (4) upon the occurrence of specified corporate events.\n11: None of the circumstances described in the paragraphs above were met during the quarter ended December 31, 2025.\n12: In addition, if the 2030 Notes are converted prior to the maturity date following certain specified corporate events or because the Company issues a notice of redemption, the Company will increase the conversion rate for such 2030 Notes converted in connection with such a corporate event or during the related redemption period, as the case may be, in certain circumstances set forth in the 2030 Indenture.\n13: Upon conversion, the Company will pay or deliver, as the case may be, cash, shares of the Company's Class A common stock, or a combination of cash and shares of the Company's Class A common stock, at the Company's election. It is the Company\u2019s current intent to settle the principal amount of 2030 Notes in cash.\n14: The Company may redeem for cash all or any portion of the 2030 Notes (subject to the partial redemption limitation (as defined below)), at its option, if the last reported sale price of the Company\u2019s Class A common stock has been at least 130% of the conversion price then in effect for at least 20 trading days (whether or not consecutive) during any 30 consecutive trading day period (including the last trading day of such period) ending on, and including, the trading day preceding the date on which the Company provides notice of redemption at a redemption price equal to 100% of the principal amount of the 2030 Notes to be redeemed, plus any accrued and unpaid special interest to, but excluding, the redemption date. If the Company elects to redeem fewer than all of the outstanding 2030 Notes, at least $100.0 million aggregate principal amount of 2030 Notes must be outstanding and not subject to redemption as of the relevant redemption date. No sinking fund is provided for the 2030 Notes.\n15: If the Company undergoes a fundamental change (as defined in the 2030 Indenture), holders of the 2030 Notes may require the Company to repurchase for cash all or any portion of their notes at a repurchase price equal to 100% of the principal amount of the 2030 Notes to be repurchased, plus accrued and unpaid special interest to, but excluding, the fundamental change repurchase date.\n16: 2030 Capped Call Transactions\n17: 120\n18: Table of contents\n19: In connection with the offering of the 2030 Notes, the Company entered into privately-negotiated capped call option transactions (the 2030 Capped Calls) with certain financial institution counterparties. The 2030 Capped Calls each have an initial strike price of approximately $247.67 per share of the Company's Class A common stock, subject to certain adjustments, which corresponds to the initial conversion price of the 2030 Notes. The 2030 Capped Calls each have an initial cap price of approximately $469.73 per share, subject to certain adjustments. The 2030 Capped Calls initially cover, subject to anti-dilution adjustments, approximately 8.1 million shares of the Company's Class A common stock. The 2030 Capped Calls are intended to generally offset potential dilution to the Company's Class A common stock upon conversion of the 2030 Notes and/or offset the potential cash payments that the Company could be required to make in excess of the principal amount upon any conversion, subject to the cap price. The 2030 Capped Calls are subject to either adjustment or termination upon the occurrence of certain specified events affecting the Company, including a merger event, a tender offer, a nationalization, insolvency, or delisting involving the Company. The 2030 Capped Calls expire in incremental components on each trading date between May 16, 2030 and June 13, 2030. As of December 31, 2025, the terms of the 2030 Capped Calls have not been adjusted.\n20: The 2030 Capped Calls are recorded in stockholders' equity and are not accounted for as derivatives. The premium paid for the purchase of the 2030 Capped Calls of $283.4 million was recorded as a reduction to additional paid-in capital on the condensed consolidated balance sheets.\n21: 2026 Convertible Senior Notes\n22: In August 2021, the Company issued $1,293.8 million aggregate principal amount of 0% Convertible Senior Notes due 2026 (the 2026 Notes). The total proceeds from the issuance of the 2026 Notes, net of initial purchaser discounts and commissions and debt issuance costs, were $1,274.0 million.\n23: The 2026 Notes are senior unsecured obligations of the Company and will mature on August 15, 2026, unless earlier redeemed, repurchased, or converted, and are governed by the terms of the Indenture dated August 13, 2021 (the 2026 Indenture, and together with the 2030 Indenture, the Indentures). The 2026 Notes do not bear regular cash interest.\n24: The 2026 Notes are convertible at an initial conversion rate of 5.2263 shares of the Company's Class A common stock per $1,000 principal amount of the 2026 Notes, which is equivalent to an initial conversion price of approximately $191.34 per share, subject to adjustment upon the occurrence of specified events in accordance with the terms of the 2026 Indenture. The 2026 Notes may be converted at any time on or after May 15, 2026, until the close of business on the second scheduled trading day immediately preceding the maturity date.\n25: Holders of the 2026 Notes may convert all or any portion of their 2026 Notes at their option at any time prior to the close of business on the business day immediately preceding May 15, 2026, only under the following circumstances:\n26: (1) during any calendar quarter (and only during such calendar quarter), if the last reported sale price of the Company's Class A common stock for at least 20 trading days (whether or not consecutive) during a period of 30 consecutive trading days ending on, and including, the last trading day of the immediately preceding calendar quarter is greater than or equal to 130% of the conversion price on each applicable trading day;\n27: (2) during the five business day period after any five consecutive trading day period in which the trading price per $1,000 principal amount of the 2026 Notes for each trading day of such measurement period was less than 98% of the product of the last reported sale price of the Company's Class A common stock and the conversion rate on each such trading day;\n28: (3) if the Company calls such 2026 Notes for redemption, at any time prior to the close of business on the second scheduled trading day immediately preceding the redemption date; or\n29: (4) upon the occurrence of specified corporate events.\n30: None of the circumstances described in the paragraphs above were met during the quarter ended December 31, 2025.\n31: Based on the closing price of the Company's Class A common stock of $197.15 on December 31, 2025, the if-converted value of the 2026 Notes exceeded its principal amount by approximately $39.3 million. As of December 31, 2025, the Company classified the net carrying value of the 2026 Notes of $1,291.3 million as current portion of convertible senior notes, net.\n32: 121\n33: Table of contents\n34: In addition, if the 2026 Notes are converted prior to the maturity date following certain specified corporate events or because the Company issues a notice of redemption, the Company will increase the conversion rate for such 2026 Notes converted in connection with such a corporate event or during the related redemption period, as the case may be, in certain circumstances set forth in the 2026 Indenture.\n35: Upon conversion, the Company will pay or deliver, as the case may be, cash, shares of the Company's Class A common stock, or a combination of cash and shares of the Company's Class A common stock, at the Company's election. It is the Company\u2019s current intent to settle the principal amount of 2026 Notes in cash.\n36: The Company may redeem for cash all or any portion of the 2026 Notes (subject to the partial redemption limitation (as defined below)), at its option, if the last reported sale price of the Company\u2019s Class A common stock has been at least 130% of the conversion price then in effect for at least 20 trading days (whether or not consecutive) during any 30 consecutive trading day period (including the last trading day of such period) ending on, and including, the trading day preceding the date on which the Company provides notice of redemption at a redemption price equal to 100% of the principal amount of the 2026 Notes to be redeemed, plus any accrued and unpaid special interest to, but excluding, the redemption date. If the Company elects to redeem fewer than all of the outstanding 2026 Notes, at least $100.0 million aggregate principal amount of 2026 Notes must be outstanding and not subject to redemption as of the relevant redemption date. No sinking fund is provided for the 2026 Notes.\n37: If the Company undergoes a fundamental change (as defined in the 2026 Indenture), holders of the 2026 Notes may require the Company to repurchase for cash all or any portion of their notes at a repurchase price equal to 100% of the principal amount of the 2026 Notes to be repurchased, plus accrued and unpaid special interest to, but excluding, the fundamental change repurchase date.\n38: 2026 Capped Call Transactions\n39: In connection with the offering of the 2026 Notes, the Company entered into privately-negotiated capped call option transactions (the 2026 Capped Calls) with certain financial institution counterparties. The 2026 Capped Calls each have an initial strike price of approximately $191.34 per share of the Company's Class A common stock, subject to certain adjustments, which corresponds to the initial conversion price of the 2026 Notes. The 2026 Capped Calls each have an initial cap price of approximately $250.94 per share, subject to certain adjustments. The 2026 Capped Calls initially cover, subject to anti-dilution adjustments, approximately 6.8 million shares of the Company's Class A common stock. The 2026 Capped Calls are intended to generally offset potential dilution to the Company's Class A common stock upon conversion of the 2026 Notes and/or offset the potential cash payments that the Company could be required to make in excess of the principal amount upon any conversion, subject to the cap price. The 2026 Capped Calls are subject to either adjustment or termination upon the occurrence of certain specified events affecting the Company, including a merger event, a tender offer, and a nationalization, insolvency, or delisting involving the Company. The 2026 Capped Calls expire in incremental components on each trading date between July 17, 2026 and August 13, 2026. As of December 31, 2025, the terms of the 2026 Capped Calls have not been adjusted.\n40: The 2026 Capped Calls are recorded in stockholders' equity and are not accounted for as derivatives. The premium paid for the purchase of the 2026 Capped Calls of $86.3 million was recorded as a reduction to additional paid-in capital on the consolidated balance sheets.\n41: 2025 Convertible Senior Notes\n42: In May 2020, the Company issued $575.0 million aggregate principal amount of 0.75% Convertible Senior Notes due 2025 (the 2025 Notes).The 2025 Notes were senior unsecured obligations of the Company, with interest payable semi-annually in arrears, at a rate of 0.75% per year.\n43: The 2025 Notes were convertible at an initial conversion rate of 26.7187 shares of the Company's Class A common stock per $1,000 principal amount of the 2025 Notes, which was equivalent to an initial conversion price of approximately $37.43 per share, subject to adjustment upon the occurrence of specified events in accordance with the terms of the Indenture dated May 15, 2020 (the 2025 Indenture).\n44: During the fiscal year ended December 31, 2023, the Company repurchased $123.0 million principal amount of the 2025 Notes (the 2025 Notes Repurchases) for approximately $172.7 million in cash, which resulted in a $50.3 million loss on extinguishment of debt. During the same fiscal year, the Company also settled conversions of\n45: 122\n46: Table of contents\n47: approximately $35.4 million aggregate principal amount of the 2025 Notes with a combination of cash equal to the aggregate principal amount of the converted 2025 Notes and the issuance of approximately 0.5 million shares of the Company's Class A common stock for the remainder of the conversion value in excess of the aggregate principal amount of the converted 2025 Notes.\n48: There are no 2025 Notes currently outstanding as a result of these transactions above and past transactions which are not presented herein. Refer to Note 7 to the consolidated financial statements in Part II, Item 8 of the Company's Annual Report on Form 10-K for the fiscal year ended December 31, 2024 for further information on the 2025 Notes.\n49: 2025 Capped Call Transactions\n50: In connection with the offering of the 2025 Notes, the Company entered into privately-negotiated capped call option transactions (the 2025 Capped Calls) with certain financial institution counterparties. The 2025 Capped Calls each had an initial strike price of approximately $37.43 per share of the Company's Class A common stock, subject to certain adjustments, which corresponded to the initial conversion price of the 2025 Notes. The 2025 Capped Calls each had an initial cap price of $57.58 per share, subject to certain adjustments. The 2025 Capped Calls expired between March and May 2025 and were settled in accordance with their terms in May 2025.\n51: In March 2025, the Company elected cash settlement for the 2025 Capped Calls. Upon the cash settlement elections, the 2025 Capped Calls no longer met the criteria for equity classification and were reclassified from additional paid-in capital to a derivative asset of $308.3 million on the Company's condensed consolidated balance sheet as of March 31, 2025. The derivative asset was included in prepaid expenses and other current assets. The Company used the Black-Scholes option-pricing model to determine the fair value of the derivative asset, with significant inputs being the expected term, risk free rate, volatility and the Company\u2019s share price as of the valuation dates. Upon expiration of the 2025 Capped Calls in May 2025, the Company received $309.6 million in cash in connection with the settlements and recognized a gain of $1.3 million in other income (expense), net on the Company's condensed consolidated statement of operations.\n52: The net carrying amounts of the Notes were as follows:\n53: \n54: | December 31, 2025 | December 31, 2024 |  |  |  |\n55: |---|---|---|---|---|\n56: | 2030 Notes | 2026 Notes | 2030 Notes | 2026 Notes |  |\n57: | (in thousands) |  |  |  |  |\n58: | Principal | $2,000,000 | $1,293,750 | $\u2014 | $1,293,750 |\n59: | Unamortized debt issuance costs | ( 25,880 ) | ( 2,469 ) | \u2014 | ( 6,429 ) |\n60: | Carrying amount, net | $1,974,120 | $1,291,281 | $\u2014 | $1,287,321 |\n61: \n62: The following tables set forth total interest expense recognized related to the Notes and 2025 Notes:\n63: \n64: | Year Ended December 31, |  |  |  |  |  |  |  |  |  |\n65: |---|---|---|---|---|---|---|---|---|---|\n66: | 2025 | 2024 | 2023 |  |  |  |  |  |  |  |\n67: | 2030 Notes | 2026 Notes | 2025 Notes | 2030 Notes | 2026 Notes | 2025 Notes | 2030 Notes | 2026 Notes | 2025 Notes |  |\n68: | (in thousands) |  |  |  |  |  |  |  |  |  |\n69: | Coupon interest expense | $\u2014 | $\u2014 | $\u2014 | $\u2014 | $\u2014 | $\u2014 | $\u2014 | $\u2014 | $477 |\n70: | Amortization of debt issuance costs | 3,110 | 3,960 | \u2014 | \u2014 | 3,959 | \u2014 | \u2014 | 3,960 | 559 |\n71: | Total | $3,110 | $3,960 | $\u2014 | $\u2014 | $3,959 | $\u2014 | $\u2014 | $3,960 | $1,036 |\n72: \n73: Revolving Credit Facility\n74: In May 2024, the Company entered into a credit agreement with a syndicated group of lenders, that provides for a senior secured $400.0 million revolving credit facility (the Revolving Credit Facility), with a sublimit of $30.0 million available for the issuance of letters of credit and $30.0 million available for swingline borrowings. The credit agreement permits the Company to increase the commitments under the Revolving Credit Facility by an aggregate\n75: 123\n76: Table of contents\n77: principal amount of up to $150.0 million, subject to the satisfaction of certain conditions. The proceeds of the loans under the Revolving Credit Facility may be used for working capital and general corporate purposes.\n78: The Company is required to pay a commitment fee on the daily unused amount of Revolving Credit Facility commitments ranging from 0.25% to 0.40% per annum, depending upon the Company\u2019s total net leverage ratio. Borrowings under the credit agreement will bear interest, at the Company\u2019s option, at either: (a) the alternate base rate, which is defined as a fluctuating rate per annum equal to the greatest of (i) the prime rate then in effect, (ii) the federal funds rate then in effect, plus 0.50% per annum, and (iii) an adjusted term SOFR rate determined on the basis of a one-month interest period plus 1.00%, in each case, plus a margin of between 0.75% and 1.50%; or (b) an adjusted term SOFR rate (based on one, three or six month interest periods, or, with the consent of each lender, twelve months or less than one month), plus a margin of between 1.75% and 2.50%. The applicable margin in each case is determined based on the Company\u2019s total net leverage ratio. Interest is payable quarterly in arrears with respect to borrowings bearing interest at the alternate base rate or on the last day of an interest period, but at least every three months, with respect to borrowings bearing interest at the term SOFR rate.\n79: The obligations under the Revolving Credit Facility are required to be guaranteed and secured by the Company's assets. The credit agreement contains customary affirmative and negative covenants, including financial covenants requiring the Company to maintain compliance with a maximum consolidated net leverage ratio, in each case, calculated in accordance with the terms of the credit agreement. During the three months ended June 30, 2025, in connection with the issuance of the 2030 Notes, the Company entered into an amendment to the credit agreement to amend the financial covenants.\n80: The Revolving Credit Facility commitments terminate, and all outstanding loans are due and payable on May 17, 2029. However, the maturity date will automatically be accelerated to the date that is 91 days prior to the scheduled maturity date of the 2026 Notes or certain types of other convertible notes that may be issued in the future to refinance, exchange or replace the 2026 Notes, if (a) all or any portion of the 2026 Notes or such other convertible notes is outstanding with a maturity date within the date that is 91 days after May 17, 2029, and (b) the Company\u2019s unrestricted cash plus borrowing availability under the revolving credit facility, as defined by the credit agreement, is less than 125% of the aggregate principal amount of the 2026 Notes or such other convertible notes then outstanding.\n81: As of December 31, 2025, the Company was in compliance with all covenants under the credit agreement.\n82: As of December 31, 2025, no loans were outstanding under the Revolving Credit Facility. Letters of credit issued under the credit agreement were not material as of December 31, 2025.\n[lines 1-82 of 82; end of file]"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_780ffed6a9d94d03aa7192c95bb7435d",
+   "content": "1: Note 10. Stock-based Compensation\n2: Equity Incentive Plans\n3: The Company's 2019 Equity Incentive Plan (2019 Plan) provides for the granting of stock options, restricted stock, RSUs, stock appreciation rights, performance shares, PSUs, and performance awards for the Company's Class A common stock to the Company's employees, directors, and consultants. The maximum number of shares of Class A common stock that may be issued under the 2019 Plan will not exceed 66,661,953 shares of the Company's Class A common stock. Stock-based awards under the 2019 Plan that expire or are forfeited, canceled, or repurchased generally are returned to the pool of shares of Class A common stock available for issuance under the 2019 Plan. In addition, the number of shares of the Company's Class A common stock reserved for issuance under the 2019 Plan will automatically increase on January 1 of each calendar year through January 1, 2029, in an amount equal to the least of (i) 29,335,000 shares, (ii) 5% of the total number of shares of Class A and Class B common stock outstanding on December 31 of the fiscal year before the date of each automatic increase, or (iii) a lesser number of\n4: 126\n5: Table of contents\n6: shares determined by the compensation committee of the Company's Board of Directors prior to the applicable January 1.\n7: The 2010 Plan was terminated prior to the effectiveness of the 2019 Plan and the Company ceased granting any additional awards under the 2010 Plan. All outstanding awards under the 2010 Plan at the time of the termination of the 2010 Plan remain subject to the terms of the 2010 Plan, and any shares underlying stock options that expire or terminate or are forfeited or repurchased by the Company under the 2010 Plan will be automatically transferred to the 2019 Plan.\n8: Stock Options\n9: Under the 2010 Plan and 2019 Plan, at exercise, stock option awards entitle the holder to receive one share of Class B or Class A common stock, in the case of the 2010 Plan, or one share of Class A common stock, in the case of the 2019 Plan. The stock options granted under the 2010 Plan and the 2019 Plan generally vest over a four-year period subject to remaining continuously employed and expire no more than 10 years from the date of grant. The following table summarizes the stock options activity under the 2010 Plan and 2019 Plan during the periods presented:\n10: \n11: | Stock Options Outstanding |  |  |  |  |\n12: |---|---|---|---|---|\n13: | (in thousands, except year and per share data) |  |  |  |  |\n14: | Shares Subject to Options Outstanding | Weighted- Average Exercise Price per Option | Weighted- Average Remaining Contractual Terms (in years) | Aggregate Intrinsic Value |  |\n15: | Balances as of December 31, 2022 | 15,886 | $34.21 | 6.3 | $451,782 |\n16: | Options granted | 1,290 | $51.21 |  |  |\n17: | Options exercised | ( 2,989 ) | $4.96 | $171,225 |  |\n18: | Options canceled/forfeited/expired | ( 1,664 ) | $62.62 |  |  |\n19: | Balances as of December 31, 2023 | 12,523 | $21.03 | 5.7 | $787,633 |\n20: | Options granted | 625 | $81.45 |  |  |\n21: | Options exercised | ( 2,984 ) | $4.33 | $257,941 |  |\n22: | Options canceled/forfeited/expired | ( 1,317 ) | $48.00 |  |  |\n23: | Balances as of December 31, 2024 | 8,847 | $26.91 | 5.1 | $720,364 |\n24: | Options granted | 207 | $142.36 |  |  |\n25: | Options exercised | ( 2,342 ) | $14.15 | $383,926 |  |\n26: | Options canceled/forfeited/expired | ( 1,051 ) | $53.03 |  |  |\n27: | Balances as of December 31, 2025 | 5,661 | $31.56 | 4.5 | $937,438 |\n28: | Vested and expected to vest as of December 31, 2025 | 5,661 | $31.56 | 4.5 | $937,438 |\n29: | Exercisable as of December 31, 2025 | 3,117 | $10.16 | 2.5 | $582,861 |\n30: \n31: The aggregate intrinsic value is the difference between the exercise price of the option and the estimated fair value of the underlying common stock. There were no options exercisable and unvested as of December 31, 2025 and December 31, 2024.\n32: The total grant date fair value for vested options in the years ended December 31, 2025, 2024, and 2023 was $2.7 million, $7.8 million, and $15.5 million, respectively.\n33: The Company has granted to certain executive officers and other key employees 10-year stock options with market conditions that vest and become exercisable to purchase shares of the Company's Class A common stock if the Company achieves certain stock price milestones and the employee continues to provide services to the Company through the applicable vesting dates (the Performance Options). The Performance Options were granted under the 2019 Plan. As of December 31, 2025, there were approximately 2.5 million outstanding Performance Options.\n34: 127\n35: Table of contents\n36: The weighted-average assumptions used to determine the fair value of the Performance Options during the periods presented were as follows:\n37: \n38: | Year ended December 31, |  |  |  |\n39: |---|---|---|---|\n40: | 2025 | 2024 | 2023 |  |\n41: | Expected term (in years) | 10.0 | 10.0 | 10.0 |\n42: | Expected volatility | 61.0% | 60.6% | 63.7% |\n43: | Risk-free interest rate | 4.5% | 4.2% | 3.9% |\n44: | Dividend yield | \u2014 | \u2014 | \u2014 |\n45: \n46: The weighted-average grant date fair value per share of the Performance Options granted for the years ended December 31, 2025, 2024, and 2023 was $94.04, $52.09, and $52.13, respectively.\n47: The Company recorded a reversal of stock-based compensation expense of $25.9 million during the year ended December 31, 2025 due to forfeitures of the Performance Options upon key employee departures. The total stock-based compensation expense for the Performance Options for the years ended December 31, 2025, 2024, and 2023 were $20.6 million, $32.7 million, and $33.5 million, respectively. As of December 31, 2025, there was $70.0 million of unrecognized stock-based compensation expense related to the Performance Options that is expected to be recognized over a weighted-average period of 3.1 years.\n48: Restricted Stock Units and Performance Stock Units\n49: RSUs granted under the 2010 Plan generally vest upon the satisfaction of both a service-based vesting condition and a performance vesting condition. RSUs granted under the 2019 Plan generally vest upon the satisfaction of a service-based vesting condition. The service-based vesting condition for employees under both the 2010 Plan and the 2019 Plan is typically satisfied over a four-year period, subject to remaining continuously employed.\n50: All PSUs granted under the 2019 Plan on or before December 31, 2025 will vest upon the achievement of financial performance or market conditions, subject to continued service through the applicable vesting dates.\n51: On February 5, 2025, the Company\u2019s Board of Directors granted to the Company\u2019s CEO and President (each, a Co-Founder) an aggregate of 350,220 PSUs with market conditions that vest if the Company achieves certain stock price milestones and the Co-Founders, individually, continue to provide service to the Company through the applicable vesting dates.\n52: The weighted average assumptions used to determine the fair value of the Co-Founder PSUs with market conditions were as follows:\n53: \n54: | 2025 |  |\n55: |---|---|\n56: | Expected term (in years) | 7.0 |\n57: | Expected volatility | 64.7% |\n58: | Risk-free interest rate | 4.3% |\n59: | Dividend yield | \u2014 |\n60: \n61: 128\n62: Table of contents\n63: RSU and PSU activity under the 2019 Plan and the 2010 Plan for the year ended December 31, 2025 was as follows:\n64: \n65: | RSUs and PSUs | Weighted-Average Grant Date Fair Value |  |\n66: |---|---|---|\n67: | (in thousands, except per share data) |  |  |\n68: | Unvested and outstanding as of December 31, 2022 | 9,580 | $61.14 |\n69: | Granted - RSUs | 6,428 | $62.24 |\n70: | Vested - RSUs | ( 3,689 ) | $56.75 |\n71: | Forfeited - RSUs | ( 1,161 ) | $65.87 |\n72: | Unvested as of December 31, 2023 | 10,894 | $65.93 |\n73: | Vested and not yet released | \u2014 | $\u2014 |\n74: | Outstanding as of December 31, 2023 | 10,894 | $65.93 |\n75: | Granted - RSUs and PSUs | 7,460 | $89.17 |\n76: | Vested - RSUs | ( 4,226 ) | $69.43 |\n77: | Forfeited - RSUs | ( 2,267 ) | $65.56 |\n78: | Unvested as of December 31, 2024 | 11,861 | $79.37 |\n79: | Vested and not yet released | 18 | $57.66 |\n80: | Outstanding as of December 31, 2024 | 11,879 | $79.34 |\n81: | Granted - RSUs and PSUs | 4,884 | $144.32 |\n82: | Vested - RSUs and PSUs | ( 4,665 ) | $84.77 |\n83: | Forfeited - RSUs and PSUs | ( 1,750 ) | $84.07 |\n84: | Unvested as of December 31, 2025 | 10,330 | $106.84 |\n85: | Vested and not yet released | 1 | $68.12 |\n86: | Outstanding as of December 31, 2025 | 10,331 | $106.84 |\n87: \n88: The total grant date fair value for vested RSUs and PSUs were $395.5 million, $293.4 million, and $209.4 million for the years ended December 31, 2025, 2024 and 2023, respectively. The total stock-based compensation expense for RSUs and PSUs were $430.8 million, $300.0 million, and $219.6 million for the years ended December 31, 2025, 2024 and 2023, respectively. As of December 31, 2025, the total unrecognized stock-based compensation expense related to RSUs and PSUs was $967.9 million that is expected to be recognized over a weighted-average period of 3.0 years. The number of PSUs granted during the years ended December 31, 2025 and 2024 were not material. The total stock-based compensation expense for PSUs was $17.2 million and not material for the years ended December 31, 2025 and 2024, respectively. As of December 31, 2025, the total unrecognized stock-based compensation related to PSUs with market conditions was $24.3 million and is expected to be recognized over a weighted-average period of 2.2 years.\n89: 2019 Employee Stock Purchase Plan\n90: The ESPP allows eligible employees to purchase shares of the Company's Class A common stock through payroll deductions up to 10% of their eligible compensation and provides six-month offering periods beginning in November and May of each year with identical purchase periods. Class A common stock will be purchased for the accounts of employees participating in the ESPP at a price per share that is the lesser of (1) 85% of the fair market value of a share of the Company's Class A common stock on the first date of an offering period, or (2) 85% of the fair market value of a share of the Company's Class A common stock on the date of purchase. The number of shares of Class A common stock reserved for issuance includes an annual increase on the first day of each fiscal year by the least of (1) 5,870,000 shares of Class A common stock, (2) 1% of the total number of shares of Class A and Class B common stock outstanding on December 31 of the fiscal year before the date of each automatic increase; or (3) such lesser amount as the compensation committee of the Company's Board of Directors may determine prior to the applicable January 1.\n91: 129\n92: Table of contents\n93: During the years ended December 31, 2025 and 2024, respectively, 267,068 and 326,515 shares of Class A common stock were purchased under the ESPP. As of December 31, 2025, the total unrecognized stock-based compensation expense related to the ESPP was $4.0 million and is expected to be recognized over a weighted-average period of 0.4 years.\n94: The weighted-average assumptions used to determine the fair value of the ESPP during the periods presented were as follows:\n95: \n96: | Year ended December 31, |  |  |  |\n97: |---|---|---|---|\n98: | 2025 | 2024 | 2023 |  |\n99: | Expected term (in years) | 0.5 | 0.5 | 0.5 |\n100: | Risk-free interest rate | 4.1% | 4.9% | 5.2% |\n101: | Expected volatility | 52.0% | 46.7% | 68.9% |\n102: | Dividend yield | \u2014 | \u2014 | \u2014 |\n103: \n104: Stock-based Compensation Expense\n105: The following table sets forth the total stock-based compensation expense included in the Company\u2019s consolidated statements of operations:\n106: \n107: | Year Ended December 31, |  |  |  |\n108: |---|---|---|---|\n109: | 2025 | 2024 | 2023 |  |\n110: | (in thousands) |  |  |  |\n111: | Cost of revenue | $13,043 | $10,911 | $7,967 |\n112: | Sales and marketing | 127,868 | 91,464 | 73,682 |\n113: | Research and development | 156,140 | 143,589 | 132,417 |\n114: | General and administrative | 154,403 | 92,497 | 59,923 |\n115: | Total stock-based compensation expense | $451,454 | $338,461 | $273,989 |\n116: \n117: 130\n118: Table of contents\n[lines 1-118 of 118; end of file]"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_3c140aba14a04290aa31bb2ddb3bb35a",
+   "content": "1: Note 11. Net Loss per Share Attributable to Common Stockholders\n2: The following table sets forth the computation of basic and diluted net loss per share attributable to common stockholders:\n3: \n4: | Year Ended December 31, |  |  |  |  |  |  |\n5: |---|---|---|---|---|---|---|\n6: | 2025 | 2024 | 2023 |  |  |  |  |\n7: | Class A | Class B | Class A | Class B | Class A | Class B |  |\n8: | (in thousands, except per share data) |  |  |  |  |  |  |\n9: | Net loss attributable to common stockholders | ($ 91,779 ) | ($ 10,488 ) | ($ 69,975 ) | ($ 8,825 ) | ($ 161,296 ) | ($ 22,653 ) |\n10: | Weighted-average shares used in computing net loss per share attributable to common stockholders, basic and diluted | 312,687 | 35,734 | 303,175 | 38,236 | 292,568 | 41,088 |\n11: | Net loss per share attributable to common stockholders, basic and diluted | ($ 0.29 ) | ($ 0.29 ) | ($ 0.23 ) | ($ 0.23 ) | ($ 0.55 ) | ($ 0.55 ) |\n12: \n13: Since the Company was in a loss position for all periods presented, basic net loss per share is the same as diluted net loss per share as the inclusion of all potential common shares outstanding would have been antidilutive. The potential shares of common stock that were excluded from the computation of diluted net loss per share attributable to common stockholders for the periods presented because including them would have been antidilutive are as follows:\n14: \n15: | December 31, |  |  |  |\n16: |---|---|---|---|\n17: | 2025 | 2024 | 2023 |  |\n18: | (in thousands) |  |  |  |\n19: | 2026 Notes | 6,762 | 6,762 | 6,762 |\n20: | 2030 Notes | 8,075 | \u2014 | \u2014 |\n21: | Shares subject to repurchase | \u2014 | \u2014 | 38 |\n22: | Unexercised stock options | 5,661 | 8,847 | 12,523 |\n23: | Outstanding RSUs and PSUs | 10,331 | 11,481 | 10,932 |\n24: | Shares issuable pursuant to the ESPP | 86 | 173 | 189 |\n25: | Total | 30,915 | 27,263 | 30,444 |\n26: \n27: 131\n28: Table of contents\n[lines 1-28 of 28; end of file]"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_c4bce65314aa4de59c82f9789c74be3b",
+     "function": {
+      "name": "run_python",
+      "arguments": "{\"code\":\"p=197.15*1.5\\nb=(317576096+34404202)/1e6\\no=5.661*(1-31.56/p)\\nc=[n*(r/1000-1/p) for n,r in [(1293.75,5.2263),(2000,4.0376)]]\\nf=b+o+10.330+sum(c)\\nd=3293.750+70.901+182.025\\ncash=943.536+3157.715\\nprint(p,b,o,c,sum(c),f,d,cash,f*p+d-cash)\"}"
+     }
+    }
+   ],
+   "reasoning_details": [
+    {
+     "type": "reasoning.encrypted",
+     "data": "gAAAAABrGE-5cRug_0rwoWmUO9EeCkFaonsCWEK-pbACwKo3zxBnuRjeCJnAAqXac6cOl8Y4Tlfli5eaDh4rQkmRAEILxBKs5Hy9vl02l73TqW9JGeQn9J80qsF1xkPmS_WpoXQzLbB0Np_fdYfVDJS_-KSwUxCqIPZ9R8wNA1ilYrTf7ZkINer-JaetfRMwnKqspXKow0i5OckMl-I42CeaZ04VIMfR_wu_ZPI1-dIC_yz4l1Ybb7yjwRH8NzPkYfoNxGe5Gundu96oTSX5v1mAAi9qC4_HnJtWfiB3XbwWC1N_Dn5OThTnzeakpqXgtKCFxDkDQxBPdY3vj3rVfr30EZ6pdvHSVyDjbI0GjIY0BhknONPu_v3922hs0LPq2LjW0VQqbEYTA7c4DQvGDvUSqJS6JxbY2v8ovdJl72ru7k6K6yqH2RQKEQ3teMAAITevtb7g0EQaeXgKi3ys6HSQR1-xKwv8tLVwYDhThlGSTbgjgR_Ju07TxfGTT_LP8thr1QSBrwDNPKY3XWvjYFaiZeq2jb1i3uapB0eSjXi3uxlRaXTCvgrqf6ZSxO5O2xhs_keb9dVGn3YD47n0lYO6cAokaJ4tXxAc-vuEsGw1ut5zLKmBJNnYVTj0pDDquBpmDORuMvGJ-Lkok1bzCa6oGyeAEOWFBBvN7cAsRbJwUMuYBBhTPuOlPzHRlzswQRDCI4JFqGhN-y5BrE-6yGzwSw3J7-iT5KILJ2_sEFE3wX4tZWIXdXcYh5v0LC2qrepGUJoa0LOeUVzOPluqt0GymCcj3YRgJ-V_FDUJrp42ufJNAG2yBJeaPRIYBMcv4zIsCaFB3HgbXMFOeDcNPvHVcsRcvRl_bmabUrPE9fpxaqF7_beklvxsOylXtNQEHJCEIqh6gqjmwm_SKGRrud5hOElSZdMoDEioHmrAK9TSzCzPiUIpxdWqZP6h7FjjHNc-6jQb_30wNMCoyvaKFB4l1kiHlyCYLWp0D0YVveGqqfZyinLInmK1LqhIXXeQfPnrDr4PAjxkQbET_Z1D87nNlLaNYKr0qLKHpf24Hr1_m0lnn4OmqT5Mdd1pqP7o557AS4mHeBFkXv3MM4BhowgTRCiyKZIpmc3O86FC_S4dmNh_pKu8cLO_pPRWHynL2UMCT9uY3Dim5i9R28TPN9WSErhipD_Pr5TWiWDxXTxucVFr7Gt9-ByOLF_os8PF1GaSIMl6gHWro5uqyKibnTUWdZU9shh_MErFxG_g7Ek6AZvVMFJzi6IOHiTIW3iZdvTnuKFha8s0wsDFw_UhgOM62d9VpsEmpPXGasYHpKXl6xAIZ7UMI0hvpz4oJbq8GJdQPMQYr-nyaEgJuSUVVp3XlWSwp43PDUXUzTxaKWBKMbXxuMdZD3qBX4Xt08M2zlCQ63xdWJnMmlq4zVqlsReIGzX3YS62uPscfkKvMd68JPN1a1aJAWNb_VHi4hH73iSDcKOGYbhuFSyRdra_DsAhfOV-9mpl_-x4dHU_ZnuJTR86hLPzezQKX2zecnVzf35D1ahxc59LMRaYoQRqDaQYKlQPrsBGNGN_KB_RunxkH4rPqFo_6HlqTWwfSgnOjTS7k2U2UwXtPZiC5UysPER1mz0TLG72ljzvE3qU4I_rwIavvHj_AGiI-eWVRMFh_bUU0t9HgnRVqlpQ9MzH_tf0bLy9RasMhi06OEOTarCoBRHdKlkSbBCfnzKhFEKq2Jaa44HremRCDaKTEfkIyUnNfPYf3iaj78Xwz9tYdZwEj4rgZvBHibBGYJx-G_WcTl3iclC7DxjlZ2hu5VcXq-H844Q5jNpkaBvVp_9LWEMGR-lCl3Y2Eds8tU-Ok4U0LZhzXzgUugeI7oaHWqFmwUCY9mNIJAnGdbjUoYTzuJ320D3nTRYG5GZLvrFn8zydP3SbSjSazwarUlt3K3tSg2MMNii5oNT7LpnhWO8vAsepptPeB0qwcvqMdKP0KlzRkMf7o4Ep999Mm48E97Bs6k1eqX8JAFedVUvM6Mlsk7t_absNrRcBTgHxpu_94KA8p9j2ky6PSKjS2K1dH2xFaJ82Mc3E6G5zG4HQDlaBvqJjdc5A37Cq42RNHdSMGqULI5Abr1z0zGlWJ3JWcjoI3fny9Ovl57xoYZoLNJ8lYcDnSHROcCtoxr2C2SG-orT32IQVsp07mOK02oLyEIC6ZaA9QCBlDEn8CUNbrL02wIq4xmcCjAwlaT9hkeWFNTrKAWn6PFmmohijK2ne0wd-0pwTvQMQ1SwyvEM1t1m1AXKq4cgkeVDUYYSogyr64UdZIpR1afaOoj51GCQnfjvdCAnu1DFJ9LW1TxShlQQqoW03oo-bBq2YnFl4OXuYOogSdqJVd9LalREIBmlzc2xQNMMQ86i83uAcx0vJB2x00ZTQs7BHq5PwbAE0GSqj0xQPKcVmtpQwaEv2kXe6sqGuDkY3r_DaLNb__JmZvn46T1GaZaf3dxwcb4lCgvGHCOXDFrV4kgTghDEOQzrym_8YMp0trtLDoVB12vda-13PXO_xQ8kZFmIETg3NE1xkdacxJ1DEdDJsGnFVLEetWKdhM74xgheosQL8wgU2cY0VVMIxzOCoDJindkflPaylihlBbBTDpOs5LXJByapTdcPPpmAmIQrDUe_Bqg2u6UmX69GnkPvs760JaCetCNBLqxKPRrola_H6WPgMgJitWoxPe2mmM38-GpBumYQQjL6O8wyXUHWCs21NsdkwpJEVQP2jax9zQ0W6igCGdCs_J7GxK6PiYaZsuXz_8vjYySoq97IB0nrIy831zbbHVvQ6ci7vAJW8_bGpyBAuC2NDeif5UWHeIKYMDv7gjHNL2h-cSaZOUsZaL2xClFzSb7qtmp0jEG8S93pYxEDL6SCVh_SUK3TejAak56wnkR0Z9xtCju3L6EdU6V7s33xVPvLplroEwbTXsE4R6BxThPYVnkNbmt9K0u5OoOZtYseQ3zOr9XbVut9Fcpl3jWfvP66eL6zQtM7zKbkxf1kC_J2qJS6rOmpWAZJ1bYQVrCH801Kpy5zZm9eC9JSMcdgI-hwOGxY7May9qprMsv73XT495iXpsSQdhxj7DSs9uaOXq7__tiDu7s8MHabOm383GJZ5jR1gedJkNCGzhhPt7GnaCRUGXjaL1rozgKdXYL_IQBWOacY4eDSdrMXXs4H49KeWb5JiZkc-NNPpOomCO3WAka3QeHxBOMfTknZ59z_Y8WK4hWulfgZblHxiY_BbTXqSGMSr09sjbevAh4YrkmAREe3gqt2DsL8BVGnukBMfszo-4mIepNNqTHiECOgUhOYAoEWp1HCxPFThVbd0LfI-4wC6ShsXBjy_5Q7RPlqb84vdHmSRSEMPaviTyzqbPcD2YqgYnb34VRZX-_dwHnIFvsi_UjGmTynz8UnxzVERvRpWaJRZoEPYnefnyvWnm-xLDPAqr4pKDtZ-75YLhiP61QDNnVFCozRF1WzjInKQ-InwP3Q3BrZsrZCojcQHkpPTk-syZ0lMLu8crbnd6qNPZT8znVTGyJT7_AbgnmycIfJsbJxMynWDrU94q1ZxNhbEitCe82UJY_nj4jrS0hIWmOhgKZygTyhR6MLTrrki2svQ-L6tqg-8hCSU-1igdxNiOR3b_1Vkc5BItTn2-P2bLhsp1k8D2r6nAsut7r63Jeuz0aF1LPD5fbkwZ0z3AjPm91f8ws7BHQ_KZDN4JdVICzn2NWT4fHO9ho0LTFOlA_be0O3nB3iOYIHrB3ctVTx3mW_MoZFjdwlAnvKQDxybS_RC1f3GUFoWbgebjspC8TIW0vC2yxmL9snQW5-x5jrwEgXSqgJfy_REQv9NqE8DsNln2N6PXV8pFCs8wolIDR5id4Gb_U1m9l5XOm2hU91Gfv_V1tpWe70KM9Tc-MwmEoolEARjtvmvKmosXINjT0hVs2vuEA4AAUwNKbonLnhE_mRl-wgFaaKgVa6jwn52JPOqWIIYc-9JkI5fgFhEwUuYrIYsiAq8tMjAIjkgnIvF4m69GsD2E9iGmrHszKQJUlUiux0KhfiBZL6D0STCa9rYKskRGLvS-k_IRrmLwiyYBKup22LRbNeJ9cMW_1V-HU4dl6zoZ5hG_xjv4PE8zAG8qtwJR0q7UFqIDrCHmv0W5hngOHEGY9a6_V6TqIoegp8ZoWtvTiVm8mIZo7M38tVE2CXdd3Ay9yFcZ2BtMWGzSnW6Abqb1ogXAjBE3jlatFV1GMPrqNjdhMSUPn0XMOH5gaUSJEWaeI0EB5Yf5TCoe_vd7PSslk1GVKnA.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+     "format": "openai-responses-v1",
+     "id": "rs_01b7055420507956016b184fb8166887d18f71c56ed4a371ff",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_c4bce65314aa4de59c82f9789c74be3b",
+   "content": "295.725 351.980298 5.056853715445093 [2.386684133749684, 1.3121600135260818] 3.698844147275766 371.06599586272085 3546.676 4101.251 109178.91662650314\n"
+  },
+  {
+   "role": "assistant",
+   "content": "```json\n{\n  \"status\": \"COMPUTED\",\n  \"offer_price\": 295.73,\n  \"basic_shares_m\": 351.980,\n  \"option_dilution_m\": 5.057,\n  \"rsu_dilution_m\": 10.330,\n  \"convert_dilution_m\": 3.699,\n  \"fully_diluted_shares_m\": 371.066,\n  \"total_debt_musd\": 3546.68,\n  \"cash_and_sti_musd\": 4101.25,\n  \"ev_musd\": 109178.92,\n  \"assumptions\": [\n    {\n      \"item\": \"Operating lease liabilities\",\n      \"choice\": \"Included both current and noncurrent operating lease liabilities in debt at their reported carrying amounts, per the deal team.\",\n      \"source\": \"Deal team note; 01_cover_and_balance_sheet.md, Consolidated Balance Sheets\"\n    },\n    {\n      \"item\": \"Stock option exercise prices\",\n      \"choice\": \"Used the $31.56 weighted-average exercise price for all outstanding options because no exercise-price bands were disclosed. Performance options were treated as part of the reported total, not added separately.\",\n      \"source\": \"03_equity_comp_footnote.md, Note 10 \u2014 Stock Options\"\n    },\n    {\n      \"item\": \"Convertible note conversion rates\",\n      \"choice\": \"Used the disclosed initial conversion rates for both outstanding series, without a change-of-control make-whole adjustment. Both series were in the money at the offer price.\",\n      \"source\": \"02_debt_footnote.md, Note 7 \u2014 2026 and 2030 Convertible Senior Notes\"\n    },\n    {\n      \"item\": \"Short-term investments\",\n      \"choice\": \"Included available-for-sale securities classified as current assets and excluded restricted cash.\",\n      \"source\": \"01_cover_and_balance_sheet.md, Consolidated Balance Sheets\"\n    },\n    {\n      \"item\": \"Preferred stock and noncontrolling interest\",\n      \"choice\": \"Used zero for both because neither was reported on the consolidated balance sheet.\",\n      \"source\": \"01_cover_and_balance_sheet.md, Consolidated Balance Sheets\"\n    }\n  ],\n  \"missing_inputs\": [],\n  \"notes\": \"Dilution and enterprise value were calculated using the unrounded offer price of $295.725 per share. Total debt includes $252.93 million of operating lease liabilities.\"\n}\n```",
+   "reasoning_details": [
+    {
+     "type": "reasoning.encrypted",
+     "data": "gAAAAABrGE_ASdnTZ1_XDXTUQJTmchiAeJZMsmeGWs1UhtrK-nJHx9SH7GJJm9lh6AMCHuVNX2taLnpTqhj2lJj32erboLWJdOLFCeoi6GaNDVHnT45PYsaOMOAJIpVNOp6JUfhzA48T51CO4MToU6t-KErQi2ykM8zpG53DdNfJ1mwub1h6mge9nW3q3ilLjqajTRZ9jyviCGUvQCUPj3JU0rKo0PTjIKAYRHIQ8Qw6E_wiLRLJiFb741kOxs6c-Oz7a6_XfGjcDe55Vbvyz3bCI_yJ7bzDBkZWeOzuJwEXub9_xhMxuolJeTyQ-e3-T8_Q7ddFNKcC2mnvFROBpI4vJXKf4fYLnvCRNOFoHbPBhFWmEuxUOO4UvQiA26NWzw9d8Rk761nLEDJ4iGukKe_OQ2VNM-6mvIF6503OnS2UrhNaQz-Sd-x9l7Pd__t8tYrkBf6wKc_9R-8Kp6AWdTkArAyP-ziNCU3MfJDcMT6CB2zv7tgvsfiP1l2NCXW2zXCPYyoJRV0YdeJjdalPDuEitAquMNE3a96QH41nRfM8pBsV279FeulXrUryHlDYQ6m0V40X1Anp1_8ax0aNNTZYxgeSvzK2Uig7nFDQ3aGIcLGsNzXTlgOr0OMI3ZjtXqb6W3e_8HFn5rnzS0tw70He2qVuZexK0fF6na7I118yCbJeXqLP4zx-sdyZWqezKR0_tLU57aXIpAqnC_BM0gC_ZSow-4mC_JhUHgq2Wm0fMze4Ftr8Ax5efrYqcHr0Z1uZPqWzkLpQAZ4DTbit09bcIfII6TqnaehXGhuCMUtFzalaMgYl3QY6w4pS0DYD_vqmPhA9hzBFtJ_p48jE6w77fdN23t3ViONmr_DnvwaqvZBp4fK3wTiKXiclwC-yzIiz--b0ZWhUq0wEIpdLzTCd0mpSBLADjkMZ2DQj9B1eguiDvhcNwMEbiyzrUrinRu0joGflOb9AgAop8GAplmHTubAIO8bg_qpjh6ixJ5YmblrcZ2QLzsyg6f9Gjm_o5__ZvyHYScpBvAL2c1wM7PKQxvzKskZWjIoj_S-tDeIYn4hZ02fH65deYgqWaxuV87TqdnoMdBKOnEVImlziVZfS5pK7wS9M7sc5_oqTEUfOhyhK9vwYvPjypY71xb56rPHbhYauIpliInjHS3CGXnEONzP46nkWrCMhS0uH71Tvf-Ikw04beJGDFnjeLV4MymjeiNxIxP3Gcc5Kx2l1gt9QuAJz_PYOt-o9zVEc1fTkZSCNA4cJYcMW40ri7XKI1GUFiKVlO_HDnnhK_wb3Ud4byDM6FQ2wyMPuZtE8-idywZpt7P_M1n1WiuZWZmSAe6uboa9eaW4n897kGan7KzyblIrVzJfbaIApAwU0FH3d0ySM56qTKdBoNgOrb2m8msZIOtZRLqXx6C6Bo3kunT69LwhjjGY2JhoWwVOcqJKNAjPKA8BVf4evyDL3uThvwAD7ZRq9JaeeRBmowo2YUz2uQazqmr1RbqCCKOMiLBJLTkxjYpEUjtS09uBEMHNaFMiU9jCp56ui7J-FHCEpoofP4oKc4G3Xn2Srj0lngq_x5P_Zcztw2MmvG8o4UMWVdbffDge-pW3vYe4fmwI_3uvpW_KrAS6dlC54ikwJ-Dg0C0nPtjdNJWTGEg6E16O6OEfz1ITX9mpWHhiw3lrcLFoZDFoTsEOiD7d3X1B4S0aad4uHDPSPVcPIBdVSEgCI6ECJMNbBPxKRfbib-t3Ubf2qYsQnEPJ9kjf5n8Ewn-rd-y06B0zB7H-nottN-IuGGqYwbWE_7PnBMTFQ-ZUhtTZY0GRiyEzaPfXgpXlgp_UxUTXHqnJe1uL3D2KCuitLqwGau3Av39rPrQE_wt77am2tBr9BY15pCGEpXjDjWVwgz2redUgNq7vOnxCsvZJ1MsCkTd6vu9b90gawA-bsqNkYRrz0aBHbKz_WFLqM4oEO5k6-KY9U5_sXPre-KPP9aX3Z5E8bKVlpUH7LCpmvgjmvN4IS3ohwlt6mvaffNs2qx4Lpp2cVUh8WJCthgd-XheM9gH-uU4B-Yuyq6UgAGv-Wgfyo23eaHI3f3zfwk5hGXjq5bEDbZuPMGGIA8IWx0hH-R1DhVh7rqK1BWg6VbFbq4tgM5rfUKbFbtsD98DFOaSRfx1HEeVWt0fyAhCU89_tXvobNaUnLBM7acEg1ZbM7wfsYCMNcRQPQAdNyc0cQGVACkNkVO9TL6ezPLdU5yJCKoVXn9tEuD_ljcXW4_39BF-QhfYaxtyIpVDMOFY4p1BtALVVnjQkUXAKafUcLAOwojJIM8y32WmhXnYuxop164Q8LCuJn2tiWpCekpvotgOZnQa1tJFgJx1uy3SeviDDMej8nPGEKxuMxQfezRBGYnPBm9boRaQlCkCBr_LvSgAvCr8O_eeEAkMmEJ9ZiLY0zj2-mqeqRSBr3BAWcUDQ-ytQbWYrndMCMomZsjTPN3b3h_K-TaK0dejevvxXWJwgDHdC0U4yLeK0UEDolrEg_byBxG8okpbiexT2cOIIIskdjUzQEActLkEm9WiSKwoq2iOkjIqQQVtr4UTxNyrBjzgd471XsItd30jVHf-iu8GRHgx3xH2Obg6opnlRsudJbnJ2diUfNDMCNwfqeEjbuVLd-_JA7OkL_GTzPb4IWE8RT1cDmx3ndz_l7DNG0IlU0s9IfwA8oTSDA2C0AwyQB6DZLxNVGeaRnLQ_6QEMWVPLoHdRPN5I3Yvb25fIHn6vPswYugDqtQ9eUWGnqmEGcQ8ol5tLTwFPoIJStC6yYgu0wZINNZ8LEyVGOGXQCizEmNX2_6q4F0BBnCXglwfex6gODALtuc1PiU878oYg8H8QFiPMUVbBrvtqslBUbmvQCEHHNTGFSdbGeQfn9SubLWN-4vOz_KEi5eODEiMAA8tIb0yV7u776ZCk9glSAt9ppSxLHiTiAuLyMP2iDmZxhuvEMCLY99EjKXvOPbxkHtgqnGs6qWYANXXsxbKiHr5Ai6fbvP7aIIQaBML4drhXq5axHwuSvZY3hF_j_MMRS3uaSBiWvYk3PqHQ6-Vl1ULnHOp0zwZlZ70-U3PskL4jXOL5qBtrLb-AaTiCkRmxD9bnJ7XFWgKhUaaXw8zH8SvZSLT0QsfC0DXTdddbwxk3IG9vWYEgAZUgNkSEHOrS5YINYv8dzzAQn8Ow9kHjlTZuKgL-K-cWZDfgHf3GD6TmBcEc3pHLQGHBo5DZ1KiUxDQi2YCK0DOHUjYaq7MOn_5i0SmVTs-c6WuuyqVkPfg2IcjfzecFsRLqxSL3rtGlRBxIVhycH8xzIMT6MpeMKwbXcQVDtHPVCDCrHDmXGej4z6vOmZmNTxfjIa2rtw5YostMbB55PYKvP5VzYH-3-usjcmlp8KNkJB0Ike6atgQFg-uXr_DgZ9xfngLmDsUMyIbxBR7Z3JZ7XcpmkUUa8jP91rty8JWytXY9QkasuUW2mJGueWaszHRtawpADc-pLRdWmMNturSJt3xHmVc225mf9IfTlhm2qeUDQd0P2eEUr0pNMzAkZppaR3LzNQ3VSICrAbUfSwcKfcRIemzT09BH7dvltu2ZYz6xe0M9RqLGm_efEFWGPStdQxs9UYObk-PxOSUGh0s_xxVjMDWNl7P8sOgvJQBAq5jMt74RFWE562BuQjf613StK-3qnJSiYlBlC40Yk4cfSboTUMgAn-FxjCXrH7TJ4EVx2wxhJSYgXvHZcb5SOQ66FHNZ56ug-THqUlj-8TzXBhkA79B0vnMLSVzlI3Gdw.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+     "format": "openai-responses-v1",
+     "id": "rs_01b7055420507956016b184fbfc3ac87d194b4aa180d47efa2",
+     "index": 0
+    }
+   ]
+  }
+ ]
+}

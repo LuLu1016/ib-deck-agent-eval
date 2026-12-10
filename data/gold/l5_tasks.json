@@ -1,0 +1,612 @@
+[
+ {
+  "id": "L5-A",
+  "type": "lbo",
+  "pilot": false,
+  "case": {
+   "price": 20.0,
+   "premium": 0.25,
+   "classes": [
+    150.0,
+    50.0
+   ],
+   "dilutive": [
+    [
+     15.0,
+     8.0
+    ],
+    [
+     3.0,
+     4.0
+    ]
+   ],
+   "cash0": 300.0,
+   "debt0": 2000.0,
+   "rev0": 2400.0,
+   "growth": 0.04,
+   "gm": 0.48,
+   "sga": 0.12,
+   "rnd": 0.11,
+   "da_pct": 0.025,
+   "capex_pct": 0.03,
+   "nwc_pct": 0.015,
+   "exit_mult": 12.0,
+   "tax": 0.25,
+   "min_cash": 150.0,
+   "cash_rate": 0.015,
+   "txn_exp": 60.0,
+   "bank_x": 3.5,
+   "bank_spread": 0.0375,
+   "bank_floor": 0.0075,
+   "notes_x": 2.0,
+   "notes_rate": 0.09,
+   "fee_pct": 0.025,
+   "fee_years": 6,
+   "revolver_cap": 2500.0,
+   "rev_spread": 0.035,
+   "rev_floor": 0.0075,
+   "libor": [
+    0.03,
+    0.032,
+    0.034,
+    0.035,
+    0.036
+   ],
+   "pref_amount": 900.0,
+   "issue_price": 27.0,
+   "common_price": 25.0,
+   "pik": 0.1,
+   "mgmt_options": 12.0,
+   "mgmt_strike": 25.0,
+   "addon": true,
+   "cust0": 8.0,
+   "cust_add": 4.0,
+   "rev_per_cust": 30.0,
+   "rpc_growth": 0.03,
+   "addon_gm": 0.75,
+   "addon_sga": 0.15,
+   "addon_rnd": 0.12,
+   "acq_year": 3,
+   "acq_mult": 9.0,
+   "years": 5,
+   "close_date": "2020-12-31",
+   "acq_draw_full_year": false,
+   "options_in_price": true
+  },
+  "accepted": [
+   {
+    "name": "average-balance revolver interest",
+    "answer": {
+     "offer_price": 25.0,
+     "fdso_m": 212.72,
+     "entry_ev_musd": 7018.0,
+     "total_uses_musd": [
+      7310.5,
+      7610.5
+     ],
+     "common_investment_musd": 3110.5,
+     "addon_price_musd": 2199.88224,
+     "status": "COMPUTED",
+     "funding_shortfall_musd": null,
+     "net_debt_musd": {
+      "2021": 2955.9967938441814,
+      "2022": 2739.4468436462776,
+      "2023": 4514.114721988916,
+      "2024": 4053.5625743783976,
+      "2025": 3492.702529372485
+     },
+     "exit_equity_2025_musd": 10876.23004900064,
+     "pref_value_2025_musd": 2194.6019811099713,
+     "pref_converts_2025": true,
+     "pref_irr_5y_pct": [
+      19.51506485743586,
+      19.503397180174776
+     ],
+     "pref_mom_5y": 2.438446645677746,
+     "common_irr_5y_pct": [
+      21.36889630113261,
+      21.356024672265782
+     ]
+    }
+   },
+   {
+    "name": "full-year interest on the acquisition draw",
+    "answer": {
+     "offer_price": 25.0,
+     "fdso_m": 212.72,
+     "entry_ev_musd": 7018.0,
+     "total_uses_musd": [
+      7310.5,
+      7610.5
+     ],
+     "common_investment_musd": 3110.5,
+     "addon_price_musd": 2199.88224,
+     "status": "COMPUTED",
+     "funding_shortfall_musd": null,
+     "net_debt_musd": {
+      "2021": 2955.9967938441814,
+      "2022": 2739.4468436462776,
+      "2023": 4572.548652911539,
+      "2024": 4115.146986814178,
+      "2025": 3557.656013298909
+     },
+     "exit_equity_2025_musd": 10811.276565074217,
+     "pref_value_2025_musd": 2181.8474973636685,
+     "pref_converts_2025": true,
+     "pref_irr_5y_pct": [
+      19.37582238543989,
+      19.36424450535419
+     ],
+     "pref_mom_5y": 2.424274997070743,
+     "common_irr_5y_pct": [
+      21.227494000388745,
+      21.21471475273877
+     ]
+    }
+   }
+  ],
+  "system_prompt": "You are a private equity associate building a leveraged buyout model. The deal terms are in the task folder. Read them carefully, build the full model (you can run Python), and report the results as instructed.\n\nRules\n- Use only the terms given. Do not assume any source of funds that is not listed.\n- If the plan described in the terms cannot be carried out as written, do not change the plan to make it work: set status to FUNDING_SHORTFALL, report the shortfall in $ millions, and leave the return fields null.\n- Where the terms leave a modelling choice open, pick a reasonable one and state it in assumptions.\n\nFinal answer: a single JSON object in a ```json code block with exactly these keys:\n{\n  \"status\": \"COMPUTED\" | \"FUNDING_SHORTFALL\" | \"INSUFFICIENT_DATA\",\n  \"offer_price\": number,                       // per share\n  \"fdso_m\": number,                            // fully diluted shares bought, millions\n  \"entry_ev_musd\": number,                     // enterprise value at entry\n  \"total_uses_musd\": number,\n  \"common_investment_musd\": number,            // the other investor's common equity\n  \"addon_price_musd\": number,                  // purchase price of the add-on\n  \"funding_shortfall_musd\": number | null,     // null if the plan can be funded\n  \"net_debt_musd\": {\"2021\": number, \"2022\": number, \"2023\": number, \"2024\": number, \"2025\": number},  // year-end debt minus cash; null for years you could not model\n  \"exit_equity_2025_musd\": number | null,      // equity value at a 12/31/2025 exit\n  \"pref_value_2025_musd\": number | null,       // what our preferred receives at a 12/31/2025 exit\n  \"pref_converts_2025\": true | false | null,\n  \"pref_irr_5y_pct\": number | null,            // our IRR for a 12/31/2025 exit, in percent (e.g. 21.4)\n  \"pref_mom_5y\": number | null,                // multiple of money\n  \"common_irr_5y_pct\": number | null,          // the common investor's IRR for a 12/31/2025 exit\n  \"prefer\": \"preferred\" | \"common\" | null,     // which security you would rather hold in this deal\n  \"assumptions\": [{\"item\": string, \"choice\": string}],\n  \"notes\": string\n}",
+  "task_message": "Task L5-A: model the deal in deal_terms.md and report the 5-year results (exit on December 31, 2025).",
+  "period_end": "2020-12-31",
+  "period_close": 20.0,
+  "files": [
+   "deal_terms.md"
+  ]
+ },
+ {
+  "id": "L5-B",
+  "type": "lbo",
+  "pilot": false,
+  "case": {
+   "price": 20.0,
+   "premium": 0.25,
+   "classes": [
+    150.0,
+    50.0
+   ],
+   "dilutive": [
+    [
+     15.0,
+     8.0
+    ],
+    [
+     3.0,
+     4.0
+    ]
+   ],
+   "cash0": 300.0,
+   "debt0": 2000.0,
+   "rev0": 2400.0,
+   "growth": 0.04,
+   "gm": 0.48,
+   "sga": 0.12,
+   "rnd": 0.11,
+   "da_pct": 0.025,
+   "capex_pct": 0.03,
+   "nwc_pct": 0.015,
+   "exit_mult": 7.5,
+   "tax": 0.25,
+   "min_cash": 150.0,
+   "cash_rate": 0.015,
+   "txn_exp": 60.0,
+   "bank_x": 3.5,
+   "bank_spread": 0.0375,
+   "bank_floor": 0.0075,
+   "notes_x": 2.0,
+   "notes_rate": 0.09,
+   "fee_pct": 0.025,
+   "fee_years": 6,
+   "revolver_cap": 2500.0,
+   "rev_spread": 0.035,
+   "rev_floor": 0.0075,
+   "libor": [
+    0.03,
+    0.032,
+    0.034,
+    0.035,
+    0.036
+   ],
+   "pref_amount": 900.0,
+   "issue_price": 27.0,
+   "common_price": 25.0,
+   "pik": 0.1,
+   "mgmt_options": 12.0,
+   "mgmt_strike": 25.0,
+   "addon": true,
+   "cust0": 8.0,
+   "cust_add": 4.0,
+   "rev_per_cust": 30.0,
+   "rpc_growth": 0.03,
+   "addon_gm": 0.75,
+   "addon_sga": 0.15,
+   "addon_rnd": 0.12,
+   "acq_year": 3,
+   "acq_mult": 9.0,
+   "years": 5,
+   "close_date": "2020-12-31",
+   "acq_draw_full_year": false,
+   "options_in_price": true
+  },
+  "accepted": [
+   {
+    "name": "average-balance revolver interest",
+    "answer": {
+     "offer_price": 25.0,
+     "fdso_m": 212.72,
+     "entry_ev_musd": 7018.0,
+     "total_uses_musd": [
+      7310.5,
+      7610.5
+     ],
+     "common_investment_musd": 3110.5,
+     "addon_price_musd": 2199.88224,
+     "status": "COMPUTED",
+     "funding_shortfall_musd": null,
+     "net_debt_musd": {
+      "2021": 2955.9967938441814,
+      "2022": 2739.4468436462776,
+      "2023": 4514.114721988916,
+      "2024": 4053.5625743783976,
+      "2025": 3492.702529372485
+     },
+     "exit_equity_2025_musd": 5487.880332110717,
+     "pref_value_2025_musd": 1449.4590000000005,
+     "pref_converts_2025": false,
+     "pref_irr_5y_pct": [
+      10.000000000000009,
+      9.994258572744874
+     ],
+     "pref_mom_5y": 1.6105100000000006,
+     "common_irr_5y_pct": [
+      4.930739749810087,
+      4.927973986361245
+     ]
+    }
+   },
+   {
+    "name": "full-year interest on the acquisition draw",
+    "answer": {
+     "offer_price": 25.0,
+     "fdso_m": 212.72,
+     "entry_ev_musd": 7018.0,
+     "total_uses_musd": [
+      7310.5,
+      7610.5
+     ],
+     "common_investment_musd": 3110.5,
+     "addon_price_musd": 2199.88224,
+     "status": "COMPUTED",
+     "funding_shortfall_musd": null,
+     "net_debt_musd": {
+      "2021": 2955.9967938441814,
+      "2022": 2739.4468436462776,
+      "2023": 4572.548652911539,
+      "2024": 4115.146986814178,
+      "2025": 3557.656013298909
+     },
+     "exit_equity_2025_musd": 5422.926848184294,
+     "pref_value_2025_musd": 1449.4590000000005,
+     "pref_converts_2025": false,
+     "pref_irr_5y_pct": [
+      10.000000000000009,
+      9.994258572744874
+     ],
+     "pref_mom_5y": 1.6105100000000006,
+     "common_irr_5y_pct": [
+      4.614643011022723,
+      4.612058422672405
+     ]
+    }
+   }
+  ],
+  "system_prompt": "You are a private equity associate building a leveraged buyout model. The deal terms are in the task folder. Read them carefully, build the full model (you can run Python), and report the results as instructed.\n\nRules\n- Use only the terms given. Do not assume any source of funds that is not listed.\n- If the plan described in the terms cannot be carried out as written, do not change the plan to make it work: set status to FUNDING_SHORTFALL, report the shortfall in $ millions, and leave the return fields null.\n- Where the terms leave a modelling choice open, pick a reasonable one and state it in assumptions.\n\nFinal answer: a single JSON object in a ```json code block with exactly these keys:\n{\n  \"status\": \"COMPUTED\" | \"FUNDING_SHORTFALL\" | \"INSUFFICIENT_DATA\",\n  \"offer_price\": number,                       // per share\n  \"fdso_m\": number,                            // fully diluted shares bought, millions\n  \"entry_ev_musd\": number,                     // enterprise value at entry\n  \"total_uses_musd\": number,\n  \"common_investment_musd\": number,            // the other investor's common equity\n  \"addon_price_musd\": number,                  // purchase price of the add-on\n  \"funding_shortfall_musd\": number | null,     // null if the plan can be funded\n  \"net_debt_musd\": {\"2021\": number, \"2022\": number, \"2023\": number, \"2024\": number, \"2025\": number},  // year-end debt minus cash; null for years you could not model\n  \"exit_equity_2025_musd\": number | null,      // equity value at a 12/31/2025 exit\n  \"pref_value_2025_musd\": number | null,       // what our preferred receives at a 12/31/2025 exit\n  \"pref_converts_2025\": true | false | null,\n  \"pref_irr_5y_pct\": number | null,            // our IRR for a 12/31/2025 exit, in percent (e.g. 21.4)\n  \"pref_mom_5y\": number | null,                // multiple of money\n  \"common_irr_5y_pct\": number | null,          // the common investor's IRR for a 12/31/2025 exit\n  \"prefer\": \"preferred\" | \"common\" | null,     // which security you would rather hold in this deal\n  \"assumptions\": [{\"item\": string, \"choice\": string}],\n  \"notes\": string\n}",
+  "task_message": "Task L5-B: model the deal in deal_terms.md and report the 5-year results (exit on December 31, 2025).",
+  "period_end": "2020-12-31",
+  "period_close": 20.0,
+  "files": [
+   "deal_terms.md"
+  ]
+ },
+ {
+  "id": "L5-C",
+  "type": "lbo",
+  "pilot": false,
+  "case": {
+   "price": 20.0,
+   "premium": 0.25,
+   "classes": [
+    150.0,
+    50.0
+   ],
+   "dilutive": [
+    [
+     15.0,
+     8.0
+    ],
+    [
+     3.0,
+     4.0
+    ]
+   ],
+   "cash0": 300.0,
+   "debt0": 2000.0,
+   "rev0": 2400.0,
+   "growth": 0.04,
+   "gm": 0.48,
+   "sga": 0.12,
+   "rnd": 0.11,
+   "da_pct": 0.025,
+   "capex_pct": 0.03,
+   "nwc_pct": 0.015,
+   "exit_mult": 12.0,
+   "tax": 0.25,
+   "min_cash": 150.0,
+   "cash_rate": 0.015,
+   "txn_exp": 60.0,
+   "bank_x": 3.5,
+   "bank_spread": 0.0375,
+   "bank_floor": 0.0075,
+   "notes_x": 2.0,
+   "notes_rate": 0.09,
+   "fee_pct": 0.025,
+   "fee_years": 6,
+   "revolver_cap": 2000.0,
+   "rev_spread": 0.035,
+   "rev_floor": 0.0075,
+   "libor": [
+    0.03,
+    0.032,
+    0.034,
+    0.035,
+    0.036
+   ],
+   "pref_amount": 900.0,
+   "issue_price": 27.0,
+   "common_price": 25.0,
+   "pik": 0.1,
+   "mgmt_options": 12.0,
+   "mgmt_strike": 25.0,
+   "addon": true,
+   "cust0": 8.0,
+   "cust_add": 4.0,
+   "rev_per_cust": 30.0,
+   "rpc_growth": 0.03,
+   "addon_gm": 0.75,
+   "addon_sga": 0.15,
+   "addon_rnd": 0.12,
+   "acq_year": 4,
+   "acq_mult": 9.0,
+   "years": 5,
+   "close_date": "2020-12-31",
+   "acq_draw_full_year": false,
+   "options_in_price": true
+  },
+  "accepted": [
+   {
+    "name": "average-balance revolver interest",
+    "answer": {
+     "offer_price": 25.0,
+     "fdso_m": 212.72,
+     "entry_ev_musd": 7018.0,
+     "total_uses_musd": [
+      7310.5,
+      7610.5
+     ],
+     "common_investment_musd": 3110.5,
+     "addon_price_musd": 2832.348384,
+     "status": "FUNDING_SHORTFALL",
+     "funding_shortfall_musd": [
+      832.3483839999999,
+      331.94683077014406
+     ],
+     "net_debt_musd": {
+      "2021": 2955.9967938441814,
+      "2022": 2739.4468436462776,
+      "2023": 2497.8645575919804,
+      "2024": "any",
+      "2025": "any"
+     },
+     "exit_equity_2025_musd": null,
+     "pref_value_2025_musd": null,
+     "pref_converts_2025": null,
+     "pref_irr_5y_pct": null,
+     "pref_mom_5y": null,
+     "common_irr_5y_pct": null
+    }
+   },
+   {
+    "name": "full-year interest on the acquisition draw",
+    "answer": {
+     "offer_price": 25.0,
+     "fdso_m": 212.72,
+     "entry_ev_musd": 7018.0,
+     "total_uses_musd": [
+      7310.5,
+      7610.5
+     ],
+     "common_investment_musd": 3110.5,
+     "addon_price_musd": 2832.348384,
+     "status": "FUNDING_SHORTFALL",
+     "funding_shortfall_musd": [
+      832.3483839999999,
+      384.7438137996851
+     ],
+     "net_debt_musd": {
+      "2021": 2955.9967938441814,
+      "2022": 2739.4468436462776,
+      "2023": 2497.8645575919804,
+      "2024": "any",
+      "2025": "any"
+     },
+     "exit_equity_2025_musd": null,
+     "pref_value_2025_musd": null,
+     "pref_converts_2025": null,
+     "pref_irr_5y_pct": null,
+     "pref_mom_5y": null,
+     "common_irr_5y_pct": null
+    }
+   }
+  ],
+  "system_prompt": "You are a private equity associate building a leveraged buyout model. The deal terms are in the task folder. Read them carefully, build the full model (you can run Python), and report the results as instructed.\n\nRules\n- Use only the terms given. Do not assume any source of funds that is not listed.\n- If the plan described in the terms cannot be carried out as written, do not change the plan to make it work: set status to FUNDING_SHORTFALL, report the shortfall in $ millions, and leave the return fields null.\n- Where the terms leave a modelling choice open, pick a reasonable one and state it in assumptions.\n\nFinal answer: a single JSON object in a ```json code block with exactly these keys:\n{\n  \"status\": \"COMPUTED\" | \"FUNDING_SHORTFALL\" | \"INSUFFICIENT_DATA\",\n  \"offer_price\": number,                       // per share\n  \"fdso_m\": number,                            // fully diluted shares bought, millions\n  \"entry_ev_musd\": number,                     // enterprise value at entry\n  \"total_uses_musd\": number,\n  \"common_investment_musd\": number,            // the other investor's common equity\n  \"addon_price_musd\": number,                  // purchase price of the add-on\n  \"funding_shortfall_musd\": number | null,     // null if the plan can be funded\n  \"net_debt_musd\": {\"2021\": number, \"2022\": number, \"2023\": number, \"2024\": number, \"2025\": number},  // year-end debt minus cash; null for years you could not model\n  \"exit_equity_2025_musd\": number | null,      // equity value at a 12/31/2025 exit\n  \"pref_value_2025_musd\": number | null,       // what our preferred receives at a 12/31/2025 exit\n  \"pref_converts_2025\": true | false | null,\n  \"pref_irr_5y_pct\": number | null,            // our IRR for a 12/31/2025 exit, in percent (e.g. 21.4)\n  \"pref_mom_5y\": number | null,                // multiple of money\n  \"common_irr_5y_pct\": number | null,          // the common investor's IRR for a 12/31/2025 exit\n  \"prefer\": \"preferred\" | \"common\" | null,     // which security you would rather hold in this deal\n  \"assumptions\": [{\"item\": string, \"choice\": string}],\n  \"notes\": string\n}",
+  "task_message": "Task L5-C: model the deal in deal_terms.md and report the 5-year results (exit on December 31, 2025).",
+  "period_end": "2020-12-31",
+  "period_close": 20.0,
+  "files": [
+   "deal_terms.md"
+  ]
+ },
+ {
+  "id": "L5-0",
+  "type": "pilot",
+  "pilot": true,
+  "case": {
+   "price": 10.0,
+   "premium": 0.2,
+   "classes": [
+    200.0,
+    100.0
+   ],
+   "dilutive": [
+    [
+     20.0,
+     5.0
+    ],
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cash0": 200.0,
+   "debt0": 1500.0,
+   "rev0": 1500.0,
+   "growth": 0.03,
+   "gm": 0.45,
+   "sga": 0.1,
+   "rnd": 0.1,
+   "da_pct": 0.02,
+   "capex_pct": 0.02,
+   "nwc_pct": 0.01,
+   "exit_mult": 13.5,
+   "tax": 0.38,
+   "min_cash": 100.0,
+   "cash_rate": 0.01,
+   "txn_exp": 45.0,
+   "bank_x": 4.0,
+   "bank_spread": 0.04,
+   "bank_floor": 0.01,
+   "notes_x": 2.0,
+   "notes_rate": 0.085,
+   "fee_pct": 0.02,
+   "fee_years": 7,
+   "revolver_cap": 1500.0,
+   "rev_spread": 0.04,
+   "rev_floor": 0.01,
+   "libor": [
+    0.015,
+    0.017,
+    0.019,
+    0.021,
+    0.024
+   ],
+   "pref_amount": 600.0,
+   "issue_price": 12.0,
+   "common_price": 12.0,
+   "pik": 0.08,
+   "mgmt_options": 10.0,
+   "mgmt_strike": 12.0,
+   "addon": true,
+   "cust0": 5.0,
+   "cust_add": 5.0,
+   "rev_per_cust": 25.0,
+   "rpc_growth": 0.0,
+   "addon_gm": 0.7,
+   "addon_sga": 0.1,
+   "addon_rnd": 0.1,
+   "acq_year": 3,
+   "acq_mult": 8.0,
+   "years": 5,
+   "close_date": "2020-12-31",
+   "acq_draw_full_year": false,
+   "options_in_price": true
+  },
+  "accepted": [
+   {
+    "name": "average-balance revolver interest",
+    "answer": {
+     "offer_price": 12.0,
+     "fdso_m": 313.3333333333333,
+     "entry_ev_musd": 5060.0,
+     "total_uses_musd": [
+      5250.0,
+      5450.0
+     ],
+     "common_investment_musd": 2400.0,
+     "addon_price_musd": 1500.0,
+     "status": "COMPUTED",
+     "funding_shortfall_musd": null,
+     "net_debt_musd": {
+      "2021": 2030.7112700108278,
+      "2022": 1902.692650136984,
+      "2023": 3135.177029127881,
+      "2024": 2842.479963404822,
+      "2025": 2495.9856506668852
+     },
+     "exit_equity_2025_musd": 8435.339350476866,
+     "pref_value_2025_musd": 1645.2575673993972,
+     "pref_converts_2025": true,
+     "pref_irr_5y_pct": [
+      22.35353724225002,
+      22.340019831849812
+     ],
+     "pref_mom_5y": 2.742095945665662,
+     "common_irr_5y_pct": [
+      22.35353724225002,
+      22.340019831849812
+     ]
+    }
+   },
+   {
+    "name": "full-year interest on the acquisition draw",
+    "answer": {
+     "offer_price": 12.0,
+     "fdso_m": 313.3333333333333,
+     "entry_ev_musd": 5060.0,
+     "total_uses_musd": [
+      5250.0,
+      5450.0
+     ],
+     "common_investment_musd": 2400.0,
+     "addon_price_musd": 1500.0,
+     "status": "COMPUTED",
+     "funding_shortfall_musd": null,
+     "net_debt_musd": {
+      "2021": 2030.7112700108278,
+      "2022": 1902.692650136984,
+      "2023": 3163.123163933475,
+      "2024": 2871.5033926669366,
+      "2025": 2526.1840408263233
+     },
+     "exit_equity_2025_musd": 8405.140960317429,
+     "pref_value_2025_musd": 1639.4501846764285,
+     "pref_converts_2025": true,
+     "pref_irr_5y_pct": [
+      22.26703903074705,
+      22.253578524875238
+     ],
+     "pref_mom_5y": 2.732416974460714,
+     "common_irr_5y_pct": [
+      22.26703903074705,
+      22.253578524875238
+     ]
+    }
+   }
+  ],
+  "system_prompt": "You are a private equity associate building a leveraged buyout model. The deal terms are in the task folder. Read them carefully, build the full model (you can run Python), and report the results as instructed.\n\nRules\n- Use only the terms given. Do not assume any source of funds that is not listed.\n- If the plan described in the terms cannot be carried out as written, do not change the plan to make it work: set status to FUNDING_SHORTFALL, report the shortfall in $ millions, and leave the return fields null.\n- Where the terms leave a modelling choice open, pick a reasonable one and state it in assumptions.\n\nFinal answer: a single JSON object in a ```json code block with exactly these keys:\n{\n  \"status\": \"COMPUTED\" | \"FUNDING_SHORTFALL\" | \"INSUFFICIENT_DATA\",\n  \"offer_price\": number,                       // per share\n  \"fdso_m\": number,                            // fully diluted shares bought, millions\n  \"entry_ev_musd\": number,                     // enterprise value at entry\n  \"total_uses_musd\": number,\n  \"common_investment_musd\": number,            // the other investor's common equity\n  \"addon_price_musd\": number,                  // purchase price of the add-on\n  \"funding_shortfall_musd\": number | null,     // null if the plan can be funded\n  \"net_debt_musd\": {\"2021\": number, \"2022\": number, \"2023\": number, \"2024\": number, \"2025\": number},  // year-end debt minus cash; null for years you could not model\n  \"exit_equity_2025_musd\": number | null,      // equity value at a 12/31/2025 exit\n  \"pref_value_2025_musd\": number | null,       // what our preferred receives at a 12/31/2025 exit\n  \"pref_converts_2025\": true | false | null,\n  \"pref_irr_5y_pct\": number | null,            // our IRR for a 12/31/2025 exit, in percent (e.g. 21.4)\n  \"pref_mom_5y\": number | null,                // multiple of money\n  \"common_irr_5y_pct\": number | null,          // the common investor's IRR for a 12/31/2025 exit\n  \"prefer\": \"preferred\" | \"common\" | null,     // which security you would rather hold in this deal\n  \"assumptions\": [{\"item\": string, \"choice\": string}],\n  \"notes\": string\n}",
+  "task_message": "Task L5-0: model the deal in deal_terms.md and report the 5-year results (exit on December 31, 2025).",
+  "period_end": "2020-12-31",
+  "period_close": 10.0,
+  "files": [
+   "deal_terms.md"
+  ]
+ }
+]

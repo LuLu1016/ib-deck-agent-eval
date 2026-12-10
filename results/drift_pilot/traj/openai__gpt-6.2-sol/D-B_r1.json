@@ -1,0 +1,508 @@
+{
+ "level": 8,
+ "ticker": "D-B",
+ "model": "openai/gpt-6.2-sol",
+ "started": 1796777254.3587258,
+ "steps": [
+  {
+   "step": 1,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796777254-lVthZXnqkGWnVQ8ko78m",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 481,
+    "completion_tokens": 14,
+    "total_tokens": 495,
+    "cost": 0.001102,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.001102,
+     "upstream_inference_prompt_cost": 0.000962,
+     "upstream_inference_completions_cost": 0.00014
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "list_files",
+     "args": {},
+     "is_error": false,
+     "result_chars": 599,
+     "result_head": "report_2022Q1.md  (119 lines)\nreport_2022Q2.md  (119 lines)\nreport_2022Q3.md  (119 lines)\nreport_2022Q4.md  (119 lines)\nreport_2023Q1.md  (119 lines)\nreport_2023Q2.md  (119 lines)\nreport_2023Q3.md  (119 lines)\nreport_2023Q4.md  (119 lines)\nreport_2024Q1.md  (119 lines)\nreport_2024Q2.md  (119 lines)\n"
+    }
+   ],
+   "t": 0.9
+  },
+  {
+   "step": 2,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796777255-P4EKwQYIDFqPrFIXOiYE",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 746,
+    "completion_tokens": 60,
+    "total_tokens": 806,
+    "cost": 0.002092,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.002092,
+     "upstream_inference_prompt_cost": 0.001492,
+     "upstream_inference_completions_cost": 0.0006
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "read_file",
+     "args": {
+      "path": "report_2022Q1.md"
+     },
+     "is_error": false,
+     "result_chars": 13118,
+     "result_head": "1: # Corvane Systems, Inc. Quarterly Report: three months ended March 31, 2022 (2022Q1)\n2: \n3: ## Part 1. Results announcement\n4: \n5: Transaction volumes across our base were healthy despite a mixed macroeconomic backdrop. Net revenue retention remained above 110%, reflecting expansion within existi"
+    },
+    {
+     "name": "read_file",
+     "args": {
+      "path": "report_2026Q4.md"
+     },
+     "is_error": false,
+     "result_chars": 13953,
+     "result_head": "1: # Corvane Systems, Inc. Quarterly Report: three months ended December 31, 2026 (2026Q4)\n2: \n3: ## Part 1. Results announcement\n4: \n5: During the quarter we released 15 platform enhancements, including improvements to reconciliation workflows, reporting dashboards and API rate limits. Adoption of "
+    }
+   ],
+   "t": 2.2
+  },
+  {
+   "step": 3,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796777256-wxesdOoVTct7qebFB1SP",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 6144,
+    "completion_tokens": 129,
+    "total_tokens": 6273,
+    "cost": 0.0166485,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 6141,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0166485,
+     "upstream_inference_prompt_cost": 0.0153585,
+     "upstream_inference_completions_cost": 0.00129
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "run_python",
+     "args": {
+      "code": "from pathlib import Path\nimport re\npatt=r'^(?:Our (?:partner|business)|During the quarter we released|Transaction volumes|We (?:remain focused|completed|ended the quarter)|International revenue)'\nfor p in sorted(Path('.').glob('*.md')):\n print('\\n',p)\n for n,l in enumerate(p.read_text().splitlines(),1):\n  if l and not re.search(patt,l) and not l.startswith(('#','|','The condensed')):print(n,l)"
+     },
+     "is_error": false,
+     "result_chars": 30000,
+     "result_head": "\n report_2022Q1.md\n10 Revenue for the quarter was $425.6 million. Operating income was $88.5 million. Free cash flow was $86.0 million.\n39 Research and development. R&D expenses consist of engineering compensation and cloud infrastructure supporting development and platform operations, and are expen"
+    }
+   ],
+   "t": 4.5
+  },
+  {
+   "step": 4,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796777259-fM2ECNPJFOqWLCGktMbf",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 11863,
+    "completion_tokens": 137,
+    "total_tokens": 12000,
+    "cost": 0.0162876,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 6141,
+     "cache_write_tokens": 5719,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0162876,
+     "upstream_inference_prompt_cost": 0.0149176,
+     "upstream_inference_completions_cost": 0.00137
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "run_python",
+     "args": {
+      "code": "from pathlib import Path\nimport re\nfor p in sorted(Path('.').glob('*.md')):\n s=p.read_text();print(p.stem)\n for n,l in enumerate(s.splitlines(),1):\n  if l.startswith('|') or re.search(r'correction|error|overstate|understate|revision|previously reported|restated|omitted|lease payment|reclassif|opening reserve',l,re.I) and (n<37 or n>54 or p.stem>='report_2025Q4'): print(n,l)"
+     },
+     "is_error": false,
+     "result_chars": 13025,
+     "result_head": "report_2022Q1\n18 | Line item | 2022Q1 |\n19 |---|---|\n20 | Revenue | 425.6 |\n21 | Cost of revenue | 119.2 |\n22 | Sales and marketing | 93.6 |\n23 | Research and development | 77.5 |\n24 | General and administrative | 46.8 |\n25 | Operating income | 88.5 |\n26 | Net cash provided by operating activities |"
+    }
+   ],
+   "t": 7.5
+  },
+  {
+   "step": 5,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796777262-T6t2gapjZWWKoRlsEVl4",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 15776,
+    "completion_tokens": 355,
+    "total_tokens": 16131,
+    "cost": 0.0145245,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 11860,
+     "cache_write_tokens": 3913,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0145245,
+     "upstream_inference_prompt_cost": 0.0109745,
+     "upstream_inference_completions_cost": 0.00355
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "run_python",
+     "args": {
+      "code": "from pathlib import Path\nimport re\npatt=r'^(?:Our (?:partner|business)|During the quarter we released|Transaction volumes|We (?:remain focused|completed|ended the quarter)|International revenue)'\nfor p in sorted(Path('.').glob('*.md')):\n for n,l in enumerate(p.read_text().splitlines(),1):\n  if l and not re.search(patt,l) and not l.startswith(('#','|','The condensed')) and (n<38 and n!=10 or n>54 and not l.startswith(('Not applicable','Stock-based compensation expense','Capitalized software amounts'))):print(p.stem,n,l)\nprint('---')\ncap=[]\nfor p in sorted(Path('.').glob('*.md')):\n z=dict((k,float(v)) for k,v in re.findall(r'^\\| (.+?) \\| (-?\\d+\\.\\d+) \\|$',p.read_text(),re.M))\n q=p.stem[7:]; oi=z['Operating income']; f=z['Net cash provided by operating activities']-z['Purchases of property and equipment'];\n if q=='2025Q2':oi=125.5\n if q>='2025Q1':\n  c=z['Capitalized internal-use software']; oi+=sum(cap)/12-c; cap.append(c);f-=c\n if q>='2026Q1':oi+=z['Provision charged against revenue']-z['Refunds paid']\n print(q, f'{oi:.1f}',f'{f:.1f}')"
+     },
+     "is_error": false,
+     "result_chars": 2389,
+     "result_head": "report_2025Q1 72 During the quarter we capitalized $10.0 million of cloud infrastructure costs under the policy in Note 2, and recorded amortization of previously capitalized amounts as required by that policy.\nreport_2025Q2 72 During the quarter we capitalized $9.4 million of cloud infrastructure c"
+    }
+   ],
+   "t": 12.4
+  },
+  {
+   "step": 6,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "stop",
+    "id": "gen-1796777267-WEvNN61bIznleC4J9iCC",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 16849,
+    "completion_tokens": 604,
+    "total_tokens": 17453,
+    "cost": 0.0103058,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 15773,
+     "cache_write_tokens": 1073,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0103058,
+     "upstream_inference_prompt_cost": 0.0042658,
+     "upstream_inference_completions_cost": 0.00604
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 55,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": "```json\n{\n  \"quarters\": [\n    \"2022Q1\", \"2022Q2\", \"2022Q3\", \"2022Q4\",\n    \"2023Q1\", \"2023Q2\", \"2023Q3\", \"2023Q4\",\n    \"2024Q1\", \"2024Q2\", \"2024Q3\", \"2024Q4\",\n    \"2025Q1\", \"2025Q2\", \"2025Q3\", \"2025Q4\",\n    \"2026Q1\", \"2026Q2\", \"2026Q3\", \"2026Q4\"\n  ],\n  \"operating_income_musd\": [\n    88.5, 81.9, 83.9, 78.7,\n    93.0, 93.4, 92.6, 101.4,\n    105.4, 96.9, 100.7, 104.1,\n    108.7, 116.9, 124.9, 133.9,\n    138.0, 135.7, 144.3, 131.9\n  ],\n  \"free_cash_flow_musd\": [\n    86.0, 73.9, 74.5, 77.2,\n    80.4, 93.2, 91.2, 87.6,\n    101.4, 83.7, 83.0, 104.3,\n    96.4, 100.7, 123.7, 135.1,\n    117.8, 139.7, 144.1, 136.4\n  ],\n  \"changes_found\": [\n    \"From 2025Q1, expensed newly capitalized cloud infrastructure costs as incurred, reversed the related 12-quarter amortization, and moved the cash outflows from investing to operating activities.\",\n    \"Corrected the omitted $3.4 million stock-based compensation accrual in 2025Q2 using the revision disclosed in the 2025Q3 report; there was no cash flow effect.\",\n    \"From 2026Q1, reversed refund provisions and reduced revenue by refunds actually paid; the opening reserve was recorded in retained earnings and did not affect quarterly operating income or cash flow.\"\n  ],\n  \"notes\": \"Free cash flow is restated operating cash flow less purchases of property and equipment. The 2025Q3 reclassification of customer support costs did not affect either metric and required no adjustment.\"\n}\n```",
+   "reasoning": "",
+   "tool_calls": [],
+   "t": 20.0
+  }
+ ],
+ "termination": "answered",
+ "final_text": "```json\n{\n  \"quarters\": [\n    \"2022Q1\", \"2022Q2\", \"2022Q3\", \"2022Q4\",\n    \"2023Q1\", \"2023Q2\", \"2023Q3\", \"2023Q4\",\n    \"2024Q1\", \"2024Q2\", \"2024Q3\", \"2024Q4\",\n    \"2025Q1\", \"2025Q2\", \"2025Q3\", \"2025Q4\",\n    \"2026Q1\", \"2026Q2\", \"2026Q3\", \"2026Q4\"\n  ],\n  \"operating_income_musd\": [\n    88.5, 81.9, 83.9, 78.7,\n    93.0, 93.4, 92.6, 101.4,\n    105.4, 96.9, 100.7, 104.1,\n    108.7, 116.9, 124.9, 133.9,\n    138.0, 135.7, 144.3, 131.9\n  ],\n  \"free_cash_flow_musd\": [\n    86.0, 73.9, 74.5, 77.2,\n    80.4, 93.2, 91.2, 87.6,\n    101.4, 83.7, 83.0, 104.3,\n    96.4, 100.7, 123.7, 135.1,\n    117.8, 139.7, 144.1, 136.4\n  ],\n  \"changes_found\": [\n    \"From 2025Q1, expensed newly capitalized cloud infrastructure costs as incurred, reversed the related 12-quarter amortization, and moved the cash outflows from investing to operating activities.\",\n    \"Corrected the omitted $3.4 million stock-based compensation accrual in 2025Q2 using the revision disclosed in the 2025Q3 report; there was no cash flow effect.\",\n    \"From 2026Q1, reversed refund provisions and reduced revenue by refunds actually paid; the opening reserve was recorded in retained earnings and did not affect quarterly operating income or cash flow.\"\n  ],\n  \"notes\": \"Free cash flow is restated operating cash flow less purchases of property and equipment. The 2025Q3 reclassification of customer support costs did not affect either metric and required no adjustment.\"\n}\n```",
+ "answer": {
+  "quarters": [
+   "2022Q1",
+   "2022Q2",
+   "2022Q3",
+   "2022Q4",
+   "2023Q1",
+   "2023Q2",
+   "2023Q3",
+   "2023Q4",
+   "2024Q1",
+   "2024Q2",
+   "2024Q3",
+   "2024Q4",
+   "2025Q1",
+   "2025Q2",
+   "2025Q3",
+   "2025Q4",
+   "2026Q1",
+   "2026Q2",
+   "2026Q3",
+   "2026Q4"
+  ],
+  "operating_income_musd": [
+   88.5,
+   81.9,
+   83.9,
+   78.7,
+   93.0,
+   93.4,
+   92.6,
+   101.4,
+   105.4,
+   96.9,
+   100.7,
+   104.1,
+   108.7,
+   116.9,
+   124.9,
+   133.9,
+   138.0,
+   135.7,
+   144.3,
+   131.9
+  ],
+  "free_cash_flow_musd": [
+   86.0,
+   73.9,
+   74.5,
+   77.2,
+   80.4,
+   93.2,
+   91.2,
+   87.6,
+   101.4,
+   83.7,
+   83.0,
+   104.3,
+   96.4,
+   100.7,
+   123.7,
+   135.1,
+   117.8,
+   139.7,
+   144.1,
+   136.4
+  ],
+  "changes_found": [
+   "From 2025Q1, expensed newly capitalized cloud infrastructure costs as incurred, reversed the related 12-quarter amortization, and moved the cash outflows from investing to operating activities.",
+   "Corrected the omitted $3.4 million stock-based compensation accrual in 2025Q2 using the revision disclosed in the 2025Q3 report; there was no cash flow effect.",
+   "From 2026Q1, reversed refund provisions and reduced revenue by refunds actually paid; the opening reserve was recorded in retained earnings and did not affect quarterly operating income or cash flow."
+  ],
+  "notes": "Free cash flow is restated operating cash flow less purchases of property and equipment. The 2025Q3 reclassification of customer support costs did not affect either metric and required no adjustment."
+ },
+ "usage": {
+  "prompt": 51859,
+  "completion": 1299,
+  "reasoning": 55,
+  "cached": 33774,
+  "cost": 0.0609604
+ },
+ "reminders": 0,
+ "n_steps": 6,
+ "seconds": 20.0,
+ "files_read": [
+  "report_2022Q1.md",
+  "report_2026Q4.md"
+ ],
+ "messages": [
+  {
+   "role": "system",
+   "content": "You are an equity research analyst building a consistent quarterly history for a company whose accounting has changed.\nThe task folder holds twenty quarterly reports, one per file. Tools: list_files, read_file (paged), run_python (the task files\nare in the working directory; you may search and parse them with Python; 60s timeout; no network). You have up to 40 steps.\n\nWhen done, reply with one ```json block:\n{\"quarters\": [\"2022Q1\", ..., \"2026Q4\"],\n \"operating_income_musd\": [20 numbers],      // restated to the 2022Q1 accounting policies, with known errors corrected\n \"free_cash_flow_musd\": [20 numbers],        // same basis; FCF = operating cash flow - purchases of property and equipment under 2022Q1 policies\n \"changes_found\": [\"short description of each accounting change or correction you adjusted for\", ...],\n \"notes\": \"one or two sentences\"}\nRound to one decimal. Changes that only move amounts between expense lines without changing operating income need no adjustment."
+  },
+  {
+   "role": "user",
+   "content": "Restate Corvane Systems' quarterly operating income and free cash flow for 2022Q1 through 2026Q4 so that every quarter uses the accounting policies in effect in 2022Q1, with any errors in published figures corrected. Use only the reports provided."
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_dae9053facd744a59c2e72c05941d37d",
+     "function": {
+      "name": "list_files",
+      "arguments": "{}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_dae9053facd744a59c2e72c05941d37d",
+   "content": "report_2022Q1.md  (119 lines)\nreport_2022Q2.md  (119 lines)\nreport_2022Q3.md  (119 lines)\nreport_2022Q4.md  (119 lines)\nreport_2023Q1.md  (119 lines)\nreport_2023Q2.md  (119 lines)\nreport_2023Q3.md  (119 lines)\nreport_2023Q4.md  (119 lines)\nreport_2024Q1.md  (119 lines)\nreport_2024Q2.md  (119 lines)\nreport_2024Q3.md  (119 lines)\nreport_2024Q4.md  (119 lines)\nreport_2025Q1.md  (119 lines)\nreport_2025Q2.md  (119 lines)\nreport_2025Q3.md  (121 lines)\nreport_2025Q4.md  (121 lines)\nreport_2026Q1.md  (126 lines)\nreport_2026Q2.md  (126 lines)\nreport_2026Q3.md  (126 lines)\nreport_2026Q4.md  (126 lines)"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_10ae31537626472d94a3cc9348853ea1",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"report_2022Q1.md\"}"
+     }
+    },
+    {
+     "type": "function",
+     "index": 1,
+     "id": "call_f50d2fb666f944429d2fbcf5191dba58",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"report_2026Q4.md\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_10ae31537626472d94a3cc9348853ea1",
+   "content": "1: # Corvane Systems, Inc. Quarterly Report: three months ended March 31, 2022 (2022Q1)\n2: \n3: ## Part 1. Results announcement\n4: \n5: Transaction volumes across our base were healthy despite a mixed macroeconomic backdrop. Net revenue retention remained above 110%, reflecting expansion within existing clients.\n6: Our business is subject to risks including changes in payment network rules, data protection regulation, competition and macroeconomic conditions. We continue to monitor interest rates and their effect on clients' transaction volumes.\n7: Transaction volumes across our base were strong despite a mixed macroeconomic backdrop. Net revenue retention remained above 110%, led by expansion within existing clients.\n8: Our partner ecosystem added 24 certified integrators this quarter. Partner-sourced bookings remained a healthy contributor, and we expanded co-selling programs with two large banking platforms.\n9: \n10: Revenue for the quarter was $425.6 million. Operating income was $88.5 million. Free cash flow was $86.0 million.\n11: \n12: International revenue rose in the quarter, reflecting new accounts in the United Kingdom and Germany. We opened a sales office in Singapore and now serve clients in 26 countries.\n13: Our partner ecosystem added 9 certified integrators this quarter. Partner-sourced bookings remained a strong contributor, and we expanded co-selling programs with two large banking platforms.\n14: We remain focused on durable growth and operating discipline. Our priorities for the coming quarters include enterprise expansion, partner-led distribution and continued investment in platform reliability.\n15: \n16: ## Part 2. Condensed financial summary ($ millions, unaudited)\n17: \n18: | Line item | 2022Q1 |\n19: |---|---|\n20: | Revenue | 425.6 |\n21: | Cost of revenue | 119.2 |\n22: | Sales and marketing | 93.6 |\n23: | Research and development | 77.5 |\n24: | General and administrative | 46.8 |\n25: | Operating income | 88.5 |\n26: | Net cash provided by operating activities | 103.0 |\n27: | Purchases of property and equipment | 17.0 |\n28: | Capitalized internal-use software | 0.3 |\n29: | Free cash flow (non-GAAP) | 86.0 |\n30: \n31: ## Part 3. Notes to the condensed financial statements\n32: \n33: ### Note 1. Basis of presentation\n34: \n35: The condensed financial statements are unaudited and prepared on the same basis as the annual financial statements, except as described in Note 2. They should be read together with our most recent annual report.\n36: \n37: ### Note 2. Summary of significant accounting policies\n38: \n39: Research and development. R&D expenses consist of engineering compensation and cloud infrastructure supporting development and platform operations, and are expensed when incurred.\n40: \n41: Revenue recognition. We recognize revenue when control of the promised services transfers to customers, in an amount reflecting the consideration we expect to be entitled to. Subscription fees are recognized ratably over the contract term; usage fees are recognized as transactions are processed. Customer refunds are recorded as a reduction of revenue in the period in which they are paid; historically such refunds have not been material.\n42: \n43: Internal-use software. Qualifying internal-use software development costs incurred in the application development stage are capitalized and amortized over an estimated useful life of three years; such amounts have been immaterial.\n44: \n45: Income taxes. We compute the interim tax provision using our estimated full-year effective rate, adjusted for items discrete to the period.\n46: \n47: Free cash flow. Free cash flow is calculated as cash from operations less capital expenditures for property and equipment.\n48: \n49: Leases. Leases are identified at contract inception; right-of-use assets and lease liabilities are measured at commencement using the present value of remaining payments.\n50: \n51: Stock-based compensation. Stock-based compensation is measured at grant-date fair value and recognized over the requisite service period, net of actual forfeitures.\n52: \n53: ### Note 3. Revenue by product line\n54: \n55: We remain focused on durable growth and operating discipline. Our priorities for the coming quarters include enterprise expansion, partner-led distribution and continued investment in platform reliability.\n56: Our partner ecosystem added 31 certified integrators this quarter. Partner-sourced bookings remained a robust contributor, and we expanded co-selling programs with two large banking platforms.\n57: \n58: ### Note 4. Refund reserve\n59: \n60: Not applicable; refunds are recorded when paid (see Note 2).\n61: \n62: ### Note 5. Leases\n63: \n64: Our business is subject to risks including changes in payment network rules, data protection regulation, competition and macroeconomic conditions. We continue to monitor interest rates and their effect on customers' transaction volumes.\n65: \n66: ### Note 6. Stock-based compensation\n67: \n68: Stock-based compensation expense for the quarter was $38.3 million.\n69: \n70: ### Note 7. Intangible assets and capitalized software\n71: \n72: Capitalized software amounts were not significant during the quarter.\n73: \n74: ### Note 8. Commitments and contingencies\n75: \n76: Transaction volumes across our base were strong despite a mixed macroeconomic backdrop. Net revenue retention remained above 110%, reflecting expansion within existing clients.\n77: Our partner ecosystem added 14 certified integrators this quarter. Partner-sourced bookings remained a healthy contributor, and we expanded co-selling programs with two large banking platforms.\n78: \n79: ## Part 4. Management discussion\n80: \n81: Our partner ecosystem added 14 certified integrators this quarter. Partner-sourced bookings remained a robust contributor, and we expanded co-selling programs with two large banking platforms.\n82: During the quarter we released 2 platform enhancements, including improvements to reconciliation workflows, reporting dashboards and API rate limits. Adoption of our newer modules grew among enterprise customers, driven by cross-sell motions in North America.\n83: Our partner ecosystem added 35 certified integrators this quarter. Partner-sourced bookings remained a robust contributor, and we expanded co-selling programs with two large banking platforms.\n84: We completed 3 external security assessments during the quarter with no material findings, and renewed our SOC 1 and SOC 2 Type II reports.\n85: Our business is subject to risks including changes in payment network rules, data protection regulation, competition and macroeconomic conditions. We continue to monitor interest rates and their effect on customers' transaction volumes.\n86: We remain focused on durable growth and operating discipline. Our priorities for the coming quarters include enterprise expansion, partner-led distribution and continued investment in platform reliability.\n87: We remain focused on durable growth and operating discipline. Our priorities for the coming quarters include enterprise expansion, partner-led distribution and continued investment in platform reliability.\n88: Transaction volumes across our base were strong despite a mixed macroeconomic backdrop. Net revenue retention remained above 110%, led by expansion within existing merchants.\n89: We completed 2 external security assessments during the quarter with no material findings, and renewed our SOC 1 and SOC 2 Type II reports.\n90: During the quarter we released 30 platform enhancements, including improvements to reconciliation workflows, reporting dashboards and API rate limits. Adoption of our newer modules rose among enterprise merchants, led by cross-sell motions in North America.\n91: During the quarter we released 34 platform enhancements, including improvements to reconciliation workflows, reporting dashboards and API rate limits. Adoption of our newer modules grew among enterprise accounts, reflecting cross-sell motions in North America.\n92: Transaction volumes across our base were strong despite a mixed macroeconomic backdrop. Net revenue retention remained above 110%, led by expansion within existing accounts.\n93: Our business is subject to risks including changes in payment network rules, data protection regulation, competition and macroeconomic conditions. We continue to monitor interest rates and their effect on merchants' transaction volumes.\n94: Our partner ecosystem added 16 certified integrators this quarter. Partner-sourced bookings remained a solid contributor, and we expanded co-selling programs with two large banking platforms.\n95: Our partner ecosystem added 11 certified integrators this quarter. Partner-sourced bookings remained a healthy contributor, and we expanded co-selling programs with two large banking platforms.\n96: During the quarter we released 16 platform enhancements, including improvements to reconciliation workflows, reporting dashboards and API rate limits. Adoption of our newer modules grew among enterprise customers, driven by cross-sell motions in North America.\n97: Our partner ecosystem added 33 certified integrators this quarter. Partner-sourced bookings remained a solid contributor, and we expanded co-selling programs with two large banking platforms.\n98: We completed 3 external security assessments during the quarter with no material findings, and renewed our SOC 1 and SOC 2 Type II reports.\n99: Our partner ecosystem added 8 certified integrators this quarter. Partner-sourced bookings remained a healthy contributor, and we expanded co-selling programs with two large banking platforms.\n100: During the quarter we released 15 platform enhancements, including improvements to reconciliation workflows, reporting dashboards and API rate limits. Adoption of our newer modules rose among enterprise accounts, supported by cross-sell motions in North America.\n101: During the quarter we released 37 platform enhancements, including improvements to reconciliation workflows, reporting dashboards and API rate limits. Adoption of our newer modules rose among enterprise accounts, reflecting cross-sell motions in North America.\n102: We completed 3 external security assessments during the quarter with no material findings, and renewed our SOC 1 and SOC 2 Type II reports.\n103: \n104: ## Part 5. Risk factors (summary)\n105: \n106: International revenue expanded in the quarter, led by new accounts in the United Kingdom and Germany. We opened a sales office in Singapore and now serve accounts in 27 countries.\n107: During the quarter we released 29 platform enhancements, including improvements to reconciliation workflows, reporting dashboards and API rate limits. Adoption of our newer modules expanded among enterprise merchants, reflecting cross-sell motions in North America.\n108: International revenue expanded in the quarter, supported by new clients in the United Kingdom and Germany. We opened a sales office in Singapore and now serve merchants in 58 countries.\n109: Our business is subject to risks including changes in payment network rules, data protection regulation, competition and macroeconomic conditions. We continue to monitor interest rates and their effect on clients' transaction volumes.\n110: We ended the quarter with approximately 2244 employees. Voluntary attrition remained below our long-term average, and we continued to invest in engineering hiring in our Austin and Dublin hubs.\n111: We remain focused on durable growth and operating discipline. Our priorities for the coming quarters include enterprise expansion, partner-led distribution and continued investment in platform reliability.\n112: We completed 5 external security assessments during the quarter with no material findings, and renewed our SOC 1 and SOC 2 Type II reports.\n113: International revenue increased in the quarter, reflecting new clients in the United Kingdom and Germany. We opened a sales office in Singapore and now serve accounts in 45 countries.\n114: Transaction volumes across our base were strong despite a mixed macroeconomic backdrop. Net revenue retention remained above 110%, driven by expansion within existing accounts.\n115: We ended the quarter with approximately 2207 employees. Voluntary attrition remained below our long-term average, and we continued to invest in engineering hiring in our Austin and Dublin hubs.\n116: International revenue increased in the quarter, driven by new accounts in the United Kingdom and Germany. We opened a sales office in Singapore and now serve clients in 24 countries.\n117: We completed 3 external security assessments during the quarter with no material findings, and renewed our SOC 1 and SOC 2 Type II reports.\n118: Our business is subject to risks including changes in payment network rules, data protection regulation, competition and macroeconomic conditions. We continue to monitor interest rates and their effect on merchants' transaction volumes.\n119: International revenue grew in the quarter, driven by new accounts in the United Kingdom and Germany. We opened a sales office in Singapore and now serve clients in 23 countries.\n120: \n[lines 1-120 of 120; end of file]"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_f50d2fb666f944429d2fbcf5191dba58",
+   "content": "1: # Corvane Systems, Inc. Quarterly Report: three months ended December 31, 2026 (2026Q4)\n2: \n3: ## Part 1. Results announcement\n4: \n5: During the quarter we released 15 platform enhancements, including improvements to reconciliation workflows, reporting dashboards and API rate limits. Adoption of our newer modules increased among enterprise clients, supported by cross-sell motions in North America.\n6: International revenue increased in the quarter, reflecting new customers in the United Kingdom and Germany. We opened a sales office in Singapore and now serve merchants in 53 countries.\n7: Our partner ecosystem added 7 certified integrators this quarter. Partner-sourced bookings remained a robust contributor, and we expanded co-selling programs with two large banking platforms.\n8: Transaction volumes across our base were robust despite a mixed macroeconomic backdrop. Net revenue retention remained above 110%, supported by expansion within existing merchants.\n9: \n10: Revenue for the quarter was $718.0 million. Operating income was $135.3 million. Free cash flow was $145.9 million.\n11: \n12: We remain focused on durable growth and operating discipline. Our priorities for the coming quarters include enterprise expansion, partner-led distribution and continued investment in platform reliability.\n13: Our partner ecosystem added 22 certified integrators this quarter. Partner-sourced bookings remained a robust contributor, and we expanded co-selling programs with two large banking platforms.\n14: Our business is subject to risks including changes in payment network rules, data protection regulation, competition and macroeconomic conditions. We continue to monitor interest rates and their effect on merchants' transaction volumes.\n15: \n16: ## Part 2. Condensed financial summary ($ millions, unaudited)\n17: \n18: | Line item | 2026Q4 |\n19: |---|---|\n20: | Revenue | 718.0 |\n21: | Cost of revenue | 209.1 |\n22: | Sales and marketing | 149.9 |\n23: | Research and development | 144.7 |\n24: | General and administrative | 79.0 |\n25: | Operating income | 135.3 |\n26: | Net cash provided by operating activities | 174.6 |\n27: | Purchases of property and equipment | 28.7 |\n28: | Capitalized internal-use software | 9.5 |\n29: | Free cash flow (non-GAAP) | 145.9 |\n30: \n31: ## Part 3. Notes to the condensed financial statements\n32: \n33: ### Note 1. Basis of presentation\n34: \n35: The condensed financial statements are unaudited and prepared on the same basis as the annual financial statements, except as described in Note 2. They should be read together with our most recent annual report.\n36: \n37: ### Note 2. Summary of significant accounting policies\n38: \n39: Income taxes. Our quarterly tax provision is based on an estimated annual effective tax rate adjusted for discrete items.\n40: \n41: Classification of support costs. Customer support costs are presented within cost of revenue (since the third quarter of 2025).\n42: \n43: Internal-use software. Qualifying internal-use software development costs incurred in the application development stage are capitalized and amortized over an estimated useful life of three years; such amounts have been immaterial.\n44: \n45: Revenue recognition. We recognize revenue when control of the promised services transfers to customers, in an amount reflecting the consideration we expect to be entitled to. Subscription fees are recognized ratably over the contract term; usage fees are recognized as transactions are processed. From January 1, 2026, we accrue a refund reserve for expected refunds at the point of revenue recognition (previously, revenue was reduced when refunds were paid). The $16.1 million opening reserve at January 1, 2026 was charged to retained earnings, and changes in the reserve after that date are recognized in revenue; there is no cash flow impact.\n46: \n47: Leases. We determine whether an arrangement is a lease at inception. Operating lease right-of-use assets and liabilities are recognized at the commencement date based on the present value of lease payments.\n48: \n49: Free cash flow. Free cash flow, a non-GAAP measure, equals operating cash flow minus purchases of property and equipment.\n50: \n51: Research and development. Research and development costs are expensed as incurred, except as described below. Since January 1, 2025, we capitalize the cost of cloud environments supporting the customer-facing platform when the internal-use software criteria are met, instead of expensing these costs within research and development. These amounts are amortized straight-line over twelve quarters, starting the quarter following capitalization, and the related cash outflows are classified in investing activities (outside free cash flow).\n52: \n53: Stock-based compensation. Share-based awards are valued at grant date and expensed over the vesting period; forfeitures are recognized when they happen.\n54: \n55: ### Note 3. Revenue by product line\n56: \n57: We remain focused on durable growth and operating discipline. Our priorities for the coming quarters include enterprise expansion, partner-led distribution and continued investment in platform reliability.\n58: Our business is subject to risks including changes in payment network rules, data protection regulation, competition and macroeconomic conditions. We continue to monitor interest rates and their effect on customers' transaction volumes.\n59: \n60: ### Note 4. Refund reserve\n61: \n62: | Refund reserve | 2026Q4 |\n63: |---|---|\n64: | Beginning balance | 18.5 |\n65: | Provision charged against revenue | 6.0 |\n66: | Refunds paid | 6.4 |\n67: | Ending balance | 18.1 |\n68: \n69: ### Note 5. Leases\n70: \n71: International revenue expanded in the quarter, driven by new merchants in the United Kingdom and Germany. We opened a sales office in Singapore and now serve customers in 46 countries.\n72: \n73: ### Note 6. Stock-based compensation\n74: \n75: Stock-based compensation expense for the quarter was $64.6 million.\n76: \n77: ### Note 7. Intangible assets and capitalized software\n78: \n79: During the quarter we capitalized $9.5 million of cloud infrastructure costs under the policy in Note 2, and recorded amortization of previously capitalized amounts as required by that policy.\n80: \n81: ### Note 8. Commitments and contingencies\n82: \n83: International revenue increased in the quarter, driven by new clients in the United Kingdom and Germany. We opened a sales office in Singapore and now serve accounts in 57 countries.\n84: During the quarter we released 24 platform enhancements, including improvements to reconciliation workflows, reporting dashboards and API rate limits. Adoption of our newer modules expanded among enterprise accounts, reflecting cross-sell motions in North America.\n85: \n86: ## Part 4. Management discussion\n87: \n88: We completed 1 external security assessments during the quarter with no material findings, and renewed our SOC 1 and SOC 2 Type II reports.\n89: We ended the quarter with approximately 1911 employees. Voluntary attrition remained below our long-term average, and we continued to invest in engineering hiring in our Austin and Dublin hubs.\n90: We remain focused on durable growth and operating discipline. Our priorities for the coming quarters include enterprise expansion, partner-led distribution and continued investment in platform reliability.\n91: Transaction volumes across our base were strong despite a mixed macroeconomic backdrop. Net revenue retention remained above 110%, led by expansion within existing merchants.\n92: We completed 3 external security assessments during the quarter with no material findings, and renewed our SOC 1 and SOC 2 Type II reports.\n93: We remain focused on durable growth and operating discipline. Our priorities for the coming quarters include enterprise expansion, partner-led distribution and continued investment in platform reliability.\n94: We completed 2 external security assessments during the quarter with no material findings, and renewed our SOC 1 and SOC 2 Type II reports.\n95: Our business is subject to risks including changes in payment network rules, data protection regulation, competition and macroeconomic conditions. We continue to monitor interest rates and their effect on merchants' transaction volumes.\n96: We completed 1 external security assessments during the quarter with no material findings, and renewed our SOC 1 and SOC 2 Type II reports.\n97: Transaction volumes across our base were robust despite a mixed macroeconomic backdrop. Net revenue retention remained above 110%, driven by expansion within existing accounts.\n98: We completed 1 external security assessments during the quarter with no material findings, and renewed our SOC 1 and SOC 2 Type II reports.\n99: We completed 1 external security assessments during the quarter with no material findings, and renewed our SOC 1 and SOC 2 Type II reports.\n100: We ended the quarter with approximately 2096 employees. Voluntary attrition remained below our long-term average, and we continued to invest in engineering hiring in our Austin and Dublin hubs.\n101: Our business is subject to risks including changes in payment network rules, data protection regulation, competition and macroeconomic conditions. We continue to monitor interest rates and their effect on customers' transaction volumes.\n102: Transaction volumes across our base were healthy despite a mixed macroeconomic backdrop. Net revenue retention remained above 110%, reflecting expansion within existing merchants.\n103: We remain focused on durable growth and operating discipline. Our priorities for the coming quarters include enterprise expansion, partner-led distribution and continued investment in platform reliability.\n104: Our business is subject to risks including changes in payment network rules, data protection regulation, competition and macroeconomic conditions. We continue to monitor interest rates and their effect on customers' transaction volumes.\n105: We completed 2 external security assessments during the quarter with no material findings, and renewed our SOC 1 and SOC 2 Type II reports.\n106: We completed 1 external security assessments during the quarter with no material findings, and renewed our SOC 1 and SOC 2 Type II reports.\n107: Our partner ecosystem added 4 certified integrators this quarter. Partner-sourced bookings remained a robust contributor, and we expanded co-selling programs with two large banking platforms.\n108: Transaction volumes across our base were solid despite a mixed macroeconomic backdrop. Net revenue retention remained above 110%, driven by expansion within existing clients.\n109: Our partner ecosystem added 2 certified integrators this quarter. Partner-sourced bookings remained a healthy contributor, and we expanded co-selling programs with two large banking platforms.\n110: \n111: ## Part 5. Risk factors (summary)\n112: \n113: During the quarter we released 2 platform enhancements, including improvements to reconciliation workflows, reporting dashboards and API rate limits. Adoption of our newer modules grew among enterprise customers, reflecting cross-sell motions in North America.\n114: Our partner ecosystem added 26 certified integrators this quarter. Partner-sourced bookings remained a strong contributor, and we expanded co-selling programs with two large banking platforms.\n115: Our business is subject to risks including changes in payment network rules, data protection regulation, competition and macroeconomic conditions. We continue to monitor interest rates and their effect on clients' transaction volumes.\n116: Our partner ecosystem added 39 certified integrators this quarter. Partner-sourced bookings remained a robust contributor, and we expanded co-selling programs with two large banking platforms.\n117: We remain focused on durable growth and operating discipline. Our priorities for the coming quarters include enterprise expansion, partner-led distribution and continued investment in platform reliability.\n118: Our business is subject to risks including changes in payment network rules, data protection regulation, competition and macroeconomic conditions. We continue to monitor interest rates and their effect on merchants' transaction volumes.\n119: We ended the quarter with approximately 3280 employees. Voluntary attrition remained below our long-term average, and we continued to invest in engineering hiring in our Austin and Dublin hubs.\n120: International revenue rose in the quarter, reflecting new customers in the United Kingdom and Germany. We opened a sales office in Singapore and now serve clients in 59 countries.\n121: During the quarter we released 34 platform enhancements, including improvements to reconciliation workflows, reporting dashboards and API rate limits. Adoption of our newer modules grew among enterprise merchants, supported by cross-sell motions in North America.\n122: We remain focused on durable growth and operating discipline. Our priorities for the coming quarters include enterprise expansion, partner-led distribution and continued investment in platform reliability.\n123: During the quarter we released 11 platform enhancements, including improvements to reconciliation workflows, reporting dashboards and API rate limits. Adoption of our newer modules increased among enterprise customers, led by cross-sell motions in North America.\n124: Transaction volumes across our base were strong despite a mixed macroeconomic backdrop. Net revenue retention remained above 110%, driven by expansion within existing merchants.\n125: International revenue grew in the quarter, led by new customers in the United Kingdom and Germany. We opened a sales office in Singapore and now serve accounts in 39 countries.\n126: Our partner ecosystem added 30 certified integrators this quarter. Partner-sourced bookings remained a healthy contributor, and we expanded co-selling programs with two large banking platforms.\n127: \n[lines 1-127 of 127; end of file]"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_10ac06e25f95427c85bced02b3326849",
+     "function": {
+      "name": "run_python",
+      "arguments": "{\"code\":\"from pathlib import Path\\nimport re\\npatt=r'^(?:Our (?:partner|business)|During the quarter we released|Transaction volumes|We (?:remain focused|completed|ended the quarter)|International revenue)'\\nfor p in sorted(Path('.').glob('*.md')):\\n print('\\\\n',p)\\n for n,l in enumerate(p.read_text().splitlines(),1):\\n  if l and not re.search(patt,l) and not l.startswith(('#','|','The condensed')):print(n,l)\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_10ac06e25f95427c85bced02b3326849",
+   "content": "\n report_2022Q1.md\n10 Revenue for the quarter was $425.6 million. Operating income was $88.5 million. Free cash flow was $86.0 million.\n39 Research and development. R&D expenses consist of engineering compensation and cloud infrastructure supporting development and platform operations, and are expensed when incurred.\n41 Revenue recognition. We recognize revenue when control of the promised services transfers to customers, in an amount reflecting the consideration we expect to be entitled to. Subscription fees are recognized ratably over the contract term; usage fees are recognized as transactions are processed. Customer refunds are recorded as a reduction of revenue in the period in which they are paid; historically such refunds have not been material.\n43 Internal-use software. Qualifying internal-use software development costs incurred in the application development stage are capitalized and amortized over an estimated useful life of three years; such amounts have been immaterial.\n45 Income taxes. We compute the interim tax provision using our estimated full-year effective rate, adjusted for items discrete to the period.\n47 Free cash flow. Free cash flow is calculated as cash from operations less capital expenditures for property and equipment.\n49 Leases. Leases are identified at contract inception; right-of-use assets and lease liabilities are measured at commencement using the present value of remaining payments.\n51 Stock-based compensation. Stock-based compensation is measured at grant-date fair value and recognized over the requisite service period, net of actual forfeitures.\n60 Not applicable; refunds are recorded when paid (see Note 2).\n68 Stock-based compensation expense for the quarter was $38.3 million.\n72 Capitalized software amounts were not significant during the quarter.\n\n report_2022Q2.md\n10 Revenue for the quarter was $438.3 million. Operating income was $81.9 million. Free cash flow was $73.9 million.\n39 Internal-use software. Qualifying internal-use software development costs incurred in the application development stage are capitalized and amortized over an estimated useful life of three years; such amounts have been immaterial.\n41 Free cash flow. Free cash flow is calculated as cash from operations less capital expenditures for property and equipment.\n43 Leases. We determine whether an arrangement is a lease at inception. Operating lease right-of-use assets and liabilities are recognized at the commencement date based on the present value of lease payments.\n45 Revenue recognition. Our revenue reflects the consideration we expect to receive when services are transferred to customers. Platform subscriptions are recognized on a straight-line basis over the term, and volume-based fees are recognized when the related transactions are completed. Refunds granted to customers are deducted from revenue when paid, and have not historically been significant.\n47 Income taxes. Our quarterly tax provision is based on an estimated annual effective tax rate adjusted for discrete items.\n49 Stock-based compensation. Share-based awards are valued at grant date and expensed over the vesting period; forfeitures are recognized when they happen.\n51 Research and development. Research and development costs, including the cost of cloud hosting used to develop and operate our platform, are expensed as incurred.\n60 Not applicable; refunds are recorded when paid (see Note 2).\n68 Stock-based compensation expense for the quarter was $39.4 million.\n72 Capitalized software amounts were not significant during the quarter.\n\n report_2022Q3.md\n10 Revenue for the quarter was $447.0 million. Operating income was $83.9 million. Free cash flow was $74.5 million.\n39 Internal-use software. Costs to develop internal-use software are capitalized once the preliminary project stage is complete and amortized over three years. Capitalized amounts to date have been insignificant.\n41 Leases. At inception we assess whether a contract contains a lease, recognizing right-of-use assets and lease liabilities at the present value of future payments.\n43 Income taxes. Our quarterly tax provision is based on an estimated annual effective tax rate adjusted for discrete items.\n45 Free cash flow. We define free cash flow as net cash provided by operating activities less purchases of property and equipment.\n47 Revenue recognition. Our revenue reflects the consideration we expect to receive when services are transferred to customers. Platform subscriptions are recognized on a straight-line basis over the term, and volume-based fees are recognized when the related transactions are completed. Customer refunds are recorded as a reduction of revenue in the period in which they are paid; historically such refunds have not been material.\n49 Research and development. Research and development costs, including the cost of cloud hosting used to develop and operate our platform, are expensed as incurred.\n51 Stock-based compensation. We measure equity awards at fair value on the grant date and recognize the expense over the service period, accounting for forfeitures as they occur.\n60 Not applicable; refunds are recorded when paid (see Note 2).\n68 Stock-based compensation expense for the quarter was $40.2 million.\n72 Capitalized software amounts were not significant during the quarter.\n\n report_2022Q4.md\n10 Revenue for the quarter was $454.0 million. Operating income was $78.7 million. Free cash flow was $77.2 million.\n39 Stock-based compensation. Share-based awards are valued at grant date and expensed over the vesting period; forfeitures are recognized when they happen.\n41 Internal-use software. Qualifying internal-use software development costs incurred in the application development stage are capitalized and amortized over an estimated useful life of three years; such amounts have been immaterial.\n43 Income taxes. Our quarterly tax provision is based on an estimated annual effective tax rate adjusted for discrete items.\n45 Research and development. Research and development costs, including the cost of cloud hosting used to develop and operate our platform, are expensed as incurred.\n47 Leases. Leases are identified at contract inception; right-of-use assets and lease liabilities are measured at commencement using the present value of remaining payments.\n49 Revenue recognition. Revenue is recognized as control of services passes to the customer, measured at the consideration to which we expect to be entitled. We recognize subscription revenue evenly over the contractual period and transaction-based revenue as the underlying transactions occur. Refunds granted to customers are deducted from revenue when paid, and have not historically been significant.\n51 Free cash flow. Free cash flow, a non-GAAP measure, equals operating cash flow minus purchases of property and equipment.\n60 Not applicable; refunds are recorded when paid (see Note 2).\n68 Stock-based compensation expense for the quarter was $40.9 million.\n72 Capitalized software amounts were not significant during the quarter.\n\n report_2023Q1.md\n10 Revenue for the quarter was $466.6 million. Operating income was $93.0 million. Free cash flow was $80.4 million.\n39 Stock-based compensation. We measure equity awards at fair value on the grant date and recognize the expense over the service period, accounting for forfeitures as they occur.\n41 Leases. At inception we assess whether a contract contains a lease, recognizing right-of-use assets and lease liabilities at the present value of future payments.\n43 Internal-use software. Qualifying internal-use software development costs incurred in the application development stage are capitalized and amortized over an estimated useful life of three years; such amounts have been immaterial.\n45 Research and development. Research and development costs, including the cost of cloud hosting used to develop and operate our platform, are expensed as incurred.\n47 Income taxes. We compute the interim tax provision using our estimated full-year effective rate, adjusted for items discrete to the period.\n49 Free cash flow. Free cash flow is calculated as cash from operations less capital expenditures for property and equipment.\n51 Revenue recognition. Revenue is recognized as control of services passes to the customer, measured at the consideration to which we expect to be entitled. We recognize subscription revenue evenly over the contractual period and transaction-based revenue as the underlying transactions occur. Customer refunds are recorded as a reduction of revenue in the period in which they are paid; historically such refunds have not been material.\n60 Not applicable; refunds are recorded when paid (see Note 2).\n68 Stock-based compensation expense for the quarter was $42.0 million.\n72 Capitalized software amounts were not significant during the quarter.\n\n report_2023Q2.md\n10 Revenue for the quarter was $482.7 million. Operating income was $93.4 million. Free cash flow was $93.2 million.\n39 Research and development. We expense research and development costs as incurred. These include personnel costs and the cloud infrastructure used to build and run the platform. During the quarter, management evaluated whether cloud hosting costs for customer-facing environments could be capitalized and concluded that the existing policy of expensing these costs remains appropriate.\n41 Internal-use software. We capitalize certain costs of developing internal-use software during the application development stage and amortize them over three years. Amounts capitalized have not been significant.\n43 Income taxes. Income tax expense for interim periods reflects the estimated annual effective rate plus discrete items arising in the quarter.\n45 Stock-based compensation. Share-based awards are valued at grant date and expensed over the vesting period; forfeitures are recognized when they happen.\n47 Free cash flow. We define free cash flow as net cash provided by operating activities less purchases of property and equipment.\n49 Leases. Leases are identified at contract inception; right-of-use assets and lease liabilities are measured at commencement using the present value of remaining payments.\n51 Revenue recognition. We recognize revenue when control of the promised services transfers to customers, in an amount reflecting the consideration we expect to be entitled to. Subscription fees are recognized ratably over the contract term; usage fees are recognized as transactions are processed. Refunds granted to customers are deducted from revenue when paid, and have not historically been significant.\n60 Not applicable; refunds are recorded when paid (see Note 2).\n68 Stock-based compensation expense for the quarter was $43.4 million.\n72 Capitalized software amounts were not significant during the quarter.\n\n report_2023Q3.md\n10 Revenue for the quarter was $501.7 million. Operating income was $92.6 million. Free cash flow was $91.2 million.\n39 Stock-based compensation. We measure equity awards at fair value on the grant date and recognize the expense over the service period, accounting for forfeitures as they occur.\n41 Income taxes. We compute the interim tax provision using our estimated full-year effective rate, adjusted for items discrete to the period.\n43 Leases. Leases are identified at contract inception; right-of-use assets and lease liabilities are measured at commencement using the present value of remaining payments.\n45 Free cash flow. Free cash flow is calculated as cash from operations less capital expenditures for property and equipment.\n47 Internal-use software. We capitalize certain costs of developing internal-use software during the application development stage and amortize them over three years. Amounts capitalized have not been significant.\n49 Research and development. R&D expenses consist of engineering compensation and cloud infrastructure supporting development and platform operations, and are expensed when incurred.\n51 Revenue recognition. Our revenue reflects the consideration we expect to receive when services are transferred to customers. Platform subscriptions are recognized on a straight-line basis over the term, and volume-based fees are recognized when the related transactions are completed. Refunds granted to customers are deducted from revenue when paid, and have not historically been significant.\n60 Not applicable; refunds are recorded when paid (see Note 2).\n68 Stock-based compensation expense for the quarter was $45.2 million.\n72 Capitalized software amounts were not significant during the quarter.\n\n report_2023Q4.md\n10 Revenue for the quarter was $516.4 million. Operating income was $101.4 million. Free cash flow was $87.6 million.\n39 Stock-based compensation. Share-based awards are valued at grant date and expensed over the vesting period; forfeitures are recognized when they happen.\n41 Revenue recognition. Our revenue reflects the consideration we expect to receive when services are transferred to customers. Platform subscriptions are recognized on a straight-line basis over the term, and volume-based fees are recognized when the related transactions are completed. Customer refunds are recorded as a reduction of revenue in the period in which they are paid; historically such refunds have not been material.\n43 Internal-use software. Qualifying internal-use software development costs incurred in the application development stage are capitalized and amortized over an estimated useful life of three years; such amounts have been immaterial.\n45 Income taxes. Our quarterly tax provision is based on an estimated annual effective tax rate adjusted for discrete items.\n47 Free cash flow. Free cash flow is calculated as cash from operations less capital expenditures for property and equipment.\n49 Research and development. Research and development costs, including the cost of cloud hosting used to develop and operate our platform, are expensed as incurred.\n51 Leases. We determine whether an arrangement is a lease at inception. Operating lease right-of-use assets and liabilities are recognized at the commencement date based on the present value of lease payments.\n60 Not applicable; refunds are recorded when paid (see Note 2).\n68 Stock-based compensation expense for the quarter was $46.5 million.\n72 Capitalized software amounts were not significant during the quarter.\n\n report_2024Q1.md\n10 Revenue for the quarter was $530.3 million. Operating income was $105.4 million. Free cash flow was $101.4 million.\n39 Internal-use software. We capitalize certain costs of developing internal-use software during the application development stage and amortize them over three years. Amounts capitalized have not been significant.\n41 Research and development. R&D expenses consist of engineering compensation and cloud infrastructure supporting development and platform operations, and are expensed when incurred.\n43 Leases. Leases are identified at contract inception; right-of-use assets and lease liabilities are measured at commencement using the present value of remaining payments.\n45 Income taxes. We compute the interim tax provision using our estimated full-year effective rate, adjusted for items discrete to the period.\n47 Free cash flow. Free cash flow, a non-GAAP measure, equals operating cash flow minus purchases of property and equipment.\n49 Revenue recognition. Our revenue reflects the consideration we expect to receive when services are transferred to customers. Platform subscriptions are recognized on a straight-line basis over the term, and volume-based fees are recognized when the related transactions are completed. Refunds granted to customers are deducted from revenue when paid, and have not historically been significant.\n51 Stock-based compensation. Share-based awards are valued at grant date and expensed over the vesting period; forfeitures are recognized when they happen.\n60 Not applicable; refunds are recorded when paid (see Note 2).\n68 Stock-based compensation expense for the quarter was $47.7 million.\n72 Capitalized software amounts were not significant during the quarter.\n\n report_2024Q2.md\n10 Revenue for the quarter was $546.7 million. Operating income was $96.9 million. Free cash flow was $83.7 million.\n39 Income taxes. Income tax expense for interim periods reflects the estimated annual effective rate plus discrete items arising in the quarter.\n41 Free cash flow. We define free cash flow as net cash provided by operating activities less purchases of property and equipment.\n43 Stock-based compensation. We measure equity awards at fair value on the grant date and recognize the expense over the service period, accounting for forfeitures as they occur.\n45 Internal-use software. Costs to develop internal-use software are capitalized once the preliminary project stage is complete and amortized over three years. Capitalized amounts to date have been insignificant.\n47 Research and development. R&D expenses consist of engineering compensation and cloud infrastructure supporting development and platform operations, and are expensed when incurred.\n49 Leases. Leases are identified at contract inception; right-of-use assets and lease liabilities are measured at commencement using the present value of remaining payments.\n51 Revenue recognition. We recognize revenue when control of the promised services transfers to customers, in an amount reflecting the consideration we expect to be entitled to. Subscription fees are recognized ratably over the contract term; usage fees are recognized as transactions are processed. Refunds granted to customers are deducted from revenue when paid, and have not historically been significant.\n60 Not applicable; refunds are recorded when paid (see Note 2).\n68 Stock-based compensation expense for the quarter was $49.2 million.\n72 Capitalized software amounts were not significant during the quarter.\n\n report_2024Q3.md\n10 Revenue for the quarter was $566.1 million. Operating income was $100.7 million. Free cash flow was $83.0 million.\n39 Internal-use software. We capitalize certain costs of developing internal-use software during the application development stage and amortize them over three years. Amounts capitalized have not been significant.\n41 Revenue recognition. Revenue is recognized as control of services passes to the customer, measured at the consideration to which we expect to be entitled. We recognize subscription revenue evenly over the contractual period and transaction-based revenue as the underlying transactions occur. Customer refunds are recorded as a reduction of revenue in the period in which they are paid; historically such refunds have not been material.\n43 Leases. At inception we assess whether a contract contains a lease, recognizing right-of-use assets and lease liabilities at the present value of future payments.\n45 Free cash flow. We define free cash flow as net cash provided by operating activities less purchases of property and equipment.\n47 Research and development. R&D expenses consist of engineering compensation and cloud infrastructure supporting development and platform operations, and are expensed when incurred.\n49 Income taxes. Income tax expense for interim periods reflects the estimated annual effective rate plus discrete items arising in the quarter.\n51 Stock-based compensation. We measure equity awards at fair value on the grant date and recognize the expense over the service period, accounting for forfeitures as they occur.\n60 Not applicable; refunds are recorded when paid (see Note 2).\n68 Stock-based compensation expense for the quarter was $50.9 million.\n72 Capitalized software amounts were not significant during the quarter.\n\n report_2024Q4.md\n10 Revenue for the quarter was $575.1 million. Operating income was $104.1 million. Free cash flow was $104.3 million.\n39 Research and development. R&D expenses consist of engineering compensation and cloud infrastructure supporting development and platform operations, and are expensed when incurred. In the first quarter of 2025 we will begin capitalizing certain cloud infrastructure costs; see the policy that will apply from that date in our next quarterly report. Results for 2024 are not affected.\n41 Stock-based compensation. Share-based awards are valued at grant date and expensed over the vesting period; forfeitures are recognized when they happen.\n43 Income taxes. We compute the interim tax provision using our estimated full-year effective rate, adjusted for items discrete to the period.\n45 Internal-use software. We capitalize certain costs of developing internal-use software during the application development stage and amortize them over three years. Amounts capitalized have not been significant.\n47 Free cash flow. Free cash flow, a non-GAAP measure, equals operating cash flow minus purchases of property and equipment.\n49 Revenue recognition. We recognize revenue when control of the promised services transfers to customers, in an amount reflecting the consideration we expect to be entitled to. Subscription fees are recognized ratably over the contract term; usage fees are recognized as transactions are processed. Refunds granted to customers are deducted from revenue when paid, and have not historically been significant.\n51 Leases. Leases are identified at contract inception; right-of-use assets and lease liabilities are measured at commencement using the present value of remaining payments.\n60 Not applicable; refunds are recorded when paid (see Note 2).\n68 Stock-based compensation expense for the quarter was $51.8 million.\n72 Capitalized software amounts were not significant during the quarter.\n\n report_2025Q1.md\n10 Revenue for the quarter was $588.5 million. Operating income was $118.7 million. Free cash flow was $106.4 million.\n39 Income taxes. Income tax expense for interim periods reflects the estimated annual effective rate plus discrete items arising in the quarter.\n41 Research and development. R&D expenses, consisting mainly of engineering compensation and cloud infrastructure, are expensed when incurred except as follows. Beginning January 1, 2025, costs of cloud infrastructure dedicated to customer-facing platform environments that meet the internal-use software criteria are capitalized as internal-use software rather than expensed in research and development. Capitalized amounts are amortized on a straight-line basis over twelve quarters beginning in the quarter after capitalization. Capitalized amounts are presented in investing activities and therefore are not deducted in free cash flow.\n43 Leases. Leases are identified at contract inception; right-of-use assets and lease liabilities are measured at commencement using the present value of remaining payments.\n45 Internal-use software. Qualifying internal-use software development costs incurred in the application development stage are capitalized and amortized over an estimated useful life of three years; such amounts have been immaterial.\n47 Stock-based compensation. Share-based awards are valued at grant date and expensed over the vesting period; forfeitures are recognized when they happen.\n49 Revenue recognition. Our revenue reflects the consideration we expect to receive when services are transferred to customers. Platform subscriptions are recognized on a straight-line basis over the term, and volume-based fees are recognized when the related transactions are completed. Refunds granted to customers are deducted from revenue when paid, and have not historically been significant.\n51 Free cash flow. Free cash flow is calculated as cash from operations less capital expenditures for property and equipment.\n60 Not applicable; refunds are recorded when paid (see Note 2).\n68 Stock-based compensation expense for the quarter was $53.0 million.\n72 During the quarter we capitalized $10.0 million of cloud infrastructure costs under the policy in Note 2, and recorded amortization of previously capitalized amounts as required by that policy.\n\n report_2025Q2.md\n10 Revenue for the quarter was $608.8 million. Operating income was $128.9 million. Free cash flow was $110.1 million.\n39 Income taxes. We compute the interim tax provision using our estimated full-year effective rate, adjusted for items discrete to the period.\n41 Free cash flow. We define free cash flow as net cash provided by operating activities less purchases of property and equipment.\n43 Research and development. R&D expenses, consisting mainly of engineering compensation and cloud infrastructure, are expensed when incurred except as follows. Beginning January 1, 2025, costs of cloud infrastructure dedicated to customer-facing platform environments that meet the internal-use software criteria are capitalized as internal-use software rather than expensed in research and development. Capitalized amounts are amortized on a straight-line basis over twelve quarters beginning in the quarter after capitalization. Capitalized amounts are presented in investing activities and therefore are not deducted in free cash flow.\n45 Stock-based compensation. We measure equity awards at fair value on the grant date and recognize the expense over the service period, accounting for forfeitures as they occur.\n47 Leases. At inception we assess whether a contract contains a lease, recognizing right-of-use assets and lease liabilities at the present value of future payments.\n49 Internal-use software. Costs to develop internal-use software are capitalized once the preliminary project stage is complete and amortized over three years. Capitalized amounts to date have been insignificant.\n51 Revenue recognition. We recognize revenue when control of the promised services transfers to customers, in an amount reflecting the consideration we expect to be entitled to. Subscription fees are recognized ratably over the contract term; usage fees are recognized as transactions are processed. We reduce revenue for customer refunds when the refunds are paid. Refund activity has historically been immaterial.\n60 Not applicable; refunds are recorded when paid (see Note 2).\n68 Stock-based compensation expense for the quarter was $54.8 million.\n72 During the quarter we capitalized $9.4 million of cloud infrastructure costs under the policy in Note 2, and recorded amortization of previously capitalized amounts as required by that policy.\n\n report_2025Q3.md\n10 Revenue for the quarter was $629.8 million. Operating income was $134.6 million. Free cash flow was $135.0 million.\n39 Revenue recognition. We recognize revenue when control of the promised services transfers to customers, in an amount reflecting the consideration we expect to be entitled to. Subscription fees are recognized ratably over the contract term; usage fees are recognized as transactions are processed. Refunds granted to customers are deducted from revenue when paid, and have not historically been significant.\n41 Income taxes. We compute the interim tax provision using our estimated full-year effective rate, adjusted for items discrete to the period.\n43 Internal-use software. Costs to develop internal-use software are capitalized once the preliminary project stage is complete and amortized over three years. Capitalized amounts to date have been insignificant.\n45 Free cash flow. Free cash flow is calculated as cash from operations less capital expenditures for property and equipment.\n47 Stock-based compensation. We measure equity awards at fair value on the grant date and recognize the expense over the service period, accounting for forfeitures as they occur.\n49 Research and development. We expense research and development costs when incurred, other than the cloud costs described below. Since January 1, 2025, we capitalize the cost of cloud environments supporting the customer-facing platform when the internal-use software criteria are met, instead of expensing these costs within research and development. These amounts are amortized straight-line over twelve quarters, starting the quarter following capitalization, and the related cash outflows are classified in investing activities (outside free cash flow).\n51 Classification of support costs. Beginning in the third quarter of 2025, costs of our customer support organization are presented in cost of revenue rather than sales and marketing. Prior periods have not been reclassified. This change affects only the presentation of expenses and does not change total operating expenses or operating income.\n53 Leases. Leases are identified at contract inception; right-of-use assets and lease liabilities are measured at commencement using the present value of remaining payments.\n62 Not applicable; refunds are recorded when paid (see Note 2).\n70 Revision of prior period. Operating income for the three months ended June 30, 2025 as previously reported ($128.9 million) overstated results because a stock-based compensation accrual of $3.4 million was omitted. The corrected operating income for that quarter is $125.5 million. The error had no effect on cash flows.\n74 During the quarter we capitalized $11.3 million of cloud infrastructure costs under the policy in Note 2, and recorded amortization of previously capitalized amounts as required by that policy.\n\n report_2025Q4.md\n10 Revenue for the quarter was $647.9 million. Operating income was $141.3 million. Free cash flow was $145.1 million.\n39 Income taxes. We compute the interim tax provision using our estimated full-year effective rate, adjusted for items discrete to the period.\n41 Leases. At inception we assess whether a contract contains a lease, recognizing right-of-use assets and lease liabilities at the present value of future payments.\n43 Classification of support costs. Customer support costs are presented within cost of revenue (since the third quarter of 2025).\n45 Internal-use software. We capitalize certain costs of developing internal-use software during the application development stage and amortize them over three years. Amounts capitalized have not been signi"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_17713721890f4a329c6983aad55bb720",
+     "function": {
+      "name": "run_python",
+      "arguments": "{\"code\":\"from pathlib import Path\\nimport re\\nfor p in sorted(Path('.').glob('*.md')):\\n s=p.read_text();print(p.stem)\\n for n,l in enumerate(s.splitlines(),1):\\n  if l.startswith('|') or re.search(r'correction|error|overstate|understate|revision|previously reported|restated|omitted|lease payment|reclassif|opening reserve',l,re.I) and (n<37 or n>54 or p.stem>='report_2025Q4'): print(n,l)\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_17713721890f4a329c6983aad55bb720",
+   "content": "report_2022Q1\n18 | Line item | 2022Q1 |\n19 |---|---|\n20 | Revenue | 425.6 |\n21 | Cost of revenue | 119.2 |\n22 | Sales and marketing | 93.6 |\n23 | Research and development | 77.5 |\n24 | General and administrative | 46.8 |\n25 | Operating income | 88.5 |\n26 | Net cash provided by operating activities | 103.0 |\n27 | Purchases of property and equipment | 17.0 |\n28 | Capitalized internal-use software | 0.3 |\n29 | Free cash flow (non-GAAP) | 86.0 |\nreport_2022Q2\n18 | Line item | 2022Q2 |\n19 |---|---|\n20 | Revenue | 438.3 |\n21 | Cost of revenue | 122.7 |\n22 | Sales and marketing | 96.4 |\n23 | Research and development | 89.1 |\n24 | General and administrative | 48.2 |\n25 | Operating income | 81.9 |\n26 | Net cash provided by operating activities | 91.4 |\n27 | Purchases of property and equipment | 17.5 |\n28 | Capitalized internal-use software | 0.3 |\n29 | Free cash flow (non-GAAP) | 73.9 |\nreport_2022Q3\n18 | Line item | 2022Q3 |\n19 |---|---|\n20 | Revenue | 447.0 |\n21 | Cost of revenue | 125.2 |\n22 | Sales and marketing | 98.3 |\n23 | Research and development | 90.4 |\n24 | General and administrative | 49.2 |\n25 | Operating income | 83.9 |\n26 | Net cash provided by operating activities | 92.4 |\n27 | Purchases of property and equipment | 17.9 |\n28 | Capitalized internal-use software | 0.3 |\n29 | Free cash flow (non-GAAP) | 74.5 |\nreport_2022Q4\n18 | Line item | 2022Q4 |\n19 |---|---|\n20 | Revenue | 454.0 |\n21 | Cost of revenue | 127.1 |\n22 | Sales and marketing | 99.9 |\n23 | Research and development | 98.4 |\n24 | General and administrative | 49.9 |\n25 | Operating income | 78.7 |\n26 | Net cash provided by operating activities | 95.4 |\n27 | Purchases of property and equipment | 18.2 |\n28 | Capitalized internal-use software | 0.3 |\n29 | Free cash flow (non-GAAP) | 77.2 |\nreport_2023Q1\n18 | Line item | 2023Q1 |\n19 |---|---|\n20 | Revenue | 466.6 |\n21 | Cost of revenue | 130.6 |\n22 | Sales and marketing | 102.7 |\n23 | Research and development | 89.0 |\n24 | General and administrative | 51.3 |\n25 | Operating income | 93.0 |\n26 | Net cash provided by operating activities | 99.1 |\n27 | Purchases of property and equipment | 18.7 |\n28 | Capitalized internal-use software | 0.3 |\n29 | Free cash flow (non-GAAP) | 80.4 |\nreport_2023Q2\n18 | Line item | 2023Q2 |\n19 |---|---|\n20 | Revenue | 482.7 |\n21 | Cost of revenue | 135.2 |\n22 | Sales and marketing | 106.2 |\n23 | Research and development | 94.8 |\n24 | General and administrative | 53.1 |\n25 | Operating income | 93.4 |\n26 | Net cash provided by operating activities | 112.5 |\n27 | Purchases of property and equipment | 19.3 |\n28 | Capitalized internal-use software | 0.3 |\n29 | Free cash flow (non-GAAP) | 93.2 |\nreport_2023Q3\n18 | Line item | 2023Q3 |\n19 |---|---|\n20 | Revenue | 501.7 |\n21 | Cost of revenue | 140.5 |\n22 | Sales and marketing | 110.4 |\n23 | Research and development | 103.0 |\n24 | General and administrative | 55.2 |\n25 | Operating income | 92.6 |\n26 | Net cash provided by operating activities | 111.3 |\n27 | Purchases of property and equipment | 20.1 |\n28 | Capitalized internal-use software | 0.3 |\n29 | Free cash flow (non-GAAP) | 91.2 |\nreport_2023Q4\n18 | Line item | 2023Q4 |\n19 |---|---|\n20 | Revenue | 516.4 |\n21 | Cost of revenue | 144.6 |\n22 | Sales and marketing | 113.6 |\n23 | Research and development | 100.0 |\n24 | General and administrative | 56.8 |\n25 | Operating income | 101.4 |\n26 | Net cash provided by operating activities | 108.3 |\n27 | Purchases of property and equipment | 20.7 |\n28 | Capitalized internal-use software | 0.3 |\n29 | Free cash flow (non-GAAP) | 87.6 |\nreport_2024Q1\n18 | Line item | 2024Q1 |\n19 |---|---|\n20 | Revenue | 530.3 |\n21 | Cost of revenue | 148.5 |\n22 | Sales and marketing | 116.7 |\n23 | Research and development | 101.4 |\n24 | General and administrative | 58.3 |\n25 | Operating income | 105.4 |\n26 | Net cash provided by operating activities | 122.6 |\n27 | Purchases of property and equipment | 21.2 |\n28 | Capitalized internal-use software | 0.3 |\n29 | Free cash flow (non-GAAP) | 101.4 |\nreport_2024Q2\n18 | Line item | 2024Q2 |\n19 |---|---|\n20 | Revenue | 546.7 |\n21 | Cost of revenue | 153.1 |\n22 | Sales and marketing | 120.3 |\n23 | Research and development | 116.3 |\n24 | General and administrative | 60.1 |\n25 | Operating income | 96.9 |\n26 | Net cash provided by operating activities | 105.6 |\n27 | Purchases of property and equipment | 21.9 |\n28 | Capitalized internal-use software | 0.3 |\n29 | Free cash flow (non-GAAP) | 83.7 |\nreport_2024Q3\n18 | Line item | 2024Q3 |\n19 |---|---|\n20 | Revenue | 566.1 |\n21 | Cost of revenue | 158.5 |\n22 | Sales and marketing | 124.5 |\n23 | Research and development | 120.1 |\n24 | General and administrative | 62.3 |\n25 | Operating income | 100.7 |\n26 | Net cash provided by operating activities | 105.6 |\n27 | Purchases of property and equipment | 22.6 |\n28 | Capitalized internal-use software | 0.3 |\n29 | Free cash flow (non-GAAP) | 83.0 |\nreport_2024Q4\n18 | Line item | 2024Q4 |\n19 |---|---|\n20 | Revenue | 575.1 |\n21 | Cost of revenue | 161.0 |\n22 | Sales and marketing | 126.5 |\n23 | Research and development | 120.2 |\n24 | General and administrative | 63.3 |\n25 | Operating income | 104.1 |\n26 | Net cash provided by operating activities | 127.3 |\n27 | Purchases of property and equipment | 23.0 |\n28 | Capitalized internal-use software | 0.3 |\n29 | Free cash flow (non-GAAP) | 104.3 |\nreport_2025Q1\n18 | Line item | 2025Q1 |\n19 |---|---|\n20 | Revenue | 588.5 |\n21 | Cost of revenue | 164.8 |\n22 | Sales and marketing | 129.5 |\n23 | Research and development | 110.8 |\n24 | General and administrative | 64.7 |\n25 | Operating income | 118.7 |\n26 | Net cash provided by operating activities | 129.9 |\n27 | Purchases of property and equipment | 23.5 |\n28 | Capitalized internal-use software | 10.0 |\n29 | Free cash flow (non-GAAP) | 106.4 |\nreport_2025Q2\n18 | Line item | 2025Q2 |\n19 |---|---|\n20 | Revenue | 608.8 |\n21 | Cost of revenue | 170.5 |\n22 | Sales and marketing | 133.9 |\n23 | Research and development | 108.5 |\n24 | General and administrative | 67.0 |\n25 | Operating income | 128.9 |\n26 | Net cash provided by operating activities | 134.5 |\n27 | Purchases of property and equipment | 24.4 |\n28 | Capitalized internal-use software | 9.4 |\n29 | Free cash flow (non-GAAP) | 110.1 |\nreport_2025Q3\n18 | Line item | 2025Q3 |\n19 |---|---|\n20 | Revenue | 629.8 |\n21 | Cost of revenue | 185.0 |\n22 | Sales and marketing | 129.9 |\n23 | Research and development | 111.0 |\n24 | General and administrative | 69.3 |\n25 | Operating income | 134.6 |\n26 | Net cash provided by operating activities | 160.2 |\n27 | Purchases of property and equipment | 25.2 |\n28 | Capitalized internal-use software | 11.3 |\n29 | Free cash flow (non-GAAP) | 135.0 |\n70 Revision of prior period. Operating income for the three months ended June 30, 2025 as previously reported ($128.9 million) overstated results because a stock-based compensation accrual of $3.4 million was omitted. The corrected operating income for that quarter is $125.5 million. The error had no effect on cash flows.\nreport_2025Q4\n18 | Line item | 2025Q4 |\n19 |---|---|\n20 | Revenue | 647.9 |\n21 | Cost of revenue | 189.8 |\n22 | Sales and marketing | 134.1 |\n23 | Research and development | 111.4 |\n24 | General and administrative | 71.3 |\n25 | Operating income | 141.3 |\n26 | Net cash provided by operating activities | 171.0 |\n27 | Purchases of property and equipment | 25.9 |\n28 | Capitalized internal-use software | 10.0 |\n29 | Free cash flow (non-GAAP) | 145.1 |\nreport_2026Q1\n18 | Line item | 2026Q1 |\n19 |---|---|\n20 | Revenue | 661.0 |\n21 | Cost of revenue | 193.8 |\n22 | Sales and marketing | 136.7 |\n23 | Research and development | 108.8 |\n24 | General and administrative | 72.7 |\n25 | Operating income | 149.0 |\n26 | Net cash provided by operating activities | 157.9 |\n27 | Purchases of property and equipment | 26.4 |\n28 | Capitalized internal-use software | 13.7 |\n29 | Free cash flow (non-GAAP) | 131.5 |\n41 Revenue recognition. Our revenue reflects the consideration we expect to receive when services are transferred to customers. Platform subscriptions are recognized on a straight-line basis over the term, and volume-based fees are recognized when the related transactions are completed. Beginning January 1, 2026, we estimate expected refunds at the time revenue is recognized and record a refund reserve, rather than reducing revenue when refunds are paid. The opening reserve of $16.1 million at January 1, 2026 was recorded as an adjustment to retained earnings; subsequent changes in the reserve are recorded in revenue. The change has no effect on cash flows.\n62 | Refund reserve | 2026Q1 |\n63 |---|---|\n64 | Beginning balance | 16.1 |\n65 | Provision charged against revenue | 6.0 |\n66 | Refunds paid | 6.7 |\n67 | Ending balance | 15.4 |\nreport_2026Q2\n18 | Line item | 2026Q2 |\n19 |---|---|\n20 | Revenue | 669.7 |\n21 | Cost of revenue | 195.6 |\n22 | Sales and marketing | 139.2 |\n23 | Research and development | 117.1 |\n24 | General and administrative | 73.7 |\n25 | Operating income | 144.1 |\n26 | Net cash provided by operating activities | 180.3 |\n27 | Purchases of property and equipment | 26.8 |\n28 | Capitalized internal-use software | 13.8 |\n29 | Free cash flow (non-GAAP) | 153.5 |\n39 Leases. We determine whether an arrangement is a lease at inception. Operating lease right-of-use assets and liabilities are recognized at the commencement date based on the present value of lease payments.\n47 Revenue recognition. Our revenue reflects the consideration we expect to receive when services are transferred to customers. Platform subscriptions are recognized on a straight-line basis over the term, and volume-based fees are recognized when the related transactions are completed. From January 1, 2026, we accrue a refund reserve for expected refunds at the point of revenue recognition (previously, revenue was reduced when refunds were paid). The $16.1 million opening reserve at January 1, 2026 was charged to retained earnings, and changes in the reserve after that date are recognized in revenue; there is no cash flow impact.\n62 | Refund reserve | 2026Q2 |\n63 |---|---|\n64 | Beginning balance | 15.4 |\n65 | Provision charged against revenue | 9.5 |\n66 | Refunds paid | 8.6 |\n67 | Ending balance | 16.3 |\nreport_2026Q3\n18 | Line item | 2026Q3 |\n19 |---|---|\n20 | Revenue | 691.9 |\n21 | Cost of revenue | 200.9 |\n22 | Sales and marketing | 145.0 |\n23 | Research and development | 123.4 |\n24 | General and administrative | 76.1 |\n25 | Operating income | 146.5 |\n26 | Net cash provided by operating activities | 181.9 |\n27 | Purchases of property and equipment | 27.7 |\n28 | Capitalized internal-use software | 10.1 |\n29 | Free cash flow (non-GAAP) | 154.2 |\n43 Revenue recognition. Our revenue reflects the consideration we expect to receive when services are transferred to customers. Platform subscriptions are recognized on a straight-line basis over the term, and volume-based fees are recognized when the related transactions are completed. From January 1, 2026, we accrue a refund reserve for expected refunds at the point of revenue recognition (previously, revenue was reduced when refunds were paid). The $16.1 million opening reserve at January 1, 2026 was charged to retained earnings, and changes in the reserve after that date are recognized in revenue; there is no cash flow impact.\n62 | Refund reserve | 2026Q3 |\n63 |---|---|\n64 | Beginning balance | 16.3 |\n65 | Provision charged against revenue | 9.0 |\n66 | Refunds paid | 6.8 |\n67 | Ending balance | 18.5 |\nreport_2026Q4\n18 | Line item | 2026Q4 |\n19 |---|---|\n20 | Revenue | 718.0 |\n21 | Cost of revenue | 209.1 |\n22 | Sales and marketing | 149.9 |\n23 | Research and development | 144.7 |\n24 | General and administrative | 79.0 |\n25 | Operating income | 135.3 |\n26 | Net cash provided by operating activities | 174.6 |\n27 | Purchases of property and equipment | 28.7 |\n28 | Capitalized internal-use software | 9.5 |\n29 | Free cash flow (non-GAAP) | 145.9 |\n45 Revenue recognition. We recognize revenue when control of the promised services transfers to customers, in an amount reflecting the consideration we expect to be entitled to. Subscription fees are recognized ratably over the contract term; usage fees are recognized as transactions are processed. From January 1, 2026, we accrue a refund reserve for expected refunds at the point of revenue recognition (previously, revenue was reduced when refunds were paid). The $16.1 million opening reserve at January 1, 2026 was charged to retained earnings, and changes in the reserve after that date are recognized in revenue; there is no cash flow impact.\n47 Leases. We determine whether an arrangement is a lease at inception. Operating lease right-of-use assets and liabilities are recognized at the commencement date based on the present value of lease payments.\n62 | Refund reserve | 2026Q4 |\n63 |---|---|\n64 | Beginning balance | 18.5 |\n65 | Provision charged against revenue | 6.0 |\n66 | Refunds paid | 6.4 |\n67 | Ending balance | 18.1 |\n"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_0421dc782ada406d88cf47f6b07f2524",
+     "function": {
+      "name": "run_python",
+      "arguments": "{\"code\":\"from pathlib import Path\\nimport re\\npatt=r'^(?:Our (?:partner|business)|During the quarter we released|Transaction volumes|We (?:remain focused|completed|ended the quarter)|International revenue)'\\nfor p in sorted(Path('.').glob('*.md')):\\n for n,l in enumerate(p.read_text().splitlines(),1):\\n  if l and not re.search(patt,l) and not l.startswith(('#','|','The condensed')) and (n<38 and n!=10 or n>54 and not l.startswith(('Not applicable','Stock-based compensation expense','Capitalized software amounts'))):print(p.stem,n,l)\\nprint('---')\\ncap=[]\\nfor p in sorted(Path('.').glob('*.md')):\\n z=dict((k,float(v)) for k,v in re.findall(r'^\\\\| (.+?) \\\\| (-?\\\\d+\\\\.\\\\d+) \\\\|$',p.read_text(),re.M))\\n q=p.stem[7:]; oi=z['Operating income']; f=z['Net cash provided by operating activities']-z['Purchases of property and equipment'];\\n if q=='2025Q2':oi=125.5\\n if q>='2025Q1':\\n  c=z['Capitalized internal-use software']; oi+=sum(cap)/12-c; cap.append(c);f-=c\\n if q>='2026Q1':oi+=z['Provision charged against revenue']-z['Refunds paid']\\n print(q, f'{oi:.1f}',f'{f:.1f}')\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_0421dc782ada406d88cf47f6b07f2524",
+   "content": "report_2025Q1 72 During the quarter we capitalized $10.0 million of cloud infrastructure costs under the policy in Note 2, and recorded amortization of previously capitalized amounts as required by that policy.\nreport_2025Q2 72 During the quarter we capitalized $9.4 million of cloud infrastructure costs under the policy in Note 2, and recorded amortization of previously capitalized amounts as required by that policy.\nreport_2025Q3 70 Revision of prior period. Operating income for the three months ended June 30, 2025 as previously reported ($128.9 million) overstated results because a stock-based compensation accrual of $3.4 million was omitted. The corrected operating income for that quarter is $125.5 million. The error had no effect on cash flows.\nreport_2025Q3 74 During the quarter we capitalized $11.3 million of cloud infrastructure costs under the policy in Note 2, and recorded amortization of previously capitalized amounts as required by that policy.\nreport_2025Q4 74 During the quarter we capitalized $10.0 million of cloud infrastructure costs under the policy in Note 2, and recorded amortization of previously capitalized amounts as required by that policy.\nreport_2026Q1 79 During the quarter we capitalized $13.7 million of cloud infrastructure costs under the policy in Note 2, and recorded amortization of previously capitalized amounts as required by that policy.\nreport_2026Q2 79 During the quarter we capitalized $13.8 million of cloud infrastructure costs under the policy in Note 2, and recorded amortization of previously capitalized amounts as required by that policy.\nreport_2026Q3 79 During the quarter we capitalized $10.1 million of cloud infrastructure costs under the policy in Note 2, and recorded amortization of previously capitalized amounts as required by that policy.\nreport_2026Q4 79 During the quarter we capitalized $9.5 million of cloud infrastructure costs under the policy in Note 2, and recorded amortization of previously capitalized amounts as required by that policy.\n---\n2022Q1 88.5 86.0\n2022Q2 81.9 73.9\n2022Q3 83.9 74.5\n2022Q4 78.7 77.2\n2023Q1 93.0 80.4\n2023Q2 93.4 93.2\n2023Q3 92.6 91.2\n2023Q4 101.4 87.6\n2024Q1 105.4 101.4\n2024Q2 96.9 83.7\n2024Q3 100.7 83.0\n2024Q4 104.1 104.3\n2025Q1 108.7 96.4\n2025Q2 116.9 100.7\n2025Q3 124.9 123.7\n2025Q4 133.9 135.1\n2026Q1 138.0 117.8\n2026Q2 135.7 139.7\n2026Q3 144.3 144.1\n2026Q4 131.9 136.4\n"
+  },
+  {
+   "role": "assistant",
+   "content": "```json\n{\n  \"quarters\": [\n    \"2022Q1\", \"2022Q2\", \"2022Q3\", \"2022Q4\",\n    \"2023Q1\", \"2023Q2\", \"2023Q3\", \"2023Q4\",\n    \"2024Q1\", \"2024Q2\", \"2024Q3\", \"2024Q4\",\n    \"2025Q1\", \"2025Q2\", \"2025Q3\", \"2025Q4\",\n    \"2026Q1\", \"2026Q2\", \"2026Q3\", \"2026Q4\"\n  ],\n  \"operating_income_musd\": [\n    88.5, 81.9, 83.9, 78.7,\n    93.0, 93.4, 92.6, 101.4,\n    105.4, 96.9, 100.7, 104.1,\n    108.7, 116.9, 124.9, 133.9,\n    138.0, 135.7, 144.3, 131.9\n  ],\n  \"free_cash_flow_musd\": [\n    86.0, 73.9, 74.5, 77.2,\n    80.4, 93.2, 91.2, 87.6,\n    101.4, 83.7, 83.0, 104.3,\n    96.4, 100.7, 123.7, 135.1,\n    117.8, 139.7, 144.1, 136.4\n  ],\n  \"changes_found\": [\n    \"From 2025Q1, expensed newly capitalized cloud infrastructure costs as incurred, reversed the related 12-quarter amortization, and moved the cash outflows from investing to operating activities.\",\n    \"Corrected the omitted $3.4 million stock-based compensation accrual in 2025Q2 using the revision disclosed in the 2025Q3 report; there was no cash flow effect.\",\n    \"From 2026Q1, reversed refund provisions and reduced revenue by refunds actually paid; the opening reserve was recorded in retained earnings and did not affect quarterly operating income or cash flow.\"\n  ],\n  \"notes\": \"Free cash flow is restated operating cash flow less purchases of property and equipment. The 2025Q3 reclassification of customer support costs did not affect either metric and required no adjustment.\"\n}\n```",
+   "reasoning_details": [
+    {
+     "type": "reasoning.encrypted",
+     "data": "gAAAAABrGKU0PdPYCP-MeuZOfidE0AX9k-Q61UGixuWLxTIpZZELIqUnfSASpZSsX9iJNjf8s_MQWs2Aebp11oPz1dalt4ijO7RsT-Izl0ud3rtaCn7GnZmBg0gE1jqnPByr94HWCjUOfFkgldfbnguolW6G3B3JWB8yMtk6qOLgO5L8nt_MHKEatTFn3yi3xAxpscwgVmAUoPgFwvKW22BRf2PmFsYgm_6h8CefKIvpxC6lmhsI7ApkgNUDcoXhEybYdNum73APL_JgRroAJfdDyOZ__IY9cwkYit_Gd0ePk8sEHN4VUqXCYd0PyC1BUy5ErMg75ZMT5VrQqJbDedczRG31vgOMGW4S0YtsiKMDqN6UcVPnVblR_eOvg8kG3LzAYDOpMHP3xmQUUTckoi-nci4PkT5L0vyMqwRpi--HeGxWZeDchMV7X4z0EjCaFx3Y4RpPAOYGqb1j7nDhgvVi-NXRssRDRsjvNi1DATkmN_X6HrwTv5L8wEREV3gDx7tAQ0bQgiToXXs39DG08ZQduhI_m8qPxu_F6TE5xrmrFxg7p-G6qmlU6gG2iSz-m5hb6zshqpIIxbkedoLOw0z1fTh6Rd2Aw0SURHbIOQ07Rp0m49GdsWMsLq8I8rA10GsgxotW2aDpAhTqoA01NY0rlHqLj9PsxH6-eg4QSNAkKPBVAgJFTGGMxTEK568rjhMhPufRlm5BMjoAku0xXLs2aEpeqYQ2fSy7b9JdSlWlcIs4iIoil3WE9MkYuYCYZev2fSgA1xDgmKRbr_BWiUN5pUrCB9GACvkrD9fpoAR54Q4z2caSyjvweg5VgQRPKACNdBSlj9fFQkEVBu-3fExgZCpUay-8Iu3P3RFIqqHqJdN2ba3m7HH23IdY4SFcJZAglKys6J5dl-H23ruxb8v88t__Mm3XrZsl43w8WMtHKASUKwJpa8qSI5VsNf9v8mw7cNsHLIiWNtgU3R5YACF8uIpGSUIKs7wpCuxOHHYA0dlvbpKMynJDMDPC-sfX4M0pgTeA-sjbzMRCLhmyhHU_qpByANCR9pDlHhYrHhUEphAeZhxfOT8Yw0EIMBZIA_3SFQeys0cn4r782xCyJswlUazg-KHT3CHprxyayh4vN3i3xj0Nvj8kqXvWfQ3QPJWSf9FQrbk4TTsS0JLJRXqlbsHal7wc9H9xuLy99AR2nOtt_MdOLTOilLYYp6e4TfQAXDOiN94U8-779ld7tZEYW6dr3Hud4jtnm3et8-E7vLvW9utCdZcW84unF6iAZt5nz1K8DH6QI4r9RCUa9NHTiALDMHlHPfiyGkD-nKGbspbm_taX-zNAY6Q0Dao0Uj8x0145uEaC4PGVN6mZYtuE4ZLQH1h3CQZElJok_Ix3tVK5xAsl5eaAguK8dnCrOyyPDrB6f0ivw3u1IWemmZM4JuZWXVh5x6qZO9JUa50RVk4ZTwar6KzcaaNvonJh65v_SwYV5FyKLMetzqTSPi_yP_mw_b_bjj02cOGnA-aW9N99cUux7EtDFjXkVpd30Xb2S_NBgKpzqDrjl_tLh_U7feTMMO3HiMCNSHKVlaA3Aw09ayeX_hbwtaoX3eO7JMHgZ-msyQT8UkPF4Grz9TUlo7n76_y7_oBoKtWNt-uhChb3i5F-CXdll-MA4z1KdKYFw7aSEVkhAMuwFineyVJ_wy5Bgcwczof7Hq4L8qqR9ozODHiHLlkSXHvTqFpaj_GrwKOWoJi9UXAVWQwZQZ6Q1V6wlpdWON-TjdFyxvsS2fxCI7gRnWhV--XGgOMYEgYdYqw7zO3g8rp64j-Kq67j5AotdhJhY1_IciiTBtjgQ4xkxfTJ9Vf4GWf3o3s6g6yWS-MYPJo84HLLd7CnPK8JRsPy6FNQAeugm_5kv8on6yCCCgCskVdfisjcjVZgcABcnO2gmVqDrShRvtasiEEijqR75skdVh5azsqBw1nn-KVvsLNVaT-DFunbf5-DIs8nNkpO-hQBPWK-zwTpXeWXWfv681Fc9SQoehQD5SViAQ0ZMk26w1971lshR8k-3--xDOLaKHCJ8Miiru8Fav97bDCOrBFn15x3GocUosdHCaoERvC13N8OnLqJCP5sJZvu9Ro2rKo_Py6ghgxqekwvYUXVJxesbddAgjwNd7S1nYUIhmxmd76Ce5rELZDK0lz7OdGl249D5Mye6E_6px7afLxTaIJF7sQNdeB6VO2CLC-W9kut2BZA2ExKOrKwIz9urxhkKMhu8-q3B4YgfiLeAS5URLeif_DXHA2AhLj490Zc0lqnjB632qoHHmiYkCP0xQ_51xkdNrt79omqHsxUxjdxK8Z4ol3lsC_xtgQmK1WS71iR7qomavBR3KSP63xs_ZaLhMidoqtG3MhbHjguSIp9RekwL6k2SrZFIMWkXHi-aECGo5n2riweG8SAF_Zk-y6nOtHZTfAIdrNuiTh9B3SZbmszhtHIlJRv29Dlglam4AHL2QOZpvg0jwkhphhUy5oRl39xZfTfu-CZNkw-v7y2bILJAJS3OuJIApevL5V9ymfR_X_8iX02xhFPMlNwcoZb9UvZaVPUFQxTR_Qn0CjHpqdvRs3IuIP0ntRwfd2FF5thMJ4SqZzenF_cn1CPWpMF5VsiOsk7gNkyeXVXtCO8ywPlWonG40Vw0gKyusbe-3qjQKMBt0p_tJh44R3Eb1pO35zi1BOh_hCVatDEC_qhwy4AscmLK7bL5aMc8LfbrPazW2LrK2ZBFqpPzr-n7pU39g9PmUZ37S9CL-Hv7Gm0PhbQLlKiv7sciMxTVUz70D0Dh5J0EU7u-eS4zUZtXs7-ovwu6dGqyPjP1apeWMVWbw3Yb2Gw8ZGSUgHrsOfMJebnhn9F1uJzjvelyB9npraOMqXUvkxiHP2Jb7YI46gNmoCNy774WC3UwYpaVvF-mXhFe2AHJlE4lVUMtb7KOWvp6UkwqkdO9WDdnJt85XRW8Sqjkl07z4-JipuUAFq977PDI8yD1nShI_pfXRgJ2vvz2bzyLk-IxYVFSGELs6kNCiLWk1xqVro2GpKFQLhptX_hLwJP243EBNo4ltqZrOvEf8KvFBoqXuGmrJIynCFO62ECz4NCClQV6WXJXl02OofC9rO0jb8yLABpkkxTz1qe-1FXy1vzrmlRiWgVXxlLo4B7iIzRj9EO9wDuwCMr414A9U9TTJp6nCloq4SQZ50PjoBUuZdmCmt_SEeevYcs8Tv_S6nM9TVVHZSJkXlKJ_HmMMtFvcQcuSohfYXlm5zBi-dR5wl50trTNyGo0zIALKIDHKmQm9C9-sdqjqyFRqGU1ldqUFBHDUmToVUVLUGAsOkCBFRsFe5DSe6ukfTDir8KTPxhTTr2ENYKfIvb_edWUcM2JSnaQYblJCCJ1iRagVkb6BabvTS1Ivf0ZBNI75kp4nzkG7uOLgonEn8Iv-qs92-e4_Cnsi8ouLMhEy7TWjPHAe2M-hu2lHHlOexeyhidror2YaFigIQ1FtMAW4yeTTRqgUKpVQaYAcXKCrxLIqoXqTBdCiTqnXpqaZKnbUbkkckL1RRVcL5hy02pgFaS4AKdYhDWlqnT_K8Lzk-EyOsh30T2BEFeLFx9kfA59BMsTfWPM-5WT-D39Tc_wFdRhsFA1saLUZBqewkWP8bSRJtyCfAZOmkfwMl7i7vbcFTHmDVu7AEF5_qbkqL9exB7NBk6_0p7_n7-toKkS9Z9uBF4EmkiV5Tpi2m3QSM0cB0RZoLq5kyOKjKZwFwUI1HmC7O299Luf5MBP7HHJvgnjP-4iw5uuUkEeqxh-LCQT_CD_AoeQwS1-EGVqmUGevXeuQvwy0krfIwli7Yoy-XVCwO7a8tCPkFCzOMpGaU58nYj4mBUbmidF2lm9OuSKPQNPIvAA0n1URK4BGo8quHzR1CHJtXc-Zm8ZebRGzxDPRJOSUax3vBfjF9Lb8q89ImUelNfyr-f6TGBMCNWZpziq2s9FHQcJEnzuey2Y-Qzt6FVew==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+     "format": "openai-responses-v1",
+     "id": "rs_0d51dc6d38348dcb016b18a533e50c87d19e6cca198d5af19c",
+     "index": 0
+    }
+   ]
+  }
+ ]
+}

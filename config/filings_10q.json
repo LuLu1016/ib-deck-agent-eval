@@ -1,0 +1,137 @@
+{
+ "NET": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000038/cloud-20260331.htm",
+  "filed": "2026-05-08",
+  "period": "2026-03-31",
+  "chars": 40304,
+  "bs": true,
+  "n_debt": 1,
+  "n_eq": 1
+ },
+ "ALKT": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1529274/000152927426000032/alk-20260331.htm",
+  "filed": "2026-04-30",
+  "period": "2026-03-31",
+  "chars": 24984,
+  "bs": true,
+  "n_debt": 1,
+  "n_eq": 1
+ },
+ "PD": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1568100/000156810026000031/pd-20260430.htm",
+  "filed": "2026-05-28",
+  "period": "2026-04-30",
+  "chars": 25459,
+  "bs": true,
+  "n_debt": 1,
+  "n_eq": 1
+ },
+ "CMRC": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526210321/bigc-20260331.htm",
+  "filed": "2026-05-07",
+  "period": "2026-03-31",
+  "chars": 22278,
+  "bs": true,
+  "n_debt": 1,
+  "n_eq": 1
+ },
+ "BL": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1666134/000162828026032255/bl-20260331.htm",
+  "filed": "2026-05-07",
+  "period": "2026-03-31",
+  "chars": 19816,
+  "bs": true,
+  "n_debt": 1,
+  "n_eq": 1
+ },
+ "ADTN": {
+  "url": "https://www.sec.gov/Archives/edgar/data/926282/000119312526205276/adtn-20260331.htm",
+  "filed": "2026-05-05",
+  "period": "2026-03-31",
+  "chars": 29549,
+  "bs": true,
+  "n_debt": 1,
+  "n_eq": 2
+ },
+ "SMCI": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm",
+  "filed": "2026-11-06",
+  "period": "2026-09-30",
+  "chars": 44069,
+  "bs": true,
+  "n_debt": 1,
+  "n_eq": 2
+ },
+ "RBRK": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000047/rbrk-20260430.htm",
+  "filed": "2026-06-05",
+  "period": "2026-04-30",
+  "chars": 23601,
+  "bs": true,
+  "n_debt": 1,
+  "n_eq": 1
+ },
+ "BMRN": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1048477/000104847726000008/bmrn-20260331.htm",
+  "filed": "2026-05-05",
+  "period": "2026-03-31",
+  "chars": 23250,
+  "bs": true,
+  "n_debt": 1,
+  "n_eq": 1
+ },
+ "LMAT": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1158895/000119312526207500/ck0001158895-20260331.htm",
+  "filed": "2026-05-06",
+  "period": "2026-03-31",
+  "chars": 19589,
+  "bs": true,
+  "n_debt": 1,
+  "n_eq": 2
+ },
+ "TNDM": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1438133/000143813326000049/tndm-20260331.htm",
+  "filed": "2026-05-07",
+  "period": "2026-03-31",
+  "chars": 25041,
+  "bs": true,
+  "n_debt": 1,
+  "n_eq": 1
+ },
+ "TVTX": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1438533/000143853326000042/tvtx-20260331.htm",
+  "filed": "2026-05-04",
+  "period": "2026-03-31",
+  "chars": 28302,
+  "bs": true,
+  "n_debt": 1,
+  "n_eq": 1
+ },
+ "GH": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1576280/000157628026000026/gh-20260331.htm",
+  "filed": "2026-05-07",
+  "period": "2026-03-31",
+  "chars": 11877,
+  "bs": true,
+  "n_debt": 0,
+  "n_eq": 0
+ },
+ "TMDX": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1756262/000119312526206453/tmdx-20260331.htm",
+  "filed": "2026-05-05",
+  "period": "2026-03-31",
+  "chars": 29859,
+  "bs": true,
+  "n_debt": 1,
+  "n_eq": 1
+ },
+ "HALO": {
+  "url": "https://www.sec.gov/Archives/edgar/data/1159036/000115903626000068/halo-20260331.htm",
+  "filed": "2026-05-11",
+  "period": "2026-03-31",
+  "chars": 38519,
+  "bs": true,
+  "n_debt": 1,
+  "n_eq": 1
+ }
+}

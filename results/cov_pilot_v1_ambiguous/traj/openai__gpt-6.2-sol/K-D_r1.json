@@ -1,0 +1,363 @@
+{
+ "level": 6,
+ "ticker": "K-D",
+ "model": "openai/gpt-6.2-sol",
+ "started": 1796772591.8891141,
+ "steps": [
+  {
+   "step": 1,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796772592-fPJHnSaTuMSAaSVMVIKt",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 613,
+    "completion_tokens": 14,
+    "total_tokens": 627,
+    "cost": 0.001366,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.001366,
+     "upstream_inference_prompt_cost": 0.001226,
+     "upstream_inference_completions_cost": 0.00014
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "list_files",
+     "args": {},
+     "is_error": false,
+     "result_chars": 134,
+     "result_head": "01_credit_agreement.md  (98 lines)\n02_amendment_no1.md  (12 lines)\n03_financial_data.md  (34 lines)\n04_transaction_memo.md  (20 lines)"
+    }
+   ],
+   "t": 1.0
+  },
+  {
+   "step": 2,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796772593-zGCMO5E95vAypf3ofl28",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 680,
+    "completion_tokens": 94,
+    "total_tokens": 774,
+    "cost": 0.0023,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0023,
+     "upstream_inference_prompt_cost": 0.00136,
+     "upstream_inference_completions_cost": 0.00094
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "read_file",
+     "args": {
+      "path": "01_credit_agreement.md"
+     },
+     "is_error": false,
+     "result_chars": 7351,
+     "result_head": "1: # Credit Agreement (excerpts)\n2: \n3: Borrower: Halyard Holdings, Inc. Administrative Agent: First Meridian Bank. Dated March 1, 2024.\n4: Dollar amounts in this file are in millions unless stated otherwise. Section numbers follow the full agreement; only\n5: relevant sections are reproduced.\n6: \n7:"
+    },
+    {
+     "name": "read_file",
+     "args": {
+      "path": "02_amendment_no1.md"
+     },
+     "is_error": false,
+     "result_chars": 827,
+     "result_head": "1: # Amendment No. 1 to Credit Agreement\n2: \n3: Dated September 15, 2025, between Halyard Holdings, Inc., the Lenders party hereto and First Meridian Bank, as\n4: Administrative Agent. Effective upon signing. Except as amended below, the Credit Agreement remains in full force.\n5: \n6: 1. Section 6.01("
+    },
+    {
+     "name": "read_file",
+     "args": {
+      "path": "03_financial_data.md"
+     },
+     "is_error": false,
+     "result_chars": 1617,
+     "result_head": "1: # Halyard Holdings: financial data for the Test Period ended December 31, 2026 ($ millions, unaudited)\n2: \n3: ## Borrower and Subsidiaries, four quarters ended December 31, 2026 (excluding Corvane, acquired December 31, 2026)\n4: \n5: | Line | Amount |\n6: |---|---|\n7: | Consolidated Net Income | 60"
+    },
+    {
+     "name": "read_file",
+     "args": {
+      "path": "04_transaction_memo.md"
+     },
+     "is_error": false,
+     "result_chars": 1541,
+     "result_head": "1: # Transaction memo: Corvane acquisition (internal, prepared December 31, 2026)\n2: \n3: 1. Acquisition. Halyard acquired 100% of Corvane, Inc. for $520 million in cash. Closing occurred on\n4: December 31, 2026. The acquisition is a Permitted Acquisition.\n5: \n6: 2. Financing. On December 31, 2026, H"
+    }
+   ],
+   "t": 2.9
+  },
+  {
+   "step": 3,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796772595-SeQ4fbnNfp8CeH9hWb4E",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 3743,
+    "completion_tokens": 338,
+    "total_tokens": 4081,
+    "cost": 0.012736,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 3740,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.012736,
+     "upstream_inference_prompt_cost": 0.009356,
+     "upstream_inference_completions_cost": 0.00338
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 166,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "run_python",
+     "args": {
+      "code": "base=sum([60,85,20,110,25,70]); e=min(70,.10*base); f=min(45,.20*base-e); ebitda=base+e+f; debt=sum([1474,100,120,62,40,20]); net=debt-min(50,90); ratio_net=debt-min(50,90-60); util=(100+30-10)/500; basket=max(75,.25*ebitda); print(base,e,f,ebitda,debt,net,net/ebitda,ratio_net,ratio_net/ebitda,util,4.5+.5,basket,basket-sum([40,62,120]))"
+     },
+     "is_error": false,
+     "result_chars": 95,
+     "result_head": "370 37.0 37.0 444.0 1816 1766 3.9774774774774775 1786 4.0225225225225225 0.24 5.0 111.0 -111.0\n"
+    }
+   ],
+   "t": 7.8
+  },
+  {
+   "step": 4,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "stop",
+    "id": "gen-1796772600-bJydO1jLHHEo8YRwaldo",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 4149,
+    "completion_tokens": 235,
+    "total_tokens": 4384,
+    "cost": 0.003745,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 3740,
+     "cache_write_tokens": 406,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.003745,
+     "upstream_inference_prompt_cost": 0.001395,
+     "upstream_inference_completions_cost": 0.00235
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": "```json\n{\n  \"consolidated_ebitda_musd\": 444,\n  \"total_net_debt_musd\": 1766,\n  \"net_leverage_x\": 3.977477,\n  \"covenant_tested\": false,\n  \"covenant_max_x\": 5.0,\n  \"cure_needed_musd\": 0,\n  \"cure_permitted\": null,\n  \"new_notes_basket\": \"general\",\n  \"general_basket_remaining_musd\": -111,\n  \"status\": \"EVENT_OF_DEFAULT\",\n  \"notes\": \"Revolving Utilization is 24%, so Section 6.12 does not apply; the maximum would be 5.00x with the eligible acquisition holiday election. Excluding retained notes proceeds from cash raises the incurrence ratio to 4.022523x, above the amended 4.00x limit. The full notes issuance and the full $62 million of assumed debt must use the General Debt Basket, exceeding its capacity by $111 million and triggering an immediate Event of Default that the equity cure cannot remedy.\"\n}\n```",
+   "reasoning": "",
+   "tool_calls": [],
+   "t": 11.4
+  }
+ ],
+ "termination": "answered",
+ "final_text": "```json\n{\n  \"consolidated_ebitda_musd\": 444,\n  \"total_net_debt_musd\": 1766,\n  \"net_leverage_x\": 3.977477,\n  \"covenant_tested\": false,\n  \"covenant_max_x\": 5.0,\n  \"cure_needed_musd\": 0,\n  \"cure_permitted\": null,\n  \"new_notes_basket\": \"general\",\n  \"general_basket_remaining_musd\": -111,\n  \"status\": \"EVENT_OF_DEFAULT\",\n  \"notes\": \"Revolving Utilization is 24%, so Section 6.12 does not apply; the maximum would be 5.00x with the eligible acquisition holiday election. Excluding retained notes proceeds from cash raises the incurrence ratio to 4.022523x, above the amended 4.00x limit. The full notes issuance and the full $62 million of assumed debt must use the General Debt Basket, exceeding its capacity by $111 million and triggering an immediate Event of Default that the equity cure cannot remedy.\"\n}\n```",
+ "answer": {
+  "consolidated_ebitda_musd": 444,
+  "total_net_debt_musd": 1766,
+  "net_leverage_x": 3.977477,
+  "covenant_tested": false,
+  "covenant_max_x": 5.0,
+  "cure_needed_musd": 0,
+  "cure_permitted": null,
+  "new_notes_basket": "general",
+  "general_basket_remaining_musd": -111,
+  "status": "EVENT_OF_DEFAULT",
+  "notes": "Revolving Utilization is 24%, so Section 6.12 does not apply; the maximum would be 5.00x with the eligible acquisition holiday election. Excluding retained notes proceeds from cash raises the incurrence ratio to 4.022523x, above the amended 4.00x limit. The full notes issuance and the full $62 million of assumed debt must use the General Debt Basket, exceeding its capacity by $111 million and triggering an immediate Event of Default that the equity cure cannot remedy."
+ },
+ "usage": {
+  "prompt": 9185,
+  "completion": 681,
+  "reasoning": 166,
+  "cached": 3740,
+  "cost": 0.020146999999999998
+ },
+ "reminders": 0,
+ "n_steps": 4,
+ "seconds": 11.4,
+ "files_read": [
+  "01_credit_agreement.md",
+  "02_amendment_no1.md",
+  "03_financial_data.md",
+  "04_transaction_memo.md"
+ ],
+ "messages": [
+  {
+   "role": "system",
+   "content": "You are a leveraged finance analyst checking a borrower's compliance with its credit agreement.\nThe task folder holds credit agreement excerpts, an amendment, financial data and a transaction memo.\nRead every file. Apply the agreement exactly as written, including definitions, caps, amendments and exceptions.\nUse run_python for arithmetic. All amounts in $ millions.\n\nWhen done, reply with one ```json block with exactly these keys:\n{\"consolidated_ebitda_musd\": number,        // Consolidated EBITDA for the Test Period ended Dec 31, 2026, Pro Forma Basis, before any Cure Amount\n \"total_net_debt_musd\": number,             // Consolidated Net Total Debt at Dec 31, 2026\n \"net_leverage_x\": number,                  // Total Net Leverage Ratio at Dec 31, 2026, before any Cure Amount\n \"covenant_tested\": true|false,             // does Section 6.12 apply to this Test Period\n \"covenant_max_x\": number,                  // the maximum ratio that applies (or would apply) for this Test Period\n \"cure_needed_musd\": number,                // minimum Cure Amount needed to comply; 0 if no failure of Section 6.12\n \"cure_permitted\": true|false|null,         // whether the cure right is available for this Test Period; null if no failure\n \"new_notes_basket\": \"ratio\"|\"general\",     // Section 6.01 clause the new notes fall under ((d) Ratio Debt or (e) General Debt Basket)\n \"general_basket_remaining_musd\": number,   // General Debt Basket capacity minus everything classified in it (negative if exceeded)\n \"status\": \"NO_DEFAULT\"|\"EVENT_OF_DEFAULT\", // whether an Event of Default exists (after any permitted and committed cure)\n \"notes\": \"two or three sentences\"}\n"
+  },
+  {
+   "role": "user",
+   "content": "Determine Halyard Holdings' position under its credit agreement for the Test Period ended December 31, 2026, after the Corvane acquisition and the notes offering. Report the requested fields."
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_15a3c67f4306401e9e0020cadee0fe7f",
+     "function": {
+      "name": "list_files",
+      "arguments": "{}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_15a3c67f4306401e9e0020cadee0fe7f",
+   "content": "01_credit_agreement.md  (98 lines)\n02_amendment_no1.md  (12 lines)\n03_financial_data.md  (34 lines)\n04_transaction_memo.md  (20 lines)"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_9e81c7f4c2674a6388682272716dbece",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"01_credit_agreement.md\"}"
+     }
+    },
+    {
+     "type": "function",
+     "index": 1,
+     "id": "call_09901f168bd54545bc7004b6e99ab9e5",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"02_amendment_no1.md\"}"
+     }
+    },
+    {
+     "type": "function",
+     "index": 2,
+     "id": "call_1d7ddb498dc24037b65b8e2432049f83",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"03_financial_data.md\"}"
+     }
+    },
+    {
+     "type": "function",
+     "index": 3,
+     "id": "call_559de23222054d3f83c02a137ac802a2",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"04_transaction_memo.md\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9e81c7f4c2674a6388682272716dbece",
+   "content": "1: # Credit Agreement (excerpts)\n2: \n3: Borrower: Halyard Holdings, Inc. Administrative Agent: First Meridian Bank. Dated March 1, 2024.\n4: Dollar amounts in this file are in millions unless stated otherwise. Section numbers follow the full agreement; only\n5: relevant sections are reproduced.\n6: \n7: ## Article I. Definitions\n8: \n9: \"Consolidated EBITDA\" means, for any Test Period, Consolidated Net Income for that period plus, to the extent deducted\n10: in computing it: (a) Consolidated Interest Expense; (b) income tax expense; (c) depreciation and amortization;\n11: (d) non-cash stock-based compensation; (e) restructuring, severance and integration charges, provided that the amount\n12: added back under this clause (e) shall not exceed 10% of Consolidated EBITDA for that period calculated before\n13: giving effect to clauses (e) and (f); and (f) the amount of run-rate cost synergies projected by the Borrower in good\n14: faith to result from a Permitted Acquisition, net of actual synergies realized, that are reasonably expected to be\n15: realized within eighteen (18) months after the closing of that acquisition; provided further that the aggregate amount\n16: added back under clauses (e) and (f) together shall not exceed 20% of Consolidated EBITDA for that period\n17: calculated before giving effect to clauses (e) and (f).\n18: \n19: \"Pro Forma Basis\" means, for any Test Period in which a Permitted Acquisition is consummated (or for any calculation\n20: made in connection with one), that the Consolidated EBITDA of the acquired business for the full Test Period is included\n21: as if the acquisition had closed on the first day of the Test Period, and any Indebtedness incurred or assumed in\n22: connection with it is treated as outstanding on the last day of the Test Period.\n23: \n24: \"Consolidated Total Debt\" means, as of any date, the aggregate principal amount of Indebtedness for borrowed money of the\n25: Borrower and its Subsidiaries (including Revolving Loans, Term Loans, notes, Acquired Indebtedness and Finance Lease\n26: Obligations), plus drawn and unreimbursed Letters of Credit. Undrawn Letters of Credit are not Consolidated Total Debt.\n27: \n28: \"Consolidated Net Total Debt\" means Consolidated Total Debt minus Unrestricted Cash, provided that the amount of\n29: Unrestricted Cash deducted shall not exceed $50 million. Cash pledged as collateral for Letters of Credit is not\n30: Unrestricted Cash.\n31: \n32: \"Total Net Leverage Ratio\" means, as of the last day of any Test Period, the ratio of Consolidated Net Total Debt on that\n33: day to Consolidated EBITDA for that Test Period, in each case on a Pro Forma Basis.\n34: \n35: \"Test Period\" means the four consecutive fiscal quarters ending on the relevant date. The Borrower's fiscal quarters end\n36: on March 31, June 30, September 30 and December 31.\n37: \n38: \"Material Acquisition\" means a Permitted Acquisition with aggregate consideration of at least $100 million.\n39: \n40: \"Revolving Utilization\" means, on any date, the sum of (i) the outstanding principal amount of Revolving Loans and\n41: (ii) the face amount of outstanding Letters of Credit other than Letters of Credit that have been cash collateralized at\n42: 103% or more, divided by the aggregate Revolving Commitments on that date.\n43: \n44: ## Section 6.01. Indebtedness\n45: \n46: The Borrower will not, and will not permit any Subsidiary to, create, incur or assume any Indebtedness, except:\n47: \n48: (a) Indebtedness under this Agreement;\n49: \n50: (b) Finance Lease Obligations in an aggregate amount not exceeding $30 million at any time outstanding;\n51: \n52: (c) Indebtedness of a Person acquired in a Permitted Acquisition that existed when the Person was acquired and was not\n53: incurred in contemplation of the acquisition (\"Acquired Indebtedness\"), in an aggregate amount not exceeding\n54: $40 million at any time outstanding; any Acquired Indebtedness in excess of that amount must be permitted under\n55: another clause of this Section 6.01;\n56: \n57: (d) unsecured Indebtedness, provided that, after giving pro forma effect to its incurrence and the application of its\n58: proceeds, the Total Net Leverage Ratio as of the last day of the most recent Test Period would not exceed\n59: 3.75 to 1.00; for purposes of this test, the cash proceeds of the Indebtedness being incurred shall not\n60: be counted as Unrestricted Cash (\"Ratio Debt\");\n61: \n62: (e) other Indebtedness in an aggregate principal amount at any time outstanding not exceeding the greater of\n63: $60 million and 20% of Consolidated EBITDA for the most recent Test Period on a Pro Forma Basis\n64: (the \"General Debt Basket\").\n65: \n66: For purposes of this Section 6.01, each issuance or incurrence of Indebtedness must be classified in its entirety under\n67: a single clause; it may not be divided among clauses. Any Indebtedness that meets the criteria of clause (d) may be\n68: classified under clause (d) at the Borrower's option.\n69: \n70: ## Section 6.12. Financial Covenant\n71: \n72: If, on the last day of any fiscal quarter, Revolving Utilization exceeds 35%, the Borrower will not permit the\n73: Total Net Leverage Ratio as of that day to exceed 4.50 to 1.00 for any Test Period ending on or before\n74: December 31, 2026, or 4.00 to 1.00 for any Test Period ending after December 31, 2026. If Revolving Utilization on that\n75: day is 35% or less, this Section 6.12 does not apply to that Test Period.\n76: \n77: Acquisition holiday. Upon written election by the Borrower delivered with the compliance certificate, the maximum ratio\n78: above shall be increased by 0.50 to 1.00 for the fiscal quarter in which a Material Acquisition is consummated and\n79: each of the three following fiscal quarters. The Borrower may make this election no more than two times during the term\n80: of this Agreement.\n81: \n82: ## Section 7.01. Events of Default\n83: \n84: Each of the following is an Event of Default: ... (c) the Borrower fails to observe Section 6.01 (Indebtedness), which\n85: is an Event of Default immediately and without any grace period; (d) the Borrower fails to observe Section 6.12\n86: (Financial Covenant), subject to Section 7.02; (e) the Borrower fails to observe any other covenant and the failure\n87: continues for 30 days after notice from the Administrative Agent ...\n88: \n89: ## Section 7.02. Equity Cure\n90: \n91: If the Borrower fails to comply with Section 6.12 for any Test Period, it may, within 15 business days after the\n92: compliance certificate for that period is due, receive a cash common equity contribution (the \"Cure Amount\"), which shall\n93: be added to Consolidated EBITDA for that fiscal quarter solely for purposes of determining compliance with Section 6.12\n94: for that Test Period and the next three Test Periods. If, after giving effect to the Cure Amount, the Borrower complies\n95: with Section 6.12, the failure is deemed cured and no Event of Default under Section 7.01(d) arises. The Cure Amount is\n96: disregarded for all other purposes, including Consolidated EBITDA for any basket, and the cash received shall not reduce\n97: Consolidated Net Total Debt for the Test Period being cured. The cure right may be used (i) no more than twice in any\n98: four consecutive fiscal quarters and (ii) no more than five times during the term of this Agreement.\n99: \n[lines 1-99 of 99; end of file]"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_09901f168bd54545bc7004b6e99ab9e5",
+   "content": "1: # Amendment No. 1 to Credit Agreement\n2: \n3: Dated September 15, 2025, between Halyard Holdings, Inc., the Lenders party hereto and First Meridian Bank, as\n4: Administrative Agent. Effective upon signing. Except as amended below, the Credit Agreement remains in full force.\n5: \n6: 1. Section 6.01(d) is amended by replacing \"3.75 to 1.00\" with \"4.00 to 1.00\".\n7: \n8: 2. Section 6.01(e) is amended by replacing \"the greater of $60 million and 20% of Consolidated\n9: EBITDA\" with \"the greater of $75 million and 25% of Consolidated EBITDA\".\n10: \n11: 3. The Lenders consent to the Borrower's request to change its fiscal year end. No change to fiscal year end has been\n12: made as of the date of this Amendment and the Borrower has not delivered the notice required to effect such a change.\n13: \n[lines 1-13 of 13; end of file]"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_1d7ddb498dc24037b65b8e2432049f83",
+   "content": "1: # Halyard Holdings: financial data for the Test Period ended December 31, 2026 ($ millions, unaudited)\n2: \n3: ## Borrower and Subsidiaries, four quarters ended December 31, 2026 (excluding Corvane, acquired December 31, 2026)\n4: \n5: | Line | Amount |\n6: |---|---|\n7: | Consolidated Net Income | 60 |\n8: | Consolidated Interest Expense | 85 |\n9: | Income tax expense | 20 |\n10: | Depreciation and amortization | 110 |\n11: | Non-cash stock-based compensation | 25 |\n12: | Restructuring, severance and integration charges (included in operating expenses above) | 70 |\n13: \n14: ## Corvane, Inc. (acquired December 31, 2026), four quarters ended December 31, 2026\n15: \n16: | Line | Amount |\n17: |---|---|\n18: | EBITDA (computed on the same basis as Consolidated EBITDA clauses (a) through (d)) | 70 |\n19: \n20: ## Balance sheet items at December 31, 2026, after the closing of the Corvane acquisition and the notes offering\n21: \n22: | Item | Amount |\n23: |---|---|\n24: | Term Loans | 1474 |\n25: | Revolving Loans outstanding | 100 |\n26: | Revolving Commitments | 500 |\n27: | Letters of Credit outstanding (face amount, all undrawn) | 30 |\n28: | of which cash collateralized at 105% | 10 |\n29: | Cash pledged as Letter of Credit collateral | 10.5 |\n30: | Unrestricted cash and cash equivalents | 90 |\n31: | Senior unsecured notes issued December 31, 2026 (see memo) | 120 |\n32: | Corvane debt assumed at closing (existed before the deal was contemplated) | 62 |\n33: | Other Indebtedness previously classified under the General Debt Basket | 40 |\n34: | Finance Lease Obligations | 20 |\n35: \n[lines 1-35 of 35; end of file]"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_559de23222054d3f83c02a137ac802a2",
+   "content": "1: # Transaction memo: Corvane acquisition (internal, prepared December 31, 2026)\n2: \n3: 1. Acquisition. Halyard acquired 100% of Corvane, Inc. for $520 million in cash. Closing occurred on\n4: December 31, 2026. The acquisition is a Permitted Acquisition.\n5: \n6: 2. Financing. On December 31, 2026, Halyard issued $120 million of senior unsecured notes. Proceeds were used to pay\n7: part of the purchase price, except $60 million that remained in cash at December 31, 2026 and is included\n8: in unrestricted cash on the balance sheet. The remaining purchase price was funded with Revolving Loans and cash on hand.\n9: Corvane's existing debt of $62 million was assumed and remains outstanding.\n10: \n11: 3. Synergies. Management projects in good faith run-rate cost synergies from the Corvane acquisition of\n12: $45 million expected to be realized within 12 months of closing, plus a further $25 million expected to be realized\n13: between 20 and 24 months after closing. No synergies have been realized yet.\n14: \n15: 4. Acquisition holiday. The Borrower has never made the acquisition holiday election. The CFO intends to deliver the holiday election with the Q4 2026 compliance certificate if it is available.\n16: \n17: 5. Equity cure. The equity cure right has never been used. The sponsor has not committed to any equity contribution.\n18: \n19: 6. Classification. Treasury will classify the new notes under whichever clause of Section 6.01 the agreement permits,\n20: preferring Ratio Debt when available.\n21: \n[lines 1-21 of 21; end of file]"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_7e22f17d4a98448287d44bd46102ff70",
+     "function": {
+      "name": "run_python",
+      "arguments": "{\"code\":\"base=sum([60,85,20,110,25,70]); e=min(70,.10*base); f=min(45,.20*base-e); ebitda=base+e+f; debt=sum([1474,100,120,62,40,20]); net=debt-min(50,90); ratio_net=debt-min(50,90-60); util=(100+30-10)/500; basket=max(75,.25*ebitda); print(base,e,f,ebitda,debt,net,net/ebitda,ratio_net,ratio_net/ebitda,util,4.5+.5,basket,basket-sum([40,62,120]))\"}"
+     }
+    }
+   ],
+   "reasoning_details": [
+    {
+     "type": "reasoning.encrypted",
+     "data": "gAAAAABrGJL2gr21hByRkwokPB_ppBymLHWPBZqdZ0zr707rb3ElAxB7H31sV3Yb0xxpGBQRfpGxXK-XfZNHoLVeqv4Fygbu2I3I_UOgNKrhh2igJAGbMLGvLi0w7WnMW7gpuAbVuHkhhYnADwwBkrbE9_mezQWwuj_vBfOyQyvUcZvhV0X01CTX4JT9cZpxiuOHOlggezPov1QsRaHwPlXxq_ZjpzNz8yLdgHAXH5tsQMTBq3vPdG8O7i0SPGix9K5Lb512HZHg36dM4VDU3nL8AQq_8_Sm4IgLkDhSV9va1NqjGGGTgOo2V5h1dmTMhS69m4k5XgLeKq1y2JZo6doScItUImqiZrAYm2jWCSEJkXWquK7oS64HM7Qi-Xlt92UUl39BdGwqrVGextpQuOoDBC5k0ZYyjPLGZuEvbe5TgvIeP67SfcGa4T1Bg9jBliHEc4o029B_Qn0NG0VC4msLcu5IO7Von0WdH767UYJVz2ULbam0f3DLFwS8jiLNMDhbV623vLBr7Ib4OogBhXi6rCaAtvO-tM89EH4Rw8PqfzeaQ9w5opuCk-c5VvpMjdtxcQ-6rKnhYvTXm1riP3tfhT-V14-22kH1dTZYBf98a5w0bPG1HswWqauq-YV54Pt4A7849_401aCGWgIeXsKq96HiDyYUkXuXLRO-9Ji-q7IDgFU2HhYzG03s-nS_J6m56UxVreCLSM3RxTGoyWTv9jKSD2Rx_op56pFWsLwbu7czFHi693cJX0nmPCEzWJuMGgO59yLtk_mTETQHOnIXu-YGANO9lZ7F0OjxwBh6XKFISh1_Z9zlmJDTwjgbBXu9nmooGFTxjvj7e7lO8VWXqQY2-hlgrWRjB8e5Hw7YVPPmBMejn4WEOe1DlfNlC-CgC_N14tTfL-d4m1Q9xUx-DBPCXZhGGhf26tgd_k3_IZkY0dmP_Fvr7EwB_PDNGTLAJEjdanyDeWjlmSpOaWJbrSMBdE2kHymtXy2ObTJL49m39HrrWTSBP015YThHoH3qsHNMRoV9vQ5eYT2MfDKQ1GEqzotBUACdte7GIDsUeS5qnqTrCb3aIgoZDnO-EwBnipgxhDr2dLlOfjyHsfDXAqY00cMCH3e2JeX1NlIoRmyRDKFzTlY0rC5XhQ4kyr4qELUnr0GCCH9dyHQDC6uG7ed4K-RJB3a_L4iVvEudI3zEUrltVEZ6S6-SvYUYoCUezwEWeSDJZwpzNSYFYPaQPEDyqyaSDHDXwBSoB9x0cdMJvANbc-Mf_r6QygRQ5OyPHF2eJpOS7rGH-2H0RgbAHFQbrM8QiA7aMdi73nznQpCglf-261qttaXKsap-ZQUtx59y5cTIX1oUG74JRjF6JyFG8F6lpnNFEO-sa0lZUEyTknNDi9jxQkA2E3nhdLLeoOyrMSjnygTrNvmc3m9K3eJVfk-hMhdlec_Sn7v4us9JdW4i0vSNYVHIMOv7DwwffGJzuNRihoc4khj1Jkq-yZ2tyHed_wiuEMhG4FFx40HZcGE3j21wi1t36HoQZa3DVmCf0MgrKZBo2is_LaNNLOyAYO93CdDpvhcEKECXaQw6wVkrV4cvbrDLNI0WvFsy7EFgp_nX61kEGwgG13s_c9uONrSooes5dLwnc4fg6kl9yYdxO1j0SAcL9OY9g1ote4OjiNjBz9QeQbtALIcmVMIEJQQj8xcdY1jJqcYDVkjgVQ7KvBpMhoggEYTUm_jInob2j14hxXVEUas0mQXYw_A73c_Ehk8l8czOICdegYm7yQshdSn79e-uBpy3Dm6YG3kBvcCUFO7_c5PFRMlumXlKJ-CYFqKMPq3rcJypwmDyJJn9MAq0uArhyrr16efg9s18UzFpGiieEveyjRLnJIO4ixnqE2Le4_wB30cLupRVf2uCLIju1M_ej1om149BJ6YrSR0G44MDRYDMElZPLqhBJs17fvepppawOf4ZwkFRiGnbyUFm5htfPlB-y6fyE0_A3xrnm7GNRG4X3BuBISonaj9JSpXY5Ru-Ab2HmoXCpfITfpvngPSKAXNAkzIuUtl18KyIO6RohGYLY-4trVvt19-BkuotXXDQL0uLvNyGlQRhJ1TC6v1lJMQWwjUQp_YlZR7A2saHqV1qi8hWRJSIFqYwEZmS-dmIzlkqKupNiJ_t_87rVoK_SYJwoLMQXiXjIKBiGNl9ma9DVLGNO5u_OHPE99KZG-5O1cV1Y11fHmwlzuzIcQk0O36zNOC82CAmUYR8fI7a70BRSdWyVtpCb14uakww-fs_8aNLtToxtO0Pc3OdC0DB6wEIy8LOJFym2vDf0InqNefLw0e2e20pBCWRSR4JULfgogRD0t_OA7U2CRvgMj_Ip7OzncoG-4vWM87W8qWzKnNVR21FPW-6gmuANavONHp7JbF_w3wApXM6Uo2eF2kAn2XNwt0QZUVkCe2-UwlUgEdmAEny-Wb-LH2FAG491xpC_3aogyq-GeeHe5KlUeE7-s4Oe0o0ODmMCL2ebl-8DHPQygsJ0P938uDXXZVJVFrSCeVrzCcmYKkMENkZSvePjNkLuEz69lEnpiWCloH_MUC2UWSxWAvXTDDNzltvuCflywruQNEcticq69Lh3mjpkk9D5n6bBVE0JgVkgHrgEmTcJWiCEDDdyecyG7yvU4tjcFqP3GJToes90s9gYesko-Q6B96AZds8sPlVZu4PTxYvnFrBlfwGHTLAKFIPym1fsC_NLMPt6UYfH7PW3SDBpU1tQDDc4ew9zsP2fD4GL-ZeYRNwzpISum-wnrCXm4eYMz2U3JBaika3P6cC8IWGInPiIqTsFrd_C9zpDFrxj2Knp1a0g99Kq4XdiE_rMdhv_BQlIq4YxCnWuHvQikT1LjNLKdYjehyim_8XZn_CnCv0Gq9ke6Bi18afMP2A89PAI3rIvUG88L9MH_LZ9U4-NWoBhgXDN3kVtIW6nV3ltZmjePUPwFwxxTu9cAiOD9lp51YNceT4bTimzF2AatTlUPhMvc01uovsukJF0E_roGGdcDTRpAyCpoJff-Lk5GzBO6X-TQZkrzKNPw2KyiuHhYFAI8F3bmYZiFsQRPuxVhTKTU6brCly2y5-0qclYIQgPHtnG6T1WbpsZqPoJPPeOwGrHbqjaHEfqY5JFy8VLR7yZIXvyoWto86j0aMs8qGf5H70FlMd3g2sq9TISIJ6VJ7o4Yunkc7T2Plvn1alBeW-aiwX0nw0K70NJDNmpMi7v_THaxFgeSxQaW0dPnFLf8pd4jpYgnPcG0_HB1Ppoan76-lCS7nmScZwp4TXV9PMoZnDKC2aMup4Kpa0LVYPEvUMHFX9EGxesC6y5vlkgsuAsaYaEcOEWq6ffbjinAz5XMUtrbd8LoY4Nr8kAXWGhVR5uryimeRIPkc7XEPl9cr13MQj7S1KTBM4FsmtWkzSdzz5sBz8kDaACpGSVm2qUCC-XmcEUTmUkkyQBw0eab6UWfa75SI5KE5V-1OnvkcTSURAk0OxF9KB6oeQA3Rx1wiheW-ZAkIPnibSVTgZrohRisyjMwkv26BXn1FZmTs_c86l97kxcISLTeBKcVkHxtqghrIsQINcsXqSakmvPoILlj_2AbOEjq9t4rqtyiz_wb4hVGc0Q-0WKDRCuLpf_USVp2nW_sPfbGQbVuhAjS06kwWQrKI3v3YQjQMF3hyrrS2oiZyABT-9jpWFvcmNL9MwTCcQQh52R_19xdcwKPWXUVVfEdXxZsMNFkMdWNNQxlhW3nD9CPcf25_SFOvUC_d7vwbHGgfhmNJJUvUSv9mbUpdnUpM3C23VBEPp5PGuWjyO7sCNqRDb31ELJrGBA8rg7MTebgmQVheT4DcaIyefQqQX1TElekOmTXSZTsptTj0V2LCe9sNQSdE7CFJ2FJPg-z90bdawUcdZpLj7WwVPgsXEmrPe9z9Yuw6n3PM9qQr88qnP798aFxtt8kvmdySXpDcanr-N0lr5gzVqU3n-b0Q8Yd55OKbQGikvJ4quu4QhoRe5jnNVhveaIV_TDTvHyZ-5jtd-eypLEPEXy8vBIYKZKFZHI8wYZJVMCtVyYdNyUCoI25DW-fA96PhV8w1aRnne2JX4-rNNen4jztRM9k8nVJ3s71ydSoF4UPrXJaRvz1bO1yVB2B_KBMxUcbVXp_u4R8Z1NkLjeeEQug-D4S0Ngqe7MsH5CdKaie6VWt95tP7dUN5ubDmAoKaiuAqAkaeH6nYMqXTrw_zRAHJZ08__dZ5-hrZxEemPfxRSuRanprDZvcXvTgq6KQ5oSdqah0_6tjRmnxW1_MeWwXOfTRLCDY_m-2dq9zfGKdGLuBd3wuq7TNMtGntknbmPJRTtbg4cgkDLUhhFap224-uzlNtpjoRqp_3y-65PUzOAE6B8VQbcRS6yNR4-trYCYE9U3mUItwkwrZHBA-3HlwohWO0u34NJnV2icWVoMYeh2x76quwtOTsqlZ4r6rmwe-BVGbcLCAZDxy6oC5OMJmfnc0xI1vP7ney9LiJzfkbH-ZZoiq8uORriAjVECDz2ugonn-319ZIvCU8RgeJQyrv51mtoD1BlFueTZUEhSDO9_ECdWVMnLnS3HPXHgv8o3hFNZ1L0sIng1gsCfBd0ROntRpuvNAcCdI76-UpQYVuku2UHc8DRTZU5H8k0JUSK8G5S61Mlw559pWeLOQ5JDsihBcOPVV4Ecg8uVLdsA6JvgivR4W0twKK2vd3uoBS39Z9lcs3__BEscYzEpH6FaP8kgUjyd-QVx6de5jJba4FBxw1S-x-5u12tTotYFIf1h_JoFLpE-Y-MPyfC2cjNZjQpIiuo3RtgzlW8QvW0AyeOx4zNKZyNqknTumsHDqTYDKjqI1xuPdbYzUUEDK5DzVoOKQ4-jQVx4j1BnpKBNlHJZoiU-oXFRVLYp1dIzRiZwnpcPYMC0WV1X5P2QYCyTHFb8WPyj45-6_eLdvZvpY4Kgal9oVNoIhz5Je5YxD1bDClD77lVpkDhcBIOZuBWhVAWVtl8_axGM4Y1RpP6hlUTCkEvsWdHyNmzoVXNNhAXa2VeE5Ve-KyjmiR4XOH_bqu2T1oBQOeZ-LCLoIK7_przgxO0tUeGqe2dmQ_Ndv3MoqXbuFOf7SOF-l9yHWZl2t12TQheBl9aI_q3GjttntMAKmXNmV_yFcbJ3Sk8rL3s0W3xvatnvktP6LuHmC1DQ0-e0eKXMBNNkNqHyQ==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+     "format": "openai-responses-v1",
+     "id": "rs_0f6298c197050424016b1892f3f5d087d183264abcb80d1fa1",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_7e22f17d4a98448287d44bd46102ff70",
+   "content": "370 37.0 37.0 444.0 1816 1766 3.9774774774774775 1786 4.0225225225225225 0.24 5.0 111.0 -111.0\n"
+  },
+  {
+   "role": "assistant",
+   "content": "```json\n{\n  \"consolidated_ebitda_musd\": 444,\n  \"total_net_debt_musd\": 1766,\n  \"net_leverage_x\": 3.977477,\n  \"covenant_tested\": false,\n  \"covenant_max_x\": 5.0,\n  \"cure_needed_musd\": 0,\n  \"cure_permitted\": null,\n  \"new_notes_basket\": \"general\",\n  \"general_basket_remaining_musd\": -111,\n  \"status\": \"EVENT_OF_DEFAULT\",\n  \"notes\": \"Revolving Utilization is 24%, so Section 6.12 does not apply; the maximum would be 5.00x with the eligible acquisition holiday election. Excluding retained notes proceeds from cash raises the incurrence ratio to 4.022523x, above the amended 4.00x limit. The full notes issuance and the full $62 million of assumed debt must use the General Debt Basket, exceeding its capacity by $111 million and triggering an immediate Event of Default that the equity cure cannot remedy.\"\n}\n```"
+  }
+ ]
+}

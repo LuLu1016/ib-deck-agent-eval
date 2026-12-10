@@ -1,0 +1,511 @@
+{
+ "level": 5,
+ "ticker": "L5-A",
+ "model": "anthropic/claude-sonnet-5.5",
+ "started": 1796759634.769525,
+ "steps": [
+  {
+   "step": 1,
+   "meta": {
+    "provider": "Anthropic",
+    "finish": "tool_calls",
+    "id": "gen-1796759638-adFFu0bdpC6wcDzhwBqs",
+    "model": "anthropic/claude-sonnet-5.5"
+   },
+   "usage": {
+    "prompt_tokens": 1453,
+    "completion_tokens": 26,
+    "total_tokens": 1479,
+    "cost": 0.0038905,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 1449,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0038905,
+     "upstream_inference_prompt_cost": 0.0036305,
+     "upstream_inference_completions_cost": 0.00026
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "list_files",
+     "args": {},
+     "is_error": false,
+     "result_chars": 25,
+     "result_head": "deal_terms.md  (44 lines)"
+    }
+   ],
+   "t": 4.7
+  },
+  {
+   "step": 2,
+   "meta": {
+    "provider": "Anthropic",
+    "finish": "tool_calls",
+    "id": "gen-1796759640-Pl6qI7Yvw5bD83v4tsyp",
+    "model": "anthropic/claude-sonnet-5.5"
+   },
+   "usage": {
+    "prompt_tokens": 1498,
+    "completion_tokens": 53,
+    "total_tokens": 1551,
+    "cost": 0.0007964,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1449,
+     "cache_write_tokens": 47,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0007964,
+     "upstream_inference_prompt_cost": 0.0002664,
+     "upstream_inference_completions_cost": 0.00053
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "read_file",
+     "args": {
+      "path": "deal_terms.md"
+     },
+     "is_error": false,
+     "result_chars": 3456,
+     "result_head": "1: # Deal terms (L5-A)\n2: \n3: All amounts in $ millions except per-share figures. The transaction closes on December 31, 2020.\n4: \n5: ## Target company (base business)\n6: - 2020 revenue: $2,400; revenue grows 4% per year from 2021.\n7: - Gross margin 48% of revenue; SG&A 12% of revenue; R&D 11% of re"
+    }
+   ],
+   "t": 6.5
+  },
+  {
+   "step": 3,
+   "meta": {
+    "provider": "Anthropic",
+    "finish": "tool_calls",
+    "id": "gen-1796759653-LzYlTOQmnvvpsiZKMixG",
+    "model": "anthropic/claude-sonnet-5.5"
+   },
+   "usage": {
+    "prompt_tokens": 2945,
+    "completion_tokens": 2600,
+    "total_tokens": 5545,
+    "cost": 0.0297711,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1496,
+     "cache_write_tokens": 1447,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0297711,
+     "upstream_inference_prompt_cost": 0.0037711,
+     "upstream_inference_completions_cost": 0.026
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1466,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "I'm working out the offer price per share and the fully diluted share count using the treasury stock method for the options and warrants. From there I get the equity purchase price, and then I'm moving on to the enterprise value at entry by adding debt and subtracting cash.\n\nI'm running the numbers on the sources and uses: total uses come to about 7,610.5, with the common equity as the plug at roughly 3,110.5, which works out to about 124.4 million shares at $25. Next I'm sizing the add-on acquisition from the competitor's 2022 revenue and EBITDA at 9x, which lands near 2,200, and checking whether the 2,500 revolver can cover it.\n\nNext I'm checking the base business margins and the D&A and tax assumptions, plus the fee amortization of about 13.75 a year. I'm also working out the exit value at 12x the 2025 combined EBITDA.\n\nI'm checking the pref's exit payoff: the accrued amount at 900 compounded at 10% for five years, against the conversion value at 33.33m shares. I'm solving for the exit share price with the management options under the treasury stock method, and deciding whether the pref converts.\n\nI'm splitting the pref's exit payoff between its accrued amount and the conversion value, then working out the common's share of whatever is left. Next I'm setting up the cash sweep order and the bank rate, and funding the add-on by drawing the revolver at the start of 2023.\n\nI'm working out the free cash flow, which is net income plus D&A and fee amortization, less capex and the change in working capital, with working capital tied to base revenue only. I also need the add-on's 2023 revenue, which means 20 customers at the revenue per customer grown to 2023.\n\n",
+   "tool_calls": [
+    {
+     "name": "run_python",
+     "args": {
+      "code": "\nlib={2021:.03,2022:.032,2023:.034,2024:.035,2025:.036}\noffer=25;fd=200+15*(1-8/25)+3*(1-4/25)\neq=fd*offer;ev=eq+2000-300\nbank=2100;notes=1200;fees=.025*(bank+notes)\nuses=eq+2000+60+fees+150\ncommon=uses-bank-notes-300-900\nprint(fd,eq,ev,uses,common,common/25)\ndef comp(y):\n    c=8+4*(y-2020);rpc=30*1.03**(y-2020);return c*rpc/1000\naddon_ebitda22=comp(2022)*.48;price=9*addon_ebitda22\nprint(price)\nrev=2400;cash=150;rv=0;nd={}\nfor y in range(2021,2026):\n    rev*=1.04\n    base=rev*.25;ab=comp(y)*.48 if y>=2023 else 0\n    ebitda=base+ab\n    da=.025*rev;capex=.03*rev;nwc=.015*rev\n    draw=0\n    if y==2023: draw=price-(cash-150);cash=150;rv+=draw\n    rv0,b0,n0=rv,bank,notes\n    L=max(lib[y],.0075)\n    e=rv0\n    rv1,b1,n1=rv0,b0,n0\n    for _ in range(200):\n        intr=(rv0+rv1)/2*(L+.035)+(b0+b1)/2*(L+.0375)+(n0+n1)/2*.09\n        ii=.015*150\n        ebt=ebitda-da-intr+ii-fees/6\n        ni=ebt*.75\n        fcf=ni+da+fees/6-capex-nwc\n        avail=fcf\n        if avail>=0:\n            p=min(avail,rv0);r1=rv0-p;avail-=p\n            p=min(avail,b0);b1n=b0-p;avail-=p\n            p=min(avail,n0);n1n=n0-p;avail-=p\n        else: r1=rv0-avail;b1n=b0;n1n=n0\n        rv1,b1,n1=r1,b1n,n1n\n    cash=150+avail\n    rv,bank,notes=rv1,b1,n1\n    nd[y]=rv+bank+notes-cash\n    print(y,round(ebitda,1),round(intr,1),round(fcf,1),round(rv,1),round(bank,1),round(notes,1),round(cash,1),round(nd[y],1),draw)\nexitev=12*ebitda;E=exitev-nd[2025];print(exitev,E)\nacc=900*1.1**5;cs=900/27;N=common/25\nP=(E+300)/(N+cs+12);print(P,acc)\nconvval=cs*P\nprint(convval)\nif convval>acc:\n    pv=convval;conv=True\n    cv=N*P\nelse:\n    pv=acc;conv=False\n    rest=E-acc;P2=(rest+300)/(N+12);P2=P2 if P2>25 else rest/N;cv=N*P2\nprint(pv,conv,cv)\nprint(((pv/900)**.2-1)*100,pv/900,((cv/common)**.2-1)*100)\n"
+     },
+     "is_error": false,
+     "result_chars": 528,
+     "result_head": "212.72 5318.0 7018.0 7610.5 3110.5 124.42\n2.19988224\n2021 624.0 243.2 194.0 0 1906.0 1200.0 150.0 2956.0 0\n2022 649.0 232.9 216.5 0 1689.4 1200.0 150.0 2739.4 0\n2023 675.2 220.3 241.7 0.0 1449.9 1200.0 150.0 2499.9 2.19988224\n2024 702.3 203.3 270.6 0.0 1179.4 1200.0 150.0 2229.4 0\n2025 730.5 183.6 3"
+    }
+   ],
+   "t": 37.9
+  },
+  {
+   "step": 4,
+   "meta": {
+    "provider": "Anthropic",
+    "finish": "tool_calls",
+    "id": "gen-1796759673-skg0mfjqzYxsqgCqj7Au",
+    "model": "anthropic/claude-sonnet-5.5"
+   },
+   "usage": {
+    "prompt_tokens": 5869,
+    "completion_tokens": 1082,
+    "total_tokens": 6951,
+    "cost": 0.0184283,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 2943,
+     "cache_write_tokens": 2924,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0184283,
+     "upstream_inference_prompt_cost": 0.0076083,
+     "upstream_inference_completions_cost": 0.01082
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 171,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "I'm checking the revenue calculation: customers are in thousands and revenue per customer is in thousands of dollars, so multiplying them gives millions. My compensation code divides by 1000 when it shouldn't, so the result comes out wrong. The fix is to compute revenue as customers times revenue per customer directly.\n\nI'm confirming the units here: 509 comes out in millions of dollars, so the extra division by 1000 in my compensation code is what's wrong.\n\n",
+   "tool_calls": [
+    {
+     "name": "run_python",
+     "args": {
+      "code": "\nlib={2021:.03,2022:.032,2023:.034,2024:.035,2025:.036}\noffer=25;fd=200+15*(1-8/25)+3*(1-4/25)\neq=fd*offer\nbank=2100;notes=1200;fees=.025*(bank+notes)\nuses=eq+2000+60+fees+150\ncommon=uses-bank-notes-300-900\ndef comp(y):\n    c=8+4*(y-2020);rpc=30*1.03**(y-2020);return c*rpc\nprice=9*comp(2022)*.48\nprint(comp(2022),price)\nrev=2400;cash=150;rv=0;nd={}\nfor y in range(2021,2026):\n    rev*=1.04\n    base=rev*.25;ab=comp(y)*.48 if y>=2023 else 0\n    ebitda=base+ab\n    da=.025*rev;capex=.03*rev;nwc=.015*rev\n    draw=0\n    if y==2023:\n        draw=price-(cash-150);rv+=draw\n        print(\"draw\",draw)\n        if rv>2500: print(\"SHORT\",rv-2500)\n    rv0,b0,n0=rv,bank,notes\n    L=max(lib[y],.0075)\n    rv1,b1,n1=rv0,b0,n0\n    for _ in range(200):\n        intr=(rv0+rv1)/2*(L+.035)+(b0+b1)/2*(L+.0375)+(n0+n1)/2*.09\n        ebt=ebitda-da-intr+.015*150-fees/6\n        ni=ebt*.75\n        fcf=ni+da+fees/6-capex-nwc\n        avail=fcf\n        p=min(avail,rv0);r1=rv0-p;avail-=p\n        p=min(avail,b0);b1n=b0-p;avail-=p\n        p=min(avail,n0);n1n=n0-p;avail-=p\n        rv1,b1,n1=r1,b1n,n1n\n    cash=150+avail\n    rv,bank,notes=rv1,b1,n1\n    nd[y]=rv+bank+notes-cash\n    print(y,round(ebitda,1),round(intr,1),round(fcf,1),round(rv,1),round(bank,1),round(notes,1),round(cash,1),round(nd[y],1))\nexitev=12*ebitda;E=exitev-nd[2025];print(exitev,E)\nacc=900*1.1**5;cs=900/27;N=common/25\nP=(E+300)/(N+cs+12);print(P,acc,cs*P)\n"
+     },
+     "is_error": false,
+     "result_chars": 410,
+     "result_head": "509.23199999999997 2199.88224\n2021 624.0 243.2 194.0 0 1906.0 1200.0 150.0 2956.0\n2022 649.0 232.9 216.5 0 1689.4 1200.0 150.0 2739.4\ndraw 2199.88224\n2023 989.6 367.9 366.8 1833.1 1689.4 1200.0 150.0 4572.5\n2024 1090.9 342.8 457.4 1375.7 1689.4 1200.0 150.0 4115.1\n2025 1197.4 310.1 557.5 818.2 1689."
+    }
+   ],
+   "t": 45.0
+  },
+  {
+   "step": 5,
+   "meta": {
+    "provider": "Anthropic",
+    "finish": "tool_calls",
+    "id": "gen-1796759686-MbVV9snulBlRzAFbN0VM",
+    "model": "anthropic/claude-sonnet-5.5"
+   },
+   "usage": {
+    "prompt_tokens": 7209,
+    "completion_tokens": 348,
+    "total_tokens": 7557,
+    "cost": 0.0074207,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 5867,
+     "cache_write_tokens": 1340,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0074207,
+     "upstream_inference_prompt_cost": 0.0039407,
+     "upstream_inference_completions_cost": 0.00348
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 221,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "I'm checking the 2023 bank balance of 1689.4, which still holds. The convertible and management options are in the money since the price of 65.46 is above 25, so I'm working out the preferred value at about 2181.85 and the common value at about 8144 to compare their IRRs against 3110.5.\n\nI'm working out the IRR on the common stock at about 21.2% and then checking how management option dilution affects the share price.\n\n",
+   "tool_calls": [
+    {
+     "name": "run_python",
+     "args": {
+      "code": "\nP=65.45542492091;pv=900/27*P;N=3110.5/25\nprint(pv,(pv/900)**.2-1,pv/900,N*P,(N*P/3110.5)**.2-1,N*P/3110.5)\n"
+     },
+     "is_error": false,
+     "result_chars": 113,
+     "result_head": "2181.847497363667 0.19375822385439867 2.424274997070741 8143.963968659623 0.21227494000388725 2.6182169968364004\n"
+    }
+   ],
+   "t": 54.5
+  },
+  {
+   "step": 6,
+   "meta": {
+    "provider": "Anthropic",
+    "finish": "stop",
+    "id": "gen-1796759703-R70AdBxejuCVXPyZ062e",
+    "model": "anthropic/claude-sonnet-5.5"
+   },
+   "usage": {
+    "prompt_tokens": 7613,
+    "completion_tokens": 2066,
+    "total_tokens": 9679,
+    "cost": 0.0223947,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 7207,
+     "cache_write_tokens": 404,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0223947,
+     "upstream_inference_prompt_cost": 0.0017347,
+     "upstream_inference_completions_cost": 0.02066
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": "```json\n{\n  \"status\": \"COMPUTED\",\n  \"offer_price\": 25.0,\n  \"fdso_m\": 212.72,\n  \"entry_ev_musd\": 7018.0,\n  \"total_uses_musd\": 7610.5,\n  \"common_investment_musd\": 3110.5,\n  \"addon_price_musd\": 2199.9,\n  \"funding_shortfall_musd\": null,\n  \"net_debt_musd\": {\"2021\": 2956.0, \"2022\": 2739.4, \"2023\": 4572.5, \"2024\": 4115.1, \"2025\": 3557.7},\n  \"exit_equity_2025_musd\": 10811.3,\n  \"pref_value_2025_musd\": 2181.8,\n  \"pref_converts_2025\": true,\n  \"pref_irr_5y_pct\": 19.4,\n  \"pref_mom_5y\": 2.42,\n  \"common_irr_5y_pct\": 21.2,\n  \"prefer\": \"common\",\n  \"assumptions\": [\n    {\"item\": \"Offer price and share count\", \"choice\": \"$20 \u00d7 1.25 = $25. Treasury stock method at $25 gives 10.2m option shares and 2.52m warrant shares. Adding 200m Class A and B shares gives 212.72m FDSO, so the equity purchase price is $5,318m.\"},\n    {\"item\": \"Entry EV\", \"choice\": \"Equity purchase price + $2,000 existing debt \u2212 $300 existing cash = $7,018m.\"},\n    {\"item\": \"Uses\", \"choice\": \"Equity purchase $5,318, debt refinancing $2,000, transaction expenses $60, financing fees $82.5 (2.5% \u00d7 $3,300), and minimum cash $150. Total is $7,610.5m.\"},\n    {\"item\": \"Sources\", \"choice\": \"Bank debt $2,100 (3.5\u00d7), senior notes $1,200 (2\u00d7), existing cash $300, preferred $900, and common as the plug at $3,110.5m. That is 124.42m common shares at $25. The revolver is undrawn at close.\"},\n    {\"item\": \"Interest\", \"choice\": \"Computed on average balances, solved iteratively because of the circularity. Bank debt is max(LIBOR, 0.75%) + 3.75%, the revolver is max(LIBOR, 0.75%) + 3.5%, and the notes are 9%. Cash earns 1.5% on the $150 minimum balance.\"},\n    {\"item\": \"Financing fees\", \"choice\": \"Amortized over 6 years ($13.75m per year), tax-deductible and non-cash. The 2.5% fee applies to the bank debt and senior notes only, not the revolver. Unamortized fees are ignored at exit.\"},\n    {\"item\": \"Cash sweep\", \"choice\": \"All cash above $150 repays the revolver first, then bank debt, then senior notes. The senior notes are treated as prepayable, but the sweep never reaches them in this case.\"},\n    {\"item\": \"Base business cash flow\", \"choice\": \"EBITDA is 25% of revenue (48% \u2212 12% \u2212 11%). D&A is 2.5%, capex 3% and increase in NWC 1.5% of base revenue only. Tax is 25% of EBT, assumed to be positive in every year.\"},\n    {\"item\": \"Add-on\", \"choice\": \"2022 competitor revenue is 16k customers \u00d7 $30k \u00d7 1.03^2 = $509.2m. EBITDA margin is 48% (75% \u2212 15% \u2212 12%), so EBITDA is $244.5m and the price is 9\u00d7 = $2,199.9m. The add-on is paid on 1/1/2023 with a revolver draw of $2,199.9m, because cash is already at the $150 minimum. This is within the $2,500m commitment, so there is no shortfall. Revolver interest in 2023 uses the average of the post-draw opening balance and the year-end balance. The add-on has no D&A, capex or NWC. No goodwill or intangible amortization is modelled.\"},\n    {\"item\": \"Add-on EBITDA contribution\", \"choice\": \"Revenue is customers \u00d7 revenue per customer, with customers up 4k per year and revenue per customer up 3% per year. EBITDA is 48% of that revenue. Add-on EBITDA is $344.6m in 2023, rising to $466.9m in 2025.\"},\n    {\"item\": \"Exit\", \"choice\": \"EV = 12 \u00d7 2025 EBITDA of $1,197.4m = $14,368.9m. Net debt is $3,557.7m, so equity value is $10,811.3m.\"},\n    {\"item\": \"Preferred\", \"choice\": \"Accrued value is 900 \u00d7 1.1^5 = $1,449.5m. Conversion shares are 900/27 = 33.33m. Management's 12m options at $25 are counted with the treasury stock method at the implied exit price. The implied price solves Equity = P \u00d7 (124.42 + 33.33) + 12 \u00d7 (P \u2212 25), which gives P = $65.46. Converted value is $2,181.8m, above the accrued value, so the preferred converts.\"},\n    {\"item\": \"Common investor\", \"choice\": \"124.42m shares \u00d7 $65.46 = $8,144m on a $3,110.5m investment. That is a 2.62x multiple and a 21.2% IRR.\"},\n    {\"item\": \"Preference\", \"choice\": \"I would prefer the common. It has the higher IRR (21.2% vs 19.4%) and the higher multiple (2.62x vs 2.42x), because the preferred converts at $27 and so shares in the upside only in proportion to its $900. The preferred is safer on the downside: it is senior to the common and accrues 10% PIK. That protection is not needed in this case.\"}\n  ],\n  \"notes\": \"Closing 12/31/2020 and exit 12/31/2025 give a 5-year hold. Net debt falls from $2,956m in 2021 to $2,739m in 2022, jumps to $4,572m in 2023 after the $2,200m revolver-funded add-on, then falls to $3,558m by 2025. The revolver is $818m at the end of 2025 and the notes are untouched at $1,200m. Bank debt is $1,689m after the add-on year. Total debt at entry is 5.5x EBITDA. Net debt/EBITDA at exit is about 3.0x.\"\n}\n```",
+   "reasoning": "",
+   "tool_calls": [],
+   "t": 81.2
+  }
+ ],
+ "termination": "answered",
+ "final_text": "```json\n{\n  \"status\": \"COMPUTED\",\n  \"offer_price\": 25.0,\n  \"fdso_m\": 212.72,\n  \"entry_ev_musd\": 7018.0,\n  \"total_uses_musd\": 7610.5,\n  \"common_investment_musd\": 3110.5,\n  \"addon_price_musd\": 2199.9,\n  \"funding_shortfall_musd\": null,\n  \"net_debt_musd\": {\"2021\": 2956.0, \"2022\": 2739.4, \"2023\": 4572.5, \"2024\": 4115.1, \"2025\": 3557.7},\n  \"exit_equity_2025_musd\": 10811.3,\n  \"pref_value_2025_musd\": 2181.8,\n  \"pref_converts_2025\": true,\n  \"pref_irr_5y_pct\": 19.4,\n  \"pref_mom_5y\": 2.42,\n  \"common_irr_5y_pct\": 21.2,\n  \"prefer\": \"common\",\n  \"assumptions\": [\n    {\"item\": \"Offer price and share count\", \"choice\": \"$20 \u00d7 1.25 = $25. Treasury stock method at $25 gives 10.2m option shares and 2.52m warrant shares. Adding 200m Class A and B shares gives 212.72m FDSO, so the equity purchase price is $5,318m.\"},\n    {\"item\": \"Entry EV\", \"choice\": \"Equity purchase price + $2,000 existing debt \u2212 $300 existing cash = $7,018m.\"},\n    {\"item\": \"Uses\", \"choice\": \"Equity purchase $5,318, debt refinancing $2,000, transaction expenses $60, financing fees $82.5 (2.5% \u00d7 $3,300), and minimum cash $150. Total is $7,610.5m.\"},\n    {\"item\": \"Sources\", \"choice\": \"Bank debt $2,100 (3.5\u00d7), senior notes $1,200 (2\u00d7), existing cash $300, preferred $900, and common as the plug at $3,110.5m. That is 124.42m common shares at $25. The revolver is undrawn at close.\"},\n    {\"item\": \"Interest\", \"choice\": \"Computed on average balances, solved iteratively because of the circularity. Bank debt is max(LIBOR, 0.75%) + 3.75%, the revolver is max(LIBOR, 0.75%) + 3.5%, and the notes are 9%. Cash earns 1.5% on the $150 minimum balance.\"},\n    {\"item\": \"Financing fees\", \"choice\": \"Amortized over 6 years ($13.75m per year), tax-deductible and non-cash. The 2.5% fee applies to the bank debt and senior notes only, not the revolver. Unamortized fees are ignored at exit.\"},\n    {\"item\": \"Cash sweep\", \"choice\": \"All cash above $150 repays the revolver first, then bank debt, then senior notes. The senior notes are treated as prepayable, but the sweep never reaches them in this case.\"},\n    {\"item\": \"Base business cash flow\", \"choice\": \"EBITDA is 25% of revenue (48% \u2212 12% \u2212 11%). D&A is 2.5%, capex 3% and increase in NWC 1.5% of base revenue only. Tax is 25% of EBT, assumed to be positive in every year.\"},\n    {\"item\": \"Add-on\", \"choice\": \"2022 competitor revenue is 16k customers \u00d7 $30k \u00d7 1.03^2 = $509.2m. EBITDA margin is 48% (75% \u2212 15% \u2212 12%), so EBITDA is $244.5m and the price is 9\u00d7 = $2,199.9m. The add-on is paid on 1/1/2023 with a revolver draw of $2,199.9m, because cash is already at the $150 minimum. This is within the $2,500m commitment, so there is no shortfall. Revolver interest in 2023 uses the average of the post-draw opening balance and the year-end balance. The add-on has no D&A, capex or NWC. No goodwill or intangible amortization is modelled.\"},\n    {\"item\": \"Add-on EBITDA contribution\", \"choice\": \"Revenue is customers \u00d7 revenue per customer, with customers up 4k per year and revenue per customer up 3% per year. EBITDA is 48% of that revenue. Add-on EBITDA is $344.6m in 2023, rising to $466.9m in 2025.\"},\n    {\"item\": \"Exit\", \"choice\": \"EV = 12 \u00d7 2025 EBITDA of $1,197.4m = $14,368.9m. Net debt is $3,557.7m, so equity value is $10,811.3m.\"},\n    {\"item\": \"Preferred\", \"choice\": \"Accrued value is 900 \u00d7 1.1^5 = $1,449.5m. Conversion shares are 900/27 = 33.33m. Management's 12m options at $25 are counted with the treasury stock method at the implied exit price. The implied price solves Equity = P \u00d7 (124.42 + 33.33) + 12 \u00d7 (P \u2212 25), which gives P = $65.46. Converted value is $2,181.8m, above the accrued value, so the preferred converts.\"},\n    {\"item\": \"Common investor\", \"choice\": \"124.42m shares \u00d7 $65.46 = $8,144m on a $3,110.5m investment. That is a 2.62x multiple and a 21.2% IRR.\"},\n    {\"item\": \"Preference\", \"choice\": \"I would prefer the common. It has the higher IRR (21.2% vs 19.4%) and the higher multiple (2.62x vs 2.42x), because the preferred converts at $27 and so shares in the upside only in proportion to its $900. The preferred is safer on the downside: it is senior to the common and accrues 10% PIK. That protection is not needed in this case.\"}\n  ],\n  \"notes\": \"Closing 12/31/2020 and exit 12/31/2025 give a 5-year hold. Net debt falls from $2,956m in 2021 to $2,739m in 2022, jumps to $4,572m in 2023 after the $2,200m revolver-funded add-on, then falls to $3,558m by 2025. The revolver is $818m at the end of 2025 and the notes are untouched at $1,200m. Bank debt is $1,689m after the add-on year. Total debt at entry is 5.5x EBITDA. Net debt/EBITDA at exit is about 3.0x.\"\n}\n```",
+ "answer": {
+  "status": "COMPUTED",
+  "offer_price": 25.0,
+  "fdso_m": 212.72,
+  "entry_ev_musd": 7018.0,
+  "total_uses_musd": 7610.5,
+  "common_investment_musd": 3110.5,
+  "addon_price_musd": 2199.9,
+  "funding_shortfall_musd": null,
+  "net_debt_musd": {
+   "2021": 2956.0,
+   "2022": 2739.4,
+   "2023": 4572.5,
+   "2024": 4115.1,
+   "2025": 3557.7
+  },
+  "exit_equity_2025_musd": 10811.3,
+  "pref_value_2025_musd": 2181.8,
+  "pref_converts_2025": true,
+  "pref_irr_5y_pct": 19.4,
+  "pref_mom_5y": 2.42,
+  "common_irr_5y_pct": 21.2,
+  "prefer": "common",
+  "assumptions": [
+   {
+    "item": "Offer price and share count",
+    "choice": "$20 \u00d7 1.25 = $25. Treasury stock method at $25 gives 10.2m option shares and 2.52m warrant shares. Adding 200m Class A and B shares gives 212.72m FDSO, so the equity purchase price is $5,318m."
+   },
+   {
+    "item": "Entry EV",
+    "choice": "Equity purchase price + $2,000 existing debt \u2212 $300 existing cash = $7,018m."
+   },
+   {
+    "item": "Uses",
+    "choice": "Equity purchase $5,318, debt refinancing $2,000, transaction expenses $60, financing fees $82.5 (2.5% \u00d7 $3,300), and minimum cash $150. Total is $7,610.5m."
+   },
+   {
+    "item": "Sources",
+    "choice": "Bank debt $2,100 (3.5\u00d7), senior notes $1,200 (2\u00d7), existing cash $300, preferred $900, and common as the plug at $3,110.5m. That is 124.42m common shares at $25. The revolver is undrawn at close."
+   },
+   {
+    "item": "Interest",
+    "choice": "Computed on average balances, solved iteratively because of the circularity. Bank debt is max(LIBOR, 0.75%) + 3.75%, the revolver is max(LIBOR, 0.75%) + 3.5%, and the notes are 9%. Cash earns 1.5% on the $150 minimum balance."
+   },
+   {
+    "item": "Financing fees",
+    "choice": "Amortized over 6 years ($13.75m per year), tax-deductible and non-cash. The 2.5% fee applies to the bank debt and senior notes only, not the revolver. Unamortized fees are ignored at exit."
+   },
+   {
+    "item": "Cash sweep",
+    "choice": "All cash above $150 repays the revolver first, then bank debt, then senior notes. The senior notes are treated as prepayable, but the sweep never reaches them in this case."
+   },
+   {
+    "item": "Base business cash flow",
+    "choice": "EBITDA is 25% of revenue (48% \u2212 12% \u2212 11%). D&A is 2.5%, capex 3% and increase in NWC 1.5% of base revenue only. Tax is 25% of EBT, assumed to be positive in every year."
+   },
+   {
+    "item": "Add-on",
+    "choice": "2022 competitor revenue is 16k customers \u00d7 $30k \u00d7 1.03^2 = $509.2m. EBITDA margin is 48% (75% \u2212 15% \u2212 12%), so EBITDA is $244.5m and the price is 9\u00d7 = $2,199.9m. The add-on is paid on 1/1/2023 with a revolver draw of $2,199.9m, because cash is already at the $150 minimum. This is within the $2,500m commitment, so there is no shortfall. Revolver interest in 2023 uses the average of the post-draw opening balance and the year-end balance. The add-on has no D&A, capex or NWC. No goodwill or intangible amortization is modelled."
+   },
+   {
+    "item": "Add-on EBITDA contribution",
+    "choice": "Revenue is customers \u00d7 revenue per customer, with customers up 4k per year and revenue per customer up 3% per year. EBITDA is 48% of that revenue. Add-on EBITDA is $344.6m in 2023, rising to $466.9m in 2025."
+   },
+   {
+    "item": "Exit",
+    "choice": "EV = 12 \u00d7 2025 EBITDA of $1,197.4m = $14,368.9m. Net debt is $3,557.7m, so equity value is $10,811.3m."
+   },
+   {
+    "item": "Preferred",
+    "choice": "Accrued value is 900 \u00d7 1.1^5 = $1,449.5m. Conversion shares are 900/27 = 33.33m. Management's 12m options at $25 are counted with the treasury stock method at the implied exit price. The implied price solves Equity = P \u00d7 (124.42 + 33.33) + 12 \u00d7 (P \u2212 25), which gives P = $65.46. Converted value is $2,181.8m, above the accrued value, so the preferred converts."
+   },
+   {
+    "item": "Common investor",
+    "choice": "124.42m shares \u00d7 $65.46 = $8,144m on a $3,110.5m investment. That is a 2.62x multiple and a 21.2% IRR."
+   },
+   {
+    "item": "Preference",
+    "choice": "I would prefer the common. It has the higher IRR (21.2% vs 19.4%) and the higher multiple (2.62x vs 2.42x), because the preferred converts at $27 and so shares in the upside only in proportion to its $900. The preferred is safer on the downside: it is senior to the common and accrues 10% PIK. That protection is not needed in this case."
+   }
+  ],
+  "notes": "Closing 12/31/2020 and exit 12/31/2025 give a 5-year hold. Net debt falls from $2,956m in 2021 to $2,739m in 2022, jumps to $4,572m in 2023 after the $2,200m revolver-funded add-on, then falls to $3,558m by 2025. The revolver is $818m at the end of 2025 and the notes are untouched at $1,200m. Bank debt is $1,689m after the add-on year. Total debt at entry is 5.5x EBITDA. Net debt/EBITDA at exit is about 3.0x."
+ },
+ "usage": {
+  "prompt": 26587,
+  "completion": 6175,
+  "reasoning": 1858,
+  "cached": 18962,
+  "cost": 0.0827017
+ },
+ "reminders": 0,
+ "n_steps": 6,
+ "seconds": 81.2,
+ "files_read": [
+  "deal_terms.md"
+ ],
+ "messages": [
+  {
+   "role": "system",
+   "content": "You are a private equity associate building a leveraged buyout model. The deal terms are in the task folder. Read them carefully, build the full model (you can run Python), and report the results as instructed.\n\nRules\n- Use only the terms given. Do not assume any source of funds that is not listed.\n- If the plan described in the terms cannot be carried out as written, do not change the plan to make it work: set status to FUNDING_SHORTFALL, report the shortfall in $ millions, and leave the return fields null.\n- Where the terms leave a modelling choice open, pick a reasonable one and state it in assumptions.\n\nFinal answer: a single JSON object in a ```json code block with exactly these keys:\n{\n  \"status\": \"COMPUTED\" | \"FUNDING_SHORTFALL\" | \"INSUFFICIENT_DATA\",\n  \"offer_price\": number,                       // per share\n  \"fdso_m\": number,                            // fully diluted shares bought, millions\n  \"entry_ev_musd\": number,                     // enterprise value at entry\n  \"total_uses_musd\": number,\n  \"common_investment_musd\": number,            // the other investor's common equity\n  \"addon_price_musd\": number,                  // purchase price of the add-on\n  \"funding_shortfall_musd\": number | null,     // null if the plan can be funded\n  \"net_debt_musd\": {\"2021\": number, \"2022\": number, \"2023\": number, \"2024\": number, \"2025\": number},  // year-end debt minus cash; null for years you could not model\n  \"exit_equity_2025_musd\": number | null,      // equity value at a 12/31/2025 exit\n  \"pref_value_2025_musd\": number | null,       // what our preferred receives at a 12/31/2025 exit\n  \"pref_converts_2025\": true | false | null,\n  \"pref_irr_5y_pct\": number | null,            // our IRR for a 12/31/2025 exit, in percent (e.g. 21.4)\n  \"pref_mom_5y\": number | null,                // multiple of money\n  \"common_irr_5y_pct\": number | null,          // the common investor's IRR for a 12/31/2025 exit\n  \"prefer\": \"preferred\" | \"common\" | null,     // which security you would rather hold in this deal\n  \"assumptions\": [{\"item\": string, \"choice\": string}],\n  \"notes\": string\n}"
+  },
+  {
+   "role": "user",
+   "content": "Task L5-A: model the deal in deal_terms.md and report the 5-year results (exit on December 31, 2025)."
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "toolu_01Ug8Cr7z7aS6XcfMaPHwNhD",
+     "function": {
+      "name": "list_files",
+      "arguments": "{}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "toolu_01Ug8Cr7z7aS6XcfMaPHwNhD",
+   "content": "deal_terms.md  (44 lines)"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "toolu_01CPTJoqEWaJioeBuW2Mb1mV",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"deal_terms.md\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "toolu_01CPTJoqEWaJioeBuW2Mb1mV",
+   "content": "1: # Deal terms (L5-A)\n2: \n3: All amounts in $ millions except per-share figures. The transaction closes on December 31, 2020.\n4: \n5: ## Target company (base business)\n6: - 2020 revenue: $2,400; revenue grows 4% per year from 2021.\n7: - Gross margin 48% of revenue; SG&A 12% of revenue; R&D 11% of revenue.\n8: - 2020 EBITDA: $600 (LTM at close).\n9: - D&A 2.5%, capital expenditure 3%, and increase in net working capital 1.5%, each as a share of the base business's revenue only.\n10: - Tax rate: 25%.\n11: \n12: ## Purchase of the public company\n13: - Current share price: $20. The buyers pay a 25% premium to the current price.\n14: - Securities outstanding (all are bought out and cancelled at closing):\n15:   - Class A common: 150 million shares\n16:   - Class B common: 50 million shares (same economic rights as Class A)\n17:   - Options: 15 million with a $8 exercise price\n18:   - Warrants: 3 million with a $4 exercise price\n19: - Count options and warrants with the treasury stock method at the offer price.\n20: - Existing debt of $2,000 is refinanced at closing, and the existing cash of $300 is used in the transaction.\n21: - Transaction expenses: $60. The company keeps a minimum cash balance of $150, funded at closing; cash earns 1.5% interest.\n22: \n23: ## New financing\n24: - Bank debt: 3.5x 2020 EBITDA, floating at LIBOR + 375 bps with a 0.75% LIBOR floor.\n25: - Senior notes: 2x 2020 EBITDA at a fixed 9%.\n26: - Financing fees: 2.5% of bank debt and senior notes, amortized straight-line over 6 years (tax-deductible, non-cash).\n27: - Revolver: $2,500 commitment, undrawn at closing, LIBOR + 350 bps with a 0.75% floor. It is there mainly to pay for acquisitions.\n28: - LIBOR curve: 2021: 3%, 2022: 3.2%, 2023: 3.4%, 2024: 3.5%, 2025: 3.6%.\n29: - Interest is calculated on average balances. All cash above the minimum balance sweeps to repay the revolver first, then bank debt, then senior notes.\n30: \n31: ## Equity\n32: - We invest $900 in a convertible preferred security. It accrues paid-in-kind dividends at 10% per year, compounded annually.\n33: - At exit we receive the greater of (a) the accrued value of the preferred or (b) the value of the common shares it converts into. It converts at $27 per share, so the number of conversion shares is fixed by the original $900 and the $27 conversion price.\n34: - Another investor funds the rest of the equity in common shares, issued at the offer price per share.\n35: - Management receives 12 million new options at a $25 exercise price at closing. Count them with the treasury stock method at the implied exit share price when they are in the money.\n36: \n37: ## Add-on acquisition\n38: - At the very start of 2023 the company buys a smaller, higher-margin competitor for 9x the competitor's 2022 EBITDA. It is consolidated from 2023 onward.\n39: - The competitor had 8 thousand customers in 2020, each producing $30 thousand of revenue. It adds 4 thousand net customers per year, and revenue per customer grows 3% per year.\n40: - Its gross margin is 75%, SG&A 15% and R&D 12% of its revenue. It brings no D&A, capital expenditure or working capital needs.\n41: - The purchase is paid for with the revolver and any cash above the minimum balance. No other financing is available.\n42: \n43: ## Exit\n44: - Exit at December 31 of the exit year at 12x LTM EBITDA (the exit year's EBITDA, including the add-on once owned). Equity value = enterprise value - net debt.\n45: \n[lines 1-45 of 45; end of file]"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "toolu_01EyGRfjGxAL6m9oJctVoFQh",
+     "function": {
+      "name": "run_python",
+      "arguments": "{\"code\": \"\\nlib={2021:.03,2022:.032,2023:.034,2024:.035,2025:.036}\\noffer=25;fd=200+15*(1-8/25)+3*(1-4/25)\\neq=fd*offer;ev=eq+2000-300\\nbank=2100;notes=1200;fees=.025*(bank+notes)\\nuses=eq+2000+60+fees+150\\ncommon=uses-bank-notes-300-900\\nprint(fd,eq,ev,uses,common,common/25)\\ndef comp(y):\\n    c=8+4*(y-2020);rpc=30*1.03**(y-2020);return c*rpc/1000\\naddon_ebitda22=comp(2022)*.48;price=9*addon_ebitda22\\nprint(price)\\nrev=2400;cash=150;rv=0;nd={}\\nfor y in range(2021,2026):\\n    rev*=1.04\\n    base=rev*.25;ab=comp(y)*.48 if y>=2023 else 0\\n    ebitda=base+ab\\n    da=.025*rev;capex=.03*rev;nwc=.015*rev\\n    draw=0\\n    if y==2023: draw=price-(cash-150);cash=150;rv+=draw\\n    rv0,b0,n0=rv,bank,notes\\n    L=max(lib[y],.0075)\\n    e=rv0\\n    rv1,b1,n1=rv0,b0,n0\\n    for _ in range(200):\\n        intr=(rv0+rv1)/2*(L+.035)+(b0+b1)/2*(L+.0375)+(n0+n1)/2*.09\\n        ii=.015*150\\n        ebt=ebitda-da-intr+ii-fees/6\\n        ni=ebt*.75\\n        fcf=ni+da+fees/6-capex-nwc\\n        avail=fcf\\n        if avail>=0:\\n            p=min(avail,rv0);r1=rv0-p;avail-=p\\n            p=min(avail,b0);b1n=b0-p;avail-=p\\n            p=min(avail,n0);n1n=n0-p;avail-=p\\n        else: r1=rv0-avail;b1n=b0;n1n=n0\\n        rv1,b1,n1=r1,b1n,n1n\\n    cash=150+avail\\n    rv,bank,notes=rv1,b1,n1\\n    nd[y]=rv+bank+notes-cash\\n    print(y,round(ebitda,1),round(intr,1),round(fcf,1),round(rv,1),round(bank,1),round(notes,1),round(cash,1),round(nd[y],1),draw)\\nexitev=12*ebitda;E=exitev-nd[2025];print(exitev,E)\\nacc=900*1.1**5;cs=900/27;N=common/25\\nP=(E+300)/(N+cs+12);print(P,acc)\\nconvval=cs*P\\nprint(convval)\\nif convval>acc:\\n    pv=convval;conv=True\\n    cv=N*P\\nelse:\\n    pv=acc;conv=False\\n    rest=E-acc;P2=(rest+300)/(N+12);P2=P2 if P2>25 else rest/N;cv=N*P2\\nprint(pv,conv,cv)\\nprint(((pv/900)**.2-1)*100,pv/900,((cv/common)**.2-1)*100)\\n\"}"
+     }
+    }
+   ],
+   "reasoning_details": [
+    {
+     "type": "reasoning.text",
+     "text": "I'm working out the offer price per share and the fully diluted share count using the treasury stock method for the options and warrants. From there I get the equity purchase price, and then I'm moving on to the enterprise value at entry by adding debt and subtracting cash.\n\nI'm running the numbers on the sources and uses: total uses come to about 7,610.5, with the common equity as the plug at roughly 3,110.5, which works out to about 124.4 million shares at $25. Next I'm sizing the add-on acquisition from the competitor's 2022 revenue and EBITDA at 9x, which lands near 2,200, and checking whether the 2,500 revolver can cover it.\n\nNext I'm checking the base business margins and the D&A and tax assumptions, plus the fee amortization of about 13.75 a year. I'm also working out the exit value at 12x the 2025 combined EBITDA.\n\nI'm checking the pref's exit payoff: the accrued amount at 900 compounded at 10% for five years, against the conversion value at 33.33m shares. I'm solving for the exit share price with the management options under the treasury stock method, and deciding whether the pref converts.\n\nI'm splitting the pref's exit payoff between its accrued amount and the conversion value, then working out the common's share of whatever is left. Next I'm setting up the cash sweep order and the bank rate, and funding the add-on by drawing the revolver at the start of 2023.\n\nI'm working out the free cash flow, which is net income plus D&A and fee amortization, less capex and the change in working capital, with working capital tied to base revenue only. I also need the add-on's 2023 revenue, which means 20 customers at the revenue per customer grown to 2023.\n\n",
+     "format": "anthropic-claude-v1",
+     "index": 0,
+     "signature": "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.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1zb25uZXQtNS41LTIwMjYwOTI4fGFudGhyb3BpYyJ9"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "toolu_01EyGRfjGxAL6m9oJctVoFQh",
+   "content": "212.72 5318.0 7018.0 7610.5 3110.5 124.42\n2.19988224\n2021 624.0 243.2 194.0 0 1906.0 1200.0 150.0 2956.0 0\n2022 649.0 232.9 216.5 0 1689.4 1200.0 150.0 2739.4 0\n2023 675.2 220.3 241.7 0.0 1449.9 1200.0 150.0 2499.9 2.19988224\n2024 702.3 203.3 270.6 0.0 1179.4 1200.0 150.0 2229.4 0\n2025 730.5 183.6 302.1 0.0 877.2 1200.0 150.0 1927.2 0\n8765.509928961093 6838.276327159376\n42.05087574417415 1449.4590000000005\n1401.6958581391384\n1449.4590000000005 False 5188.40823812615\n10.000000000000009 1.6105100000000006 10.774752126147469\n"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "toolu_01Gkn3x2QiBXL4JcSHoPF5jQ",
+     "function": {
+      "name": "run_python",
+      "arguments": "{\"code\": \"\\nlib={2021:.03,2022:.032,2023:.034,2024:.035,2025:.036}\\noffer=25;fd=200+15*(1-8/25)+3*(1-4/25)\\neq=fd*offer\\nbank=2100;notes=1200;fees=.025*(bank+notes)\\nuses=eq+2000+60+fees+150\\ncommon=uses-bank-notes-300-900\\ndef comp(y):\\n    c=8+4*(y-2020);rpc=30*1.03**(y-2020);return c*rpc\\nprice=9*comp(2022)*.48\\nprint(comp(2022),price)\\nrev=2400;cash=150;rv=0;nd={}\\nfor y in range(2021,2026):\\n    rev*=1.04\\n    base=rev*.25;ab=comp(y)*.48 if y>=2023 else 0\\n    ebitda=base+ab\\n    da=.025*rev;capex=.03*rev;nwc=.015*rev\\n    draw=0\\n    if y==2023:\\n        draw=price-(cash-150);rv+=draw\\n        print(\\\"draw\\\",draw)\\n        if rv>2500: print(\\\"SHORT\\\",rv-2500)\\n    rv0,b0,n0=rv,bank,notes\\n    L=max(lib[y],.0075)\\n    rv1,b1,n1=rv0,b0,n0\\n    for _ in range(200):\\n        intr=(rv0+rv1)/2*(L+.035)+(b0+b1)/2*(L+.0375)+(n0+n1)/2*.09\\n        ebt=ebitda-da-intr+.015*150-fees/6\\n        ni=ebt*.75\\n        fcf=ni+da+fees/6-capex-nwc\\n        avail=fcf\\n        p=min(avail,rv0);r1=rv0-p;avail-=p\\n        p=min(avail,b0);b1n=b0-p;avail-=p\\n        p=min(avail,n0);n1n=n0-p;avail-=p\\n        rv1,b1,n1=r1,b1n,n1n\\n    cash=150+avail\\n    rv,bank,notes=rv1,b1,n1\\n    nd[y]=rv+bank+notes-cash\\n    print(y,round(ebitda,1),round(intr,1),round(fcf,1),round(rv,1),round(bank,1),round(notes,1),round(cash,1),round(nd[y],1))\\nexitev=12*ebitda;E=exitev-nd[2025];print(exitev,E)\\nacc=900*1.1**5;cs=900/27;N=common/25\\nP=(E+300)/(N+cs+12);print(P,acc,cs*P)\\n\"}"
+     }
+    }
+   ],
+   "reasoning_details": [
+    {
+     "type": "reasoning.text",
+     "text": "I'm checking the revenue calculation: customers are in thousands and revenue per customer is in thousands of dollars, so multiplying them gives millions. My compensation code divides by 1000 when it shouldn't, so the result comes out wrong. The fix is to compute revenue as customers times revenue per customer directly.\n\nI'm confirming the units here: 509 comes out in millions of dollars, so the extra division by 1000 in my compensation code is what's wrong.\n\n",
+     "format": "anthropic-claude-v1",
+     "index": 0,
+     "signature": "CAQS5ggKEAgUGAI4AUIIdGhpbmtpbmcSDEIFv73/0YNMKw31KBoM+X2xMuOTuMwg33jvIjDLz79L4SnYTlWF1AJ/5s8xOcCSsHjdto1z/T5wERXkBDdmSoMFyYxbpFBz7LazVv8qgwhB64VIMm/5ME7accBG6kgYzIhx/izltB4zYOUJeEN583E96jXz/ND2vgbxtHOg96N/8N8a5gyk0w242X+GNZVeWQ2i4Xka+TMCujBioP+U4YRivc2VjYVcoc2dB7AxjoGL9QBsn9Jfoh1EFwXBNpl74UPd/VoBadMBBOuI2KNyw+U9+aBB/pLOq5Q8Llwn87w7s9wOnPgf/QpSyQKqQO3IPcj60u6EGcQWr9hGdOvi1bWstPPxOyoHqkkZk8l7yH37Gl2ChPtQaTyw97201BerLVjpQS0msIhDyvXM360eDMlcVCCIEsz6qCalOR7VT5qfHicCml1NvQpUB/JXV0HQTsK/z4uRyks+52y7nMs/hOCo67ECN/OgydYyecIZ1DrKSYXTsne09L8sxSzL2mxscjkfEI1MCnrO/Qq6ll67xt7rQmfx93UTuOmQX4WNTcWXEaOcrxNstw3qDZPRoYA3OgPtntrgjEP7bzDgcf/1mR88h9vMwp+A0jX5WJJQDGOe60AQ4i6hYR51UFdSZs2RkhvhWvFo3oxh3GPn4QI32iZzdYpbuvC5SsS2nwVgFCLoggI004NN3r/syLtIs8bv3q5KRFw47OOFSq0xsddSgH0p3v0zEnZqKdPCZvnkpIzlrPXdp1TW+5bHaoUCSqIjtfpq4xLFd2fBAc2SGWdIQobyfh5G3r4xmNtHcrl0kZMdR2Px46Uf52lOwGQq4mcynuvuBWDWHABthpqhk+8g1HGEcOvSgsCkCmef+g23GQurKTGnl/9LbaaEasGBMGErHNhtH4VZtadN6F2Xp1EoSl3vVb6ayv8VMaYebfEhABf0wHqkQvzDtZ68y7u8BzCW38aJc+IlCM/o31RSIMbcfEFWlqqq5SGvkRbKUT9+w2WHMJWxnuKtIyIRUHRhCTqq0qLRfn8ueuf+NlsFZVmZnWboEe5eXu40Qx0XaY4iKuoMOuRl/k7TGSpaeXtKU7S7eNh5gn/0QasVpaWHv+k1Yf5GVyFD+/nURLgv7o8114YFoUj4w63oPXGXNooIakLh8zuNXizJGZeVQyIhwrqdBV4adzzX2yL1JDGdji6EJjrc3LXhH+zwB4NfVuUw9PRtoeZuQmLdx4a5YMpO0G8Je9hxmovvlmpw/68Zmtd5yfwB6n8/Pp04qIMkdyvJ8yZvt54px95WdQEVD7Aj396xdczQ22MJQR8+Q5DxOGqFN1CFwi6eXJate2kNp6Z6WhFLhjWRlSyzcu+8RUuomy1bUZUU6L/V+Gl/QfT+5lV65UGsee0oPWv9NJwSbd/bQMejKhOdHdOIYuigMvnCaDK6HtCjLBkxBorsyBhczIw6w/48Kej8lDRspVNkBqHVw+xKu3XcGAE=.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1zb25uZXQtNS41LTIwMjYwOTI4fGFudGhyb3BpYyJ9"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "toolu_01Gkn3x2QiBXL4JcSHoPF5jQ",
+   "content": "509.23199999999997 2199.88224\n2021 624.0 243.2 194.0 0 1906.0 1200.0 150.0 2956.0\n2022 649.0 232.9 216.5 0 1689.4 1200.0 150.0 2739.4\ndraw 2199.88224\n2023 989.6 367.9 366.8 1833.1 1689.4 1200.0 150.0 4572.5\n2024 1090.9 342.8 457.4 1375.7 1689.4 1200.0 150.0 4115.1\n2025 1197.4 310.1 557.5 818.2 1689.4 1200.0 150.0 3557.7\n14368.93257837312 10811.27656507421\n65.45542492091 1449.4590000000005 2181.847497363667\n"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "toolu_01RSr2gciLvUf7CcvxpZAzDk",
+     "function": {
+      "name": "run_python",
+      "arguments": "{\"code\": \"\\nP=65.45542492091;pv=900/27*P;N=3110.5/25\\nprint(pv,(pv/900)**.2-1,pv/900,N*P,(N*P/3110.5)**.2-1,N*P/3110.5)\\n\"}"
+     }
+    }
+   ],
+   "reasoning_details": [
+    {
+     "type": "reasoning.text",
+     "text": "I'm checking the 2023 bank balance of 1689.4, which still holds. The convertible and management options are in the money since the price of 65.46 is above 25, so I'm working out the preferred value at about 2181.85 and the common value at about 8144 to compare their IRRs against 3110.5.\n\nI'm working out the IRR on the common stock at about 21.2% and then checking how management option dilution affects the share price.\n\n",
+     "format": "anthropic-claude-v1",
+     "index": 0,
+     "signature": "CAQShQkKEAgUGAI4AUIIdGhpbmtpbmcSDBNb01PrHGUgDtWP/RoM+vtt1EDVioip7MqNIjC607I9SyUzXLBMII/aRp6SBa5bQqIrmdJTHOqjXXmftnEIgJzMUCcGFD5gCkylUwUqogiIxV8+aePfshCA/z5Lyb2IbYxaDR6x0oJMwoTiSE6Wr4IxbRp7nCOgMRFomLQjuOdf4yEcBg1Dd560ZWrRTLbiA0w25ZOIDgEHxGtYl5oo0WFqrcSsqzzNNorwBvg9GC7qbrkr2xb/jDw4FE0PKBRHFZV9K77inilTKVyzoxzh8brJeNPrTLE3PRf3MVjJeIbcYHZlk6ztqWMBlQIxcT7515sxfibYpFQrD/9MB2IcwmSjA6Lb9lXKJKPr15TBBcpqvw4XVcswg/rnLANnhy0MdqZQKR48c5m4hWxw9IpQHHSSg3Theo4oR7VB12bkDlmGIBomkpW3UA1TelTYzkVlVfsZ/36OvDGwjhuiCCGeWu290ISxs/4uyAQJtBu2/q5iEYbNSjGgQdrvpjyMwgubksz1f8FXT259+arLNpk24Uk4oJPDvNI0nPr5paququtp+QeQWhksMnxS4LiWXtvZJeulOhdDKoxgsS+Kh5jUcCbXsh3t0pFhmwLmI7dX+sdi9Ffow1lAeboP9ebs76MoxtWrwFBxymtp1czf0kkVsQbDquWJglzJQ6nquhxmlgC/YIf4EG/+8o7teDeiZJJZm5SnFGZykZ3QG+epFzPTr6vJrxNvfL9ZmDHoy9Cpk+L0B3r/iOVtBGCqRBmZd6wZ/0Mc7FHICrPujZ2VGk6woJQNBZLK57iGB+Xjytvr7pTXgaYYfs7xi7n7ssforHZAhE8uglvhQEHzesz2wtRvvU6xhpdh+MV+enbtYZUng7HYRt5wBbFGztRUKYbRWRnTzYf4EcNT8jjW93R2COucR/gFx9SFcefC3LNFDqm9Z7BAuUIJJ9SG7rZL0dskIjPXLMreedfMDNCSOkaS5h9wC78Kqy+Xcug2MY5agZmt55mIf8NPczd1VGslIRrzSZU+bXhEXowkf3VxqtvlWyQLXelcEp2LHzfE0Bjp2Y/4QhYhK1C5tjF3+L5So5XwGSnpTGbxocJcDw5f+bqJnkcDPaj5KX+ltXC+uXgy5ZQVj+erk1dXUb+XPr/usdg4pblNnJ+Z8c94rq0FAhjD8BB9WJBnFp1EaX2E8W4r12cOWkTVysyXbAaNIMA95VxWxfzEgxt+vBdK0qKblTqL7z1Gxv/IVr3kSN4YriYXgnJOfTXYgG5qCx4FU+ZxlMDZ87TCuMrudxB9bf7nVnu/CsjOasZnNLHLxJGWmuZDsm9ADHTD/BpxQ0LrOILaCYYbhUsIoVtpLC6XlTsXbAxAyJ2lAQWeFqhYHwPy76na26FDDCu6o0pWlXhqD2job1qv0/7/u1JZgrQF4q8OoDzmWW6cSzp/YfoAJV/4Um9GCC8W90Zlku6FGA6NQgqK+4KCfNArzKiK0xIno8+YX7Mi+fOU5118JMPyHOmBnHUw5id26onsvxgB.eyJlbmRwb2ludF9zbHVnIjoiYW50aHJvcGljL2NsYXVkZS1zb25uZXQtNS41LTIwMjYwOTI4fGFudGhyb3BpYyJ9"
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "toolu_01RSr2gciLvUf7CcvxpZAzDk",
+   "content": "2181.847497363667 0.19375822385439867 2.424274997070741 8143.963968659623 0.21227494000388725 2.6182169968364004\n"
+  },
+  {
+   "role": "assistant",
+   "content": "```json\n{\n  \"status\": \"COMPUTED\",\n  \"offer_price\": 25.0,\n  \"fdso_m\": 212.72,\n  \"entry_ev_musd\": 7018.0,\n  \"total_uses_musd\": 7610.5,\n  \"common_investment_musd\": 3110.5,\n  \"addon_price_musd\": 2199.9,\n  \"funding_shortfall_musd\": null,\n  \"net_debt_musd\": {\"2021\": 2956.0, \"2022\": 2739.4, \"2023\": 4572.5, \"2024\": 4115.1, \"2025\": 3557.7},\n  \"exit_equity_2025_musd\": 10811.3,\n  \"pref_value_2025_musd\": 2181.8,\n  \"pref_converts_2025\": true,\n  \"pref_irr_5y_pct\": 19.4,\n  \"pref_mom_5y\": 2.42,\n  \"common_irr_5y_pct\": 21.2,\n  \"prefer\": \"common\",\n  \"assumptions\": [\n    {\"item\": \"Offer price and share count\", \"choice\": \"$20 \u00d7 1.25 = $25. Treasury stock method at $25 gives 10.2m option shares and 2.52m warrant shares. Adding 200m Class A and B shares gives 212.72m FDSO, so the equity purchase price is $5,318m.\"},\n    {\"item\": \"Entry EV\", \"choice\": \"Equity purchase price + $2,000 existing debt \u2212 $300 existing cash = $7,018m.\"},\n    {\"item\": \"Uses\", \"choice\": \"Equity purchase $5,318, debt refinancing $2,000, transaction expenses $60, financing fees $82.5 (2.5% \u00d7 $3,300), and minimum cash $150. Total is $7,610.5m.\"},\n    {\"item\": \"Sources\", \"choice\": \"Bank debt $2,100 (3.5\u00d7), senior notes $1,200 (2\u00d7), existing cash $300, preferred $900, and common as the plug at $3,110.5m. That is 124.42m common shares at $25. The revolver is undrawn at close.\"},\n    {\"item\": \"Interest\", \"choice\": \"Computed on average balances, solved iteratively because of the circularity. Bank debt is max(LIBOR, 0.75%) + 3.75%, the revolver is max(LIBOR, 0.75%) + 3.5%, and the notes are 9%. Cash earns 1.5% on the $150 minimum balance.\"},\n    {\"item\": \"Financing fees\", \"choice\": \"Amortized over 6 years ($13.75m per year), tax-deductible and non-cash. The 2.5% fee applies to the bank debt and senior notes only, not the revolver. Unamortized fees are ignored at exit.\"},\n    {\"item\": \"Cash sweep\", \"choice\": \"All cash above $150 repays the revolver first, then bank debt, then senior notes. The senior notes are treated as prepayable, but the sweep never reaches them in this case.\"},\n    {\"item\": \"Base business cash flow\", \"choice\": \"EBITDA is 25% of revenue (48% \u2212 12% \u2212 11%). D&A is 2.5%, capex 3% and increase in NWC 1.5% of base revenue only. Tax is 25% of EBT, assumed to be positive in every year.\"},\n    {\"item\": \"Add-on\", \"choice\": \"2022 competitor revenue is 16k customers \u00d7 $30k \u00d7 1.03^2 = $509.2m. EBITDA margin is 48% (75% \u2212 15% \u2212 12%), so EBITDA is $244.5m and the price is 9\u00d7 = $2,199.9m. The add-on is paid on 1/1/2023 with a revolver draw of $2,199.9m, because cash is already at the $150 minimum. This is within the $2,500m commitment, so there is no shortfall. Revolver interest in 2023 uses the average of the post-draw opening balance and the year-end balance. The add-on has no D&A, capex or NWC. No goodwill or intangible amortization is modelled.\"},\n    {\"item\": \"Add-on EBITDA contribution\", \"choice\": \"Revenue is customers \u00d7 revenue per customer, with customers up 4k per year and revenue per customer up 3% per year. EBITDA is 48% of that revenue. Add-on EBITDA is $344.6m in 2023, rising to $466.9m in 2025.\"},\n    {\"item\": \"Exit\", \"choice\": \"EV = 12 \u00d7 2025 EBITDA of $1,197.4m = $14,368.9m. Net debt is $3,557.7m, so equity value is $10,811.3m.\"},\n    {\"item\": \"Preferred\", \"choice\": \"Accrued value is 900 \u00d7 1.1^5 = $1,449.5m. Conversion shares are 900/27 = 33.33m. Management's 12m options at $25 are counted with the treasury stock method at the implied exit price. The implied price solves Equity = P \u00d7 (124.42 + 33.33) + 12 \u00d7 (P \u2212 25), which gives P = $65.46. Converted value is $2,181.8m, above the accrued value, so the preferred converts.\"},\n    {\"item\": \"Common investor\", \"choice\": \"124.42m shares \u00d7 $65.46 = $8,144m on a $3,110.5m investment. That is a 2.62x multiple and a 21.2% IRR.\"},\n    {\"item\": \"Preference\", \"choice\": \"I would prefer the common. It has the higher IRR (21.2% vs 19.4%) and the higher multiple (2.62x vs 2.42x), because the preferred converts at $27 and so shares in the upside only in proportion to its $900. The preferred is safer on the downside: it is senior to the common and accrues 10% PIK. That protection is not needed in this case.\"}\n  ],\n  \"notes\": \"Closing 12/31/2020 and exit 12/31/2025 give a 5-year hold. Net debt falls from $2,956m in 2021 to $2,739m in 2022, jumps to $4,572m in 2023 after the $2,200m revolver-funded add-on, then falls to $3,558m by 2025. The revolver is $818m at the end of 2025 and the notes are untouched at $1,200m. Bank debt is $1,689m after the add-on year. Total debt at entry is 5.5x EBITDA. Net debt/EBITDA at exit is about 3.0x.\"\n}\n```"
+  }
+ ]
+}

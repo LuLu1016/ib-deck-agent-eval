@@ -1,0 +1,25 @@
+{
+ "note": "Level 2 synthetic perturbations. Applied to copies of the 10-K excerpts (and the 10-Q distractor where the same text appears). Gold is recomputed from the overridden inputs. Never shown to models as perturbed.",
+ "boundary": {
+  "LMAT": {"why": "convert ITM -> OTM (C 119.51 -> 122.43 vs offer 121.65)",
+   "replace": [["02", "8.3676", "8.1676", 1], ["02", "119.51", "122.43", 1], ["02", "8.3521", "8.1521", 1], ["02", "119.73", "122.67", 1],
+               ["05", "8.3521", "8.1521", 1], ["05", "119.73", "122.67", 1], ["05", "8.3746", "8.1746", 1], ["05", "119.41", "122.33", 1]],
+   "inputs": {"converts.0.rate_per_1000": 8.1676}},
+  "ALKT": {"why": "convert ITM -> OTM (C 32.82 -> 35.13 vs offer 34.605)",
+   "replace": [["02", "30.4681", "28.4681", 1], ["02", "32.82", "35.13", 2], ["05", "30.4681", "28.4681", 1], ["05", "32.82", "35.13", 2]],
+   "inputs": {"converts.0.rate_per_1000": 28.4681}},
+  "TNDM": {"why": "convert OTM -> ITM (C 34.56 -> 31.31 vs offer 32.97)",
+   "replace": [["02", "28.9361", "31.9361", 1], ["02", "34.56", "31.31", 1], ["05", "28.9361", "31.9361", 1], ["05", "34.56", "31.31", 1]],
+   "inputs": {"converts.0.rate_per_1000": 31.9361}},
+  "ADTN": {"why": "option band ITM -> OTM ($12.10 -> $13.10 vs offer 13.035)",
+   "replace": [["03", "12.10", "13.10", 2], ["03", "12.17", "13.17", 1], ["03", "12.18", "13.18", 1]],
+   "inputs": {"option_rows.2.strike": 13.10}},
+  "SMCI": {"why": "option band ITM -> OTM ($36.17 -> $44.17 vs offer 43.995); totals updated",
+   "replace": [["03", "$36.17", "$44.17", 1], ["03", "$25.67", "$25.80", 2], ["05", "$25.67", "$25.80", 1]],
+   "inputs": {"option_rows.5.strike": 44.17}},
+  "BMRN": {"why": "options ITM -> OTM on overall average ($81.77 -> $89.45 vs offer 89.145)",
+   "replace": [["03", "81.77", "89.45", 1]],
+   "inputs": {"option_rows.0.strike": 89.45}}
+ },
+ "bs_to_millions": ["NET", "PD", "BL", "GH", "HALO", "CMRC", "RBRK", "TMDX"]
+}

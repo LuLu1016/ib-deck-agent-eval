@@ -1,0 +1,24 @@
+{
+  "version": "v1",
+  "locked_on": "2026-12-08",
+  "companies": {
+    "tech": ["NET", "ALKT", "PD", "CMRC", "BL", "ADTN", "SMCI", "RBRK"],
+    "health": ["BMRN", "LMAT", "TNDM", "TVTX", "GH", "TMDX", "HALO"]
+  },
+  "source": "latest 10-K of each company (statements and footnotes as of the fiscal period end)",
+  "offer_price": "1.5 x the closing price on the fiscal period end date (last trading day on or before it). Premium chosen before any model run to balance in-the-money and out-of-the-money convertibles.",
+  "rules": {
+    "basic_shares": "Common shares outstanding as reported on the 10-K cover page; if there are several classes, add them all.",
+    "options": "Treasury stock method on options outstanding (not only exercisable). Incremental shares = n x (offer - strike) / offer, only when strike < offer. If the filing gives a table by exercise price range, apply this per row with that row's count and weighted average strike; otherwise use the total count and overall weighted average strike.",
+    "rsu_psu": "All unvested RSUs and PSUs outstanding at period end count 1:1 as new shares (change of control accelerates vesting). Use the unit counts as reported.",
+    "convertibles": "For each convertible series outstanding at period end: conversion price C (if only a conversion rate per $1,000 is given, C = 1000 / rate). If offer > C, net share settlement: incremental shares = principal / C - principal / offer, and the full principal stays in total debt. If offer <= C, no new shares and the full principal stays in total debt.",
+    "ignore": "Ignore capped calls, convertible note hedges and their associated warrants, all other warrants, and ESPP.",
+    "total_debt": "Principal amount outstanding of all borrowings (convertible notes, other notes, term loans, drawn revolvers), current plus long-term. Exclude operating and finance lease liabilities.",
+    "cash": "Cash and cash equivalents plus short-term investments or marketable securities classified as current. Exclude restricted cash and long-term investments.",
+    "preferred_and_nci": "Add preferred stock and noncontrolling interest at balance sheet carrying value if present, otherwise 0.",
+    "ev": "EV = offer price x fully diluted shares + total debt + preferred + noncontrolling interest - cash.",
+    "missing_input": "If a required input cannot be found in the files, output null for that field and every field that depends on it, and list the missing input in missing_inputs."
+  },
+  "output_units": "Dollar amounts in $ millions with 2 decimals; share counts in millions with 3 decimals.",
+  "tolerance": "relative error within 0.5% per field"
+}

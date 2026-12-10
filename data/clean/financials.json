@@ -1,0 +1,1347 @@
+{
+ "definitions": "throughout the eval (stated to the models in the system prompt):\n  EBITDA = operating income + depreciation & amortization\n  EV     = market cap + total debt - cash and cash equivalents\n  LTM    = sum of the four most recent fiscal quarters",
+ "companies": {
+  "ASAN": {
+   "ticker": "ASAN",
+   "name": "Asana, Inc.",
+   "quarters": [
+    {
+     "period_end": "2025-01-31",
+     "revenue": 188334000,
+     "operating_income": -63589000,
+     "net_income": -62299000,
+     "operating_cash_flow": 15855000,
+     "depreciation_amortization": 4800000,
+     "ebitda": -58789000
+    },
+    {
+     "period_end": "2025-04-30",
+     "revenue": 187267000,
+     "operating_income": -43904000,
+     "net_income": -40018000,
+     "operating_cash_flow": 6764000,
+     "depreciation_amortization": 4900000,
+     "ebitda": -39004000
+    },
+    {
+     "period_end": "2025-07-31",
+     "revenue": 196936000,
+     "operating_income": -49456000,
+     "net_income": -48360000,
+     "operating_cash_flow": 39835000,
+     "depreciation_amortization": 5200000,
+     "ebitda": -44256000
+    },
+    {
+     "period_end": "2025-10-31",
+     "revenue": 201033000,
+     "operating_income": -69986000,
+     "net_income": -68433000,
+     "operating_cash_flow": 16172000,
+     "depreciation_amortization": 5800000,
+     "ebitda": -64186000
+    },
+    {
+     "period_end": "2026-01-31",
+     "revenue": 205570000,
+     "operating_income": -33985000,
+     "net_income": -32213000,
+     "operating_cash_flow": 27590000,
+     "depreciation_amortization": 6100000,
+     "ebitda": -27885000
+    },
+    {
+     "period_end": "2026-04-30",
+     "revenue": 205095000,
+     "operating_income": -15240000,
+     "net_income": -14405000,
+     "operating_cash_flow": 40244000,
+     "depreciation_amortization": 6100000,
+     "ebitda": -9140000
+    },
+    {
+     "period_end": "2026-07-31",
+     "revenue": 216429000,
+     "operating_income": -41219000,
+     "net_income": -39189000,
+     "operating_cash_flow": 46046000,
+     "depreciation_amortization": 6100000,
+     "ebitda": -35119000
+    },
+    {
+     "period_end": "2026-10-31",
+     "revenue": 219260000,
+     "operating_income": -31640000,
+     "net_income": -33168000,
+     "operating_cash_flow": 17050000,
+     "depreciation_amortization": 6200000,
+     "ebitda": -25440000
+    }
+   ],
+   "annual": [
+    {
+     "fiscal_year_end": "2024-01-31",
+     "revenue": 652504000,
+     "operating_income": -269997000,
+     "net_income": -257030000,
+     "operating_cash_flow": -17931000
+    },
+    {
+     "fiscal_year_end": "2025-01-31",
+     "revenue": 723876000,
+     "operating_income": -266735000,
+     "net_income": -255536000,
+     "operating_cash_flow": 14925000
+    },
+    {
+     "fiscal_year_end": "2026-01-31",
+     "revenue": 790806000,
+     "operating_income": -197331000,
+     "net_income": -189024000,
+     "operating_cash_flow": 90361000
+    }
+   ],
+   "ltm": {
+    "periods": [
+     "2026-01-31",
+     "2026-04-30",
+     "2026-07-31",
+     "2026-10-31"
+    ],
+    "revenue": 846354000,
+    "operating_income": -122084000,
+    "net_income": -118975000,
+    "operating_cash_flow": 130930000,
+    "depreciation_amortization": 24500000,
+    "ebitda": -97584000
+   },
+   "balance": {
+    "as_of": "2026-10-31",
+    "cash_and_equivalents": 244461000,
+    "total_debt": 37103000,
+    "shares_outstanding": 231022000,
+    "shares_as_of": "2026-10-31",
+    "shares_source": "WeightedAverageNumberOfDilutedSharesOutstanding (latest quarter)"
+   },
+   "notes": [
+    "D&A source: combined tag",
+    "Debt source: LongTermDebtCurrent",
+    "Shares: fallback to diluted weighted average (multi-class or no cover-page count)"
+   ],
+   "industry": "software",
+   "market": {
+    "price": 9.14,
+    "price_date": "2026-12-04",
+    "market_cap": 2111541080.0000002,
+    "enterprise_value": 1904183080.0
+   }
+  },
+  "BOX": {
+   "ticker": "BOX",
+   "name": "Box, Inc.",
+   "quarters": [
+    {
+     "period_end": "2025-01-31",
+     "revenue": 279520000,
+     "operating_income": 17936000,
+     "net_income": 194010000,
+     "operating_cash_flow": 102173000,
+     "depreciation_amortization": 6193000,
+     "ebitda": 24129000
+    },
+    {
+     "period_end": "2025-04-30",
+     "revenue": 276272000,
+     "operating_income": 6338000,
+     "net_income": 8194000,
+     "operating_cash_flow": 127059000,
+     "depreciation_amortization": 6896000,
+     "ebitda": 13234000
+    },
+    {
+     "period_end": "2025-07-31",
+     "revenue": 293999000,
+     "operating_income": 20578000,
+     "net_income": 13445000,
+     "operating_cash_flow": 45964000,
+     "depreciation_amortization": 7730000,
+     "ebitda": 28308000
+    },
+    {
+     "period_end": "2025-10-31",
+     "revenue": 301107000,
+     "operating_income": 25063000,
+     "net_income": 12065000,
+     "operating_cash_flow": 73044000,
+     "depreciation_amortization": 8983000,
+     "ebitda": 34046000
+    },
+    {
+     "period_end": "2026-01-31",
+     "revenue": 305875000,
+     "operating_income": 31210000,
+     "net_income": 81679000,
+     "operating_cash_flow": 110383000,
+     "depreciation_amortization": 9299000,
+     "ebitda": 40509000
+    },
+    {
+     "period_end": "2026-04-30",
+     "revenue": 305941000,
+     "operating_income": 27442000,
+     "net_income": 17726000,
+     "operating_cash_flow": 140191000,
+     "depreciation_amortization": 9261000,
+     "ebitda": 36703000
+    },
+    {
+     "period_end": "2026-07-31",
+     "revenue": 321147000,
+     "operating_income": 32635000,
+     "net_income": 19221000,
+     "operating_cash_flow": 70845000,
+     "depreciation_amortization": 9926000,
+     "ebitda": 42561000
+    },
+    {
+     "period_end": "2026-10-31",
+     "revenue": 333049000,
+     "operating_income": 37489000,
+     "net_income": 30546000,
+     "operating_cash_flow": 87716000,
+     "depreciation_amortization": 9881000,
+     "ebitda": 47370000
+    }
+   ],
+   "annual": [
+    {
+     "fiscal_year_end": "2024-01-31",
+     "revenue": 1037741000,
+     "operating_income": 50753000,
+     "net_income": 129032000,
+     "operating_cash_flow": 318727000
+    },
+    {
+     "fiscal_year_end": "2025-01-31",
+     "revenue": 1090130000,
+     "operating_income": 79634000,
+     "net_income": 244621000,
+     "operating_cash_flow": 332257000
+    },
+    {
+     "fiscal_year_end": "2026-01-31",
+     "revenue": 1177253000,
+     "operating_income": 83189000,
+     "net_income": 115383000,
+     "operating_cash_flow": 356450000
+    }
+   ],
+   "ltm": {
+    "periods": [
+     "2026-01-31",
+     "2026-04-30",
+     "2026-07-31",
+     "2026-10-31"
+    ],
+    "revenue": 1266012000,
+    "operating_income": 128776000,
+    "net_income": 149172000,
+    "operating_cash_flow": 409135000,
+    "depreciation_amortization": 38367000,
+    "ebitda": 167143000
+   },
+   "balance": {
+    "as_of": "2026-10-31",
+    "cash_and_equivalents": 371780000,
+    "total_debt": 452818000,
+    "shares_outstanding": 138213497,
+    "shares_as_of": "2026-10-31",
+    "shares_source": "dei:EntityCommonStockSharesOutstanding"
+   },
+   "notes": [
+    "D&A source: combined tag",
+    "Debt source: LongTermDebtNoncurrent"
+   ],
+   "industry": "software",
+   "market": {
+    "price": 50.13,
+    "price_date": "2026-12-04",
+    "market_cap": 6928642604.610001,
+    "enterprise_value": 7009680604.610001
+   }
+  },
+  "DOCU": {
+   "ticker": "DOCU",
+   "name": "DOCUSIGN, INC.",
+   "quarters": [
+    {
+     "period_end": "2025-01-31",
+     "revenue": 776252000,
+     "operating_income": 60469000,
+     "net_income": 83491000,
+     "operating_cash_flow": 307912000,
+     "depreciation_amortization": 28707000,
+     "ebitda": 89176000
+    },
+    {
+     "period_end": "2025-04-30",
+     "revenue": 763654000,
+     "operating_income": 60255000,
+     "net_income": 72087000,
+     "operating_cash_flow": 251439000,
+     "depreciation_amortization": 30369000,
+     "ebitda": 90624000
+    },
+    {
+     "period_end": "2025-07-31",
+     "revenue": 800636000,
+     "operating_income": 65227000,
+     "net_income": 62970000,
+     "operating_cash_flow": 246073000,
+     "depreciation_amortization": 28880000,
+     "ebitda": 94107000
+    },
+    {
+     "period_end": "2025-10-31",
+     "revenue": 818350000,
+     "operating_income": 85355000,
+     "net_income": 83725000,
+     "operating_cash_flow": 290274000,
+     "depreciation_amortization": 30399000,
+     "ebitda": 115754000
+    },
+    {
+     "period_end": "2026-01-31",
+     "revenue": 836860000,
+     "operating_income": 87742000,
+     "net_income": 90303000,
+     "operating_cash_flow": 377221000,
+     "depreciation_amortization": 26433000,
+     "ebitda": 114175000
+    },
+    {
+     "period_end": "2026-04-30",
+     "revenue": 830235000,
+     "operating_income": 111309000,
+     "net_income": 78197000,
+     "operating_cash_flow": 321688000,
+     "depreciation_amortization": 32208000,
+     "ebitda": 143517000
+    },
+    {
+     "period_end": "2026-07-31",
+     "revenue": 875746000,
+     "operating_income": 117621000,
+     "net_income": 77715000,
+     "operating_cash_flow": 334546000,
+     "depreciation_amortization": 33786000,
+     "ebitda": 151407000
+    },
+    {
+     "period_end": "2026-10-31",
+     "revenue": 896906000,
+     "operating_income": 139541000,
+     "net_income": 110618000,
+     "operating_cash_flow": 381569000,
+     "depreciation_amortization": 35263000,
+     "ebitda": 174804000
+    }
+   ],
+   "annual": [
+    {
+     "fiscal_year_end": "2024-01-31",
+     "revenue": 2761882000,
+     "operating_income": 31634000,
+     "net_income": 73980000,
+     "operating_cash_flow": 979526000
+    },
+    {
+     "fiscal_year_end": "2025-01-31",
+     "revenue": 2976739000,
+     "operating_income": 199928000,
+     "net_income": 1067885000,
+     "operating_cash_flow": 1017272000
+    },
+    {
+     "fiscal_year_end": "2026-01-31",
+     "revenue": 3219500000,
+     "operating_income": 298579000,
+     "net_income": 309085000,
+     "operating_cash_flow": 1165007000
+    }
+   ],
+   "ltm": {
+    "periods": [
+     "2026-01-31",
+     "2026-04-30",
+     "2026-07-31",
+     "2026-10-31"
+    ],
+    "revenue": 3439747000,
+    "operating_income": 456213000,
+    "net_income": 356833000,
+    "operating_cash_flow": 1415024000,
+    "depreciation_amortization": 127690000,
+    "ebitda": 583903000
+   },
+   "balance": {
+    "as_of": "2026-10-31",
+    "cash_and_equivalents": 517484000,
+    "total_debt": 0,
+    "shares_outstanding": 185272124,
+    "shares_as_of": "2026-11-30",
+    "shares_source": "dei:EntityCommonStockSharesOutstanding"
+   },
+   "notes": [
+    "D&A source: combined tag",
+    "Debt source: none reported (0)"
+   ],
+   "industry": "software",
+   "market": {
+    "price": 88.28,
+    "price_date": "2026-12-04",
+    "market_cap": 16355823106.72,
+    "enterprise_value": 15838339106.72
+   }
+  },
+  "FRSH": {
+   "ticker": "FRSH",
+   "name": "Freshworks Inc.",
+   "quarters": [
+    {
+     "period_end": "2024-12-31",
+     "revenue": 194571000,
+     "operating_income": -23792000,
+     "net_income": -21900000,
+     "operating_cash_flow": 41362000,
+     "depreciation_amortization": 6363000,
+     "ebitda": -17429000
+    },
+    {
+     "period_end": "2025-03-31",
+     "revenue": 196273000,
+     "operating_income": -10416000,
+     "net_income": -1304000,
+     "operating_cash_flow": 57973000,
+     "depreciation_amortization": 6360000,
+     "ebitda": -4056000
+    },
+    {
+     "period_end": "2025-06-30",
+     "revenue": 204678000,
+     "operating_income": -8656000,
+     "net_income": -1739000,
+     "operating_cash_flow": 58591000,
+     "depreciation_amortization": 6281000,
+     "ebitda": -2375000
+    },
+    {
+     "period_end": "2025-09-30",
+     "revenue": 215118000,
+     "operating_income": -7457000,
+     "net_income": -4680000,
+     "operating_cash_flow": 63472000,
+     "depreciation_amortization": 6604000,
+     "ebitda": -853000
+    },
+    {
+     "period_end": "2025-12-31",
+     "revenue": 222740000,
+     "operating_income": 39734000,
+     "net_income": 191446000,
+     "operating_cash_flow": 62334000,
+     "depreciation_amortization": 6612000,
+     "ebitda": 46346000
+    },
+    {
+     "period_end": "2026-03-31",
+     "revenue": 228633000,
+     "operating_income": -8060000,
+     "net_income": -4810000,
+     "operating_cash_flow": 62389000,
+     "depreciation_amortization": 7863000,
+     "ebitda": -197000
+    },
+    {
+     "period_end": "2026-06-30",
+     "revenue": 237377000,
+     "operating_income": 6060000,
+     "net_income": 3239000,
+     "operating_cash_flow": 58523000,
+     "depreciation_amortization": 8263000,
+     "ebitda": 14323000
+    },
+    {
+     "period_end": "2026-09-30",
+     "revenue": 245428000,
+     "operating_income": 28223000,
+     "net_income": 18296000,
+     "operating_cash_flow": 77701000,
+     "depreciation_amortization": 8943000,
+     "ebitda": 37166000
+    }
+   ],
+   "annual": [
+    {
+     "fiscal_year_end": "2023-12-31",
+     "revenue": 596432000,
+     "operating_income": -170172000,
+     "net_income": -137436000,
+     "operating_cash_flow": 86178000
+    },
+    {
+     "fiscal_year_end": "2024-12-31",
+     "revenue": 720420000,
+     "operating_income": -138610000,
+     "net_income": -95368000,
+     "operating_cash_flow": 160646000
+    },
+    {
+     "fiscal_year_end": "2025-12-31",
+     "revenue": 838809000,
+     "operating_income": 13205000,
+     "net_income": 183723000,
+     "operating_cash_flow": 242370000
+    }
+   ],
+   "ltm": {
+    "periods": [
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "revenue": 934178000,
+    "operating_income": 65957000,
+    "net_income": 208171000,
+    "operating_cash_flow": 260947000,
+    "depreciation_amortization": 31681000,
+    "ebitda": 97638000
+   },
+   "balance": {
+    "as_of": "2026-09-30",
+    "cash_and_equivalents": 466650000,
+    "total_debt": 0,
+    "shares_outstanding": 266396000,
+    "shares_as_of": "2026-09-30",
+    "shares_source": "WeightedAverageNumberOfDilutedSharesOutstanding (latest quarter)"
+   },
+   "notes": [
+    "D&A source: combined tag",
+    "Debt source: none reported (0)",
+    "Shares: fallback to diluted weighted average (multi-class or no cover-page count)"
+   ],
+   "industry": "software",
+   "market": {
+    "price": 12.74,
+    "price_date": "2026-12-04",
+    "market_cap": 3393885040.0,
+    "enterprise_value": 2927235040.0
+   }
+  },
+  "FIVN": {
+   "ticker": "FIVN",
+   "name": "Five9, Inc.",
+   "quarters": [
+    {
+     "period_end": "2024-12-31",
+     "revenue": 278660000,
+     "operating_income": 4180000,
+     "net_income": 11577000,
+     "operating_cash_flow": 49815000,
+     "depreciation_amortization": 14640000,
+     "ebitda": 18820000
+    },
+    {
+     "period_end": "2025-03-31",
+     "revenue": 279705000,
+     "operating_income": -5428000,
+     "net_income": 576000,
+     "operating_cash_flow": 48384000,
+     "depreciation_amortization": 14490000,
+     "ebitda": 9062000
+    },
+    {
+     "period_end": "2025-06-30",
+     "revenue": 283269000,
+     "operating_income": -1561000,
+     "net_income": 1154000,
+     "operating_cash_flow": 35061000,
+     "depreciation_amortization": 14649000,
+     "ebitda": 13088000
+    },
+    {
+     "period_end": "2025-09-30",
+     "revenue": 285832000,
+     "operating_income": 16043000,
+     "net_income": 17973000,
+     "operating_cash_flow": 59196000,
+     "depreciation_amortization": 15772000,
+     "ebitda": 31815000
+    },
+    {
+     "period_end": "2025-12-31",
+     "revenue": 300282000,
+     "operating_income": 19796000,
+     "net_income": 19713000,
+     "operating_cash_flow": 83566000,
+     "depreciation_amortization": 16853000,
+     "ebitda": 36649000
+    },
+    {
+     "period_end": "2026-03-31",
+     "revenue": 305319000,
+     "operating_income": 18493000,
+     "net_income": 18412000,
+     "operating_cash_flow": 63916000,
+     "depreciation_amortization": 17842000,
+     "ebitda": 36335000
+    },
+    {
+     "period_end": "2026-06-30",
+     "revenue": 312444000,
+     "operating_income": 1977000,
+     "net_income": 3367000,
+     "operating_cash_flow": 42082000,
+     "depreciation_amortization": 19919000,
+     "ebitda": 21896000
+    },
+    {
+     "period_end": "2026-09-30",
+     "revenue": 323303000,
+     "operating_income": 14284000,
+     "net_income": 14498000,
+     "operating_cash_flow": 58361000,
+     "depreciation_amortization": 20105000,
+     "ebitda": 34389000
+    }
+   ],
+   "annual": [
+    {
+     "fiscal_year_end": "2023-12-31",
+     "revenue": 910488000,
+     "operating_income": -98576000,
+     "net_income": -81764000,
+     "operating_cash_flow": 128838000
+    },
+    {
+     "fiscal_year_end": "2024-12-31",
+     "revenue": 1041938000,
+     "operating_income": -51303000,
+     "net_income": -12795000,
+     "operating_cash_flow": 143168000
+    },
+    {
+     "fiscal_year_end": "2025-12-31",
+     "revenue": 1149088000,
+     "operating_income": 28850000,
+     "net_income": 39416000,
+     "operating_cash_flow": 226207000
+    }
+   ],
+   "ltm": {
+    "periods": [
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "revenue": 1241348000,
+    "operating_income": 54550000,
+    "net_income": 55990000,
+    "operating_cash_flow": 247925000,
+    "depreciation_amortization": 74719000,
+    "ebitda": 129269000
+   },
+   "balance": {
+    "as_of": "2026-09-30",
+    "cash_and_equivalents": 263830000,
+    "total_debt": 738230000,
+    "shares_outstanding": 75300376,
+    "shares_as_of": "2026-10-30",
+    "shares_source": "dei:EntityCommonStockSharesOutstanding"
+   },
+   "notes": [
+    "D&A source: combined tag",
+    "Debt source: ConvertibleDebtNoncurrent"
+   ],
+   "industry": "software",
+   "market": {
+    "price": 26.17,
+    "price_date": "2026-12-04",
+    "market_cap": 1970610839.92,
+    "enterprise_value": 2445010839.92
+   }
+  },
+  "CRUS": {
+   "ticker": "CRUS",
+   "name": "CIRRUS LOGIC, INC.",
+   "quarters": [
+    {
+     "period_end": "2024-12-28",
+     "revenue": 555738000,
+     "operating_income": 145769000,
+     "net_income": 116005000,
+     "operating_cash_flow": 218588000,
+     "depreciation_amortization": 12824000,
+     "ebitda": 158593000
+    },
+    {
+     "period_end": "2025-03-29",
+     "revenue": 424456000,
+     "operating_income": 85946000,
+     "net_income": 71267000,
+     "operating_cash_flow": 130386000,
+     "depreciation_amortization": 13150000,
+     "ebitda": 99096000
+    },
+    {
+     "period_end": "2025-06-28",
+     "revenue": 407272000,
+     "operating_income": 72394000,
+     "net_income": 60697000,
+     "operating_cash_flow": 116131000,
+     "depreciation_amortization": 13173000,
+     "ebitda": 85567000
+    },
+    {
+     "period_end": "2025-09-27",
+     "revenue": 560960000,
+     "operating_income": 144764000,
+     "net_income": 131596000,
+     "operating_cash_flow": 92214000,
+     "depreciation_amortization": 12704000,
+     "ebitda": 157468000
+    },
+    {
+     "period_end": "2025-12-27",
+     "revenue": 580624000,
+     "operating_income": 152927000,
+     "net_income": 140310000,
+     "operating_cash_flow": 290834000,
+     "depreciation_amortization": 13077000,
+     "ebitda": 166004000
+    },
+    {
+     "period_end": "2026-03-28",
+     "revenue": 448523000,
+     "operating_income": 90295000,
+     "net_income": 81805000,
+     "operating_cash_flow": 151419000,
+     "depreciation_amortization": 13346000,
+     "ebitda": 103641000
+    },
+    {
+     "period_end": "2026-06-27",
+     "revenue": 459723000,
+     "operating_income": 84436000,
+     "net_income": 76851000,
+     "operating_cash_flow": 64128000,
+     "depreciation_amortization": 13156000,
+     "ebitda": 97592000
+    },
+    {
+     "period_end": "2026-09-26",
+     "revenue": 559462000,
+     "operating_income": 132372000,
+     "net_income": 114739000,
+     "operating_cash_flow": 50906000,
+     "depreciation_amortization": 13591000,
+     "ebitda": 145963000
+    }
+   ],
+   "annual": [
+    {
+     "fiscal_year_end": "2024-03-30",
+     "revenue": 1788890000,
+     "operating_income": 343466000,
+     "net_income": 274572000,
+     "operating_cash_flow": 421674000
+    },
+    {
+     "fiscal_year_end": "2025-03-29",
+     "revenue": 1896077000,
+     "operating_income": 410359000,
+     "net_income": 331507000,
+     "operating_cash_flow": 444366000
+    },
+    {
+     "fiscal_year_end": "2026-03-28",
+     "revenue": 1997379000,
+     "operating_income": 460380000,
+     "net_income": 414408000,
+     "operating_cash_flow": 650598000
+    }
+   ],
+   "ltm": {
+    "periods": [
+     "2025-12-27",
+     "2026-03-28",
+     "2026-06-27",
+     "2026-09-26"
+    ],
+    "revenue": 2048332000,
+    "operating_income": 460030000,
+    "net_income": 413705000,
+    "operating_cash_flow": 557287000,
+    "depreciation_amortization": 53170000,
+    "ebitda": 513200000
+   },
+   "balance": {
+    "as_of": "2026-09-26",
+    "cash_and_equivalents": 720124000,
+    "total_debt": 0,
+    "shares_outstanding": 49862052,
+    "shares_as_of": "2026-11-02",
+    "shares_source": "dei:EntityCommonStockSharesOutstanding"
+   },
+   "notes": [
+    "D&A source: combined tag",
+    "Debt source: none reported (0)"
+   ],
+   "industry": "semiconductors",
+   "market": {
+    "price": 111.99,
+    "price_date": "2026-12-04",
+    "market_cap": 5584051203.48,
+    "enterprise_value": 4863927203.48
+   }
+  },
+  "SYNA": {
+   "ticker": "SYNA",
+   "name": "SYNAPTICS INCORPORATED",
+   "quarters": [
+    {
+     "period_end": "2024-12-28",
+     "revenue": 267200000,
+     "operating_income": -15200000,
+     "net_income": 1800000,
+     "operating_cash_flow": 22800000,
+     "depreciation_amortization": 7400000,
+     "ebitda": -7800000
+    },
+    {
+     "period_end": "2025-03-29",
+     "revenue": 266600000,
+     "operating_income": -26300000,
+     "net_income": -21800000,
+     "operating_cash_flow": 73400000,
+     "depreciation_amortization": 7200000,
+     "ebitda": -19100000
+    },
+    {
+     "period_end": "2025-06-28",
+     "revenue": 282800000,
+     "operating_income": -24200000,
+     "net_income": -4700000,
+     "operating_cash_flow": 57200000,
+     "depreciation_amortization": 7100000,
+     "ebitda": -17100000
+    },
+    {
+     "period_end": "2025-09-27",
+     "revenue": 292500000,
+     "operating_income": -23200000,
+     "net_income": -20600000,
+     "operating_cash_flow": 30200000,
+     "depreciation_amortization": 42700000,
+     "ebitda": 19500000
+    },
+    {
+     "period_end": "2025-12-27",
+     "revenue": 302500000,
+     "operating_income": -15100000,
+     "net_income": -14800000,
+     "operating_cash_flow": 29800000,
+     "depreciation_amortization": 41600000,
+     "ebitda": 26500000
+    },
+    {
+     "period_end": "2026-03-28",
+     "revenue": 294200000,
+     "operating_income": -12700000,
+     "net_income": -8000000,
+     "operating_cash_flow": 21800000,
+     "depreciation_amortization": 33900000,
+     "ebitda": 21200000
+    },
+    {
+     "period_end": "2026-06-27",
+     "revenue": 308000000,
+     "operating_income": -16100000,
+     "net_income": -447400000,
+     "operating_cash_flow": 67600000,
+     "depreciation_amortization": 7800000,
+     "ebitda": -8300000
+    },
+    {
+     "period_end": "2026-09-26",
+     "revenue": 294000000,
+     "operating_income": -12700000,
+     "net_income": -17700000,
+     "operating_cash_flow": -15500000,
+     "depreciation_amortization": 27600000,
+     "ebitda": 14900000
+    }
+   ],
+   "annual": [
+    {
+     "fiscal_year_end": "2024-06-29",
+     "revenue": 959400000,
+     "operating_income": -101600000,
+     "net_income": 125600000,
+     "operating_cash_flow": 135900000
+    },
+    {
+     "fiscal_year_end": "2025-06-28",
+     "revenue": 1074300000,
+     "operating_income": -94100000,
+     "net_income": -47800000,
+     "operating_cash_flow": 142000000
+    },
+    {
+     "fiscal_year_end": "2026-06-27",
+     "revenue": 1197200000,
+     "operating_income": -67100000,
+     "net_income": -490800000,
+     "operating_cash_flow": 149400000
+    }
+   ],
+   "ltm": {
+    "periods": [
+     "2025-12-27",
+     "2026-03-28",
+     "2026-06-27",
+     "2026-09-26"
+    ],
+    "revenue": 1198700000,
+    "operating_income": -56600000,
+    "net_income": -487900000,
+    "operating_cash_flow": 103700000,
+    "depreciation_amortization": 110900000,
+    "ebitda": 54300000
+   },
+   "balance": {
+    "as_of": "2026-09-26",
+    "cash_and_equivalents": 367700000,
+    "total_debt": 838000000,
+    "shares_outstanding": 39728516,
+    "shares_as_of": "2026-10-29",
+    "shares_source": "dei:EntityCommonStockSharesOutstanding"
+   },
+   "notes": [
+    "D&A source: Depreciation + AmortizationOfIntangibleAssets for 6 recent quarters",
+    "Debt source: LongTermDebtNoncurrent+LongTermDebtCurrent"
+   ],
+   "industry": "semiconductors",
+   "market": {
+    "price": 115.25,
+    "price_date": "2026-12-04",
+    "market_cap": 4578711469.0,
+    "enterprise_value": 5049011469.0
+   }
+  },
+  "MTSI": {
+   "ticker": "MTSI",
+   "name": "MACOM Technology Solutions Holdings, Inc.",
+   "quarters": [
+    {
+     "period_end": "2025-01-03",
+     "revenue": 218122000,
+     "operating_income": 17527000,
+     "net_income": -167530000,
+     "operating_cash_flow": 66659000,
+     "depreciation_amortization": 15995000,
+     "ebitda": 33522000
+    },
+    {
+     "period_end": "2025-04-04",
+     "revenue": 235887000,
+     "operating_income": 34870000,
+     "net_income": 31666000,
+     "operating_cash_flow": 38687000,
+     "depreciation_amortization": 7400000,
+     "ebitda": 42270000
+    },
+    {
+     "period_end": "2025-07-04",
+     "revenue": 252079000,
+     "operating_income": 37660000,
+     "net_income": 36534000,
+     "operating_cash_flow": 60386000,
+     "depreciation_amortization": 7500000,
+     "ebitda": 45160000
+    },
+    {
+     "period_end": "2025-10-03",
+     "revenue": 261170000,
+     "operating_income": 39595000,
+     "net_income": 45120000,
+     "operating_cash_flow": 69636000,
+     "depreciation_amortization": 17649000,
+     "ebitda": 57244000
+    },
+    {
+     "period_end": "2026-01-02",
+     "revenue": 271612000,
+     "operating_income": 43297000,
+     "net_income": 48767000,
+     "operating_cash_flow": 42925000,
+     "depreciation_amortization": 15378000,
+     "ebitda": 58675000
+    },
+    {
+     "period_end": "2026-04-03",
+     "revenue": 288955000,
+     "operating_income": 50831000,
+     "net_income": 46331000,
+     "operating_cash_flow": 78664000,
+     "depreciation_amortization": 9500000,
+     "ebitda": 60331000
+    },
+    {
+     "period_end": "2026-07-03",
+     "revenue": 342237000,
+     "operating_income": 77115000,
+     "net_income": 100708000,
+     "operating_cash_flow": 79961000,
+     "depreciation_amortization": 9500000,
+     "ebitda": 86615000
+    },
+    {
+     "period_end": "2026-10-02",
+     "revenue": 424819000,
+     "operating_income": 134224000,
+     "net_income": 139445000,
+     "operating_cash_flow": 155536000,
+     "depreciation_amortization": 15943000,
+     "ebitda": 150167000
+    }
+   ],
+   "annual": [
+    {
+     "fiscal_year_end": "2024-09-27",
+     "revenue": 729578000,
+     "operating_income": 73666000,
+     "net_income": 76859000,
+     "operating_cash_flow": 162640000
+    },
+    {
+     "fiscal_year_end": "2025-10-03",
+     "revenue": 967258000,
+     "operating_income": 129652000,
+     "net_income": -54210000,
+     "operating_cash_flow": 235368000
+    },
+    {
+     "fiscal_year_end": "2026-10-02",
+     "revenue": 1327623000,
+     "operating_income": 305467000,
+     "net_income": 335251000,
+     "operating_cash_flow": 357086000
+    }
+   ],
+   "ltm": {
+    "periods": [
+     "2026-01-02",
+     "2026-04-03",
+     "2026-07-03",
+     "2026-10-02"
+    ],
+    "revenue": 1327623000,
+    "operating_income": 305467000,
+    "net_income": 335251000,
+    "operating_cash_flow": 357086000,
+    "depreciation_amortization": 50321000,
+    "ebitda": 355788000
+   },
+   "balance": {
+    "as_of": "2026-10-02",
+    "cash_and_equivalents": 112011000,
+    "total_debt": 340743000,
+    "shares_outstanding": 76787562,
+    "shares_as_of": "2026-11-10",
+    "shares_source": "dei:EntityCommonStockSharesOutstanding"
+   },
+   "notes": [
+    "D&A source: combined tag",
+    "Debt source: LongTermDebtNoncurrent+LongTermDebtCurrent"
+   ],
+   "industry": "semiconductors",
+   "market": {
+    "price": 226.35,
+    "price_date": "2026-12-04",
+    "market_cap": 17380864658.7,
+    "enterprise_value": 17609596658.7
+   }
+  },
+  "RMBS": {
+   "ticker": "RMBS",
+   "name": "RAMBUS INC",
+   "quarters": [
+    {
+     "period_end": "2024-12-31",
+     "revenue": 161102000,
+     "operating_income": 57861000,
+     "net_income": 62202000,
+     "operating_cash_flow": 58984000,
+     "depreciation_amortization": 2760000,
+     "ebitda": 60621000
+    },
+    {
+     "period_end": "2025-03-31",
+     "revenue": 166664000,
+     "operating_income": 63144000,
+     "net_income": 60303000,
+     "operating_cash_flow": 77414000,
+     "depreciation_amortization": 2781000,
+     "ebitda": 65925000
+    },
+    {
+     "period_end": "2025-06-30",
+     "revenue": 172209000,
+     "operating_income": 62993000,
+     "net_income": 57935000,
+     "operating_cash_flow": 94359000,
+     "depreciation_amortization": 3010000,
+     "ebitda": 66003000
+    },
+    {
+     "period_end": "2025-09-30",
+     "revenue": 178513000,
+     "operating_income": 63255000,
+     "net_income": 48377000,
+     "operating_cash_flow": 88429000,
+     "depreciation_amortization": 3035000,
+     "ebitda": 66290000
+    },
+    {
+     "period_end": "2025-12-31",
+     "revenue": 190244000,
+     "operating_income": 70826000,
+     "net_income": 63840000,
+     "operating_cash_flow": 99817000,
+     "depreciation_amortization": 3090000,
+     "ebitda": 73916000
+    },
+    {
+     "period_end": "2026-03-31",
+     "revenue": 180189000,
+     "operating_income": 61758000,
+     "net_income": 59858000,
+     "operating_cash_flow": 83209000,
+     "depreciation_amortization": 3074000,
+     "ebitda": 64832000
+    },
+    {
+     "period_end": "2026-06-30",
+     "revenue": 207385000,
+     "operating_income": 72731000,
+     "net_income": 67605000,
+     "operating_cash_flow": 61249000,
+     "depreciation_amortization": 2960000,
+     "ebitda": 75691000
+    },
+    {
+     "period_end": "2026-09-30",
+     "revenue": 218289000,
+     "operating_income": 83652000,
+     "net_income": 74565000,
+     "operating_cash_flow": 102480000,
+     "depreciation_amortization": 3049000,
+     "ebitda": 86701000
+    }
+   ],
+   "annual": [
+    {
+     "fiscal_year_end": "2023-12-31",
+     "revenue": 461117000,
+     "operating_income": 153639000,
+     "net_income": 333904000,
+     "operating_cash_flow": 195786000
+    },
+    {
+     "fiscal_year_end": "2024-12-31",
+     "revenue": 556624000,
+     "operating_income": 183009000,
+     "net_income": 179821000,
+     "operating_cash_flow": 230599000
+    },
+    {
+     "fiscal_year_end": "2025-12-31",
+     "revenue": 707630000,
+     "operating_income": 260218000,
+     "net_income": 230455000,
+     "operating_cash_flow": 360019000
+    }
+   ],
+   "ltm": {
+    "periods": [
+     "2025-12-31",
+     "2026-03-31",
+     "2026-06-30",
+     "2026-09-30"
+    ],
+    "revenue": 796107000,
+    "operating_income": 288967000,
+    "net_income": 265868000,
+    "operating_cash_flow": 346755000,
+    "depreciation_amortization": 12173000,
+    "ebitda": 301140000
+   },
+   "balance": {
+    "as_of": "2026-09-30",
+    "cash_and_equivalents": 110534000,
+    "total_debt": 0,
+    "shares_outstanding": 107095985,
+    "shares_as_of": "2026-09-30",
+    "shares_source": "dei:EntityCommonStockSharesOutstanding"
+   },
+   "notes": [
+    "D&A source: combined tag",
+    "Debt source: none reported (0)"
+   ],
+   "industry": "semiconductors",
+   "market": {
+    "price": 77.62,
+    "price_date": "2026-12-04",
+    "market_cap": 8312790355.700001,
+    "enterprise_value": 8202256355.700001
+   }
+  },
+  "SLAB": {
+   "ticker": "SLAB",
+   "name": "SILICON LABORATORIES INC.",
+   "quarters": [
+    {
+     "period_end": "2024-12-28",
+     "revenue": 166249000,
+     "operating_income": -28627000,
+     "net_income": -23823000,
+     "operating_cash_flow": 10129000,
+     "depreciation_amortization": 6249000,
+     "ebitda": -22378000
+    },
+    {
+     "period_end": "2025-04-05",
+     "revenue": 177714000,
+     "operating_income": -32080000,
+     "net_income": -30470000,
+     "operating_cash_flow": 48128000,
+     "depreciation_amortization": 6248000,
+     "ebitda": -25832000
+    },
+    {
+     "period_end": "2025-07-05",
+     "revenue": 192845000,
+     "operating_income": -22867000,
+     "net_income": -21817000,
+     "operating_cash_flow": 4908000,
+     "depreciation_amortization": 6453000,
+     "ebitda": -16414000
+    },
+    {
+     "period_end": "2025-10-04",
+     "revenue": 205999000,
+     "operating_income": -12342000,
+     "net_income": -9936000,
+     "operating_cash_flow": 34322000,
+     "depreciation_amortization": 6068000,
+     "ebitda": -6274000
+    },
+    {
+     "period_end": "2026-01-03",
+     "revenue": 208206000,
+     "operating_income": -3252000,
+     "net_income": -2684000,
+     "operating_cash_flow": 8350000,
+     "depreciation_amortization": 5947000,
+     "ebitda": 2695000
+    },
+    {
+     "period_end": "2026-04-04",
+     "revenue": 213500000,
+     "operating_income": -17082000,
+     "net_income": -15897000,
+     "operating_cash_flow": 4934000,
+     "depreciation_amortization": 6047000,
+     "ebitda": -11035000
+    },
+    {
+     "period_end": "2026-07-04",
+     "revenue": 228189000,
+     "operating_income": -10666000,
+     "net_income": -10592000,
+     "operating_cash_flow": -14512000,
+     "depreciation_amortization": 6124000,
+     "ebitda": -4542000
+    },
+    {
+     "period_end": "2026-10-03",
+     "revenue": 250892000,
+     "operating_income": 7951000,
+     "net_income": 8851000,
+     "operating_cash_flow": 46776000,
+     "depreciation_amortization": 5983000,
+     "ebitda": 13934000
+    }
+   ],
+   "annual": [
+    {
+     "fiscal_year_end": "2023-12-30",
+     "revenue": 782258000,
+     "operating_income": -24154000,
+     "net_income": -34516000,
+     "operating_cash_flow": -30348000
+    },
+    {
+     "fiscal_year_end": "2024-12-28",
+     "revenue": 584386000,
+     "operating_income": -165490000,
+     "net_income": -191010000,
+     "operating_cash_flow": -13910000
+    },
+    {
+     "fiscal_year_end": "2026-01-03",
+     "revenue": 784764000,
+     "operating_income": -70541000,
+     "net_income": -64907000,
+     "operating_cash_flow": 95708000
+    }
+   ],
+   "ltm": {
+    "periods": [
+     "2026-01-03",
+     "2026-04-04",
+     "2026-07-04",
+     "2026-10-03"
+    ],
+    "revenue": 900787000,
+    "operating_income": -23049000,
+    "net_income": -20322000,
+    "operating_cash_flow": 45548000,
+    "depreciation_amortization": 24101000,
+    "ebitda": 1052000
+   },
+   "balance": {
+    "as_of": "2026-10-03",
+    "cash_and_equivalents": 423013000,
+    "total_debt": 0,
+    "shares_outstanding": 33384250,
+    "shares_as_of": "2026-11-03",
+    "shares_source": "dei:EntityCommonStockSharesOutstanding"
+   },
+   "notes": [
+    "D&A source: Depreciation + AmortizationOfIntangibleAssets for 6 recent quarters",
+    "Debt source: none reported (0)"
+   ],
+   "industry": "semiconductors",
+   "market": {
+    "price": 222.04,
+    "price_date": "2026-12-04",
+    "market_cap": 7412638870.0,
+    "enterprise_value": 6989625870.0
+   }
+  }
+ }
+}

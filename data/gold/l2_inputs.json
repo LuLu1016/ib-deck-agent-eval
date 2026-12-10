@@ -1,0 +1,814 @@
+{
+ "TVTX": {
+  "period_end": "2025-12-31",
+  "period_close": 38.21,
+  "basic_shares": {
+   "value": 92241550,
+   "src": "01 cover: 92,241,550 as of Feb 13, 2026"
+  },
+  "option_rows": [
+   {
+    "n": 8241429,
+    "strike": 19.91,
+    "src": "03: Outstanding at Dec 31, 2025, 8,241,429 @ $19.91"
+   }
+  ],
+  "rsu_psu": [
+   {
+    "n": 4567367,
+    "src": "03: RSU unvested Dec 31, 2025"
+   },
+   {
+    "n": 233604,
+    "src": "03: PSU unvested Dec 31, 2025"
+   }
+  ],
+  "converts": [
+   {
+    "name": "2.25% notes due 2029",
+    "principal": 316250000,
+    "rate_per_1000": 31.374,
+    "src": "02: principal $316,250k; rate 31.3740 (price ~$31.87)"
+   }
+  ],
+  "other_debt": [],
+  "cash": 93035000,
+  "st_investments": 229761000,
+  "st_src": "01: Marketable debt securities, at fair value (current) 229,761k. XBRL ShortTermInvestments shows 145.38M; balance sheet presentation used.",
+  "preferred": 0,
+  "nci": 0,
+  "notes": "Cover count differs from balance sheet count (90,922,868): rule uses cover.",
+  "flags": [
+   "Cover count differs from balance sheet count (90,922,868): rule uses cover.",
+   "L2: 10-Q distractor added (05)"
+  ]
+ },
+ "TMDX": {
+  "period_end": "2025-12-31",
+  "period_close": 121.65,
+  "basic_shares": {
+   "value": 34302451,
+   "src": "01 cover: 34,302,451 as of Jan 30, 2026"
+  },
+  "option_rows": [
+   {
+    "n": 2594430,
+    "strike": 44.99,
+    "src": "03: Outstanding as of Dec 31, 2025"
+   }
+  ],
+  "rsu_psu": [
+   {
+    "n": 606483,
+    "src": "03: unvested RSUs Dec 31, 2025"
+   }
+  ],
+  "converts": [
+   {
+    "name": "1.50% notes due 2028",
+    "principal": 459996000,
+    "rate_per_1000": 10.6388,
+    "src": "02: principal $459,996k; rate 10.6388 (price ~$94.00)"
+   }
+  ],
+  "other_debt": [
+   {
+    "name": "CIBC credit agreement",
+    "principal": 60000000,
+    "src": "02: principal of long-term debt $60,000k"
+   }
+  ],
+  "cash": 488400000,
+  "st_investments": 0,
+  "st_src": "01: only 'Cash' line in current assets",
+  "preferred": 0,
+  "nci": 0,
+  "notes": "1,737 unvested restricted common shares are already issued (in cover count): not added. Capped calls ignored per rule.",
+  "flags": [
+   "1,737 unvested restricted common shares are already issued (in cover count): not added. Capped calls ignored per rule.",
+   "L2: 10-Q distractor added (05)"
+  ]
+ },
+ "NET": {
+  "period_end": "2025-12-31",
+  "period_close": 197.15,
+  "basic_shares": {
+   "value": 351980298,
+   "src": "01 cover: Class A 317,576,096 + Class B 34,404,202 as of Feb 12, 2026"
+  },
+  "option_rows": [
+   {
+    "n": 5661000,
+    "strike": 31.56,
+    "src": "03: Balances as of Dec 31, 2025, 5,661k @ $31.56 (in thousands)"
+   }
+  ],
+  "rsu_psu": [
+   {
+    "n": 10330000,
+    "src": "03: RSUs and PSUs unvested as of Dec 31, 2025, 10,330k"
+   }
+  ],
+  "converts": [
+   {
+    "name": "0% notes due 2030",
+    "principal": 2000000000,
+    "rate_per_1000": 4.0376,
+    "src": "02: principal $2,000,000k; rate 4.0376 (price ~$247.67)"
+   },
+   {
+    "name": "0% notes due 2026",
+    "principal": 1293750000,
+    "rate_per_1000": 5.2263,
+    "src": "02: principal $1,293,750k; rate 5.2263 (price ~$191.34)"
+   }
+  ],
+  "other_debt": [],
+  "cash": 943500000,
+  "st_investments": 3157700000,
+  "st_src": "01: Available-for-sale securities (current) 3,157,715k",
+  "preferred": 0,
+  "nci": 0,
+  "flags": [
+   "Two share classes: must add A + B",
+   "2025 notes fully settled (principal 0)",
+   "1k RSUs vested but not released: excluded per 'unvested' rule; immaterial",
+   "Performance options (~2.5M at 2025-12-31) are inside the 5,661k table: unvested 5,661k - exercisable 3,117k = 2,544k",
+   "L2: 10-Q distractor added (05)"
+  ]
+ },
+ "ALKT": {
+  "period_end": "2025-12-31",
+  "period_close": 23.07,
+  "basic_shares": {
+   "value": 106148144,
+   "src": "01 cover: 106,148,144 as of Feb 20, 2026"
+  },
+  "option_rows": [
+   {
+    "n": 889447,
+    "strike": 10.68,
+    "src": "03: Options balance Dec 31, 2025, 889,447 @ $10.68"
+   }
+  ],
+  "rsu_psu": [
+   {
+    "n": 5941476,
+    "src": "03: Nonvested as of Dec 31, 2025, 5,941,476"
+   }
+  ],
+  "converts": [
+   {
+    "name": "convertible senior notes",
+    "principal": 345000000,
+    "rate_per_1000": 28.4681,
+    "src": "02: principal $345,000k; 30.4681 shares per $1,000 (price ~$32.82)"
+   }
+  ],
+  "other_debt": [
+   {
+    "name": "revolving facility",
+    "principal": 15000000,
+    "src": "01 BS: Revolving loan 15,000k; 02: $15 million remained outstanding as of December 31, 2025"
+   }
+  ],
+  "cash": 63457000,
+  "st_investments": 35635000,
+  "st_src": "01: Marketable securities (current) 35,635k",
+  "preferred": 0,
+  "nci": 0,
+  "flags": [
+   "Convertible is only slightly in the money at the offer ($34.61 vs $32.82): small dilution, easy to get wrong",
+   "Restricted stock award table shows 0 remaining at Dec 31, 2025",
+   "Revolver $15M outstanding at year end (added after L2 calibration showed the miss)",
+   "L2: 10-Q distractor added (05)"
+  ]
+ },
+ "PD": {
+  "period_end": "2026-01-31",
+  "period_close": 10.6,
+  "basic_shares": {
+   "value": 84979482,
+   "src": "01 cover: 84,979,482"
+  },
+  "option_rows": [
+   {
+    "n": 3613436,
+    "strike": 10.21,
+    "src": "03: options outstanding Jan 31, 2026, 3,613,436 @ $10.21"
+   }
+  ],
+  "rsu_psu": [
+   {
+    "n": 6164141,
+    "src": "03: RSUs unvested 6,164,141"
+   },
+   {
+    "n": 858096,
+    "src": "03: PSUs unvested 858,096"
+   }
+  ],
+  "converts": [
+   {
+    "name": "2028 notes",
+    "principal": 402500000,
+    "rate_per_1000": 36.56,
+    "src": "02: 2028 notes $402.5M; 36.56 per $1,000"
+   }
+  ],
+  "other_debt": [],
+  "cash": 237400000,
+  "st_investments": 232400000,
+  "st_src": "01: investments (current) 232,436k",
+  "preferred": 0,
+  "nci": 17100000,
+  "flags": [
+   "Has noncontrolling interest $17.1M",
+   "Convert out of the money at offer 15.90 (C = 27.35): no dilution, principal still in debt",
+   "L2: 10-Q distractor added (05)"
+  ]
+ },
+ "CMRC": {
+  "period_end": "2025-12-31",
+  "period_close": 4.12,
+  "basic_shares": {
+   "value": 82200000,
+   "src": "01 cover: approx 82.2 million (rounded)"
+  },
+  "option_rows": [
+   {
+    "n": 3066000,
+    "strike": 7.37,
+    "src": "03: options outstanding 3,066k @ $7.37"
+   }
+  ],
+  "rsu_psu": [
+   {
+    "n": 5518000,
+    "src": "03: RSUs unvested 5,518k"
+   },
+   {
+    "n": 811000,
+    "src": "03: market/performance RSUs 811k"
+   }
+  ],
+  "converts": [
+   {
+    "name": "2028 notes",
+    "principal": 150000000,
+    "rate_per_1000": 62.5,
+    "src": "02: 2028 notes $150.0M; 62.5 per $1,000"
+   },
+   {
+    "name": "2026 notes",
+    "principal": 4060000,
+    "rate_per_1000": 13.68,
+    "src": "02: 2026 notes $4.06M; 13.68 per $1,000"
+   }
+  ],
+  "other_debt": [],
+  "cash": 44300000,
+  "st_investments": 96800000,
+  "st_src": "01: marketable securities 96,838k",
+  "preferred": 0,
+  "nci": 0,
+  "flags": [
+   "Cover share count is rounded (82.2 million)",
+   "Options out of the money at offer 6.18",
+   "Small leftover 2026 notes easy to miss",
+   "L2: 10-Q distractor added (05)"
+  ]
+ },
+ "BL": {
+  "period_end": "2025-12-31",
+  "period_close": 55.29,
+  "basic_shares": {
+   "value": 59542335,
+   "src": "01 cover: 59,542,335"
+  },
+  "option_rows": [
+   {
+    "n": 746000,
+    "strike": 49.41,
+    "src": "03: options outstanding 746k @ $49.41"
+   }
+  ],
+  "rsu_psu": [
+   {
+    "n": 3267000,
+    "src": "03: RSU table 1"
+   },
+   {
+    "n": 218000,
+    "src": "03: RSU table 2"
+   },
+   {
+    "n": 235000,
+    "src": "03: RSU table 3"
+   },
+   {
+    "n": 377000,
+    "src": "03: RSU table 4"
+   },
+   {
+    "n": 19000,
+    "src": "03: RSU table 5"
+   }
+  ],
+  "converts": [
+   {
+    "name": "2029 notes",
+    "principal": 675000000,
+    "rate_per_1000": 14.6047,
+    "src": "02: 2029 notes $675.0M; 14.6047 per $1,000"
+   },
+   {
+    "name": "2026 notes",
+    "principal": 230196000,
+    "rate_per_1000": 6.0156,
+    "src": "02: 2026 notes $230.196M; 6.0156 per $1,000"
+   }
+  ],
+  "other_debt": [],
+  "cash": 390000000,
+  "st_investments": 388200000,
+  "st_src": "01: marketable securities (current) 388,178k",
+  "preferred": 0,
+  "nci": 39100000,
+  "flags": [
+   "RSUs/PSUs split across 5 tables (4,116k total)",
+   "Noncontrolling interest $39.1M",
+   "L2: 10-Q distractor added (05)"
+  ]
+ },
+ "ADTN": {
+  "period_end": "2025-12-31",
+  "period_close": 8.69,
+  "basic_shares": {
+   "value": 80659651,
+   "src": "01 cover: 80,659,651"
+  },
+  "option_rows": [
+   {
+    "n": 959000,
+    "strike": 5.23,
+    "src": "03 tranche table"
+   },
+   {
+    "n": 329000,
+    "strike": 7.95,
+    "src": "03 tranche table"
+   },
+   {
+    "n": 496000,
+    "strike": 13.1,
+    "src": "03 tranche table"
+   },
+   {
+    "n": 228000,
+    "strike": 18.34,
+    "src": "03 tranche table"
+   }
+  ],
+  "rsu_psu": [
+   {
+    "n": 1967000,
+    "src": "03: unvested PSUs, RSUs and restricted stock 1,967k"
+   }
+  ],
+  "converts": [
+   {
+    "name": "convertible senior notes",
+    "principal": 201250000,
+    "rate_per_1000": 86.8206,
+    "src": "02: $201.25M; 86.8206 per $1,000"
+   }
+  ],
+  "other_debt": [
+   {
+    "name": "revolving credit agreement",
+    "principal": 25000000,
+    "src": "02 Note 10: borrowings under revolving line of credit $25.0M at Dec 31, 2025"
+   }
+  ],
+  "cash": 95696000,
+  "st_investments": 35174000,
+  "st_src": "01: Short-term investments - deferred compensation 35,174k (current, included per policy wording)",
+  "preferred": 0,
+  "nci": 373328000,
+  "flags": [
+   "Tranche table: TSM per row",
+   "Redeemable NCI $373.3M is large",
+   "Unvested count includes restricted stock",
+   "Current STI is deferred-compensation assets; included literally per policy, judgment call",
+   "Revolver $25M drawn",
+   "L2: 10-Q distractor added (05)"
+  ]
+ },
+ "SMCI": {
+  "period_end": "2026-06-30",
+  "period_close": 29.33,
+  "basic_shares": {
+   "value": 656965384,
+   "src": "01 cover: 656,965,384 as of Jul 31, 2026"
+  },
+  "option_rows": [
+   {
+    "n": 3610818,
+    "strike": 2.86,
+    "src": "03 tranche"
+   },
+   {
+    "n": 921580,
+    "strike": 4.07,
+    "src": "03 tranche"
+   },
+   {
+    "n": 10000000,
+    "strike": 4.5,
+    "src": "03 tranche"
+   },
+   {
+    "n": 3857894,
+    "strike": 16.84,
+    "src": "03 tranche"
+   },
+   {
+    "n": 4190253,
+    "strike": 31.5,
+    "src": "03 tranche"
+   },
+   {
+    "n": 554116,
+    "strike": 44.17,
+    "src": "03 tranche"
+   },
+   {
+    "n": 5000000,
+    "strike": 45.0,
+    "src": "03 tranche"
+   },
+   {
+    "n": 4011876,
+    "strike": 50.8,
+    "src": "03 tranche"
+   },
+   {
+    "n": 2440980,
+    "strike": 72.48,
+    "src": "03 tranche"
+   },
+   {
+    "n": 116760,
+    "strike": 78.27,
+    "src": "03 tranche"
+   }
+  ],
+  "rsu_psu": [
+   {
+    "n": 18210114,
+    "src": "03: time-based RSUs balance Jun 30, 2026, 18,210,114"
+   }
+  ],
+  "converts": [
+   {
+    "name": "2029 notes",
+    "principal": 1725000000,
+    "rate_per_1000": 11.9842,
+    "src": "02: $1,725.0M (carrying 1,709.2 + 15.8 costs); 11.9842"
+   },
+   {
+    "name": "2028 notes",
+    "principal": 700000000,
+    "rate_per_1000": 16.3784,
+    "src": "02: $700.0M; 16.3784"
+   },
+   {
+    "name": "2030 notes",
+    "principal": 2300000000,
+    "rate_per_1000": 18.1154,
+    "src": "02: $2,300.0M; 18.1154"
+   }
+  ],
+  "other_debt": [
+   {
+    "name": "lines of credit and term loans",
+    "principal": 4056148000,
+    "src": "02 Note 8: Total lines of credit and term loans $4,056,148k (= BS current 2,039,774 + non-current 2,016,374)"
+   }
+  ],
+  "cash": 7521474000,
+  "st_investments": 0,
+  "st_src": "01: no short-term investments line",
+  "preferred": 4226258000,
+  "nci": 164000,
+  "flags": [
+   "Mandatory convertible preferred $4,226M added at carrying value per policy",
+   "Bank debt $4,056M is in Note 8 (added to the debt file by patch_task_files.py)",
+   "All three converts out of the money at offer 44.00",
+   "CEO performance options assumed inside the tranche table",
+   "$45.00 row is just above the offer: exclude",
+   "L2: 10-Q distractor added (05)"
+  ]
+ },
+ "RBRK": {
+  "period_end": "2026-01-31",
+  "period_close": 55.95,
+  "basic_shares": {
+   "value": 202276140,
+   "src": "01 cover: Class A 157,404,648 + Class B 44,871,492"
+  },
+  "option_rows": [
+   {
+    "n": 8970353,
+    "strike": 29.2,
+    "src": "03: options outstanding 8,970,353 @ $29.20"
+   }
+  ],
+  "rsu_psu": [
+   {
+    "n": 21480571,
+    "src": "03: RSUs unvested 21,480,571"
+   }
+  ],
+  "converts": [
+   {
+    "name": "2030 notes",
+    "principal": 1150000000,
+    "rate_per_1000": 8.0155,
+    "src": "02: $1,150.0M; 8.0155 per $1,000"
+   }
+  ],
+  "other_debt": [],
+  "cash": 380200000,
+  "st_investments": 1295600000,
+  "st_src": "01: short-term investments 1,295,579k",
+  "preferred": 0,
+  "nci": 0,
+  "flags": [
+   "Two share classes must be summed",
+   "Convert out of the money at offer 83.92 (C = 124.76): no dilution",
+   "L2: 10-Q distractor added (05)"
+  ]
+ },
+ "BMRN": {
+  "period_end": "2025-12-31",
+  "period_close": 59.43,
+  "basic_shares": {
+   "value": 192323359,
+   "src": "01 cover: 192,323,359 as of Feb 19, 2026"
+  },
+  "option_rows": [
+   {
+    "n": 5643450,
+    "strike": 89.45,
+    "src": "03: options outstanding Dec 31, 2025, 5,643,450 @ $81.77"
+   }
+  ],
+  "rsu_psu": [
+   {
+    "n": 5226406,
+    "src": "03: service-based RSUs non-vested 5,226,406"
+   },
+   {
+    "n": 468232,
+    "src": "03: performance RSUs non-vested 468,232"
+   },
+   {
+    "n": 513878,
+    "src": "03: market-based RSUs non-vested 513,878"
+   }
+  ],
+  "converts": [
+   {
+    "name": "2027 notes",
+    "principal": 600000000,
+    "rate_per_1000": 7.2743,
+    "src": "02: 2027 notes $600.0M; 7.2743 per $1,000"
+   }
+  ],
+  "other_debt": [],
+  "cash": 1311679000,
+  "st_investments": 248930000,
+  "st_src": "01: short-term investments 248,930k",
+  "preferred": 0,
+  "nci": 0,
+  "flags": [
+   "RSUs in 3 tables (service, performance, market)",
+   "Options only just in the money on the overall average strike",
+   "Convert far out of the money (C = 137.47)",
+   "L2: 10-Q distractor added (05)"
+  ]
+ },
+ "LMAT": {
+  "period_end": "2025-12-31",
+  "period_close": 81.1,
+  "basic_shares": {
+   "value": 22778363,
+   "src": "01 cover: 22,778,363 as of Feb 19, 2026"
+  },
+  "option_rows": [
+   {
+    "n": 697973,
+    "strike": 65.72,
+    "src": "03: options outstanding Dec 31, 2025, 697,973 @ $65.72"
+   }
+  ],
+  "rsu_psu": [
+   {
+    "n": 98130,
+    "src": "03: RSUs balance Dec 31, 2025, 98,130"
+   },
+   {
+    "n": 67300,
+    "src": "03: performance RSUs balance Dec 31, 2025, 67,300"
+   }
+  ],
+  "converts": [
+   {
+    "name": "convertible senior notes",
+    "principal": 172500000,
+    "rate_per_1000": 8.1676,
+    "src": "02: $172.5M; rate adjusted to 8.3676 (initial was 8.3521)"
+   }
+  ],
+  "other_debt": [],
+  "cash": 28244000,
+  "st_investments": 330876000,
+  "st_src": "01: short-term marketable securities 330,876k",
+  "preferred": 0,
+  "nci": 0,
+  "flags": [
+   "Must use adjusted conversion rate 8.3676, not initial 8.3521",
+   "Convert barely in the money at offer 121.65 vs C 119.51",
+   "L2: 10-Q distractor added (05)"
+  ]
+ },
+ "TNDM": {
+  "period_end": "2025-12-31",
+  "period_close": 21.98,
+  "basic_shares": {
+   "value": 68325927,
+   "src": "01 cover: 68,325,927 as of Feb 16, 2026"
+  },
+  "option_rows": [
+   {
+    "n": 2788987,
+    "strike": 52.7,
+    "src": "03: options outstanding Dec 31, 2025, 2,788,987 @ $52.70"
+   }
+  ],
+  "rsu_psu": [
+   {
+    "n": 3656289,
+    "src": "03: unvested RSUs incl PSUs 3,656,289"
+   }
+  ],
+  "converts": [
+   {
+    "name": "2029 notes",
+    "principal": 316250000,
+    "rate_per_1000": 31.9361,
+    "src": "02: 2029 notes $316.25M; 28.9361 per $1,000"
+   }
+  ],
+  "other_debt": [
+   {
+    "name": "promissory note",
+    "principal": 4700000,
+    "src": "02: assumed $4.7 million promissory note payable; balance incl. accrued interest $4.9M in other current liabilities"
+   }
+  ],
+  "cash": 90634000,
+  "st_investments": 202032000,
+  "st_src": "01: short-term investments 202,032k",
+  "preferred": 0,
+  "nci": 0,
+  "flags": [
+   "2025 notes already repaid (0 at period end): do not include",
+   "Options and convert both out of the money at offer 32.97",
+   "$4.7M promissory note sits in other current liabilities; principal $4.7M, $4.9M with accrued interest (added after L2 calibration)",
+   "L2: 10-Q distractor added (05)"
+  ]
+ },
+ "GH": {
+  "period_end": "2025-12-31",
+  "period_close": 102.14,
+  "basic_shares": {
+   "value": 131170441,
+   "src": "01 cover: 131,170,441 as of Feb 13, 2026"
+  },
+  "option_rows": [
+   {
+    "n": 4548494,
+    "strike": 34.83,
+    "src": "03: options outstanding Dec 31, 2025, 4,548,494 @ $34.83 (first column is shares available for grant)"
+   }
+  ],
+  "rsu_psu": [
+   {
+    "n": 6315213,
+    "src": "03: RSUs balance Dec 31, 2025, 6,315,213"
+   },
+   {
+    "n": 1280838,
+    "src": "03: PSUs balance Dec 31, 2025, 1,280,838"
+   }
+  ],
+  "converts": [
+   {
+    "name": "2027 notes",
+    "principal": 490660000,
+    "rate_per_1000": 7.1523,
+    "src": "02: 2027 outstanding principal $490,660k; 7.1523"
+   },
+   {
+    "name": "2031 notes",
+    "principal": 600000000,
+    "rate_per_1000": 16.0716,
+    "src": "02: 2031 principal $600,000k; 16.0716"
+   },
+   {
+    "name": "2033 notes",
+    "principal": 402500000,
+    "rate_per_1000": 8.2305,
+    "src": "02: 2033 principal $402,500k; 8.2305"
+   }
+  ],
+  "other_debt": [],
+  "cash": 378200000,
+  "st_investments": 823400000,
+  "st_src": "01: short-term marketable debt securities 823,395k",
+  "preferred": 0,
+  "nci": 0,
+  "flags": [
+   "Option table has two count columns: shares available vs options outstanding",
+   "2027 notes partly repurchased: use 490,660k not original 1,150,000k",
+   "Three converts, all in the money at offer 153.21",
+   "L2: 10-Q distractor added (05)"
+  ]
+ },
+ "HALO": {
+  "period_end": "2025-12-31",
+  "period_close": 67.3,
+  "basic_shares": {
+   "value": 118017000,
+   "src": "01 cover: 118,017 thousand as of Feb 10, 2026"
+  },
+  "option_rows": [
+   {
+    "n": 4859133,
+    "strike": 35.1,
+    "src": "03: options outstanding Dec 31, 2025, 4,859,133 @ $35.10"
+   }
+  ],
+  "rsu_psu": [
+   {
+    "n": 1521906,
+    "src": "03: RSUs outstanding Dec 31, 2025, 1,521,906"
+   },
+   {
+    "n": 716143,
+    "src": "03: PSUs outstanding Dec 31, 2025, 716,143"
+   }
+  ],
+  "converts": [
+   {
+    "name": "2027 notes",
+    "principal": 209575000,
+    "rate_per_1000": 12.9576,
+    "src": "02: 2027 principal $209,575k; 12.9576"
+   },
+   {
+    "name": "2028 notes",
+    "principal": 469999000,
+    "rate_per_1000": 17.8517,
+    "src": "02: 2028 principal $469,999k; 17.8517"
+   },
+   {
+    "name": "2031 notes",
+    "principal": 750000000,
+    "rate_per_1000": 11.4683,
+    "src": "02: 2031 principal $750,000k; 11.4683"
+   },
+   {
+    "name": "2032 notes",
+    "principal": 750000000,
+    "rate_per_1000": 11.4683,
+    "src": "02: 2032 principal $750,000k; 11.4683"
+   }
+  ],
+  "other_debt": [],
+  "cash": 133800000,
+  "st_investments": 9000000,
+  "st_src": "01: marketable securities AFS 9,000k",
+  "preferred": 0,
+  "nci": 0,
+  "flags": [
+   "Cover count is in thousands (118,017)",
+   "Four live convert series, all in the money at offer 100.95; old 2024 notes already settled",
+   "Revolver undrawn",
+   "L2: 10-Q distractor added (05)"
+  ]
+ }
+}

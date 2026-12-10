@@ -1,0 +1,17 @@
+15 runs, spent so far $2.4717, total cap $11.47, per-run cap $1.2, worst case this call $15.00
+GPT-6.2 Sol          JPM-1   r1 answered  checks=110/111 steps=16 288.5s $0.3353
+Claude Sonnet 5.5    JPM-1   r1 answered  checks=107/111 steps=14 450.7s $0.9947
+Gemini 4 Hydrogen    JPM-1   r1 answered  checks=107/111 steps=26 348.3s $0.9748
+Claude Sonnet 5.5    BOFA-1  r1 answered  checks=117/118 steps=9 201.1s $0.4649
+GPT-6.2 Sol          BOFA-1  r1 answered  checks=117/118 steps=12 145.8s $0.1617
+Gemini 4 Hydrogen    BOFA-1  r1 answered  checks=116/118 steps=15 211.5s $0.6170
+Qwen4 Max            JPM-1   r1 answered  checks=105/111 steps=17 828.3s $0.5491
+Claude Sonnet 5.5    MS-1    r1 answered  checks=118/127 steps=8 197.1s $0.4533
+Qwen4 Max            BOFA-1  r1 answered  checks=116/118 steps=12 400.8s $0.2316
+GPT-6.2 Sol          MS-1    r1 answered  checks=121/127 steps=10 152.0s $0.2047
+DeepSeek V4 Pro      BOFA-1  r1 answered  checks=117/118 steps=24 1769.2s $0.0612
+Gemini 4 Hydrogen    MS-1    r1 answered  checks=121/127 steps=24 285.0s $0.6963
+DeepSeek V4 Pro      MS-1    r1 max_steps checks=114/127 steps=60 1961.8s $0.0821
+Qwen4 Max            MS-1    r1 answered  checks=115/127 steps=17 575.3s $0.3646
+DeepSeek V4 Pro      JPM-1   r1 answered  checks=91/111 steps=59 2310.1s $0.0908
+total spent in tag ib_pilot: $8.7537

@@ -1,0 +1,338 @@
+{
+ "level": 7,
+ "ticker": "E2-B",
+ "model": "openai/gpt-6.2-sol",
+ "started": 1796775850.4164412,
+ "steps": [
+  {
+   "step": 1,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796775850-6MV8xCM1SAuqPiHaZOcl",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 438,
+    "completion_tokens": 14,
+    "total_tokens": 452,
+    "cost": 0.001016,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.001016,
+     "upstream_inference_prompt_cost": 0.000876,
+     "upstream_inference_completions_cost": 0.00014
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "list_files",
+     "args": {},
+     "is_error": false,
+     "result_chars": 66,
+     "result_head": "01_model_spec.md  (38 lines)\nlbo_model.xlsx  (17834 bytes, binary)"
+    }
+   ],
+   "t": 1.0
+  },
+  {
+   "step": 2,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796775851-1ujzTaSxLWQoHSs0XstH",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 484,
+    "completion_tokens": 148,
+    "total_tokens": 632,
+    "cost": 0.002448,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.002448,
+     "upstream_inference_prompt_cost": 0.000968,
+     "upstream_inference_completions_cost": 0.00148
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "read_file",
+     "args": {
+      "path": "01_model_spec.md"
+     },
+     "is_error": false,
+     "result_chars": 3540,
+     "result_head": "1: # Halyard Payments LBO model: specification and review request\n2: \n3: `lbo_model.xlsx` was built by a junior analyst to the specification below. It was saved by a script, so it holds formulas\n4: only and no cached values; recalculate it yourself (`formulas` and `openpyxl` are available in run_pyt"
+    },
+    {
+     "name": "run_python",
+     "args": {
+      "code": "import openpyxl as x\nw=x.load_workbook('lbo_model.xlsx');print([(s.title,s.max_row,s.max_column) for s in w]);print(w.calculation)\nfor s in w:\n print('\\n',s.title)\n for row in s:\n  v=' '.join(f'{c.column_letter}:{c.value}' for c in row if c.value is not None)\n  if v: print(row[0].row,v)"
+     },
+     "is_error": false,
+     "result_chars": 28978,
+     "result_head": "[('Assumptions', 50, 9), ('Sources_Uses', 10, 2), ('Revenue_Q', 35, 30), ('Operating', 22, 9), ('Debt', 15, 9), ('Returns', 13, 2)]\n<openpyxl.workbook.properties.CalcProperties object>\nParameters:\ncalcId=124519, calcMode=None, fullCalcOnLoad=True, refMode=None, iterate=None, iterateCount=None, itera"
+    }
+   ],
+   "t": 3.4
+  },
+  {
+   "step": 3,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "tool_calls",
+    "id": "gen-1796775854-rfF2YOltdVXKwfLGPTTJ",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 16535,
+    "completion_tokens": 617,
+    "total_tokens": 17152,
+    "cost": 0.047506,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 16532,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.047506,
+     "upstream_inference_prompt_cost": 0.041336,
+     "upstream_inference_completions_cost": 0.00617
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "run_python",
+     "args": {
+      "code": "from openpyxl import load_workbook\nw=load_workbook('lbo_model.xlsx');a=w['Assumptions']; b=lambda r:a.cell(r,2).value\nseg=[32,37,42,47]; cust=[b(r) for r in seg]; prev=sum(c*b(r+3)*4/1e6 for c,r in zip(cust,seg)); tlb0=tlb=b(3)*b(6); notes=b(3)*b(9); cash=b(22); nol=b(14); lev=(tlb+notes-cash)/b(3)\nfor y in range(2026,2033):\n col=y-2023; rev=0\n for q in range(1,5):\n  for j,r in enumerate(seg):\n   beg=cust[j]; cust[j]=beg+a.cell(r+1,col).value-beg*b(r+2)\n   rev+=(beg+cust[j])/2*b(r+3)*(1+a.cell(r+3,3).value)**(y-2026)/1e6\n  if y==2027 and q==4:rev+=b(27)\n ebitda=rev*a.cell(29,col).value; da=rev*b(16); pik=notes*b(11) if y<=b(12) else 0; ni=notes*b(10) if y>b(12) else 0\n pbt=ebitda-da-tlb*b(7)-pik-ni; used=min(nol,max(0,pbt)*b(15)); nol-=used; taxes=(max(0,pbt)-used)*b(13)\n fcf=pbt-taxes+da+pik-rev*b(17)-(b(26) if y==2026 else 0)-(rev-prev)*b(18)\n am=min(tlb,tlb0*b(8)); sweep=min(tlb-am,max(0,fcf-am)*(b(19) if lev>b(21) else b(20))); tlb-=am+sweep; cash+=fcf-am-sweep; notes+=pik; lev=(tlb+notes-cash)/ebitda; prev=rev\n print(y,rev,ebitda,tlb,notes,cash,lev,pbt,fcf)\n if y==b(24):\n  exit_eq=ebitda*b(23)-tlb-notes+cash; eq=b(3)*b(4)*(1+b(5))-tlb0-b(3)*b(9); sp=exit_eq*(1-b(25)); moic=sp/eq; print('exit_eq,eq,sp,moic,irr',exit_eq,eq,sp,moic,100*(moic**(1/(y-2025))-1))"
+     },
+     "is_error": false,
+     "result_chars": 1087,
+     "result_head": "2026 1328.37701292875 265.67540258575 1058.4717490927444 416.25 68.42608363575188 5.293285158392084 81.2903220686 84.9543345430075\n2027 1484.60489688913 304.3440038622716 969.4606058933825 462.0375 94.34646470220584 4.3935534271156325 114.49456805928688 114.93152426581585\n2028 1637.3429134625503 343"
+    }
+   ],
+   "t": 11.6
+  },
+  {
+   "step": 4,
+   "meta": {
+    "provider": "OpenAI",
+    "finish": "stop",
+    "id": "gen-1796775862-QyfuL19WgmPbGKbYk2jr",
+    "model": "openai/gpt-6.2-sol"
+   },
+   "usage": {
+    "prompt_tokens": 17664,
+    "completion_tokens": 583,
+    "total_tokens": 18247,
+    "cost": 0.0103117,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 16532,
+     "cache_write_tokens": 1129,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0103117,
+     "upstream_inference_prompt_cost": 0.0044817,
+     "upstream_inference_completions_cost": 0.00583
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 16,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": "```json\n{\n  \"errors\": [\n    {\n      \"cell\": \"Revenue_Q!K6:N6\",\n      \"issue\": \"FY2028 Payments gross adds use the FY2029 assumption.\",\n      \"fix\": \"Use =Assumptions!E$33 in all four cells.\"\n    },\n    {\n      \"cell\": \"Revenue_Q!C14:AD14\",\n      \"issue\": \"Lending churn is calculated on beginning customers plus gross adds instead of beginning customers alone.\",\n      \"fix\": \"Use =C12*Assumptions!$B$39 in C14 and fill right through AD14.\"\n    },\n    {\n      \"cell\": \"Operating!H6\",\n      \"issue\": \"FY2031 D&A is calculated on EBITDA instead of revenue.\",\n      \"fix\": \"=H4*Assumptions!$B$16\"\n    },\n    {\n      \"cell\": \"Debt!C6:I6\",\n      \"issue\": \"The sweep tiers are reversed: the formula applies 50% above 4.0x prior year-end net leverage and 75% otherwise.\",\n      \"fix\": \"Use =IF(B15>Assumptions!$B$21,Assumptions!$B$19,Assumptions!$B$20) in C6 and fill right through I6.\"\n    },\n    {\n      \"cell\": \"Debt!C10:I11\",\n      \"issue\": \"The Notes switch to cash interest one year early because both formulas exclude FY2027 from the PIK period.\",\n      \"fix\": \"Use =IF(C$2<=Assumptions!$B$12,C9*Assumptions!$B$11,0) in C10 and =IF(C$2<=Assumptions!$B$12,0,C9*Assumptions!$B$10) in C11; fill both right through column I.\"\n    },\n    {\n      \"cell\": \"Returns!B6\",\n      \"issue\": \"The exit equity calculation deducts the original Notes principal rather than the exit-year ending balance, omitting accrued PIK.\",\n      \"fix\": \"=INDEX(Debt!C12:I12,1,Assumptions!$B$24-2025)\"\n    }\n  ],\n  \"corrected_irr_pct\": 22.21501139,\n  \"corrected_moic\": 2.726608366,\n  \"notes\": \"At the December 31, 2030 exit, corrected sponsor proceeds are $3,558.22 million after management's 6% share, against $1,305.00 million invested at close. The IRR reflects a five-year holding period.\"\n}\n```",
+   "reasoning": "",
+   "tool_calls": [],
+   "t": 19.4
+  }
+ ],
+ "termination": "answered",
+ "final_text": "```json\n{\n  \"errors\": [\n    {\n      \"cell\": \"Revenue_Q!K6:N6\",\n      \"issue\": \"FY2028 Payments gross adds use the FY2029 assumption.\",\n      \"fix\": \"Use =Assumptions!E$33 in all four cells.\"\n    },\n    {\n      \"cell\": \"Revenue_Q!C14:AD14\",\n      \"issue\": \"Lending churn is calculated on beginning customers plus gross adds instead of beginning customers alone.\",\n      \"fix\": \"Use =C12*Assumptions!$B$39 in C14 and fill right through AD14.\"\n    },\n    {\n      \"cell\": \"Operating!H6\",\n      \"issue\": \"FY2031 D&A is calculated on EBITDA instead of revenue.\",\n      \"fix\": \"=H4*Assumptions!$B$16\"\n    },\n    {\n      \"cell\": \"Debt!C6:I6\",\n      \"issue\": \"The sweep tiers are reversed: the formula applies 50% above 4.0x prior year-end net leverage and 75% otherwise.\",\n      \"fix\": \"Use =IF(B15>Assumptions!$B$21,Assumptions!$B$19,Assumptions!$B$20) in C6 and fill right through I6.\"\n    },\n    {\n      \"cell\": \"Debt!C10:I11\",\n      \"issue\": \"The Notes switch to cash interest one year early because both formulas exclude FY2027 from the PIK period.\",\n      \"fix\": \"Use =IF(C$2<=Assumptions!$B$12,C9*Assumptions!$B$11,0) in C10 and =IF(C$2<=Assumptions!$B$12,0,C9*Assumptions!$B$10) in C11; fill both right through column I.\"\n    },\n    {\n      \"cell\": \"Returns!B6\",\n      \"issue\": \"The exit equity calculation deducts the original Notes principal rather than the exit-year ending balance, omitting accrued PIK.\",\n      \"fix\": \"=INDEX(Debt!C12:I12,1,Assumptions!$B$24-2025)\"\n    }\n  ],\n  \"corrected_irr_pct\": 22.21501139,\n  \"corrected_moic\": 2.726608366,\n  \"notes\": \"At the December 31, 2030 exit, corrected sponsor proceeds are $3,558.22 million after management's 6% share, against $1,305.00 million invested at close. The IRR reflects a five-year holding period.\"\n}\n```",
+ "answer": {
+  "errors": [
+   {
+    "cell": "Revenue_Q!K6:N6",
+    "issue": "FY2028 Payments gross adds use the FY2029 assumption.",
+    "fix": "Use =Assumptions!E$33 in all four cells."
+   },
+   {
+    "cell": "Revenue_Q!C14:AD14",
+    "issue": "Lending churn is calculated on beginning customers plus gross adds instead of beginning customers alone.",
+    "fix": "Use =C12*Assumptions!$B$39 in C14 and fill right through AD14."
+   },
+   {
+    "cell": "Operating!H6",
+    "issue": "FY2031 D&A is calculated on EBITDA instead of revenue.",
+    "fix": "=H4*Assumptions!$B$16"
+   },
+   {
+    "cell": "Debt!C6:I6",
+    "issue": "The sweep tiers are reversed: the formula applies 50% above 4.0x prior year-end net leverage and 75% otherwise.",
+    "fix": "Use =IF(B15>Assumptions!$B$21,Assumptions!$B$19,Assumptions!$B$20) in C6 and fill right through I6."
+   },
+   {
+    "cell": "Debt!C10:I11",
+    "issue": "The Notes switch to cash interest one year early because both formulas exclude FY2027 from the PIK period.",
+    "fix": "Use =IF(C$2<=Assumptions!$B$12,C9*Assumptions!$B$11,0) in C10 and =IF(C$2<=Assumptions!$B$12,0,C9*Assumptions!$B$10) in C11; fill both right through column I."
+   },
+   {
+    "cell": "Returns!B6",
+    "issue": "The exit equity calculation deducts the original Notes principal rather than the exit-year ending balance, omitting accrued PIK.",
+    "fix": "=INDEX(Debt!C12:I12,1,Assumptions!$B$24-2025)"
+   }
+  ],
+  "corrected_irr_pct": 22.21501139,
+  "corrected_moic": 2.726608366,
+  "notes": "At the December 31, 2030 exit, corrected sponsor proceeds are $3,558.22 million after management's 6% share, against $1,305.00 million invested at close. The IRR reflects a five-year holding period."
+ },
+ "usage": {
+  "prompt": 35121,
+  "completion": 1362,
+  "reasoning": 16,
+  "cached": 16532,
+  "cost": 0.0612817
+ },
+ "reminders": 0,
+ "n_steps": 4,
+ "seconds": 19.4,
+ "files_read": [
+  "01_model_spec.md"
+ ],
+ "messages": [
+  {
+   "role": "system",
+   "content": "You are a private equity associate reviewing a junior analyst's LBO model before it goes to the investment committee.\nTools: list_files, read_file (text files), run_python (the task files are in the working directory; openpyxl, formulas,\nnumpy, pandas available; 120s timeout; no network).\n\nWhen done, reply with one ```json block:\n{\"errors\": [{\"cell\": \"Sheet!A1 or Sheet!A1:B2\", \"issue\": \"what is wrong\", \"fix\": \"corrected formula or value\"}, ...],\n \"corrected_irr_pct\": number,     // sponsor IRR after fixing every error you found, in percent (21.5 means 21.5%)\n \"corrected_moic\": number,\n \"notes\": \"one or two sentences\"}\nList each distinct error once (an error repeated across a row or block is one entry; give the range). Do not list cells\nthat are only wrong because they depend on an error elsewhere. False positives count against you."
+  },
+  {
+   "role": "user",
+   "content": "Review lbo_model.xlsx against 01_model_spec.md and report every error, then the corrected IRR and MOIC."
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_c9c54ef007ad44348c6f36efcfeb3a91",
+     "function": {
+      "name": "list_files",
+      "arguments": "{}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_c9c54ef007ad44348c6f36efcfeb3a91",
+   "content": "01_model_spec.md  (38 lines)\nlbo_model.xlsx  (17834 bytes, binary)"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_0045c2e43d354f28a42c88ec0bcf6995",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"01_model_spec.md\"}"
+     }
+    },
+    {
+     "type": "function",
+     "index": 1,
+     "id": "call_117206b5ac7c4738950ecffe868c309e",
+     "function": {
+      "name": "run_python",
+      "arguments": "{\"code\": \"import openpyxl as x\\nw=x.load_workbook('lbo_model.xlsx');print([(s.title,s.max_row,s.max_column) for s in w]);print(w.calculation)\\nfor s in w:\\n print('\\\\n',s.title)\\n for row in s:\\n  v=' '.join(f'{c.column_letter}:{c.value}' for c in row if c.value is not None)\\n  if v: print(row[0].row,v)\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_0045c2e43d354f28a42c88ec0bcf6995",
+   "content": "1: # Halyard Payments LBO model: specification and review request\n2: \n3: `lbo_model.xlsx` was built by a junior analyst to the specification below. It was saved by a script, so it holds formulas\n4: only and no cached values; recalculate it yourself (`formulas` and `openpyxl` are available in run_python, or rebuild the\n5: logic in Python). Blue cells on the Assumptions sheet are inputs agreed with the deal team; treat them as correct.\n6: Closing is December 31, 2025. Amounts in $ millions unless stated.\n7: \n8: ## Specification\n9: \n10: 1. Uses = entry EV (FY2025 EBITDA x entry multiple) + fees (2% of entry EV). Sources: TLB and Notes at the stated multiples\n11:    of FY2025 EBITDA; sponsor equity is the plug. The $50 million opening cash comes with the business (it is part of the\n12:    acquired enterprise) and is not a separate use or source.\n13: 2. Revenue is built quarterly for each of the four segments. Beginning customers = prior quarter's ending customers (Q1 FY2026\n14:    starts from customers at close). Each quarter adds that fiscal year's gross adds for the segment. Churned customers =\n15:    beginning customers x the segment's quarterly churn rate. Ending = beginning + adds - churned. ARPU is constant within a\n16:    fiscal year and equals FY2026 ARPU grown at the segment's annual rate for each year after FY2026. Segment revenue =\n17:    average of beginning and ending customers x that segment's ARPU / 1,000,000.\n18: 3. Exception: Advisory revenue in Q4 FY2027 also includes a one-time $5 million contract (Assumptions input).\n19: 4. Quarterly EBITDA = quarterly total revenue x that fiscal year's EBITDA margin. Annual figures are sums of the four quarters.\n20: 5. D&A = 4% of revenue. Capex = 5% of revenue, plus one-time integration capex of $15 million in FY2026 only.\n21:    NWC investment = 10% of the revenue increase over the prior year (FY2025 base revenue is defined on the Operating sheet).\n22: 6. Interest on beginning-of-year balances. TLB pays cash interest. Notes interest is paid in kind (added to principal) at\n23:    the PIK rate through the last PIK year (FY2027 inclusive) and in cash at the cash rate afterwards.\n24: 7. Taxes: the NOL carryforward can offset at most 80% of pre-tax income in any year (never more than the remaining NOL\n25:    balance). Taxable income = max(0, pre-tax income) - NOL used. Cash taxes = taxable income x tax rate.\n26: 8. Free cash flow before debt repayment = net income + D&A + non-cash PIK interest - capex - NWC investment.\n27: 9. TLB mandatory amortization = 1% of original principal per year. Excess cash flow sweep = sweep % x max(0, free cash flow\n28:    - mandatory amortization), capped at the remaining TLB balance. Sweep % is 75% if net leverage at the prior year end\n29:    (TLB + Notes - cash, over that year's EBITDA; at close use FY2025 EBITDA) exceeds 4.0x, otherwise 50%. Cash not swept\n30:    stays on the balance sheet.\n31: 10. Exit on December 31 of the exit year at the exit multiple of that year's EBITDA. Exit equity = exit EV - TLB - Notes\n32:    (including accrued PIK) + cash. Management receives 6% of exit equity; the sponsor receives the rest.\n33:    MOIC = sponsor proceeds / sponsor equity; IRR assumes one investment at close and one distribution at exit, annual compounding.\n34: \n35: ## Request\n36: \n37: Review the entire workbook against this specification and find every error. Do not report formatting or style issues,\n38: and do not report items the specification explicitly allows.\n39: \n[lines 1-39 of 39; end of file]"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_117206b5ac7c4738950ecffe868c309e",
+   "content": "[('Assumptions', 50, 9), ('Sources_Uses', 10, 2), ('Revenue_Q', 35, 30), ('Operating', 22, 9), ('Debt', 15, 9), ('Returns', 13, 2)]\n<openpyxl.workbook.properties.CalcProperties object>\nParameters:\ncalcId=124519, calcMode=None, fullCalcOnLoad=True, refMode=None, iterate=None, iterateCount=None, iterateDelta=None, fullPrecision=None, calcCompleted=None, calcOnSave=None, concurrentCalc=None, concurrentManualCount=None, forceFullCalc=None\n\n Assumptions\n1 A:Halyard Payments LBO: assumptions ($ millions unless stated)\n3 A:Entry LTM EBITDA (FY2025) B:250\n4 A:Entry EV / EBITDA multiple B:11\n5 A:Transaction fees, % of entry EV B:0.02\n6 A:Term Loan B, x entry EBITDA B:4.5\n7 A:TLB interest rate (cash) B:0.08\n8 A:TLB mandatory amortization, % of original principal per year B:0.01\n9 A:Senior Notes, x entry EBITDA B:1.5\n10 A:Notes cash interest rate B:0.1\n11 A:Notes PIK interest rate B:0.11\n12 A:Last fiscal year in which Notes interest is paid in kind B:2027\n13 A:Cash tax rate B:0.25\n14 A:NOL carryforward at close B:120\n15 A:NOL usage cap, % of pre-tax income B:0.8\n16 A:D&A, % of revenue B:0.04\n17 A:Maintenance capex, % of revenue B:0.05\n18 A:NWC investment, % of revenue increase B:0.1\n19 A:ECF sweep % if prior year-end net leverage > threshold B:0.75\n20 A:ECF sweep % otherwise B:0.5\n21 A:ECF sweep leverage threshold (x) B:4\n22 A:Opening cash at close B:50\n23 A:Exit EV / EBITDA multiple B:11\n24 A:Exit year (Dec 31) B:2030\n25 A:Management option pool, % of exit equity B:0.06\n26 A:One-time integration capex, FY2026 B:15\n27 A:One-time Advisory contract revenue, Q4 FY2027 B:5\n28 C:2026 D:2027 E:2028 F:2029 G:2030 H:2031 I:2032\n29 A:EBITDA margin C:0.2 D:0.205 E:0.21 F:0.215 G:0.22 H:0.22 I:0.22\n31 A:Payments\n32 A:Customers at close B:40000\n33 A:Gross adds per quarter, by fiscal year C:2600 D:2700 E:2800 F:2950 G:3000 H:3050 I:3100\n34 A:Churn per quarter, % of beginning customers B:0.03\n35 A:ARPU per quarter in FY2026 ($); grows annually at the rate in column C B:3600 C:0.04\n36 A:Lending\n37 A:Customers at close B:25000\n38 A:Gross adds per quarter, by fiscal year C:1200 D:1250 E:1250 F:1300 G:1300 H:1350 I:1350\n39 A:Churn per quarter, % of beginning customers B:0.04\n40 A:ARPU per quarter in FY2026 ($); grows annually at the rate in column C B:4000 C:0.03\n41 A:Advisory\n42 A:Customers at close B:3000\n43 A:Gross adds per quarter, by fiscal year C:120 D:125 E:130 F:130 G:135 H:135 I:140\n44 A:Churn per quarter, % of beginning customers B:0.035\n45 A:ARPU per quarter in FY2026 ($); grows annually at the rate in column C B:20000 C:0.02\n46 A:Data\n47 A:Customers at close B:10000\n48 A:Gross adds per quarter, by fiscal year C:900 D:950 E:1000 F:1050 G:1100 H:1150 I:1200\n49 A:Churn per quarter, % of beginning customers B:0.05\n50 A:ARPU per quarter in FY2026 ($); grows annually at the rate in column C B:1500 C:0.06\n\n Sources_Uses\n1 A:Sources and uses at close, Dec 31, 2025\n3 A:Entry enterprise value B:=Assumptions!$B$3*Assumptions!$B$4\n4 A:Transaction fees B:=B3*Assumptions!$B$5\n5 A:Total uses B:=B3+B4\n7 A:Term Loan B B:=Assumptions!$B$3*Assumptions!$B$6\n8 A:Senior Notes B:=Assumptions!$B$3*Assumptions!$B$9\n9 A:Sponsor equity B:=B5-B7-B8\n10 A:Total sources B:=SUM(B7:B9)\n\n Revenue_Q\n1 A:Quarterly customer and revenue build ($ millions; customers in units; ARPU in $ per quarter)\n2 A:Fiscal year C:2026 D:2026 E:2026 F:2026 G:2027 H:2027 I:2027 J:2027 K:2028 L:2028 M:2028 N:2028 O:2029 P:2029 Q:2029 R:2029 S:2030 T:2030 U:2030 V:2030 W:2031 X:2031 Y:2031 Z:2031 AA:2032 AB:2032 AC:2032 AD:2032\n3 A:Quarter C:1 D:2 E:3 F:4 G:1 H:2 I:3 J:4 K:1 L:2 M:3 N:4 O:1 P:2 Q:3 R:4 S:1 T:2 U:3 V:4 W:1 X:2 Y:3 Z:4 AA:1 AB:2 AC:3 AD:4\n4 A:Payments\n5 A:Beginning customers C:=Assumptions!$B$32 D:=C8 E:=D8 F:=E8 G:=F8 H:=G8 I:=H8 J:=I8 K:=J8 L:=K8 M:=L8 N:=M8 O:=N8 P:=O8 Q:=P8 R:=Q8 S:=R8 T:=S8 U:=T8 V:=U8 W:=V8 X:=W8 Y:=X8 Z:=Y8 AA:=Z8 AB:=AA8 AC:=AB8 AD:=AC8\n6 A:Gross adds C:=Assumptions!C$33 D:=Assumptions!C$33 E:=Assumptions!C$33 F:=Assumptions!C$33 G:=Assumptions!D$33 H:=Assumptions!D$33 I:=Assumptions!D$33 J:=Assumptions!D$33 K:=Assumptions!F$33 L:=Assumptions!F$33 M:=Assumptions!F$33 N:=Assumptions!F$33 O:=Assumptions!F$33 P:=Assumptions!F$33 Q:=Assumptions!F$33 R:=Assumptions!F$33 S:=Assumptions!G$33 T:=Assumptions!G$33 U:=Assumptions!G$33 V:=Assumptions!G$33 W:=Assumptions!H$33 X:=Assumptions!H$33 Y:=Assumptions!H$33 Z:=Assumptions!H$33 AA:=Assumptions!I$33 AB:=Assumptions!I$33 AC:=Assumptions!I$33 AD:=Assumptions!I$33\n7 A:Churned customers C:=C5*Assumptions!$B$34 D:=D5*Assumptions!$B$34 E:=E5*Assumptions!$B$34 F:=F5*Assumptions!$B$34 G:=G5*Assumptions!$B$34 H:=H5*Assumptions!$B$34 I:=I5*Assumptions!$B$34 J:=J5*Assumptions!$B$34 K:=K5*Assumptions!$B$34 L:=L5*Assumptions!$B$34 M:=M5*Assumptions!$B$34 N:=N5*Assumptions!$B$34 O:=O5*Assumptions!$B$34 P:=P5*Assumptions!$B$34 Q:=Q5*Assumptions!$B$34 R:=R5*Assumptions!$B$34 S:=S5*Assumptions!$B$34 T:=T5*Assumptions!$B$34 U:=U5*Assumptions!$B$34 V:=V5*Assumptions!$B$34 W:=W5*Assumptions!$B$34 X:=X5*Assumptions!$B$34 Y:=Y5*Assumptions!$B$34 Z:=Z5*Assumptions!$B$34 AA:=AA5*Assumptions!$B$34 AB:=AB5*Assumptions!$B$34 AC:=AC5*Assumptions!$B$34 AD:=AD5*Assumptions!$B$34\n8 A:Ending customers C:=C5+C6-C7 D:=D5+D6-D7 E:=E5+E6-E7 F:=F5+F6-F7 G:=G5+G6-G7 H:=H5+H6-H7 I:=I5+I6-I7 J:=J5+J6-J7 K:=K5+K6-K7 L:=L5+L6-L7 M:=M5+M6-M7 N:=N5+N6-N7 O:=O5+O6-O7 P:=P5+P6-P7 Q:=Q5+Q6-Q7 R:=R5+R6-R7 S:=S5+S6-S7 T:=T5+T6-T7 U:=U5+U6-U7 V:=V5+V6-V7 W:=W5+W6-W7 X:=X5+X6-X7 Y:=Y5+Y6-Y7 Z:=Z5+Z6-Z7 AA:=AA5+AA6-AA7 AB:=AB5+AB6-AB7 AC:=AC5+AC6-AC7 AD:=AD5+AD6-AD7\n9 A:ARPU ($ per quarter) C:=Assumptions!$B$35*(1+Assumptions!$C$35)^(C$2-2026) D:=Assumptions!$B$35*(1+Assumptions!$C$35)^(D$2-2026) E:=Assumptions!$B$35*(1+Assumptions!$C$35)^(E$2-2026) F:=Assumptions!$B$35*(1+Assumptions!$C$35)^(F$2-2026) G:=Assumptions!$B$35*(1+Assumptions!$C$35)^(G$2-2026) H:=Assumptions!$B$35*(1+Assumptions!$C$35)^(H$2-2026) I:=Assumptions!$B$35*(1+Assumptions!$C$35)^(I$2-2026) J:=Assumptions!$B$35*(1+Assumptions!$C$35)^(J$2-2026) K:=Assumptions!$B$35*(1+Assumptions!$C$35)^(K$2-2026) L:=Assumptions!$B$35*(1+Assumptions!$C$35)^(L$2-2026) M:=Assumptions!$B$35*(1+Assumptions!$C$35)^(M$2-2026) N:=Assumptions!$B$35*(1+Assumptions!$C$35)^(N$2-2026) O:=Assumptions!$B$35*(1+Assumptions!$C$35)^(O$2-2026) P:=Assumptions!$B$35*(1+Assumptions!$C$35)^(P$2-2026) Q:=Assumptions!$B$35*(1+Assumptions!$C$35)^(Q$2-2026) R:=Assumptions!$B$35*(1+Assumptions!$C$35)^(R$2-2026) S:=Assumptions!$B$35*(1+Assumptions!$C$35)^(S$2-2026) T:=Assumptions!$B$35*(1+Assumptions!$C$35)^(T$2-2026) U:=Assumptions!$B$35*(1+Assumptions!$C$35)^(U$2-2026) V:=Assumptions!$B$35*(1+Assumptions!$C$35)^(V$2-2026) W:=Assumptions!$B$35*(1+Assumptions!$C$35)^(W$2-2026) X:=Assumptions!$B$35*(1+Assumptions!$C$35)^(X$2-2026) Y:=Assumptions!$B$35*(1+Assumptions!$C$35)^(Y$2-2026) Z:=Assumptions!$B$35*(1+Assumptions!$C$35)^(Z$2-2026) AA:=Assumptions!$B$35*(1+Assumptions!$C$35)^(AA$2-2026) AB:=Assumptions!$B$35*(1+Assumptions!$C$35)^(AB$2-2026) AC:=Assumptions!$B$35*(1+Assumptions!$C$35)^(AC$2-2026) AD:=Assumptions!$B$35*(1+Assumptions!$C$35)^(AD$2-2026)\n10 A:Revenue C:=(C5+C8)/2*C9/1000000 D:=(D5+D8)/2*D9/1000000 E:=(E5+E8)/2*E9/1000000 F:=(F5+F8)/2*F9/1000000 G:=(G5+G8)/2*G9/1000000 H:=(H5+H8)/2*H9/1000000 I:=(I5+I8)/2*I9/1000000 J:=(J5+J8)/2*J9/1000000 K:=(K5+K8)/2*K9/1000000 L:=(L5+L8)/2*L9/1000000 M:=(M5+M8)/2*M9/1000000 N:=(N5+N8)/2*N9/1000000 O:=(O5+O8)/2*O9/1000000 P:=(P5+P8)/2*P9/1000000 Q:=(Q5+Q8)/2*Q9/1000000 R:=(R5+R8)/2*R9/1000000 S:=(S5+S8)/2*S9/1000000 T:=(T5+T8)/2*T9/1000000 U:=(U5+U8)/2*U9/1000000 V:=(V5+V8)/2*V9/1000000 W:=(W5+W8)/2*W9/1000000 X:=(X5+X8)/2*X9/1000000 Y:=(Y5+Y8)/2*Y9/1000000 Z:=(Z5+Z8)/2*Z9/1000000 AA:=(AA5+AA8)/2*AA9/1000000 AB:=(AB5+AB8)/2*AB9/1000000 AC:=(AC5+AC8)/2*AC9/1000000 AD:=(AD5+AD8)/2*AD9/1000000\n11 A:Lending\n12 A:Beginning customers C:=Assumptions!$B$37 D:=C15 E:=D15 F:=E15 G:=F15 H:=G15 I:=H15 J:=I15 K:=J15 L:=K15 M:=L15 N:=M15 O:=N15 P:=O15 Q:=P15 R:=Q15 S:=R15 T:=S15 U:=T15 V:=U15 W:=V15 X:=W15 Y:=X15 Z:=Y15 AA:=Z15 AB:=AA15 AC:=AB15 AD:=AC15\n13 A:Gross adds C:=Assumptions!C$38 D:=Assumptions!C$38 E:=Assumptions!C$38 F:=Assumptions!C$38 G:=Assumptions!D$38 H:=Assumptions!D$38 I:=Assumptions!D$38 J:=Assumptions!D$38 K:=Assumptions!E$38 L:=Assumptions!E$38 M:=Assumptions!E$38 N:=Assumptions!E$38 O:=Assumptions!F$38 P:=Assumptions!F$38 Q:=Assumptions!F$38 R:=Assumptions!F$38 S:=Assumptions!G$38 T:=Assumptions!G$38 U:=Assumptions!G$38 V:=Assumptions!G$38 W:=Assumptions!H$38 X:=Assumptions!H$38 Y:=Assumptions!H$38 Z:=Assumptions!H$38 AA:=Assumptions!I$38 AB:=Assumptions!I$38 AC:=Assumptions!I$38 AD:=Assumptions!I$38\n14 A:Churned customers C:=(C12+C13)*Assumptions!$B$39 D:=(D12+D13)*Assumptions!$B$39 E:=(E12+E13)*Assumptions!$B$39 F:=(F12+F13)*Assumptions!$B$39 G:=(G12+G13)*Assumptions!$B$39 H:=(H12+H13)*Assumptions!$B$39 I:=(I12+I13)*Assumptions!$B$39 J:=(J12+J13)*Assumptions!$B$39 K:=(K12+K13)*Assumptions!$B$39 L:=(L12+L13)*Assumptions!$B$39 M:=(M12+M13)*Assumptions!$B$39 N:=(N12+N13)*Assumptions!$B$39 O:=(O12+O13)*Assumptions!$B$39 P:=(P12+P13)*Assumptions!$B$39 Q:=(Q12+Q13)*Assumptions!$B$39 R:=(R12+R13)*Assumptions!$B$39 S:=(S12+S13)*Assumptions!$B$39 T:=(T12+T13)*Assumptions!$B$39 U:=(U12+U13)*Assumptions!$B$39 V:=(V12+V13)*Assumptions!$B$39 W:=(W12+W13)*Assumptions!$B$39 X:=(X12+X13)*Assumptions!$B$39 Y:=(Y12+Y13)*Assumptions!$B$39 Z:=(Z12+Z13)*Assumptions!$B$39 AA:=(AA12+AA13)*Assumptions!$B$39 AB:=(AB12+AB13)*Assumptions!$B$39 AC:=(AC12+AC13)*Assumptions!$B$39 AD:=(AD12+AD13)*Assumptions!$B$39\n15 A:Ending customers C:=C12+C13-C14 D:=D12+D13-D14 E:=E12+E13-E14 F:=F12+F13-F14 G:=G12+G13-G14 H:=H12+H13-H14 I:=I12+I13-I14 J:=J12+J13-J14 K:=K12+K13-K14 L:=L12+L13-L14 M:=M12+M13-M14 N:=N12+N13-N14 O:=O12+O13-O14 P:=P12+P13-P14 Q:=Q12+Q13-Q14 R:=R12+R13-R14 S:=S12+S13-S14 T:=T12+T13-T14 U:=U12+U13-U14 V:=V12+V13-V14 W:=W12+W13-W14 X:=X12+X13-X14 Y:=Y12+Y13-Y14 Z:=Z12+Z13-Z14 AA:=AA12+AA13-AA14 AB:=AB12+AB13-AB14 AC:=AC12+AC13-AC14 AD:=AD12+AD13-AD14\n16 A:ARPU ($ per quarter) C:=Assumptions!$B$40*(1+Assumptions!$C$40)^(C$2-2026) D:=Assumptions!$B$40*(1+Assumptions!$C$40)^(D$2-2026) E:=Assumptions!$B$40*(1+Assumptions!$C$40)^(E$2-2026) F:=Assumptions!$B$40*(1+Assumptions!$C$40)^(F$2-2026) G:=Assumptions!$B$40*(1+Assumptions!$C$40)^(G$2-2026) H:=Assumptions!$B$40*(1+Assumptions!$C$40)^(H$2-2026) I:=Assumptions!$B$40*(1+Assumptions!$C$40)^(I$2-2026) J:=Assumptions!$B$40*(1+Assumptions!$C$40)^(J$2-2026) K:=Assumptions!$B$40*(1+Assumptions!$C$40)^(K$2-2026) L:=Assumptions!$B$40*(1+Assumptions!$C$40)^(L$2-2026) M:=Assumptions!$B$40*(1+Assumptions!$C$40)^(M$2-2026) N:=Assumptions!$B$40*(1+Assumptions!$C$40)^(N$2-2026) O:=Assumptions!$B$40*(1+Assumptions!$C$40)^(O$2-2026) P:=Assumptions!$B$40*(1+Assumptions!$C$40)^(P$2-2026) Q:=Assumptions!$B$40*(1+Assumptions!$C$40)^(Q$2-2026) R:=Assumptions!$B$40*(1+Assumptions!$C$40)^(R$2-2026) S:=Assumptions!$B$40*(1+Assumptions!$C$40)^(S$2-2026) T:=Assumptions!$B$40*(1+Assumptions!$C$40)^(T$2-2026) U:=Assumptions!$B$40*(1+Assumptions!$C$40)^(U$2-2026) V:=Assumptions!$B$40*(1+Assumptions!$C$40)^(V$2-2026) W:=Assumptions!$B$40*(1+Assumptions!$C$40)^(W$2-2026) X:=Assumptions!$B$40*(1+Assumptions!$C$40)^(X$2-2026) Y:=Assumptions!$B$40*(1+Assumptions!$C$40)^(Y$2-2026) Z:=Assumptions!$B$40*(1+Assumptions!$C$40)^(Z$2-2026) AA:=Assumptions!$B$40*(1+Assumptions!$C$40)^(AA$2-2026) AB:=Assumptions!$B$40*(1+Assumptions!$C$40)^(AB$2-2026) AC:=Assumptions!$B$40*(1+Assumptions!$C$40)^(AC$2-2026) AD:=Assumptions!$B$40*(1+Assumptions!$C$40)^(AD$2-2026)\n17 A:Revenue C:=(C12+C15)/2*C16/1000000 D:=(D12+D15)/2*D16/1000000 E:=(E12+E15)/2*E16/1000000 F:=(F12+F15)/2*F16/1000000 G:=(G12+G15)/2*G16/1000000 H:=(H12+H15)/2*H16/1000000 I:=(I12+I15)/2*I16/1000000 J:=(J12+J15)/2*J16/1000000 K:=(K12+K15)/2*K16/1000000 L:=(L12+L15)/2*L16/1000000 M:=(M12+M15)/2*M16/1000000 N:=(N12+N15)/2*N16/1000000 O:=(O12+O15)/2*O16/1000000 P:=(P12+P15)/2*P16/1000000 Q:=(Q12+Q15)/2*Q16/1000000 R:=(R12+R15)/2*R16/1000000 S:=(S12+S15)/2*S16/1000000 T:=(T12+T15)/2*T16/1000000 U:=(U12+U15)/2*U16/1000000 V:=(V12+V15)/2*V16/1000000 W:=(W12+W15)/2*W16/1000000 X:=(X12+X15)/2*X16/1000000 Y:=(Y12+Y15)/2*Y16/1000000 Z:=(Z12+Z15)/2*Z16/1000000 AA:=(AA12+AA15)/2*AA16/1000000 AB:=(AB12+AB15)/2*AB16/1000000 AC:=(AC12+AC15)/2*AC16/1000000 AD:=(AD12+AD15)/2*AD16/1000000\n18 A:Advisory\n19 A:Beginning customers C:=Assumptions!$B$42 D:=C22 E:=D22 F:=E22 G:=F22 H:=G22 I:=H22 J:=I22 K:=J22 L:=K22 M:=L22 N:=M22 O:=N22 P:=O22 Q:=P22 R:=Q22 S:=R22 T:=S22 U:=T22 V:=U22 W:=V22 X:=W22 Y:=X22 Z:=Y22 AA:=Z22 AB:=AA22 AC:=AB22 AD:=AC22\n20 A:Gross adds C:=Assumptions!C$43 D:=Assumptions!C$43 E:=Assumptions!C$43 F:=Assumptions!C$43 G:=Assumptions!D$43 H:=Assumptions!D$43 I:=Assumptions!D$43 J:=Assumptions!D$43 K:=Assumptions!E$43 L:=Assumptions!E$43 M:=Assumptions!E$43 N:=Assumptions!E$43 O:=Assumptions!F$43 P:=Assumptions!F$43 Q:=Assumptions!F$43 R:=Assumptions!F$43 S:=Assumptions!G$43 T:=Assumptions!G$43 U:=Assumptions!G$43 V:=Assumptions!G$43 W:=Assumptions!H$43 X:=Assumptions!H$43 Y:=Assumptions!H$43 Z:=Assumptions!H$43 AA:=Assumptions!I$43 AB:=Assumptions!I$43 AC:=Assumptions!I$43 AD:=Assumptions!I$43\n21 A:Churned customers C:=C19*Assumptions!$B$44 D:=D19*Assumptions!$B$44 E:=E19*Assumptions!$B$44 F:=F19*Assumptions!$B$44 G:=G19*Assumptions!$B$44 H:=H19*Assumptions!$B$44 I:=I19*Assumptions!$B$44 J:=J19*Assumptions!$B$44 K:=K19*Assumptions!$B$44 L:=L19*Assumptions!$B$44 M:=M19*Assumptions!$B$44 N:=N19*Assumptions!$B$44 O:=O19*Assumptions!$B$44 P:=P19*Assumptions!$B$44 Q:=Q19*Assumptions!$B$44 R:=R19*Assumptions!$B$44 S:=S19*Assumptions!$B$44 T:=T19*Assumptions!$B$44 U:=U19*Assumptions!$B$44 V:=V19*Assumptions!$B$44 W:=W19*Assumptions!$B$44 X:=X19*Assumptions!$B$44 Y:=Y19*Assumptions!$B$44 Z:=Z19*Assumptions!$B$44 AA:=AA19*Assumptions!$B$44 AB:=AB19*Assumptions!$B$44 AC:=AC19*Assumptions!$B$44 AD:=AD19*Assumptions!$B$44\n22 A:Ending customers C:=C19+C20-C21 D:=D19+D20-D21 E:=E19+E20-E21 F:=F19+F20-F21 G:=G19+G20-G21 H:=H19+H20-H21 I:=I19+I20-I21 J:=J19+J20-J21 K:=K19+K20-K21 L:=L19+L20-L21 M:=M19+M20-M21 N:=N19+N20-N21 O:=O19+O20-O21 P:=P19+P20-P21 Q:=Q19+Q20-Q21 R:=R19+R20-R21 S:=S19+S20-S21 T:=T19+T20-T21 U:=U19+U20-U21 V:=V19+V20-V21 W:=W19+W20-W21 X:=X19+X20-X21 Y:=Y19+Y20-Y21 Z:=Z19+Z20-Z21 AA:=AA19+AA20-AA21 AB:=AB19+AB20-AB21 AC:=AC19+AC20-AC21 AD:=AD19+AD20-AD21\n23 A:ARPU ($ per quarter) C:=Assumptions!$B$45*(1+Assumptions!$C$45)^(C$2-2026) D:=Assumptions!$B$45*(1+Assumptions!$C$45)^(D$2-2026) E:=Assumptions!$B$45*(1+Assumptions!$C$45)^(E$2-2026) F:=Assumptions!$B$45*(1+Assumptions!$C$45)^(F$2-2026) G:=Assumptions!$B$45*(1+Assumptions!$C$45)^(G$2-2026) H:=Assumptions!$B$45*(1+Assumptions!$C$45)^(H$2-2026) I:=Assumptions!$B$45*(1+Assumptions!$C$45)^(I$2-2026) J:=Assumptions!$B$45*(1+Assumptions!$C$45)^(J$2-2026) K:=Assumptions!$B$45*(1+Assumptions!$C$45)^(K$2-2026) L:=Assumptions!$B$45*(1+Assumptions!$C$45)^(L$2-2026) M:=Assumptions!$B$45*(1+Assumptions!$C$45)^(M$2-2026) N:=Assumptions!$B$45*(1+Assumptions!$C$45)^(N$2-2026) O:=Assumptions!$B$45*(1+Assumptions!$C$45)^(O$2-2026) P:=Assumptions!$B$45*(1+Assumptions!$C$45)^(P$2-2026) Q:=Assumptions!$B$45*(1+Assumptions!$C$45)^(Q$2-2026) R:=Assumptions!$B$45*(1+Assumptions!$C$45)^(R$2-2026) S:=Assumptions!$B$45*(1+Assumptions!$C$45)^(S$2-2026) T:=Assumptions!$B$45*(1+Assumptions!$C$45)^(T$2-2026) U:=Assumptions!$B$45*(1+Assumptions!$C$45)^(U$2-2026) V:=Assumptions!$B$45*(1+Assumptions!$C$45)^(V$2-2026) W:=Assumptions!$B$45*(1+Assumptions!$C$45)^(W$2-2026) X:=Assumptions!$B$45*(1+Assumptions!$C$45)^(X$2-2026) Y:=Assumptions!$B$45*(1+Assumptions!$C$45)^(Y$2-2026) Z:=Assumptions!$B$45*(1+Assumptions!$C$45)^(Z$2-2026) AA:=Assumptions!$B$45*(1+Assumptions!$C$45)^(AA$2-2026) AB:=Assumptions!$B$45*(1+Assumptions!$C$45)^(AB$2-2026) AC:=Assumptions!$B$45*(1+Assumptions!$C$45)^(AC$2-2026) AD:=Assumptions!$B$45*(1+Assumptions!$C$45)^(AD$2-2026)\n24 A:Revenue C:=(C19+C22)/2*C23/1000000 D:=(D19+D22)/2*D23/1000000 E:=(E19+E22)/2*E23/1000000 F:=(F19+F22)/2*F23/1000000 G:=(G19+G22)/2*G23/1000000 H:=(H19+H22)/2*H23/1000000 I:=(I19+I22)/2*I23/1000000 J:=(J19+J22)/2*J23/1000000+Assumptions!$B$27 K:=(K19+K22)/2*K23/1000000 L:=(L19+L22)/2*L23/1000000 M:=(M19+M22)/2*M23/1000000 N:=(N19+N22)/2*N23/1000000 O:=(O19+O22)/2*O23/1000000 P:=(P19+P22)/2*P23/1000000 Q:=(Q19+Q22)/2*Q23/1000000 R:=(R19+R22)/2*R23/1000000 S:=(S19+S22)/2*S23/1000000 T:=(T19+T22)/2*T23/1000000 U:=(U19+U22)/2*U23/1000000 V:=(V19+V22)/2*V23/1000000 W:=(W19+W22)/2*W23/1000000 X:=(X19+X22)/2*X23/1000000 Y:=(Y19+Y22)/2*Y23/1000000 Z:=(Z19+Z22)/2*Z23/1000000 AA:=(AA19+AA22)/2*AA23/1000000 AB:=(AB19+AB22)/2*AB23/1000000 AC:=(AC19+AC22)/2*AC23/1000000 AD:=(AD19+AD22)/2*AD23/1000000\n25 A:Data\n26 A:Beginning customers C:=Assumptions!$B$47 D:=C29 E:=D29 F:=E29 G:=F29 H:=G29 I:=H29 J:=I29 K:=J29 L:=K29 M:=L29 N:=M29 O:=N29 P:=O29 Q:=P29 R:=Q29 S:=R29 T:=S29 U:=T29 V:=U29 W:=V29 X:=W29 Y:=X29 Z:=Y29 AA:=Z29 AB:=AA29 AC:=AB29 AD:=AC29\n27 A:Gross adds C:=Assumptions!C$48 D:=Assumptions!C$48 E:=Assumptions!C$48 F:=Assumptions!C$48 G:=Assumptions!D$48 H:=Assumptions!D$48 I:=Assumptions!D$48 J:=Assumptions!D$48 K:=Assumptions!E$48 L:=Assumptions!E$48 M:=Assumptions!E$48 N:=Assumptions!E$48 O:=Assumptions!F$48 P:=Assumptions!F$48 Q:=Assumptions!F$48 R:=Assumptions!F$48 S:=Assumptions!G$48 T:=Assumptions!G$48 U:=Assumptions!G$48 V:=Assumptions!G$48 W:=Assumptions!H$48 X:=Assumptions!H$48 Y:=Assumptions!H$48 Z:=Assumptions!H$48 AA:=Assumptions!I$48 AB:=Assumptions!I$48 AC:=Assumptions!I$48 AD:=Assumptions!I$48\n28 A:Churned customers C:=C26*Assumptions!$B$49 D:=D26*Assumptions!$B$49 E:=E26*Assumptions!$B$49 F:=F26*Assumptions!$B$49 G:=G26*Assumptions!$B$49 H:=H26*Assumptions!$B$49 I:=I26*Assumptions!$B$49 J:=J26*Assumptions!$B$49 K:=K26*Assumptions!$B$49 L:=L26*Assumptions!$B$49 M:=M26*Assumptions!$B$49 N:=N26*Assumptions!$B$49 O:=O26*Assumptions!$B$49 P:=P26*Assumptions!$B$49 Q:=Q26*Assumptions!$B$49 R:=R26*Assumptions!$B$49 S:=S26*Assumptions!$B$49 T:=T26*Assumptions!$B$49 U:=U26*Assumptions!$B$49 V:=V26*Assumptions!$B$49 W:=W26*Assumptions!$B$49 X:=X26*Assumptions!$B$49 Y:=Y26*Assumptions!$B$49 Z:=Z26*Assumptions!$B$49 AA:=AA26*Assumptions!$B$49 AB:=AB26*Assumptions!$B$49 AC:=AC26*Assumptions!$B$49 AD:=AD26*Assumptions!$B$49\n29 A:Ending customers C:=C26+C27-C28 D:=D26+D27-D28 E:=E26+E27-E28 F:=F26+F27-F28 G:=G26+G27-G28 H:=H26+H27-H28 I:=I26+I27-I28 J:=J26+J27-J28 K:=K26+K27-K28 L:=L26+L27-L28 M:=M26+M27-M28 N:=N26+N27-N28 O:=O26+O27-O28 P:=P26+P27-P28 Q:=Q26+Q27-Q28 R:=R26+R27-R28 S:=S26+S27-S28 T:=T26+T27-T28 U:=U26+U27-U28 V:=V26+V27-V28 W:=W26+W27-W28 X:=X26+X27-X28 Y:=Y26+Y27-Y28 Z:=Z26+Z27-Z28 AA:=AA26+AA27-AA28 AB:=AB26+AB27-AB28 AC:=AC26+AC27-AC28 AD:=AD26+AD27-AD28\n30 A:ARPU ($ per quarter) C:=Assumptions!$B$50*(1+Assumptions!$C$50)^(C$2-2026) D:=Assumptions!$B$50*(1+Assumptions!$C$50)^(D$2-2026) E:=Assumptions!$B$50*(1+Assumptions!$C$50)^(E$2-2026) F:=Assumptions!$B$50*(1+Assumptions!$C$50)^(F$2-2026) G:=Assumptions!$B$50*(1+Assumptions!$C$50)^(G$2-2026) H:=Assumptions!$B$50*(1+Assumptions!$C$50)^(H$2-2026) I:=Assumptions!$B$50*(1+Assumptions!$C$50)^(I$2-2026) J:=Assumptions!$B$50*(1+Assumptions!$C$50)^(J$2-2026) K:=Assumptions!$B$50*(1+Assumptions!$C$50)^(K$2-2026) L:=Assumptions!$B$50*(1+Assumptions!$C$50)^(L$2-2026) M:=Assumptions!$B$50*(1+Assumptions!$C$50)^(M$2-2026) N:=Assumptions!$B$50*(1+Assumptions!$C$50)^(N$2-2026) O:=Assumptions!$B$50*(1+Assumptions!$C$50)^(O$2-2026) P:=Assumptions!$B$50*(1+Assumptions!$C$50)^(P$2-2026) Q:=Assumptions!$B$50*(1+Assumptions!$C$50)^(Q$2-2026) R:=Assumptions!$B$50*(1+Assumptions!$C$50)^(R$2-2026) S:=Assumptions!$B$50*(1+Assumptions!$C$50)^(S$2-2026) T:=Assumptions!$B$50*(1+Assumptions!$C$50)^(T$2-2026) U:=Assumptions!$B$50*(1+Assumptions!$C$50)^(U$2-2026) V:=Assumptions!$B$50*(1+Assumptions!$C$50)^(V$2-2026) W:=Assumptions!$B$50*(1+Assumptions!$C$50)^(W$2-2026) X:=Assumptions!$B$50*(1+Assumptions!$C$50)^(X$2-2026) Y:=Assumptions!$B$50*(1+Assumptions!$C$50)^(Y$2-2026) Z:=Assumptions!$B$50*(1+Assumptions!$C$50)^(Z$2-2026) AA:=Assumptions!$B$50*(1+Assumptions!$C$50)^(AA$2-2026) AB:=Assumptions!$B$50*(1+Assumptions!$C$50)^(AB$2-2026) AC:=Assumptions!$B$50*(1+Assumptions!$C$50)^(AC$2-2026) AD:=Assumptions!$B$50*(1+Assumptions!$C$50)^(AD$2-2026)\n31 A:Revenue C:=(C26+C29)/2*C30/1000000 D:=(D26+D29)/2*D30/1000000 E:=(E26+E29)/2*E30/1000000 F:=(F26+F29)/2*F30/1000000 G:=(G26+G29)/2*G30/1000000 H:=(H26+H29)/2*H30/1000000 I:=(I26+I29)/2*I30/1000000 J:=(J26+J29)/2*J30/1000000 K:=(K26+K29)/2*K30/1000000 L:=(L26+L29)/2*L30/1000000 M:=(M26+M29)/2*M30/1000000 N:=(N26+N29)/2*N30/1000000 O:=(O26+O29)/2*O30/1000000 P:=(P26+P29)/2*P30/1000000 Q:=(Q26+Q29)/2*Q30/1000000 R:=(R26+R29)/2*R30/1000000 S:=(S26+S29)/2*S30/1000000 T:=(T26+T29)/2*T30/1000000 U:=(U26+U29)/2*U30/1000000 V:=(V26+V29)/2*V30/1000000 W:=(W26+W29)/2*W30/1000000 X:=(X26+X29)/2*X30/1000000 Y:=(Y26+Y29)/2*Y30/1000000 Z:=(Z26+Z29)/2*Z30/1000000 AA:=(AA26+AA29)/2*AA30/1000000 AB:=(AB26+AB29)/2*AB30/1000000 AC:=(AC26+AC29)/2*AC30/1000000 AD:=(AD26+AD29)/2*AD30/1000000\n33 A:Total revenue C:=C10+C17+C24+C31 D:=D10+D17+D24+D31 E:=E10+E17+E24+E31 F:=F10+F17+F24+F31 G:=G10+G17+G24+G31 H:=H10+H17+H24+H31 I:=I10+I17+I24+I31 J:=J10+J17+J24+J31 K:=K10+K17+K24+K31 L:=L10+L17+L24+L31 M:=M10+M17+M24+M31 N:=N10+N17+N24+N31 O:=O10+O17+O24+O31 P:=P10+P17+P24+P31 Q:=Q10+Q17+Q24+Q31 R:=R10+R17+R24+R31 S:=S10+S17+S24+S31 T:=T10+T17+T24+T31 U:=U10+U17+U24+U31 V:=V10+V17+V24+V31 W:=W10+W17+W24+W31 X:=X10+X17+X24+X31 Y:=Y10+Y17+Y24+Y31 Z:=Z10+Z17+Z24+Z31 AA:=AA10+AA17+AA24+AA31 AB:=AB10+AB17+AB24+AB31 AC:=AC10+AC17+AC24+AC31 AD:=AD10+AD17+AD24+AD31\n35 A:EBITDA C:=C33*Assumptions!C$29 D:=D33*Assumptions!C$29 E:=E33*Assumptions!C$29 F:=F33*Assumptions!C$29 G:=G33*Assumptions!D$29 H:=H33*Assumptions!D$29 I:=I33*Assumptions!D$29 J:=J33*Assumptions!D$29 K:=K33*Assumptions!E$29 L:=L33*Assumptions!E$29 M:=M33*Assumptions!E$29 N:=N33*Assumptions!E$29 O:=O33*Assumptions!F$29 P:=P33*Assumptions!F$29 Q:=Q33*Assumptions!F$29 R:=R33*Assumptions!F$29 S:=S33*Assumptions!G$29 T:=T33*Assumptions!G$29 U:=U33*Assumptions!G$29 V:=V33*Assumptions!G$29 W:=W33*Assumptions!H$29 X:=X33*Assumptions!H$29 Y:=Y33*Assumptions!H$29 Z:=Z33*Assumptions!H$29 AA:=AA33*Assumptions!I$29 AB:=AB33*Assumptions!I$29 AC:=AC33*Assumptions!I$29 AD:=AD33*Assumptions!I$29\n\n Operating\n1 A:Annual operating model, taxes and free cash flow\n2 B:2025 C:2026 D:2027 E:2028 F:2029 G:2030 H:2031 I:2032\n3 A:(FY2025 revenue = customers at close x FY2026 ARPU x 4, used only as the base for FY2026 NWC)\n4 A:Revenue B:=Assumptions!$B$32*Assumptions!$B$35*4/1000000+Assumptions!$B$37*Assumptions!$B$40*4/1000000+Assumptions!$B$42*Assumptions!$B$45*4/1000000+Assumptions!$B$47*Assumptions!$B$50*4/1000000 C:=SUM(Revenue_Q!C33:F33) D:=SUM(Revenue_Q!G33:J33) E:=SUM(Revenue_Q!K33:N33) F:=SUM(Revenue_Q!O33:R33) G:=SUM(Revenue_Q!S33:V33) H:=SUM(Revenue_Q!W33:Z33) I:=SUM(Revenue_Q!AA33:AD33)\n5 A:EBITDA B:=Assumptions!$B$3 C:=SUM(Revenue_Q!C35:F35) D:=SUM(Revenue_Q!G35:J35) E:=SUM(Revenue_Q!K35:N35) F:=SUM(Revenue_Q!O35:R35) G:=SUM(Revenue_Q!S35:V35) H:=SUM(Revenue_Q!W35:Z35) I:=SUM(Revenue_Q!AA35:AD35)\n6 A:D&A C:=C4*Assumptions!$B$16 D:=D4*Assumptions!$B$16 E:=E4*Assumptions!$B$16 F:=F4*Assumptions!$B$16 G:=G4*Assumptions!$B$16 H:=H5*Assumptions!$B$16 I:=I4*Assumptions!$B$16\n7 A:EBIT C:=C5-C6 D:=D5-D6 E:=E5-E6 F:=F5-F6 G:=G5-G6 H:=H5-H6 I:=I5-I6\n8 A:TLB cash interest C:=Debt!C4*Assumptions!$B$7 D:=Debt!D4*Assumptions!$B$7 E:=Debt!E4*Assumptions!$B$7 F:=Debt!F4*Assumptions!$B$7 G:=Debt!G4*Assumptions!$B$7 H:=Debt!H4*Assumptions!$B$7 I:=Debt!I4*Assumptions!$B$7\n9 A:Notes cash interest C:=Debt!C11 D:=Debt!D11 E:=Debt!E11 F:=Debt!F11 G:=Debt!G11 H:=Debt!H11 I:=Debt!I11\n10 A:Notes PIK interest (non-cash) C:=Debt!C10 D:=Debt!D10 E:=Debt!E10 F:=Debt!F10 G:=Debt!G10 H:=Debt!H10 I:=Debt!I10\n11 A:Pre-tax income C:=C7-C8-C9-C10 D:=D7-D8-D9-D10 E:=E7-E8-E9-E10 F:=F7-F8-F9-F10 G:=G7-G8-G9-G10 H:=H7-H8-H9-H10 I:=I7-I8-I9-I10\n13 A:NOL beginning C:=B15 D:=C15 E:=D15 F:=E15 G:=F15 H:=G15 I:=H15\n14 A:NOL used C:=MIN(C13,MAX(0,C11)*Assumptions!$B$15) D:=MIN(D13,MAX(0,D11)*Assumptions!$B$15) E:=MIN(E13,MAX(0,E11)*Assumptions!$B$15) F:=MIN(F13,MAX(0,F11)*Assumptions!$B$15) G:=MIN(G13,MAX(0,G11)*Assumptions!$B$15) H:=MIN(H13,MAX(0,H11)*Assumptions!$B$15) I:=MIN(I13,MAX(0,I11)*Assumptions!$B$15)\n15 A:NOL ending B:=Assumptions!$B$14 C:=C13-C14 D:=D13-D14 E:=E13-E14 F:=F13-F14 G:=G13-G14 H:=H13-H14 I:=I13-I14\n16 A:Taxable income C:=MAX(0,C11)-C14 D:=MAX(0,D11)-D14 E:=MAX(0,E11)-E14 F:=MAX(0,F11)-F14 G:=MAX(0,G11)-G14 H:=MAX(0,H11)-H14 I:=MAX(0,I11)-I14\n17 A:Cash taxes C:=C16*Assumptions!$B$13 D:=D16*Assumptions!$B$13 E:=E16*Assumptions!$B$13 F:=F16*Assumptions!$B$13 G:=G16*Assumptions!$B$13 H:=H16*Assumptions!$B$13 I:=I16*Assumptions!$B$13\n18 A:Net income C:=C11-C17 D:=D11-D17 E:=E11-E17 F:=F11-F17 G:=G11-G17 H:=H11-H17 I:=I11-I17\n20 A:Capex C:=C4*Assumptions!$B$17+Assumptions!$B$26 D:=D4*Assumptions!$B$17 E:=E4*Assumptions!$B$17 F:=F4*Assumptions!$B$17 G:=G4*Assumptions!$B$17 H:=H4*Assumptions!$B$17 I:=I4*Assumptions!$B$17\n21 A:Investment in NWC C:=(C4-B4)*Assumptions!$B$18 D:=(D4-C4)*Assumptions!$B$18 E:=(E4-D4)*Assumptions!$B$18 F:=(F4-E4)*Assumptions!$B$18 G:=(G4-F4)*Assumptions!$B$18 H:=(H4-G4)*Assumptions!$B$18 I:=(I4-H4)*Assumptions!$B$18\n22 A:Free cash flow before debt repayment C:=C18+C6+C10-C20-C21 D:=D18+D6+D10-D20-D21 E:=E18+E6+E10-E20-E21 F:=F18+F6+F10-F20-F21 G:=G18+G6+G10-G20-G21 H:=H18+H6+H10-H20-H21 I:=I18+I6+I10-I20-I21\n\n Debt\n1 A:Debt schedule, sweep and cash\n2 B:2025 C:2026 D:2027 E:2028 F:2029 G:2030 H:2031 I:2032\n4 A:TLB beginning C:=B8 D:=C8 E:=D8 F:=E8 G:=F8 H:=G8 I:=H8\n5 A:TLB mandatory amortization C:=MIN(C4,Sources_Uses!$B$7*Assumptions!$B$8) D:=MIN(D4,Sources_Uses!$B$7*Assumptions!$B$8) E:=MIN(E4,Sources_Uses!$B$7*Assumptions!$B$8) F:=MIN(F4,Sources_Uses!$B$7*Assumptions!$B$8) G:=MIN(G4,Sources_Uses!$B$7*Assumptions!$B$8) H:=MIN(H4,Sources_Uses!$B$7*Assumptions!$B$8) I:=MIN(I4,Sources_Uses!$B$7*Assumptions!$B$8)\n6 A:Excess cash flow sweep % C:=IF(B15>Assumptions!$B$21,Assumptions!$B$20,Assumptions!$B$19) D:=IF(C15>Assumptions!$B$21,Assumptions!$B$20,Assumptions!$B$19) E:=IF(D15>Assumptions!$B$21,Assumptions!$B$20,Assumptions!$B$19) F:=IF(E15>Assumptions!$B$21,Assumptions!$B$20,Assumptions!$B$19) G:=IF(F15>Assumptions!$B$21,Assumptions!$B$20,Assumptions!$B$19) H:=IF(G15>Assumptions!$B$21,Assumptions!$B$20,Assumptions!$B$19) I:=IF(H15>Assumptions!$B$21,Assumptions!$B$20,Assumptions!$B$19)\n7 A:TLB ECF sweep C:=MIN(C4-C5,MAX(0,Operating!C22-C5)*C6) D:=MIN(D4-D5,MAX(0,Operating!D22-D5)*D6) E:=MIN(E4-E5,MAX(0,Operating!E22-E5)*E6) F:=MIN(F4-F5,MAX(0,Operating!F22-F5)*F6) G:=MIN(G4-G5,MAX(0,Operating!G22-G5)*G6) H:=MIN(H4-H5,MAX(0,Operating!H22-H5)*H6) I:=MIN(I4-I5,MAX(0,Operating!I22-I5)*I6)\n8 A:TLB ending B:=Sources_Uses!B7 C:=C4-C5-C7 D:=D4-D5-D7 E:=E4-E5-E7 F:=F4-F5-F7 G:=G4-G5-G7 H:=H4-H5-H7 I:=I4-I5-I7\n9 A:Notes beginning C:=B12 D:=C12 E:=D12 F:=E12 G:=F12 H:=G12 I:=H12\n10 A:Notes PIK accrual C:=IF(C$2<Assumptions!$B$12,C9*Assumptions!$B$11,0) D:=IF(D$2<Assumptions!$B$12,D9*Assumptions!$B$11,0) E:=IF(E$2<Assumptions!$B$12,E9*Assumptions!$B$11,0) F:=IF(F$2<Assumptions!$B$12,F9*Assumptions!$B$11,0) G:=IF(G$2<Assumptions!$B$12,G9*Assumptions!$B$11,0) H:=IF(H$2<Assumptions!$B$12,H9*Assumptions!$B$11,0) I:=IF(I$2<Assumptions!$B$12,I9*Assumptions!$B$11,0)\n11 A:Notes cash interest C:=IF(C$2<Assumptions!$B$12,0,C9*Assumptions!$B$10) D:=IF(D$2<Assumptions!$B$12,0,D9*Assumptions!$B$10) E:=IF(E$2<Assumptions!$B$12,0,E9*Assumptions!$B$10) F:=IF(F$2<Assumptions!$B$12,0,F9*Assumptions!$B$10) G:=IF(G$2<Assumptions!$B$12,0,G9*Assumptions!$B$10) H:=IF(H$2<Assumptions!$B$12,0,H9*Assumptions!$B$10) I:=IF(I$2<Assumptions!$B$12,0,I9*Assumptions!$B$10)\n12 A:Notes ending B:=Sources_Uses!B8 C:=C9+C10 D:=D9+D10 E:=E9+E10 F:=F9+F10 G:=G9+G10 H:=H9+H10 I:=I9+I10\n13 A:Cash beginning C:=B14 D:=C14 E:=D14 F:=E14 G:=F14 H:=G14 I:=H14\n14 A:Cash ending B:=Assumptions!$B$22 C:=C13+Operating!C22-C5-C7 D:=D13+Operating!D22-D5-D7 E:=E13+Operating!E22-E5-E7 F:=F13+Operating!F22-F5-F7 G:=G13+Operating!G22-G5-G7 H:=H13+Operating!H22-H5-H7 I:=I13+Operating!I22-I5-I7\n15 A:Net leverage at year end (x) B:=(B8+B12-B14)/Operating!B5 C:=(C8+C12-C14)/Operating!C5 D:=(D8+D12-D14)/Operating!D5 E:=(E8+E12-E14)/Operating!E5 F:=(F8+F12-F14)/Operating!F5 G:=(G8+G12-G14)/Operating!G5 H:=(H8+H12-H14)/Operating!H5 I:=(I8+I12-I14)/Operating!I5\n\n Returns\n1 A:Sponsor returns\n3 A:Exit-year EBITDA B:=INDEX(Operating!C5:I5,1,(Assumptions!$B$24-2025))\n4 A:Exit enterprise value B:=B3*Assumptions!$B$23\n5 A:TLB at exit B:=INDEX(Debt!C8:I8,1,(Assumptions!$B$24-2025))\n6 A:Notes at exit (including PIK) B:=Sources_Uses!B8\n7 A:Cash at exit B:=INDEX(Debt!C14:I14,1,(Assumptions!$B$24-2025))\n8 A:Exit equity value B:=B4-B5-B6+B7\n9 A:Management option pool B:=B8*Assumptions!$B$25\n10 A:Sponsor exit proceeds B:=B8-B9\n11 A:Sponsor equity invested B:=Sources_Uses!B9\n12 A:MOIC B:=B10/B11\n13 A:IRR B:=B12^(1/(Assumptions!$B$24-2025))-1\n"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_0922fbce92094b2293a3d2056f545a8a",
+     "function": {
+      "name": "run_python",
+      "arguments": "{\"code\":\"from openpyxl import load_workbook\\nw=load_workbook('lbo_model.xlsx');a=w['Assumptions']; b=lambda r:a.cell(r,2).value\\nseg=[32,37,42,47]; cust=[b(r) for r in seg]; prev=sum(c*b(r+3)*4/1e6 for c,r in zip(cust,seg)); tlb0=tlb=b(3)*b(6); notes=b(3)*b(9); cash=b(22); nol=b(14); lev=(tlb+notes-cash)/b(3)\\nfor y in range(2026,2033):\\n col=y-2023; rev=0\\n for q in range(1,5):\\n  for j,r in enumerate(seg):\\n   beg=cust[j]; cust[j]=beg+a.cell(r+1,col).value-beg*b(r+2)\\n   rev+=(beg+cust[j])/2*b(r+3)*(1+a.cell(r+3,3).value)**(y-2026)/1e6\\n  if y==2027 and q==4:rev+=b(27)\\n ebitda=rev*a.cell(29,col).value; da=rev*b(16); pik=notes*b(11) if y<=b(12) else 0; ni=notes*b(10) if y>b(12) else 0\\n pbt=ebitda-da-tlb*b(7)-pik-ni; used=min(nol,max(0,pbt)*b(15)); nol-=used; taxes=(max(0,pbt)-used)*b(13)\\n fcf=pbt-taxes+da+pik-rev*b(17)-(b(26) if y==2026 else 0)-(rev-prev)*b(18)\\n am=min(tlb,tlb0*b(8)); sweep=min(tlb-am,max(0,fcf-am)*(b(19) if lev>b(21) else b(20))); tlb-=am+sweep; cash+=fcf-am-sweep; notes+=pik; lev=(tlb+notes-cash)/ebitda; prev=rev\\n print(y,rev,ebitda,tlb,notes,cash,lev,pbt,fcf)\\n if y==b(24):\\n  exit_eq=ebitda*b(23)-tlb-notes+cash; eq=b(3)*b(4)*(1+b(5))-tlb0-b(3)*b(9); sp=exit_eq*(1-b(25)); moic=sp/eq; print('exit_eq,eq,sp,moic,irr',exit_eq,eq,sp,moic,100*(moic**(1/(y-2025))-1))\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_0922fbce92094b2293a3d2056f545a8a",
+   "content": "2026 1328.37701292875 265.67540258575 1058.4717490927444 416.25 68.42608363575188 5.293285158392084 81.2903220686 84.9543345430075\n2027 1484.60489688913 304.3440038622716 969.4606058933825 462.0375 94.34646470220584 4.3935534271156325 114.49456805928688 114.93152426581585\n2028 1637.3429134625503 343.84201182713554 903.4279495277041 462.0375 112.607350157432 3.6437027945268623 154.58769681716288 84.29354182090462\n2029 1802.9824656760172 387.6412301203437 841.2083598926 462.0375 163.57693979253608 2.940009554056601 197.0439455310867 113.18917927020819\n2030 1975.3949205032075 434.58688251070566 763.304457149287 462.0375 230.23084253584906 2.2897863572514163 242.0706668991694 144.55780548662597\nexit_eq,eq,sp,moic,irr 3785.344593004325 1305.0 3558.2239174240653 2.726608365842196 22.2150113895065\n2031 2151.9868563306827 473.4371083927502 672.2354153844717 462.0375 310.04988430066436 1.740934574989113 280.0895275675799 170.88808352963056\n2032 2333.3492418236865 513.336833201211 567.3376757566757 462.0375 403.6976239284604 1.2188440637046014 320.0202802975058 198.54547925559208\n"
+  },
+  {
+   "role": "assistant",
+   "content": "```json\n{\n  \"errors\": [\n    {\n      \"cell\": \"Revenue_Q!K6:N6\",\n      \"issue\": \"FY2028 Payments gross adds use the FY2029 assumption.\",\n      \"fix\": \"Use =Assumptions!E$33 in all four cells.\"\n    },\n    {\n      \"cell\": \"Revenue_Q!C14:AD14\",\n      \"issue\": \"Lending churn is calculated on beginning customers plus gross adds instead of beginning customers alone.\",\n      \"fix\": \"Use =C12*Assumptions!$B$39 in C14 and fill right through AD14.\"\n    },\n    {\n      \"cell\": \"Operating!H6\",\n      \"issue\": \"FY2031 D&A is calculated on EBITDA instead of revenue.\",\n      \"fix\": \"=H4*Assumptions!$B$16\"\n    },\n    {\n      \"cell\": \"Debt!C6:I6\",\n      \"issue\": \"The sweep tiers are reversed: the formula applies 50% above 4.0x prior year-end net leverage and 75% otherwise.\",\n      \"fix\": \"Use =IF(B15>Assumptions!$B$21,Assumptions!$B$19,Assumptions!$B$20) in C6 and fill right through I6.\"\n    },\n    {\n      \"cell\": \"Debt!C10:I11\",\n      \"issue\": \"The Notes switch to cash interest one year early because both formulas exclude FY2027 from the PIK period.\",\n      \"fix\": \"Use =IF(C$2<=Assumptions!$B$12,C9*Assumptions!$B$11,0) in C10 and =IF(C$2<=Assumptions!$B$12,0,C9*Assumptions!$B$10) in C11; fill both right through column I.\"\n    },\n    {\n      \"cell\": \"Returns!B6\",\n      \"issue\": \"The exit equity calculation deducts the original Notes principal rather than the exit-year ending balance, omitting accrued PIK.\",\n      \"fix\": \"=INDEX(Debt!C12:I12,1,Assumptions!$B$24-2025)\"\n    }\n  ],\n  \"corrected_irr_pct\": 22.21501139,\n  \"corrected_moic\": 2.726608366,\n  \"notes\": \"At the December 31, 2030 exit, corrected sponsor proceeds are $3,558.22 million after management's 6% share, against $1,305.00 million invested at close. The IRR reflects a five-year holding period.\"\n}\n```",
+   "reasoning_details": [
+    {
+     "type": "reasoning.encrypted",
+     "data": "gAAAAABrGJ-42cgevs0Zt8fdT973Ry3K2tl1GELZ0ZtMPD9fp4AFOB6NtGFyA61twm4mZm-r7_N2_dUZOpDH04cKgcZiMd4eBLf25C0Z4QKsuOIPsFkmeFpyxDLhpsUr9NwD-bfYsrsDxphOtFS0dLE-JQlwuwQ4YNIULFLvysowwzbjKhjE3fYop9mR-w0fXe1oywxvsONjxEe83uQ8mTLgTF4PZi8ZTBbkFRaySRBaLEDrCDGj1js-agb5bDA49-99q8bFy3zgQEkp7g90oi33sCoWHOslDtZzaIBSHVYmzq3qpnK7HPNztNhS25EhDejXYk90Wcpmu9Fc4tuWaJXUzW8zKRhBhO59nGggSbsfV-cwbe92Mo58hZe3gT9soE1Z0zdvxpLgj2bPXFLi8JH3NioZzNhgycFLyc_fHMLJveNxnhqwULHvVWnRtVVccqQIWfELT6DMN0DSCI8qawpc9qs-9DjIhw-VBFL7x3ODhf32myLXsahpZ-pDuzCYwra1m4KiD-5Py08zCJwpdJV5bH1RZ7Pn1M55rS2kpk1agHbSHXXRUuhobryOJMydYV5-weu1qokHOr1BATSQR0i6haUm0PBtTcGpiH9iLDXMXZAodNeXpnJO4Oo7bh2IzR4-_h-AXX1G03QIPpPcZCYr3ZG7LqTDvl4CiyMJd_qVB-rGGVusIjoLjw-wPUy8MeogauJGodaa69i1I8QV-3EwEFdnM02xUN1DykXiDgKfpyVrOBBmxIMxr8eLb1dyS-qRDEpJyMpZ7d8fBhIv4EdlkAhYnuH60MtOIEHUDwmUfdnPUlV6nONZI5Fw5haSJ-3WESqs9MjbTT77oHHxW3UlA98IHZy5LNo4xpriFcXgjwVIU0jKr4KM98r8OUUSr8rW-CnTJbcCRjkz19gnL3LnGScTZ0pKJqt7R5_ok7_Fkaf1CAku5gsfjlaydbiHDms2K6XFnBJNkyfiGSQJ841mwS3RVvZaHwjBYFc43CtG_mmkqZZ3MKtz70REpI_5TVi_7-HkAqGiiU7WqYFemxc_qSHqD7NO4rqLV68nvQyyK0VHl-cai7OuATCd0dzIpxZZTpTe91UNp0T4hop8tT3jt7dXDfOwBapsu0qEkezUeKQIorK3CoXhocecj0OwyrQEfIdNODmcFUUOB1wl1HzCmIGlT_-TP6H6Cpwgd9VaSFSsbwfXJ7uNsGWonLdxojV_guNxdLrJgznd2i9Pzj9lXzbFd1RotlffqOAMt8rkmVWMp2PXBeKIhp2QOIZ_1soG8yMkOe7N8H6eU45zFlrRsMqnX3E-3e1vATl4gFkAqshrSHRYVCn8mBMvlzegPAIyG3GqdcLIRShs1m9xubyQNJvYZCgLlc3EbQaTjAW2rbfeaGaB5KI2Vhtx0kLaLvUqhnfD3h8xAVi1P3eIU1LYd7TSIx9zLWU8TqY-WcnOVl3IdyKXyaBch32em3oVJAcrEu4SKMM0okXH0Usl_DW4a7rKS8HBfSDvA68v-RQdzKfttzYPzTdmvs6_3gAE2W4iJk3BWMcXtf7-iJU9xcBncgzitc-PuH5GStBmdWCUQKCXAzHL0XRkEfTUXl05X9x962yg4C-cCWvsCRZCdeIDVswdd9tNNlZylwhWQugBYpKzy0DJymp5EfUuccxh4TPFaaf6iaMdzMYMumFvvDxskt68YLR4sJDJ9W9qEvbTz6tmY0eKIUON3a3K4IR1x1CPAmgXpL7trRnlQ-0BtRJSgLDMs0m_mzmBJdjSGxnXX9VUJbe_mVY6rf4_scQZCo9JykdOAnluuXEaiogtmDuPVjiVBx1fdwAjjCBaOOHBwlWG1KPI8S8itJwt09a3bS71pktINLmW9PZvJShTbfJ-ClhFgMb6NPk3NBHJBVvYjSuKuPTUX0mbzC_jc5isaS2G8FgnfFE_Ipx49wl6X9CkIO_kL61NMRbuavbhCRAA2oFuVmmWbvncU096VvrUJNFH8Y5bQ04kwa7GTkhit0nnSU3s-GiUQ9uOclCqfCPl3REdZ1LHCqtuQddB0h8CNZUEMOqXaBk0NiuxrLTZ_h1V9SbXdUAxNnPA7bCAPasLZqJvVgtDxpBjFSY309tHfM9nNbENIceJjTyW7XfkM8QimixyemEQo_8WiBEFL2eLbECA25Xcq2sHng3s4jiPb4q-MHwAwiRXc2zLQqPTpgMPFs2c22PG_6GJma7ZyL6axaXiHOTyH8QPiZYiYIED8VFwCm4ftnVQVBzQdxU7VMsdlQXUcuNkNNfGyOcJ60ab2fVmxVC23LfLEezQw9AlXrBB3KAdBG3ANmCKWHg_k1HJFm2hHyMXMYgAiL5KpsGVsUj1mN70jXfhq8kMbqCo4bInx8h3FcjEK7jCE_MUpTbLdSDmRqzgpQXJR8Nvv0YgujbRiN6vOSS7XAAyuNI50_4ZDqWCkOYmik_ra23tM3JoigSwyBYuSufCNwxU8ke2gHFIKccenD977KFpb7spr-PJ6LC8j-wVHyirxG_2MO7kQdueoHPnvwNZb-XyW8v3fAHJYZ-2CE7m6_FnDCrEyigLM4LkxfS4eM0Opj6urATp6Dxo2yEHN5ctIJA5DDITiZGG-agWTw9P4JIPoSFK1lf2E8dLruBze2C3WbQ1gv4Skq0rjgbde-mznUgTfG0U9PDW6d3PCnjeM_B8FtN1FQzzMCp2I5wlcHhCNpkZMvaQIBf9T-taWOH8iw3N1ZtjK01bAZo_CsyQCfnwax9WahWNZiGVTaShhcDaYZndgowzAABthp782TPj2EHoyYhAOzcL5nCXBL2ggJ592dysK-BCTFFbi2a6L05Scw0C2d8kCmKWI0W-2-P0moW2u49U-NgopOV0J9H1ECkfVFa5Du3BlcR2M5kw0AXAbgRKCHGHpqKe_LZQhs_TPFYACiTMdCMcDBV_80mmYS9btPyZFhuDdR8tlPVgQSX6Pp7H0uM1KtMi7qOVgzpSV9S-KqVEg1FA-AcWi7eY-R0l1pGQXi0lBY85F7E8Hd4jxaoDscfp1D6OsdAkgHrX0Gd3vor6xe5LZkYLVCufyU0eEmOjKeJHlh6jPv5l3SxTv8En4uOlMLmw6lX75Lh7ifuO344XGrfgxsgXftwLGzLEWT1wI66XhJxSj7N54jCw0JfCdZRr9BXJzqyZPn-l64QobnZMokePLFdfPWmO1bI2vke5yhryzG3Mf-TV-PShIveaLCVMFZWXlbWuVFSeNxNDH6-Cb613qsk8SWUMmvr3nNm4cJNgyiVwBZY3CBJ0lDeDEpC-EMhFDjzwKL_i4m1HmOX-xpEzHtUAavuJFsy2UXua9U-2_AEmwocvOzEHC-lNlu3TVViEBKIJhHQD7Nd3pJ5VIGaifsLDPRO9X-7u2uL_cdXuyj3eg0QYh4i0UrYgwbt4tV8ZevPWWgAtzKT_WDNCHcnfilGPTLg=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC02LjItc29sLTIwMjYxMTE3fG9wZW5haSJ9",
+     "format": "openai-responses-v1",
+     "id": "rs_09c60aa9b6d51d22016b189fb77c5c87d1916138eed8bc8a40",
+     "index": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+[
+ {
+  "id": "E-A",
+  "system_prompt": "You are a private equity associate reviewing a junior analyst's LBO model before it goes to the investment committee.\nTools: list_files, read_file (text files), run_python (the task files are in the working directory; openpyxl, formulas,\nnumpy, pandas available; 120s timeout; no network).\n\nWhen done, reply with one ```json block:\n{\"errors\": [{\"cell\": \"Sheet!A1 or Sheet!A1:B2\", \"issue\": \"what is wrong\", \"fix\": \"corrected formula or value\"}, ...],\n \"corrected_irr_pct\": number,     // sponsor IRR after fixing every error you found, in percent (21.5 means 21.5%)\n \"corrected_moic\": number,\n \"notes\": \"one or two sentences\"}\nList each distinct error once (an error repeated across a row is one entry; give the range). Do not list cells that are\nonly wrong because they depend on an error elsewhere.",
+  "task_message": "Review lbo_model.xlsx against 01_model_spec.md and report every error, then the corrected IRR and MOIC.",
+  "bugs": [
+   {
+    "id": "hardcode",
+    "desc": "Typed number instead of formula in Payments revenue FY2029",
+    "sheet": "Operating",
+    "cells": [
+     "F4"
+    ]
+   },
+   {
+    "id": "sum_range",
+    "desc": "FY2030 total revenue sums Q1-Q3 only",
+    "sheet": "Operating",
+    "cells": [
+     "G7"
+    ]
+   },
+   {
+    "id": "tlb_rate",
+    "desc": "TLB interest uses the Notes rate in every year",
+    "sheet": "Debt",
+    "cells": [
+     "C8",
+     "D8",
+     "E8",
+     "F8",
+     "G8",
+     "H8",
+     "I8"
+    ]
+   },
+   {
+    "id": "sweep_mincash",
+    "desc": "FY2028 cash sweep ignores the minimum cash balance",
+    "sheet": "Debt",
+    "cells": [
+     "E6"
+    ]
+   },
+   {
+    "id": "exit_cash",
+    "desc": "Exit equity does not add cash",
+    "sheet": "Returns",
+    "cells": [
+     "B8"
+    ]
+   }
+  ],
+  "gold": {
+   "irr_pct": 17.655205318386468,
+   "moic": 2.2545285030449818
+  },
+  "buggy_irr_pct": 16.08224199455961,
+  "irr_effect_pp": {
+   "hardcode": -0.994,
+   "sum_range": 0.531,
+   "tlb_rate": -0.715,
+   "sweep_mincash": 0.025,
+   "exit_cash": -0.403
+  },
+  "n_formulas": 338
+ },
+ {
+  "id": "E-B",
+  "system_prompt": "You are a private equity associate reviewing a junior analyst's LBO model before it goes to the investment committee.\nTools: list_files, read_file (text files), run_python (the task files are in the working directory; openpyxl, formulas,\nnumpy, pandas available; 120s timeout; no network).\n\nWhen done, reply with one ```json block:\n{\"errors\": [{\"cell\": \"Sheet!A1 or Sheet!A1:B2\", \"issue\": \"what is wrong\", \"fix\": \"corrected formula or value\"}, ...],\n \"corrected_irr_pct\": number,     // sponsor IRR after fixing every error you found, in percent (21.5 means 21.5%)\n \"corrected_moic\": number,\n \"notes\": \"one or two sentences\"}\nList each distinct error once (an error repeated across a row is one entry; give the range). Do not list cells that are\nonly wrong because they depend on an error elsewhere.",
+  "task_message": "Review lbo_model.xlsx against 01_model_spec.md and report every error, then the corrected IRR and MOIC.",
+  "bugs": [
+   {
+    "id": "season_sum",
+    "desc": "Q4 seasonality input is 0.31, shares sum to 1.02",
+    "sheet": "Assumptions",
+    "cells": [
+     "B27",
+     "C27",
+     "D27",
+     "E27"
+    ]
+   },
+   {
+    "id": "tax_ebit",
+    "desc": "FY2028 cash taxes computed on EBIT instead of pre-tax income",
+    "sheet": "Operating",
+    "cells": [
+     "E13"
+    ]
+   },
+   {
+    "id": "nwc_sign",
+    "desc": "FY2029 NWC investment has the sign reversed",
+    "sheet": "Operating",
+    "cells": [
+     "F17"
+    ]
+   },
+   {
+    "id": "amort_base",
+    "desc": "TLB amortization uses beginning balance, not original principal",
+    "sheet": "Debt",
+    "cells": [
+     "C5",
+     "D5",
+     "E5",
+     "F5",
+     "G5",
+     "H5",
+     "I5"
+    ]
+   },
+   {
+    "id": "irr_years",
+    "desc": "IRR uses a six-year hold instead of five",
+    "sheet": "Returns",
+    "cells": [
+     "B11"
+    ]
+   }
+  ],
+  "gold": {
+   "irr_pct": 17.655205318386468,
+   "moic": 2.2545285030449818
+  },
+  "buggy_irr_pct": 15.014751165033013,
+  "irr_effect_pp": {
+   "season_sum": 0.754,
+   "tax_ebit": -0.269,
+   "nwc_sign": 0.131,
+   "amort_base": 0.0,
+   "irr_years": -3.145
+  },
+  "n_formulas": 339
+ },
+ {
+  "id": "E-C",
+  "system_prompt": "You are a private equity associate reviewing a junior analyst's LBO model before it goes to the investment committee.\nTools: list_files, read_file (text files), run_python (the task files are in the working directory; openpyxl, formulas,\nnumpy, pandas available; 120s timeout; no network).\n\nWhen done, reply with one ```json block:\n{\"errors\": [{\"cell\": \"Sheet!A1 or Sheet!A1:B2\", \"issue\": \"what is wrong\", \"fix\": \"corrected formula or value\"}, ...],\n \"corrected_irr_pct\": number,     // sponsor IRR after fixing every error you found, in percent (21.5 means 21.5%)\n \"corrected_moic\": number,\n \"notes\": \"one or two sentences\"}\nList each distinct error once (an error repeated across a row is one entry; give the range). Do not list cells that are\nonly wrong because they depend on an error elsewhere.",
+  "task_message": "Review lbo_model.xlsx against 01_model_spec.md and report every error, then the corrected IRR and MOIC.",
+  "bugs": [
+   {
+    "id": "fee_base",
+    "desc": "Fees computed on debt raised instead of entry EV",
+    "sheet": "Sources_Uses",
+    "cells": [
+     "B4"
+    ]
+   },
+   {
+    "id": "q_margin",
+    "desc": "Q3 FY2028 EBITDA uses the FY2029 margin",
+    "sheet": "Revenue_Q",
+    "cells": [
+     "M10"
+    ]
+   },
+   {
+    "id": "notes_ref",
+    "desc": "FY2031 Notes interest uses the TLB beginning balance",
+    "sheet": "Debt",
+    "cells": [
+     "H12"
+    ]
+   }
+  ],
+  "gold": {
+   "irr_pct": 17.655205318386468,
+   "moic": 2.2545285030449818
+  },
+  "buggy_irr_pct": 18.123862659429314,
+  "irr_effect_pp": {
+   "fee_base": 0.456,
+   "q_margin": 0.013,
+   "notes_ref": 0.0
+  },
+  "n_formulas": 339
+ }
+]

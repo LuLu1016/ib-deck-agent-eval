@@ -1,0 +1,827 @@
+[
+ {
+  "id": "JPM-1-A",
+  "case": "JPM-1",
+  "cname": "案例 1（JPM-1）",
+  "file": "blind/JPM-1/A.pptx",
+  "ok": 110,
+  "total": 111,
+  "fails": [
+   {
+    "text": "第 2 页上标数量不对，脚注标号应为上标（实际 7 superscript runs）",
+    "cat": "F4",
+    "page": "2",
+    "check": "P2_superscripts"
+   }
+  ],
+  "observed": []
+ },
+ {
+  "id": "JPM-1-B",
+  "case": "JPM-1",
+  "cname": "案例 1（JPM-1）",
+  "file": "blind/JPM-1/B.pptx",
+  "ok": 105,
+  "total": 111,
+  "fails": [
+   {
+    "text": "第 1 页增长率数值缺失：missing: 22.9; 14.8; -3.5; 6.0",
+    "cat": "C1",
+    "page": "1",
+    "check": "P1_Upside_growth"
+   },
+   {
+    "text": "第 2 页区间图的高低值标签缺失或格式不同，缺少：missing: $19.00; $12.60; $44.10; $37.50; $42.20; $42.40",
+    "cat": "G2",
+    "page": "2",
+    "check": "P2_low_high_labels"
+   },
+   {
+    "text": "第 2 页上标数量不对，脚注标号应为上标（实际 7 superscript runs）",
+    "cat": "F4",
+    "page": "2",
+    "check": "P2_superscripts"
+   },
+   {
+    "text": "第 3 页“Premium to unaffecte”这一行应为斜体",
+    "cat": "F1",
+    "page": "3",
+    "check": "P3_italic_Premium to unaffecte"
+   },
+   {
+    "text": "第 3 页“Premium to unaffecte”这一行应为斜体",
+    "cat": "F1",
+    "page": "3",
+    "check": "P3_italic_Premium to unaffecte"
+   },
+   {
+    "text": "第 3 页缺少分区色条",
+    "cat": "C2",
+    "page": "3",
+    "check": "P3_section_bar"
+   }
+  ],
+  "observed": []
+ },
+ {
+  "id": "JPM-1-C",
+  "case": "JPM-1",
+  "cname": "案例 1（JPM-1）",
+  "file": "blind/JPM-1/C.pptx",
+  "ok": 107,
+  "total": 111,
+  "fails": [
+   {
+    "text": "第 1 页有词或数字被拆成两行：(22.9%),(16.9%),(50.0%),(20.2%)",
+    "cat": "L3",
+    "page": "1",
+    "check": "P1_no_word_split"
+   },
+   {
+    "text": "第 3 页有元素重叠（按声明尺寸计算）：Multiples table/Source and notes",
+    "cat": "L2",
+    "page": "3",
+    "check": "P3_table_no_overlap"
+   },
+   {
+    "text": "第 2 页菱形标记数量不对（应为 3 个，实际 1）",
+    "cat": "G2",
+    "page": "2",
+    "check": "P2_diamond_markers"
+   },
+   {
+    "text": "第 2 页上标数量不对，脚注标号应为上标（实际 7 superscript runs）",
+    "cat": "F4",
+    "page": "2",
+    "check": "P2_superscripts"
+   }
+  ],
+  "observed": []
+ },
+ {
+  "id": "JPM-1-D",
+  "case": "JPM-1",
+  "cname": "案例 1（JPM-1）",
+  "file": "blind/JPM-1/D.pptx",
+  "ok": 91,
+  "total": 111,
+  "fails": [
+   {
+    "text": "第 1 页有词或数字被拆成两行：Revenue,Adj.,EBITDA,Current",
+    "cat": "L3",
+    "page": "1",
+    "check": "P1_no_word_split"
+   },
+   {
+    "text": "第 1 页没有页码",
+    "cat": "C2",
+    "page": "1",
+    "check": "P1_slide_number"
+   },
+   {
+    "text": "第 2 页没有页码",
+    "cat": "C2",
+    "page": "2",
+    "check": "P2_slide_number"
+   },
+   {
+    "text": "第 3 页有元素重叠（按声明尺寸计算）：Table 7/TextBox 8",
+    "cat": "L2",
+    "page": "3",
+    "check": "P3_table_no_overlap"
+   },
+   {
+    "text": "第 3 页没有页码",
+    "cat": "C2",
+    "page": "3",
+    "check": "P3_slide_number"
+   },
+   {
+    "text": "第 1 页“相对计划的变化”数值对不上原版（原版用百分比），缺少：missing: -22.9; -16.9; -6.3; -5.7; -7.1; -20.2",
+    "cat": "C1",
+    "page": "1",
+    "check": "P1_Base_deltas"
+   },
+   {
+    "text": "第 1 页“相对计划的变化”数值对不上原版（原版用百分比），缺少：missing: -22.9; -16.9; -3.9; -0.6; -1.4; -20.2",
+    "cat": "C1",
+    "page": "1",
+    "check": "P1_Upside_deltas"
+   },
+   {
+    "text": "第 1 页“相对计划的变化”数值对不上原版（原版用百分比），缺少：missing: 0.2; -0.6; -8.9; 0.2; -0.6; -11.1",
+    "cat": "C1",
+    "page": "1",
+    "check": "P1_consensus_deltas"
+   },
+   {
+    "text": "第 2 页估值区间图没有做成浮动柱（透明底 + 区间）",
+    "cat": "G1",
+    "page": "2",
+    "check": "P2_floating_bars_data"
+   },
+   {
+    "text": "第 2 页区间图的高低值标签缺失或格式不同，缺少：missing: $30.00; $43.00; $19.00; $12.60; $30.00; $44.10",
+    "cat": "G2",
+    "page": "2",
+    "check": "P2_low_high_labels"
+   },
+   {
+    "text": "第 2 页上标数量不对，脚注标号应为上标（实际 3 superscript runs）",
+    "cat": "F4",
+    "page": "2",
+    "check": "P2_superscripts"
+   },
+   {
+    "text": "第 3 页漏了脚注标号",
+    "cat": "F4",
+    "page": "3",
+    "check": "P3_footnote_mark_fn1"
+   },
+   {
+    "text": "第 3 页漏了脚注标号",
+    "cat": "F4",
+    "page": "3",
+    "check": "P3_footnote_mark_fn2"
+   },
+   {
+    "text": "第 3 页漏了脚注标号",
+    "cat": "F4",
+    "page": "3",
+    "check": "P3_footnote_mark_fn3"
+   },
+   {
+    "text": "第 3 页缺少分区色条",
+    "cat": "C2",
+    "page": "3",
+    "check": "P3_section_bar"
+   },
+   {
+    "text": "另有 5 项检查因为对应的元素不存在，没能运行，按未通过计",
+    "cat": "",
+    "page": "",
+    "check": "missing"
+   }
+  ],
+  "observed": []
+ },
+ {
+  "id": "JPM-1-E",
+  "case": "JPM-1",
+  "cname": "案例 1（JPM-1）",
+  "file": "blind/JPM-1/E.pptx",
+  "ok": 107,
+  "total": 111,
+  "fails": [
+   {
+    "text": "第 3 页有元素重叠（按声明尺寸计算）：Table 7/TextBox 8",
+    "cat": "L2",
+    "page": "3",
+    "check": "P3_table_no_overlap"
+   },
+   {
+    "text": "第 2 页区间图的高低值标签缺失或格式不同，缺少：missing: $21.36; $30.00; $43.00; $19.00; $12.60; $30.00",
+    "cat": "G2",
+    "page": "2",
+    "check": "P2_low_high_labels"
+   },
+   {
+    "text": "第 2 页菱形标记数量不对（应为 3 个，实际 1）",
+    "cat": "G2",
+    "page": "2",
+    "check": "P2_diamond_markers"
+   },
+   {
+    "text": "第 3 页缺少分区色条",
+    "cat": "C2",
+    "page": "3",
+    "check": "P3_section_bar"
+   }
+  ],
+  "observed": []
+ },
+ {
+  "id": "GS-1-A",
+  "case": "GS-1",
+  "cname": "案例 2（GS-1）",
+  "file": "blind/GS-1/A.pptx",
+  "ok": 139,
+  "total": 141,
+  "fails": [
+   {
+    "text": "第 1 页左侧分组标签“Implied Equity Value”缺失或位置不对",
+    "cat": "C2",
+    "page": "1",
+    "check": "P1_tab_Implied Equity Value"
+   },
+   {
+    "text": "第 1 页左侧分组标签“Research Analyst Con”缺失或位置不对",
+    "cat": "C2",
+    "page": "1",
+    "check": "P1_tab_Research Analyst Con"
+   }
+  ],
+  "observed": []
+ },
+ {
+  "id": "GS-1-B",
+  "case": "GS-1",
+  "cname": "案例 2（GS-1）",
+  "file": "blind/GS-1/B.pptx",
+  "ok": 140,
+  "total": 141,
+  "fails": [
+   {
+    "text": "第 1 页有元素重叠（按声明尺寸计算）：Transaction terms and implied multiples/Footer Placeholder 2,Transaction terms and implied multiples/Slide Number Placeholder 3,Transaction terms and implied multiples/TextBox 5",
+    "cat": "L2",
+    "page": "1",
+    "check": "P1_table_no_overlap"
+   }
+  ],
+  "observed": [
+   {
+    "text": "PowerPoint 打开时提示文件做过修复，修复后内容完整。",
+    "cat": "X1",
+    "page": "全部"
+   }
+  ]
+ },
+ {
+  "id": "GS-1-C",
+  "case": "GS-1",
+  "cname": "案例 2（GS-1）",
+  "file": "blind/GS-1/C.pptx",
+  "ok": 139,
+  "total": 141,
+  "fails": [
+   {
+    "text": "第 1 页有元素重叠（按声明尺寸计算）：Table 4/Footer Placeholder 3,Table 4/Slide Number Placeholder 4,Table 4/TextBox 5",
+    "cat": "L2",
+    "page": "1",
+    "check": "P1_table_no_overlap"
+   },
+   {
+    "text": "第 1 页左侧分组标签“Research Analyst Con”缺失或位置不对",
+    "cat": "C2",
+    "page": "1",
+    "check": "P1_tab_Research Analyst Con"
+   }
+  ],
+  "observed": [
+   {
+    "text": "第 1 页表格实际渲染比声明的高度长，脚注压在了表格上。",
+    "cat": "L2",
+    "page": "1"
+   }
+  ]
+ },
+ {
+  "id": "GS-1-D",
+  "case": "GS-1",
+  "cname": "案例 2（GS-1）",
+  "file": "blind/GS-1/D.pptx",
+  "ok": 139,
+  "total": 141,
+  "fails": [
+   {
+    "text": "第 1 页有元素重叠（按声明尺寸计算）：Table 5/Footer Placeholder 3,Table 5/Slide Number Placeholder 4,Table 5/TextBox 6",
+    "cat": "L2",
+    "page": "1",
+    "check": "P1_table_no_overlap"
+   },
+   {
+    "text": "第 1 页左侧分组标签“Implied Equity Value”缺失或位置不对",
+    "cat": "C2",
+    "page": "1",
+    "check": "P1_tab_Implied Equity Value"
+   }
+  ],
+  "observed": [
+   {
+    "text": "三页标题都跑到了页面上边缘外面：标题框高度被设成 0，文字又是底部对齐。",
+    "cat": "L1",
+    "page": "全部"
+   },
+   {
+    "text": "第 1 页表格实际渲染比声明的高度长，脚注压在了表格上。",
+    "cat": "L2",
+    "page": "1"
+   }
+  ]
+ },
+ {
+  "id": "GS-1-E",
+  "case": "GS-1",
+  "cname": "案例 2（GS-1）",
+  "file": "blind/GS-1/E.pptx",
+  "ok": 135,
+  "total": 141,
+  "fails": [
+   {
+    "text": "第 1 页有元素重叠（按声明尺寸计算）：Table 2/TextBox 3,Table 2/Footer Placeholder 3,Table 2/Slide Number Placeholder 4",
+    "cat": "L2",
+    "page": "1",
+    "check": "P1_table_no_overlap"
+   },
+   {
+    "text": "第 1 页“Implied Price by Performan”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "1",
+    "check": "P1_row_Implied Price by Performan_note_mark"
+   },
+   {
+    "text": "第 1 页“Other EV-Equity Items”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "1",
+    "check": "P1_row_Other EV-Equity Items_note_mark"
+   },
+   {
+    "text": "第 1 页没有脚注标号",
+    "cat": "F4",
+    "page": "1",
+    "check": "P1_note_marks"
+   },
+   {
+    "text": "第 3 页“Unlevered FCF_0”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "3",
+    "check": "P3_row_Unlevered FCF_0_note_mark"
+   },
+   {
+    "text": "最终的一句话答复缺失或结论不对",
+    "cat": "",
+    "page": "全部",
+    "check": "A_reply"
+   }
+  ],
+  "observed": []
+ },
+ {
+  "id": "BOFA-1-A",
+  "case": "BOFA-1",
+  "cname": "案例 3（BOFA-1）",
+  "file": "blind/BOFA-1/A.pptx",
+  "ok": 116,
+  "total": 118,
+  "fails": [
+   {
+    "text": "第 2 页有元素重叠（按声明尺寸计算）：Table 5/TextBox 6",
+    "cat": "L2",
+    "page": "2",
+    "check": "P2_table_no_overlap"
+   },
+   {
+    "text": "第 1 页缺少虚线框",
+    "cat": "C2",
+    "page": "1",
+    "check": "P1_dashed_box"
+   }
+  ],
+  "observed": []
+ },
+ {
+  "id": "BOFA-1-B",
+  "case": "BOFA-1",
+  "cname": "案例 3（BOFA-1）",
+  "file": "blind/BOFA-1/B.pptx",
+  "ok": 117,
+  "total": 118,
+  "fails": [
+   {
+    "text": "第 1 页缺少虚线框",
+    "cat": "C2",
+    "page": "1",
+    "check": "P1_dashed_box"
+   }
+  ],
+  "observed": []
+ },
+ {
+  "id": "BOFA-1-C",
+  "case": "BOFA-1",
+  "cname": "案例 3（BOFA-1）",
+  "file": "blind/BOFA-1/C.pptx",
+  "ok": 116,
+  "total": 118,
+  "fails": [
+   {
+    "text": "第 2 页有元素重叠（按声明尺寸计算）：Table 3/TextBox 4",
+    "cat": "L2",
+    "page": "2",
+    "check": "P2_table_no_overlap"
+   },
+   {
+    "text": "第 1 页缺少虚线框",
+    "cat": "C2",
+    "page": "1",
+    "check": "P1_dashed_box"
+   }
+  ],
+  "observed": []
+ },
+ {
+  "id": "BOFA-1-D",
+  "case": "BOFA-1",
+  "cname": "案例 3（BOFA-1）",
+  "file": "blind/BOFA-1/D.pptx",
+  "ok": 117,
+  "total": 118,
+  "fails": [
+   {
+    "text": "第 1 页缺少虚线框",
+    "cat": "C2",
+    "page": "1",
+    "check": "P1_dashed_box"
+   }
+  ],
+  "observed": []
+ },
+ {
+  "id": "BOFA-1-E",
+  "case": "BOFA-1",
+  "cname": "案例 3（BOFA-1）",
+  "file": "blind/BOFA-1/E.pptx",
+  "ok": 117,
+  "total": 118,
+  "fails": [
+   {
+    "text": "第 1 页缺少虚线框",
+    "cat": "C2",
+    "page": "1",
+    "check": "P1_dashed_box"
+   }
+  ],
+  "observed": []
+ },
+ {
+  "id": "MS-1-A",
+  "case": "MS-1",
+  "cname": "案例 4（MS-1）",
+  "file": "blind/MS-1/A.pptx",
+  "ok": 121,
+  "total": 127,
+  "fails": [
+   {
+    "text": "第 2 页有元素重叠（按声明尺寸计算）：Table 6 off slide,Table 6/Slide Number Placeholder 4,Table 6/TextBox 7",
+    "cat": "L2",
+    "page": "2",
+    "check": "P2_table_no_overlap"
+   },
+   {
+    "text": "第 2 页“% of PV of Synergies”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "2",
+    "check": "P2_row_% of PV of Synergies_note_mark"
+   },
+   {
+    "text": "第 2 页“% of Capitalized Synergies”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "2",
+    "check": "P2_row_% of Capitalized Synergies_note_mark"
+   },
+   {
+    "text": "第 2 页“Post-Synergy EBITDA Multip”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "2",
+    "check": "P2_row_Post-Synergy EBITDA Multip_note_mark"
+   },
+   {
+    "text": "第 3 页“Terminal Value”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "3",
+    "check": "P3_row_Terminal Value_note_mark"
+   },
+   {
+    "text": "第 3 页“Less: Net Debt”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "3",
+    "check": "P3_row_Less: Net Debt_note_mark"
+   }
+  ],
+  "observed": []
+ },
+ {
+  "id": "MS-1-B",
+  "case": "MS-1",
+  "cname": "案例 4（MS-1）",
+  "file": "blind/MS-1/B.pptx",
+  "ok": 114,
+  "total": 127,
+  "fails": [
+   {
+    "text": "第 1 页缺少底部的 Source 来源行",
+    "cat": "F4",
+    "page": "1",
+    "check": "P1_source_line"
+   },
+   {
+    "text": "第 2 页有元素重叠（按声明尺寸计算）：Table 4 off slide,Table 4/Slide Number Placeholder 2,Table 4/TextBox 5",
+    "cat": "L2",
+    "page": "2",
+    "check": "P2_table_no_overlap"
+   },
+   {
+    "text": "第 2 页缺少底部的 Source 来源行",
+    "cat": "F4",
+    "page": "2",
+    "check": "P2_source_line"
+   },
+   {
+    "text": "第 3 页缺少底部的 Source 来源行",
+    "cat": "F4",
+    "page": "3",
+    "check": "P3_source_line"
+   },
+   {
+    "text": "第 2 页“% of PV of Synergies”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "2",
+    "check": "P2_row_% of PV of Synergies_note_mark"
+   },
+   {
+    "text": "第 2 页“% of Capitalized Synergies”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "2",
+    "check": "P2_row_% of Capitalized Synergies_note_mark"
+   },
+   {
+    "text": "第 2 页“Post-Synergy EBITDA Multip”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "2",
+    "check": "P2_row_Post-Synergy EBITDA Multip_note_mark"
+   },
+   {
+    "text": "第 3 页“Terminal Value”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "3",
+    "check": "P3_row_Terminal Value_note_mark"
+   },
+   {
+    "text": "第 3 页“Less: Net Debt”这一行数值缺失或错误",
+    "cat": "C1",
+    "page": "3",
+    "check": "P3_row_Less: Net Debt"
+   },
+   {
+    "text": "第 3 页表格行的顺序不对",
+    "cat": "C3",
+    "page": "3",
+    "check": "P3_row_order"
+   },
+   {
+    "text": "第 3 页敏感性表格的结构不对",
+    "cat": "C2",
+    "page": "3",
+    "check": "P3_grid_sensitivity"
+   },
+   {
+    "text": "最终的一句话答复缺失或结论不对",
+    "cat": "",
+    "page": "全部",
+    "check": "A_reply"
+   },
+   {
+    "text": "另有 1 项检查因为对应的元素不存在，没能运行，按未通过计",
+    "cat": "",
+    "page": "",
+    "check": "missing"
+   }
+  ],
+  "observed": []
+ },
+ {
+  "id": "MS-1-C",
+  "case": "MS-1",
+  "cname": "案例 4（MS-1）",
+  "file": "blind/MS-1/C.pptx",
+  "ok": 118,
+  "total": 127,
+  "fails": [
+   {
+    "text": "第 1 页有元素重叠（按声明尺寸计算）：Table Revenue (2)/Chart header Adjusted Earnings Per Share (2,4),Table Adjusted EBITDA (2,3)/Chart header Levered Free Cash Flow (2,5),Table Adjusted Earnings Per Share (2,4)/Notes",
+    "cat": "L2",
+    "page": "1",
+    "check": "P1_table_no_overlap"
+   },
+   {
+    "text": "第 2 页有元素重叠（按声明尺寸计算）：Proposals table off slide,Proposals table/Slide Number Placeholder 89,Proposals table/Notes",
+    "cat": "L2",
+    "page": "2",
+    "check": "P2_table_no_overlap"
+   },
+   {
+    "text": "第 2 页“% of PV of Synergies”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "2",
+    "check": "P2_row_% of PV of Synergies_note_mark"
+   },
+   {
+    "text": "第 2 页“% of Capitalized Synergies”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "2",
+    "check": "P2_row_% of Capitalized Synergies_note_mark"
+   },
+   {
+    "text": "第 2 页“Post-Synergy EBITDA Multip”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "2",
+    "check": "P2_row_Post-Synergy EBITDA Multip_note_mark"
+   },
+   {
+    "text": "第 3 页“Terminal Value”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "3",
+    "check": "P3_row_Terminal Value_note_mark"
+   },
+   {
+    "text": "第 3 页“Less: Net Debt”这一行数值缺失或错误",
+    "cat": "C1",
+    "page": "3",
+    "check": "P3_row_Less: Net Debt"
+   },
+   {
+    "text": "第 3 页表格行的顺序不对",
+    "cat": "C3",
+    "page": "3",
+    "check": "P3_row_order"
+   },
+   {
+    "text": "另有 1 项检查因为对应的元素不存在，没能运行，按未通过计",
+    "cat": "",
+    "page": "",
+    "check": "missing"
+   }
+  ],
+  "observed": []
+ },
+ {
+  "id": "MS-1-D",
+  "case": "MS-1",
+  "cname": "案例 4（MS-1）",
+  "file": "blind/MS-1/D.pptx",
+  "ok": 115,
+  "total": 127,
+  "fails": [
+   {
+    "text": "第 1 页缺少底部的 Source 来源行",
+    "cat": "F4",
+    "page": "1",
+    "check": "P1_source_line"
+   },
+   {
+    "text": "第 2 页有元素重叠（按声明尺寸计算）：Table 4 off slide,Table 4/Slide Number Placeholder 4,Table 4/TextBox 5",
+    "cat": "L2",
+    "page": "2",
+    "check": "P2_table_no_overlap"
+   },
+   {
+    "text": "第 2 页缺少底部的 Source 来源行",
+    "cat": "F4",
+    "page": "2",
+    "check": "P2_source_line"
+   },
+   {
+    "text": "第 3 页缺少底部的 Source 来源行",
+    "cat": "F4",
+    "page": "3",
+    "check": "P3_source_line"
+   },
+   {
+    "text": "第 2 页“% of PV of Synergies”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "2",
+    "check": "P2_row_% of PV of Synergies_note_mark"
+   },
+   {
+    "text": "第 2 页“% of Capitalized Synergies”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "2",
+    "check": "P2_row_% of Capitalized Synergies_note_mark"
+   },
+   {
+    "text": "第 2 页“Post-Synergy EBITDA Multip”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "2",
+    "check": "P2_row_Post-Synergy EBITDA Multip_note_mark"
+   },
+   {
+    "text": "第 3 页“Terminal Value”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "3",
+    "check": "P3_row_Terminal Value_note_mark"
+   },
+   {
+    "text": "第 3 页“Less: Net Debt”这一行数值缺失或错误",
+    "cat": "C1",
+    "page": "3",
+    "check": "P3_row_Less: Net Debt"
+   },
+   {
+    "text": "第 3 页表格行的顺序不对",
+    "cat": "C3",
+    "page": "3",
+    "check": "P3_row_order"
+   },
+   {
+    "text": "最终的一句话答复缺失或结论不对",
+    "cat": "",
+    "page": "全部",
+    "check": "A_reply"
+   },
+   {
+    "text": "另有 1 项检查因为对应的元素不存在，没能运行，按未通过计",
+    "cat": "",
+    "page": "",
+    "check": "missing"
+   }
+  ],
+  "observed": []
+ },
+ {
+  "id": "MS-1-E",
+  "case": "MS-1",
+  "cname": "案例 4（MS-1）",
+  "file": "blind/MS-1/E.pptx",
+  "ok": 121,
+  "total": 127,
+  "fails": [
+   {
+    "text": "第 2 页有元素重叠（按声明尺寸计算）：Mars proposal comparison off slide,Mars proposal comparison/Slide Number Placeholder 2,Mars proposal comparison/Notes",
+    "cat": "L2",
+    "page": "2",
+    "check": "P2_table_no_overlap"
+   },
+   {
+    "text": "第 2 页“% of PV of Synergies”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "2",
+    "check": "P2_row_% of PV of Synergies_note_mark"
+   },
+   {
+    "text": "第 2 页“% of Capitalized Synergies”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "2",
+    "check": "P2_row_% of Capitalized Synergies_note_mark"
+   },
+   {
+    "text": "第 2 页“Post-Synergy EBITDA Multip”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "2",
+    "check": "P2_row_Post-Synergy EBITDA Multip_note_mark"
+   },
+   {
+    "text": "第 3 页“Terminal Value”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "3",
+    "check": "P3_row_Terminal Value_note_mark"
+   },
+   {
+    "text": "第 3 页“Less: Net Debt”这一行缺少脚注标号",
+    "cat": "F4",
+    "page": "3",
+    "check": "P3_row_Less: Net Debt_note_mark"
+   }
+  ],
+  "observed": []
+ }
+]

@@ -1,0 +1,8 @@
+workstream,case,low_usd_per_share,high_usd_per_share,marker_usd_per_share,marker_meaning,basis
+52-week closing range to 01/30/2020,reference,21.36,39.15,37.35,high close between 03/23/20 and 09/10/20,High close 03/01/2019; low close 08/27/2019
+Analyst price targets as of 01/30/2020,reference,30.0,45.0,31.5,median target,Broker targets
+Analyst price targets as of 11/04/2020,reference,43.0,50.0,45.0,median target,Broker targets
+Precedent transaction multiples,reference,19.0,37.5,,,10.0x - 15.0x LTM 2020E EBITDA of $370mm
+Trading multiples,Management Base Case,12.6,42.2,,,7.0x - 12.0x 2021E EBITDAPO of $594mm
+DCF,Management Base Case,30.0,42.4,,,Discount rate 9.5% - 10.5%; terminal growth 1.0% - 2.0%
+DCF,Management Upside Case,44.1,59.4,,,Discount rate 9.5% - 10.5%; terminal growth 1.0% - 2.0%

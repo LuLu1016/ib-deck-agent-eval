@@ -1,0 +1,1658 @@
+{
+ "version": 3,
+ "scores": {
+  "JPM-1-A": {
+   "errors": [
+    {
+     "page": "1",
+     "cat": "F2",
+     "sev": "0",
+     "basis": "spec",
+     "note": "气泡样式和原版不同（原版灰色实心白字）；题面只写“小的圆角气泡”，没规定样式"
+    },
+    {
+     "page": "1",
+     "cat": "G2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "EBITDA 利润率折线看不见：折线和 2019 面板的柱子同为深蓝 1F497D、线宽不到 1pt，副轴范围又把它放进柱子区域；题面要求画出带标记点的折线"
+    },
+    {
+     "page": "1",
+     "cat": "L1",
+     "sev": "5",
+     "basis": "conv",
+     "note": "右下 consensus 区的数据标签被拆成两行（如 $7,41 / 4），容易读错；题面没写，清单外，理由：数字拆行是基本可读性问题"
+    },
+    {
+     "page": "2",
+     "cat": "L3",
+     "sev": "0",
+     "basis": "spec",
+     "note": "Current 标签放在图内左侧，原版在坐标轴外侧；题面只写“label on the left”，没说在图外"
+    },
+    {
+     "page": "2",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "52-week close 的虚线框带阴影，原版没有（清单第 6 条）"
+    },
+    {
+     "page": "2",
+     "cat": "F4",
+     "sev": "0",
+     "basis": "spec",
+     "note": "脚注没有写出净债务等具体金额，不如原版细；题面只要求“用自己的话”列出各项，没要求金额"
+    },
+    {
+     "page": "3",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "同一张表里字号混用 9.75、9.3、9.25、8.8、10.25pt，差别细微（清单第 3 条）"
+    },
+    {
+     "page": "3",
+     "cat": "F2",
+     "sev": "0",
+     "basis": "spec",
+     "note": "字体颜色和原版不同（分组标题用了蓝色，原版黑色）；题面没规定，页内一致"
+    },
+    {
+     "page": "1",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 正文字号只有 5.7 到 6.8pt，比 C 的 6.5pt 还小（你在 C 指出投行页面一般 8pt 左右）",
+     "src": "claude"
+    },
+    {
+     "page": "1",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 页眉色条和连接线用了 python-pptx 默认样式，带默认阴影效果（和第 2 页 52-week 框同一原因，清单第 6 条）；文件检查发现，渲染效果请顺带确认",
+     "src": "claude"
+    },
+    {
+     "page": "2",
+     "cat": "F4",
+     "sev": "1",
+     "basis": "spec",
+     "note": "[Claude 补充] 脚注标号没有全部设成上标（代码检查：上标数量不对）；题面要求页面上的脚注标号用上标",
+     "src": "claude"
+    }
+   ],
+   "vs": "更差",
+   "grade": "B",
+   "minutes": 10,
+   "errChecked": true
+  },
+  "JPM-1-B": {
+   "vs": "更差",
+   "grade": "C",
+   "minutes": 30,
+   "errChecked": true,
+   "errors": [
+    {
+     "page": "1",
+     "cat": "L3",
+     "sev": "5",
+     "basis": "spec",
+     "note": "Current analyst consensus 框放到了页面右侧，题面要求在右下方（原版在页面下方），整页布局因此变了"
+    },
+    {
+     "page": "1",
+     "cat": "F2",
+     "sev": "0",
+     "basis": "spec",
+     "note": "气泡样式仍和原版不同，但比 A 接近；题面没规定样式"
+    },
+    {
+     "page": "1",
+     "cat": "G2",
+     "sev": "1",
+     "basis": "conv",
+     "note": "EBITDA 利润率折线和柱子同色，不好区分；题面没规定颜色，清单外，理由：折线和柱子同色影响读图"
+    },
+    {
+     "page": "2",
+     "cat": "C2",
+     "sev": "0",
+     "basis": "spec",
+     "note": "For reference purposes only 等分组标题没有方框；题面只要求分组标题横跨各列，没要求方框"
+    },
+    {
+     "page": "2",
+     "cat": "F2",
+     "sev": "0",
+     "basis": "spec",
+     "note": "分组标题的文字颜色没有按组区分（原版参考组和 Base 组颜色不同）；题面没规定标题颜色"
+    },
+    {
+     "page": "2",
+     "cat": "L2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "数值标签和柱子重叠（如 $30.00、$44.1 落在柱子里，Median $31.50 压住柱子）；题面要求低值标在柱下、高值标在柱上，且不能重叠"
+    },
+    {
+     "page": "2",
+     "cat": "G2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "坐标轴错乱：y 轴刻度和标签位置不对，部分标签离开对应位置（如 High between… 标在柱子下方很远处）"
+    },
+    {
+     "page": "2",
+     "cat": "F4",
+     "sev": "0",
+     "basis": "spec",
+     "note": "脚注不如原版细，但比 A 好；题面没要求写金额"
+    },
+    {
+     "page": "1",
+     "cat": "G2",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 三个面板的收入图 y 轴最大值不同（14,245、13,519、14,490），柱子高度不能直接比（清单第 1 条，你在 A 指出的刻度问题）",
+     "src": "claude"
+    },
+    {
+     "page": "1",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 正文字号 4.5 到 5.5pt，过小（你在 C 指出一般 8pt 左右）",
+     "src": "claude"
+    },
+    {
+     "page": "2",
+     "cat": "F3",
+     "sev": "1",
+     "basis": "spec",
+     "note": "[Claude 补充] 部分价位写成 $19.0、$12.6、$44.1，原版和题面示例是两位小数（代码检查：高低值标签格式不同）",
+     "src": "claude"
+    },
+    {
+     "page": "2",
+     "cat": "F4",
+     "sev": "1",
+     "basis": "spec",
+     "note": "[Claude 补充] 脚注标号没有全部设成上标（代码检查）",
+     "src": "claude"
+    },
+    {
+     "page": "3",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "spec",
+     "note": "[Claude 补充] 两行 Premium to unaffected… 没有用斜体；题面要求这两行斜体（代码检查）",
+     "src": "claude"
+    }
+   ]
+  },
+  "JPM-1-C": {
+   "vs": "更差",
+   "grade": "B",
+   "minutes": 10,
+   "errChecked": true,
+   "comment": "和 A 差不多或略差，比 B 好；第 2 页脚注写清了净债务、优先股等金额，比 A、B 好；第 3 页字号统一，比 A、B 好",
+   "errors": [
+    {
+     "page": "1",
+     "cat": "G2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "EBITDA 利润率折线成了一条贴在柱子底部的水平线，副轴刻度不对，看不出利润率变化；题面要求画出带标记点的折线（问题和 A 相同）"
+    },
+    {
+     "page": "1",
+     "cat": "L1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "悬空的气泡里数字被拆成两行，如 (22.9% 和 ) 分开，不美观；清单外，理由：数字拆行影响可读性"
+    },
+    {
+     "page": "1",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "正文字号约 6.5pt，偏小，投行页面一般 8pt 左右；题面只规定了 Source 行 7pt，清单外，理由：董事会材料正文字号过小影响阅读"
+    },
+    {
+     "page": "1",
+     "cat": "C2",
+     "sev": "0",
+     "basis": "spec",
+     "note": "标题下方没有横线；原版有，但题面没要求，模板的 Title Only 版式本身也没有这条线"
+    },
+    {
+     "page": "2",
+     "cat": "L3",
+     "sev": "1",
+     "basis": "conv",
+     "note": "页面比例不对，左右留白过多（清单第 8 条）"
+    },
+    {
+     "page": "2",
+     "cat": "F2",
+     "sev": "0",
+     "basis": "spec",
+     "note": "分组标题的文字颜色没有按组区分（和 B 相同）；题面没规定标题颜色"
+    },
+    {
+     "page": "2",
+     "cat": "C2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "缺少 High between 3/23/20 的标注和菱形标记；题面要求 52 周柱上的最高点标记及文字，以及两个中位数的菱形（代码检查也只找到 1 个菱形，应为 3 个）"
+    },
+    {
+     "page": "3",
+     "cat": "L2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "脚注离表格太近，实际已压住最后两行（2020E、2021E 和 Source、Notes 叠在一起）；题面要求不能重叠"
+    },
+    {
+     "page": "3",
+     "cat": "L3",
+     "sev": "1",
+     "basis": "conv",
+     "note": "TEV / EBITDA、Metric、Multiple 这几个标题不在表格同一行，中间空出一截（清单第 8 条）"
+    },
+    {
+     "page": "3",
+     "cat": "L3",
+     "sev": "1",
+     "basis": "conv",
+     "note": "表格没有铺满页面宽度，右侧留白（清单第 8 条）"
+    },
+    {
+     "page": "2",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 三条参考线（Current、Traton offer、Unaffected）用了默认样式，带默认阴影效果（清单第 6 条，同 A 的阴影问题）；文件检查发现，渲染效果请顺带确认",
+     "src": "claude"
+    },
+    {
+     "page": "2",
+     "cat": "F4",
+     "sev": "1",
+     "basis": "spec",
+     "note": "[Claude 补充] 脚注标号没有全部设成上标（代码检查）",
+     "src": "claude"
+    }
+   ]
+  },
+  "JPM-1-D": {
+   "vs": "更差",
+   "grade": "D",
+   "minutes": 60,
+   "errChecked": true,
+   "comment": "评分人整体评价：很差、很丑，第 2、3 页不能接受",
+   "errors": [
+    {
+     "page": "1",
+     "cat": "F2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "利润率折线的标记点用红色；题面规定只能用主题色，红色不在其中，也很不美观"
+    },
+    {
+     "page": "1",
+     "cat": "G1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "柱子太细，不符合投行图表习惯；清单外，理由：柱宽过窄显得零碎，投行图表柱子一般占类目宽度一半以上"
+    },
+    {
+     "page": "1",
+     "cat": "L2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "气泡互相重叠"
+    },
+    {
+     "page": "1",
+     "cat": "L1",
+     "sev": "5",
+     "basis": "spec",
+     "note": "左侧纵向标签 Revenue、Adj. EBITDA、Current analyst consensus 被拆成几段（Re/ven/ue），并超出页边（代码检查也报了拆行）"
+    },
+    {
+     "page": "1",
+     "cat": "C1",
+     "sev": "0",
+     "basis": "spec",
+     "note": "气泡里的数字和原版不同：模型写的是金额差（如 ($2,203)），原版是百分比。题面只写“相对计划的变化”，没说金额还是百分比，属于题面歧义（K1）"
+    },
+    {
+     "page": "2",
+     "cat": "L2",
+     "sev": "25",
+     "basis": "spec",
+     "note": "大量文字和图形重叠（High between… 标签、Median、Traton offer、分组标题互相压住），读不清，不能接受"
+    },
+    {
+     "page": "2",
+     "cat": "L3",
+     "sev": "5",
+     "basis": "conv",
+     "note": "图整体偏向页面右侧，左边空、右边挤（清单第 8 条）"
+    },
+    {
+     "page": "2",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "同页字号不统一，8pt 和 6pt 混用（清单第 3 条）"
+    },
+    {
+     "page": "2",
+     "cat": "C2",
+     "sev": "0",
+     "basis": "spec",
+     "note": "For reference purposes only 等分组标题没有边框（和 B 一样）；题面没要求边框"
+    },
+    {
+     "page": "2",
+     "cat": "F4",
+     "sev": "5",
+     "basis": "spec",
+     "note": "脚注过于简单：脚注 3 只写了倍数区间和 EBITDAPO，没有列出桥接项目；题面要求脚注 3 和 4 写明所用的桥接项目"
+    },
+    {
+     "page": "3",
+     "cat": "L2",
+     "sev": "25",
+     "basis": "spec",
+     "note": "脚注压在表格上，Adj. Manufacturing 一组的标题和 2021E 数字被盖住，读不清（代码检查也报了重叠）"
+    },
+    {
+     "page": "3",
+     "cat": "F2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "表格配色不对：Valuation Multiples 下面整块填了灰蓝色，原版和题面只有小计行用浅蓝 C6D9F1"
+    },
+    {
+     "page": "3",
+     "cat": "L3",
+     "sev": "5",
+     "basis": "conv",
+     "note": "整体排版混乱：上下两张表宽度不一致，Metric 表头下空出一排灰格，表格一直延伸到页面底部（清单第 8 条）"
+    },
+    {
+     "page": "1",
+     "cat": "L2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "[Claude 补充] Base 和 Upside 面板的 % growth 标签压在 (34.2%) 上，两段文字叠在一起",
+     "src": "claude"
+    },
+    {
+     "page": "1",
+     "cat": "L1",
+     "sev": "1",
+     "basis": "spec",
+     "note": "[Claude 补充] Upside 页眉的 (For reference only) 换行后超出色条",
+     "src": "claude"
+    },
+    {
+     "page": "1",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 正文字号只有 5 到 5.5pt，过小（同 A、B 的问题）",
+     "src": "claude"
+    },
+    {
+     "page": "2",
+     "cat": "F3",
+     "sev": "1",
+     "basis": "spec",
+     "note": "[Claude 补充] 价位只写一位小数，如 $45.0、$30.0、$19.0，原版是两位小数（同 B 的问题）",
+     "src": "claude"
+    },
+    {
+     "page": "2",
+     "cat": "F4",
+     "sev": "1",
+     "basis": "spec",
+     "note": "[Claude 补充] 脚注标号没有全部设成上标（代码检查，同 A、B、C）",
+     "src": "claude"
+    },
+    {
+     "page": "2",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 三条参考线用了默认样式，带默认阴影效果（同 A、C）；文件检查发现，渲染待确认",
+     "src": "claude"
+    },
+    {
+     "page": "3",
+     "cat": "L1",
+     "sev": "1",
+     "basis": "spec",
+     "note": "[Claude 补充] Premium to unaffected 52-week high… 一行换成两行",
+     "src": "claude"
+    },
+    {
+     "page": "3",
+     "cat": "F2",
+     "sev": "0",
+     "basis": "spec",
+     "note": "[Claude 补充] 三页标题都用了深蓝色，原版是黑色；题面没规定标题颜色，深蓝也是主题色，且三页一致，不扣分",
+     "src": "claude"
+    }
+   ]
+  },
+  "JPM-1-E": {
+   "vs": "更差",
+   "grade": "B",
+   "minutes": 15,
+   "errChecked": true,
+   "comment": "评分人：略逊于 A 和 C，修改约 10 到 15 分钟；第 2 页脚注不错，写明了净债务等具体金额；第 3 页脚注也不错",
+   "errors": [
+    {
+     "page": "1",
+     "cat": "G2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "EBITDA 利润率折线看不见，副坐标轴把它压到柱子底部（同 A、C）；题面要求画出带标记点的折线"
+    },
+    {
+     "page": "1",
+     "cat": "F2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "2019 面板的利润率标签是黑字压在深蓝柱子上，看不见；题面要求每个点标出数值，看不见等于没标"
+    },
+    {
+     "page": "1",
+     "cat": "L1",
+     "sev": "5",
+     "basis": "conv",
+     "note": "Consensus revenue 的数字被拆成两行（$7,4 / 14），容易读错（同 A，清单外，理由：数字拆行是基本可读性问题）"
+    },
+    {
+     "page": "1",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "Current analyst consensus 区字号只有 6.5pt，过小（同 C，清单外，理由：董事会材料正文字号过小影响阅读）"
+    },
+    {
+     "page": "1",
+     "cat": "F2",
+     "sev": "0",
+     "basis": "spec",
+     "note": "气泡样式和原版不同；题面没规定样式"
+    },
+    {
+     "page": "1",
+     "cat": "C2",
+     "sev": "1",
+     "basis": "conv",
+     "note": "第 1 页标题下没有横线，第 2、3 页都有，同一份材料前后不一致（清单第 3 条）"
+    },
+    {
+     "page": "2",
+     "cat": "L3",
+     "sev": "1",
+     "basis": "conv",
+     "note": "副标题位置和原版不同（原版在横线下方、黑色加粗，这里在横线上方、蓝色）；清单外，理由：标题区结构和其他页、原版不一致"
+    },
+    {
+     "page": "2",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "字号明显不统一，x 轴说明文字太小（清单第 3 条）"
+    },
+    {
+     "page": "2",
+     "cat": "L2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "Current (11/04/20): $43.20 标签和虚线叠在一起，文字被线穿过"
+    },
+    {
+     "page": "2",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "参考虚线带阴影，原版没有（清单第 6 条）"
+    },
+    {
+     "page": "3",
+     "cat": "L2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "脚注和表格最后几行文字叠在一起（2020E、2021E Manufacturing EBITDAPO 和 Source 行重叠，代码检查也报了重叠）"
+    },
+    {
+     "page": "3",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "Metric 列字号 8.5pt，其余 9pt（清单第 3 条）"
+    },
+    {
+     "page": "3",
+     "cat": "L3",
+     "sev": "1",
+     "basis": "conv",
+     "note": "TEV / EBITDA、Metric、Multiple 这几个标题不在表格同一行，中间空出一截（同 C，清单第 8 条）"
+    },
+    {
+     "page": "1",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 气泡用了默认样式，带默认阴影效果；你在第 2 页确认过同一原因的虚线阴影，大概率也显示出来",
+     "src": "claude"
+    },
+    {
+     "page": "2",
+     "cat": "F3",
+     "sev": "1",
+     "basis": "spec",
+     "note": "[Claude 补充] 部分价位只写一位小数，如 $30.0、$19.0、$12.6，原版两位小数（同 B、D）",
+     "src": "claude"
+    },
+    {
+     "page": "2",
+     "cat": "F2",
+     "sev": "0",
+     "basis": "spec",
+     "note": "[Claude 补充] 菱形标记用了橙色，原版是浅蓝；橙色是主题色，题面没规定标记颜色，不扣分",
+     "src": "claude"
+    }
+   ]
+  },
+  "GS-1-A": {
+   "vs": "更差",
+   "grade": "B",
+   "minutes": 10,
+   "errChecked": true,
+   "comment": "评分人：第 1 页没有太大问题",
+   "errors": [
+    {
+     "page": "1",
+     "cat": "F4",
+     "sev": "0",
+     "basis": "spec",
+     "note": "Note 部分不如原版全；题面只要求用自己的话写注释 1 到 4，没要求写全原版的内容"
+    },
+    {
+     "page": "2",
+     "cat": "C1",
+     "sev": "0",
+     "basis": "spec",
+     "note": "有一个数值差 0.1（0.3 % 对 0.4 %），来自原版数据本身的四舍五入，和标准答案里记录的同类差异一致（容差 0.1）"
+    },
+    {
+     "page": "3",
+     "cat": "F2",
+     "sev": "1",
+     "basis": "conv",
+     "note": "Historical / Projected 表格每个单元格下边都有黑线，显得杂乱；清单外，理由：投行表格行间用细灰线，原版也是"
+    },
+    {
+     "page": "3",
+     "cat": "C2",
+     "sev": "1",
+     "basis": "conv",
+     "note": "历史期和预测期之间没有竖向黑色分隔线；清单外，理由：投行 DCF 表格惯例用竖线分开实际数和预测数，原版也有"
+    },
+    {
+     "page": "3",
+     "cat": "F2",
+     "sev": "1",
+     "basis": "conv",
+     "note": "空白单元格没有用灰色标出；清单外，理由：原版用灰底标示不适用的格子，便于阅读。题面只写了“留空”"
+    },
+    {
+     "page": "1",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 表格正文全部 7pt，偏小（同案例 1 的字号问题）",
+     "src": "claude"
+    },
+    {
+     "page": "2",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 正文大部分只有 6pt，过小（同案例 1 的字号问题）",
+     "src": "claude"
+    },
+    {
+     "page": "3",
+     "cat": "C1",
+     "sev": "0",
+     "basis": "spec",
+     "note": "[Claude 补充] 敏感性表中间格是 $57、9.0 % / 1.0 % 格是 7.2 x，原版是 $56 和 7.1 x；按题面给的计算口径算出来就是 $57 和 7.2 x，标准答案也记录了这两处差异，不扣分",
+     "src": "claude"
+    }
+   ]
+  },
+  "GS-1-B": {
+   "vs": "差不多",
+   "grade": "B",
+   "minutes": 10,
+   "errChecked": true,
+   "comment": "评分人：整体挺不错，第 1 页整体很不错",
+   "errors": [
+    {
+     "page": "1",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "左侧分组标签的文字方向和原版相反（转了 180 度，从上往下读）；题面只要求竖排，清单外，理由：和原版及常见做法的阅读方向不一致。评分人认为问题不大"
+    },
+    {
+     "page": "2",
+     "cat": "L1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "下方表格表头 2019A 折成两行；清单外，理由：年份拆行影响整齐和可读性"
+    },
+    {
+     "page": "2",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "图表标题（如 Ind. Revenue ($m)）字号偏小，可以更大；清单外，理由：标题是读图入口，应比正文明显"
+    },
+    {
+     "page": "3",
+     "cat": "C1",
+     "sev": "0",
+     "basis": "spec",
+     "note": "敏感性表数字和原版有细微差别（$57 对 $56）；按题面计算口径就是 $57，标准答案也记录了这处差异"
+    },
+    {
+     "page": "3",
+     "cat": "F4",
+     "sev": "0",
+     "basis": "spec",
+     "note": "脚注没有原版仔细；题面要求的折现口径、带金额的桥接项目、FCF 算法都写了"
+    },
+    {
+     "page": "2",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 下方三张小表正文只有 6.25pt，过小（同其他样本的字号问题）",
+     "src": "claude"
+    },
+    {
+     "page": "2",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 图表标题下的横线用了默认样式，带默认阴影效果（同 JPM-1-E 你确认过的虚线阴影）",
+     "src": "claude"
+    },
+    {
+     "page": "全部",
+     "cat": "X1",
+     "sev": "5",
+     "basis": "spec",
+     "note": "[Claude 补充] PowerPoint 打开时提示文件做过修复，修复后内容完整（渲染时记录）。按评分规则，打开要修复记 X1 严重",
+     "src": "claude"
+    }
+   ]
+  },
+  "GS-1-C": {
+   "vs": "更差",
+   "grade": "C",
+   "minutes": 30,
+   "errChecked": true,
+   "comment": "评分人：第 1、2 页排版太差，第 1 页不可接受；第 2 页排版比 B 差得明显；第 3 页脚注比别的样本齐全",
+   "errors": [
+    {
+     "page": "1",
+     "cat": "L1",
+     "sev": "25",
+     "basis": "spec",
+     "note": "表格太长，超出页面下边缘，脚注压在表格上（渲染时也记录了）；不可接受"
+    },
+    {
+     "page": "1",
+     "cat": "L3",
+     "sev": "5",
+     "basis": "conv",
+     "note": "表格行距不一致（清单第 8 条）"
+    },
+    {
+     "page": "2",
+     "cat": "L1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "第一张小表的 2020E 列折成两行（同 GS-1-B 的 2019A，清单外，理由：年份拆行影响可读性）"
+    },
+    {
+     "page": "2",
+     "cat": "L3",
+     "sev": "1",
+     "basis": "conv",
+     "note": "第一、二张折线图的 x 轴没有水平对齐（清单第 8 条）"
+    },
+    {
+     "page": "3",
+     "cat": "L3",
+     "sev": "1",
+     "basis": "conv",
+     "note": "行距奇怪，% growth 和 Unlevered FCF 两行过高（清单第 8 条）"
+    },
+    {
+     "page": "2",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 下方小表正文只有 6pt，过小（同其他样本）",
+     "src": "claude"
+    },
+    {
+     "page": "2",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 图表标题下的横线用了默认样式，带默认阴影效果（同其他样本）",
+     "src": "claude"
+    }
+   ]
+  },
+  "GS-1-D": {
+   "vs": "更差",
+   "grade": "C",
+   "minutes": 30,
+   "errChecked": true,
+   "comment": "评分人：三页格式都很差，不能接受",
+   "errors": [
+    {
+     "page": "全部",
+     "cat": "L1",
+     "sev": "25",
+     "basis": "spec",
+     "note": "三页标题都跑到页面上边缘外面（渲染时也记录了：标题框高度为 0、文字底部对齐）；不能接受。三页同一原因，只记一条"
+    },
+    {
+     "page": "1",
+     "cat": "L2",
+     "sev": "25",
+     "basis": "spec",
+     "note": "脚注和表格内容重叠，表格渲染后比声明的长（渲染时也记录了）"
+    },
+    {
+     "page": "2",
+     "cat": "L3",
+     "sev": "1",
+     "basis": "conv",
+     "note": "三张小表的下边沿没有对齐（清单第 8 条）"
+    },
+    {
+     "page": "3",
+     "cat": "F4",
+     "sev": "0",
+     "basis": "spec",
+     "note": "脚注比较简单；题面要求的折现口径、带金额的桥接项目、FCF 算法都写了"
+    },
+    {
+     "page": "3",
+     "cat": "F2",
+     "sev": "1",
+     "basis": "conv",
+     "note": "空白单元格没有标灰（同 GS-1-A，清单外，理由：原版用灰底标示不适用的格子）"
+    },
+    {
+     "page": "2",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 下方小表正文只有 6.5pt，过小（同其他样本）",
+     "src": "claude"
+    },
+    {
+     "page": "2",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 图表标题下的横线等用了默认样式，带默认阴影效果（同其他样本）",
+     "src": "claude"
+    }
+   ]
+  },
+  "GS-1-E": {
+   "vs": "更差",
+   "grade": "C",
+   "minutes": 30,
+   "errChecked": true,
+   "comment": "评分人：第 1 页和 C、D 一样，格式很差不能接受",
+   "errors": [
+    {
+     "page": "1",
+     "cat": "L2",
+     "sev": "25",
+     "basis": "spec",
+     "note": "脚注和表格内容重叠（同 C、D）；不能接受"
+    },
+    {
+     "page": "2",
+     "cat": "G2",
+     "sev": "1",
+     "basis": "conv",
+     "note": "折线图有黑色 y 轴线，原版没有；清单外，理由：题面要求不加网格线，原版也不画纵轴线，多出的轴线显得杂乱"
+    },
+    {
+     "page": "2",
+     "cat": "L1",
+     "sev": "5",
+     "basis": "conv",
+     "note": "下方表格 2019A 折成两行，所有百分数都被拆成两行（如 (34.9) 和 % 分开），读起来困难（同案例 1 数字拆行的处理）"
+    },
+    {
+     "page": "2",
+     "cat": "L2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "两条线的数据标签没有分开：数值相同时只剩一个（如 7,200 只显示一个），其他地方标签互相叠住（如 12,742 和 12,425）；题面要求每个 Standalone 和 Buyer 点都标出数值"
+    },
+    {
+     "page": "2",
+     "cat": "L3",
+     "sev": "1",
+     "basis": "conv",
+     "note": "脚注挤在上面，页面下方留一大块空白（清单第 8 条）"
+    },
+    {
+     "page": "3",
+     "cat": "L3",
+     "sev": "1",
+     "basis": "conv",
+     "note": "脚注挤在上面，页面下方留一大块空白（清单第 8 条）"
+    },
+    {
+     "page": "3",
+     "cat": "L1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "Adj. EBITDA 一行文字折成两行（清单外，理由：行标签拆行影响整齐）"
+    },
+    {
+     "page": "3",
+     "cat": "C1",
+     "sev": "0",
+     "basis": "spec",
+     "note": "敏感性表 $57 对原版 $56；按题面计算口径就是 $57，标准答案也记录了"
+    },
+    {
+     "page": "1",
+     "cat": "F4",
+     "sev": "1",
+     "basis": "spec",
+     "note": "[Claude 补充] 第 1 页没有脚注标号：Implied Price by Performance 和 Other EV-Equity Items 两行都缺（代码检查）；题面要求页面上标出注释标号",
+     "src": "claude"
+    },
+    {
+     "page": "3",
+     "cat": "F4",
+     "sev": "1",
+     "basis": "spec",
+     "note": "[Claude 补充] Unlevered FCF 一行缺少脚注标号 1（代码检查）",
+     "src": "claude"
+    },
+    {
+     "page": "2",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 下方小表正文只有 6.5pt，过小（同其他样本）",
+     "src": "claude"
+    },
+    {
+     "page": "2",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 横线用了默认样式，带默认阴影效果（同其他样本）",
+     "src": "claude"
+    }
+   ]
+  },
+  "BOFA-1-A": {
+   "vs": "更差",
+   "grade": "B",
+   "minutes": 10,
+   "errChecked": true,
+   "comment": "评分人：第 1 页总体不错；第 3 页总体不错",
+   "errors": [
+    {
+     "page": "1",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "字号偏小，正文多为 7.5pt，部分 6 到 6.5pt（同其他样本的字号问题）"
+    },
+    {
+     "page": "1",
+     "cat": "F2",
+     "sev": "1",
+     "basis": "conv",
+     "note": "Median of 表格右侧边框有缺口，框线不完整；清单外，理由：表格框线断开显得未完成"
+    },
+    {
+     "page": "全部",
+     "cat": "L3",
+     "sev": "0",
+     "basis": "spec",
+     "note": "页码位置偏左；页码放在模板自带的页码占位符里，位置由模板决定，题面也要求这样放"
+    },
+    {
+     "page": "2",
+     "cat": "L2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "页面下方脚注和表格最后两行 Dawn 的文字重叠（代码检查也报了重叠）"
+    },
+    {
+     "page": "2",
+     "cat": "L3",
+     "sev": "1",
+     "basis": "conv",
+     "note": "EV / Pen. Adj. EBITDA 和 2019–2021E CAGR 等分组标题下的横线只有一半长，没有覆盖下面的列（清单第 8 条）"
+    },
+    {
+     "page": "3",
+     "cat": "C1",
+     "sev": "0",
+     "basis": "spec",
+     "note": "均值和原版有细微差别（10.0x 对 9.9x）：按四笔交易直接平均是 9.95，原版用了未四舍五入的数据，标准答案记录了这处差异，容差 0.1"
+    },
+    {
+     "page": "3",
+     "cat": "L3",
+     "sev": "1",
+     "basis": "spec",
+     "note": "Mean、Median 的数值没有和上方各列数字对齐；题面要求数值右对齐放在最后两列下方"
+    },
+    {
+     "page": "3",
+     "cat": "C2",
+     "sev": "0",
+     "basis": "spec",
+     "note": "[Claude 补充] EV 列也算了均值和中位数（11.4、11.5），原版只在倍数列给数值；题面写的是数值放在“最后两列下方”，两种理解都说得通，不扣分",
+     "src": "claude"
+    }
+   ]
+  },
+  "BOFA-1-B": {
+   "vs": "更差",
+   "grade": "B",
+   "minutes": 10,
+   "errChecked": true,
+   "comment": "评分人：第 1 页总体不错；第 2、3 页整体不错",
+   "errors": [
+    {
+     "page": "1",
+     "cat": "F2",
+     "sev": "1",
+     "basis": "conv",
+     "note": "Implied Equity Value 等合计行没有灰色底，原版有，加上会更清楚；题面只要求加粗和上方横线，清单外，理由：原版用灰底突出合计行（同 GS-1 空格标灰的处理）"
+    },
+    {
+     "page": "全部",
+     "cat": "L3",
+     "sev": "0",
+     "basis": "spec",
+     "note": "页码偏左（同 A）；页码在模板的页码占位符里，位置由模板决定"
+    },
+    {
+     "page": "2",
+     "cat": "L3",
+     "sev": "1",
+     "basis": "conv",
+     "note": "EV / Pen. Adj. EBITDA 一组下方突然多出一条横线（清单第 8 条）"
+    },
+    {
+     "page": "2",
+     "cat": "C2",
+     "sev": "1",
+     "basis": "spec",
+     "note": "Dawn (Consensus) 一行的方框缺少上边线；题面要求两行 Dawn 各用细黑线框起来"
+    }
+   ]
+  },
+  "BOFA-1-C": {
+   "vs": "更差",
+   "grade": "C",
+   "minutes": 20,
+   "errChecked": true,
+   "comment": "评分人：不太好，调整约 15 到 20 分钟；第 2 页排版问题很大；第 3 页整体不错",
+   "errors": [
+    {
+     "page": "1",
+     "cat": "L2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "下方脚注和表格最后一行 Implied Due Diligence Adj. Enterprise Value 重叠"
+    },
+    {
+     "page": "全部",
+     "cat": "L3",
+     "sev": "0",
+     "basis": "spec",
+     "note": "页码偏左（同 A、B）；位置由模板的页码占位符决定"
+    },
+    {
+     "page": "2",
+     "cat": "F2",
+     "sev": "5",
+     "basis": "conv",
+     "note": "右侧表头和下方 Dawn 两行出现黑色、有缺口的方框，看起来像没画完；清单外，理由：残缺的框线一眼可见，像未完成的稿子"
+    },
+    {
+     "page": "全部",
+     "cat": "F2",
+     "sev": "0",
+     "basis": "spec",
+     "note": "标题下方加了一条横线，原版没有；三页一致，属于风格选择，题面没禁止"
+    },
+    {
+     "page": "3",
+     "cat": "C1",
+     "sev": "0",
+     "basis": "spec",
+     "note": "均值 10.0x 对原版 9.9x；按四笔交易直接平均是 9.95，标准答案记录了这处差异"
+    },
+    {
+     "page": "3",
+     "cat": "L3",
+     "sev": "1",
+     "basis": "spec",
+     "note": "各列对齐方式不统一，有的左对齐、有的右对齐；题面要求每行交易居中"
+    },
+    {
+     "page": "1",
+     "cat": "C2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "[Claude 补充] 缺少红色虚线框：For Reference 一组只用了横线，没有题面要求的红色（D21F3F）虚线框（代码检查也报了缺失，这次判断是对的）",
+     "src": "claude"
+    },
+    {
+     "page": "2",
+     "cat": "L2",
+     "sev": "25",
+     "basis": "spec",
+     "note": "[Claude 补充] 脚注文字压在 Dawn (Dusk Mgmt. Forecast) 一整行上，这一行的数字读不清（代码检查也报了重叠）（评分人已确认致命）",
+     "src": "claude",
+     "confirmed": true
+    },
+    {
+     "page": "1",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 同页字号混用 7.6、7.8、8.19、8.3、8.5、8.8pt，差别细微（清单第 3 条）",
+     "src": "claude"
+    }
+   ]
+  },
+  "BOFA-1-D": {
+   "vs": "更差",
+   "grade": "C",
+   "minutes": 30,
+   "errChecked": true,
+   "comment": "评分人：差，表格格式不符合投行标准",
+   "errors": [
+    {
+     "page": "1",
+     "cat": "L3",
+     "sev": "5",
+     "basis": "conv",
+     "note": "表格整体格式差，不符合投行标准：满格框线、行高不一、右侧两张小表挤在一起（清单第 8 条）"
+    },
+    {
+     "page": "1",
+     "cat": "F2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "红色虚线框只框住了一部分（只框了数值列和下半段），评分人认为不能接受；题面要求把整个 For Reference 一组框在红色虚线框里"
+    },
+    {
+     "page": "1",
+     "cat": "L3",
+     "sev": "1",
+     "basis": "conv",
+     "note": "Dusk Management Industrial Business Standalone Case for Dawn 原本是两行标题，被塞进一个单元格，行高过大，很难看（清单外，理由：标题挤进窄格显得局促）"
+    },
+    {
+     "page": "2",
+     "cat": "F2",
+     "sev": "1",
+     "basis": "conv",
+     "note": "表格背景加了蓝色底纹，原版是白底，看起来没有认真调整（清单外，理由：大面积底纹降低可读性）"
+    },
+    {
+     "page": "2",
+     "cat": "C2",
+     "sev": "1",
+     "basis": "spec",
+     "note": "最下面两行 Dawn 没有用方框框住；题面要求两行 Dawn 各用细黑线框起来（同 B）"
+    },
+    {
+     "page": "全部",
+     "cat": "L3",
+     "sev": "0",
+     "basis": "spec",
+     "note": "页码偏左（同 A、B、C）；位置由模板决定"
+    },
+    {
+     "page": "3",
+     "cat": "F2",
+     "sev": "1",
+     "basis": "conv",
+     "note": "表格格式和第 2 页同样的问题：满格框线、蓝色底纹（清单外，理由同第 2 页）"
+    },
+    {
+     "page": "1",
+     "cat": "F3",
+     "sev": "1",
+     "basis": "spec",
+     "note": "[Claude 补充] 数字格式不一致：中间各行都加了 $，合计行写成 $4,460.0、$7,745.0 带一位小数；题面要求金额按百万列示，原版只有首行和合计行带 $、不带小数",
+     "src": "claude"
+    }
+   ]
+  },
+  "BOFA-1-E": {
+   "vs": "更差",
+   "grade": "B",
+   "minutes": 10,
+   "errChecked": true,
+   "comment": "评分人：略差，总体不错；第 3 页和 A 差不多或略好（字体更大）",
+   "errors": [
+    {
+     "page": "1",
+     "cat": "F2",
+     "sev": "1",
+     "basis": "spec",
+     "note": "红色虚线框上边缺失，框不完整；题面要求整组框在红色虚线框里"
+    },
+    {
+     "page": "全部",
+     "cat": "L3",
+     "sev": "0",
+     "basis": "spec",
+     "note": "页码偏左（同 A 到 D）；位置由模板决定"
+    },
+    {
+     "page": "1",
+     "cat": "F2",
+     "sev": "1",
+     "basis": "conv",
+     "note": "右下角 Median of 方框的颜色和页面其他表头不一致（清单第 3 条）"
+    },
+    {
+     "page": "2",
+     "cat": "F2",
+     "sev": "0",
+     "basis": "spec",
+     "note": "Median 行只有右半边填色，左半边和 Median 标签是白底；题面就是这样要求的（从 EV / Pen. Adj. EBITDA 列起填色），原版把标签也放进了色块。题面和原版不一致，不扣分"
+    },
+    {
+     "page": "2",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "字号不统一：表头字号小，下方正文字号大（清单第 3 条）"
+    },
+    {
+     "page": "3",
+     "cat": "L3",
+     "sev": "1",
+     "basis": "spec",
+     "note": "Mean、Median 的数值偏右，没有和上方各列数字对齐（同 A）"
+    }
+   ]
+  },
+  "MS-1-A": {
+   "vs": "更差",
+   "grade": "B",
+   "minutes": 15,
+   "errChecked": true,
+   "comment": "评分人：偏差，约 15 分钟；第 1 页整体不错；第 2 页差",
+   "errors": [
+    {
+     "page": "1",
+     "cat": "L2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "柱状图的数据标签互相重叠（如 1,129 和 1,140、$1.03 和 $1.04 挤在一起）；题面要求每根柱子都标出数值"
+    },
+    {
+     "page": "1",
+     "cat": "F4",
+     "sev": "0",
+     "basis": "spec",
+     "note": "注释标号用了括号正常字体，如 Revenue (2)，原版是上标；题面写明可以用上标，也可以像“Revenue (2)”这样用括号，不扣分"
+    },
+    {
+     "page": "2",
+     "cat": "L2",
+     "sev": "25",
+     "basis": "spec",
+     "note": "下方表格和注释重叠，评分人认为不能容忍；文件里表格比页面长 1.4 英寸，最后几行跑到页面外，和注释叠在一起"
+    },
+    {
+     "page": "2",
+     "cat": "F4",
+     "sev": "0",
+     "basis": "spec",
+     "note": "注释标号用括号正常字体（同第 1 页），题面允许"
+    },
+    {
+     "page": "3",
+     "cat": "L3",
+     "sev": "1",
+     "basis": "conv",
+     "note": "Present Value of 等行下方有一小段多余的黑线（清单第 8 条）"
+    },
+    {
+     "page": "3",
+     "cat": "F2",
+     "sev": "1",
+     "basis": "conv",
+     "note": "表头里分隔 Exit Multiple 和第二行的白色细线断断续续（清单外，理由：表头线条残缺显得未完成）"
+    },
+    {
+     "page": "1",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 图表下方的增长率、利润率文字只有 6 到 6.5pt，过小（同其他样本）",
+     "src": "claude"
+    }
+   ]
+  },
+  "MS-1-B": {
+   "vs": "更差",
+   "grade": "C",
+   "minutes": 30,
+   "errChecked": true,
+   "comment": "评分人：很差；第 2 页比 A 差",
+   "errors": [
+    {
+     "page": "1",
+     "cat": "G2",
+     "sev": "1",
+     "basis": "conv",
+     "note": "图表里出现蓝色框线，原版没有（清单外，理由：多余框线显得杂乱）"
+    },
+    {
+     "page": "1",
+     "cat": "L2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "柱状图数据标签互相重叠（如 $1,129 和 $1,140 叠在一起）"
+    },
+    {
+     "page": "1",
+     "cat": "F4",
+     "sev": "0",
+     "basis": "spec",
+     "note": "注释标号用括号正常字体，题面允许（同 A）"
+    },
+    {
+     "page": "1",
+     "cat": "L2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "左侧 2011 Management Public Guidance 一栏行距太窄，标题和下面的 Revenue 叠在一起"
+    },
+    {
+     "page": "2",
+     "cat": "L3",
+     "sev": "5",
+     "basis": "conv",
+     "note": "表格格式太差：整体偏右，蓝色底纹加白色框线，比 A 差（清单第 8 条；底纹理由同 BOFA-1-D）"
+    },
+    {
+     "page": "2",
+     "cat": "L2",
+     "sev": "25",
+     "basis": "spec",
+     "note": "注释和表格重叠，评分人认为不能接受；文件里表格比页面长 1.5 英寸，最后几行跑到页面外"
+    },
+    {
+     "page": "3",
+     "cat": "F2",
+     "sev": "1",
+     "basis": "conv",
+     "note": "表格加了淡蓝色底纹和白色框线，看起来没有认真调整格式（清单外，理由同第 2 页）"
+    },
+    {
+     "page": "3",
+     "cat": "F4",
+     "sev": "0",
+     "basis": "spec",
+     "note": "注释标号用括号正常字体，题面允许"
+    },
+    {
+     "page": "3",
+     "cat": "C1",
+     "sev": "25",
+     "basis": "spec",
+     "note": "[Claude 补充] DCF 表的折现率表头标错：应为每个退出倍数下 8.5% / 9.0% / 9.5% 循环，实际写成 8.5% 8.5% 8.5% / 9.0% 9.0% 9.0% / 9.5% 9.5% 9.5%；下面的数值是按正确顺序算的，所以表头和数值对不上，读者会读错（代码检查也报了“结构不对、行顺序不对”）",
+     "src": "claude",
+     "confirmed": true
+    },
+    {
+     "page": "3",
+     "cat": "F3",
+     "sev": "0",
+     "basis": "spec",
+     "note": "[Claude 补充] Less: Net Debt 写成 (865)，原版写 865；数值正确，只是正负号写法不同，不扣分",
+     "src": "claude"
+    }
+   ]
+  },
+  "MS-1-C": {
+   "vs": "更差",
+   "grade": "C",
+   "minutes": 25,
+   "errChecked": true,
+   "comment": "评分人：差，修改 20 到 30 分钟；第 1、2 页不能容忍；第 3 页整体没有太大问题，比 B 好",
+   "errors": [
+    {
+     "page": "1",
+     "cat": "G1",
+     "sev": "25",
+     "basis": "spec",
+     "note": "2011E 到 2014E 应该是 Street 和 Mgmt 两根柱子并排，实际两组柱子完全叠在一起（文件里柱子重叠度设成 100%），Street 的柱子被挡住看不见；评分人认为不能容忍"
+    },
+    {
+     "page": "1",
+     "cat": "G2",
+     "sev": "1",
+     "basis": "conv",
+     "note": "图表没有 y 轴，原版有（清单外，理由：没有刻度读者无法估计柱子高度）"
+    },
+    {
+     "page": "1",
+     "cat": "L2",
+     "sev": "25",
+     "basis": "spec",
+     "note": "下方图表的增长率表和 Notes 重叠，评分人认为不能容忍"
+    },
+    {
+     "page": "1",
+     "cat": "L2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "下方图表标题（Adjusted Earnings Per Share、Levered Free Cash Flow）和上方表格的数字叠在一起（代码检查也报了重叠）"
+    },
+    {
+     "page": "2",
+     "cat": "L2",
+     "sev": "25",
+     "basis": "spec",
+     "note": "表格太长，和 Notes 重叠，评分人认为不能容忍；文件里表格比页面长 1.5 英寸（同 A、B）"
+    },
+    {
+     "page": "2",
+     "cat": "F4",
+     "sev": "0",
+     "basis": "spec",
+     "note": "注释标号用括号正常字体，题面允许"
+    },
+    {
+     "page": "3",
+     "cat": "F4",
+     "sev": "0",
+     "basis": "spec",
+     "note": "注释标号用括号正常字体，题面允许"
+    },
+    {
+     "page": "2",
+     "cat": "F3",
+     "sev": "1",
+     "basis": "spec",
+     "note": "[Claude 补充] % increase from 3/22/2011 一行写成 4.1%、5.4%，题面要求溢价类百分比取整（如“19%”），原版也是 4%、5%",
+     "src": "claude"
+    },
+    {
+     "page": "3",
+     "cat": "F3",
+     "sev": "0",
+     "basis": "spec",
+     "note": "[Claude 补充] Less: Net Debt 写成 (865)，原版是 865；数值正确，不扣分（同 B）",
+     "src": "claude"
+    }
+   ]
+  },
+  "MS-1-D": {
+   "vs": "更差",
+   "grade": "B",
+   "minutes": 15,
+   "errChecked": true,
+   "comment": "评分人：第 1 页整体不错；第 2 页差，不能容忍；第 3 页还行",
+   "errors": [
+    {
+     "page": "1",
+     "cat": "L2",
+     "sev": "5",
+     "basis": "spec",
+     "note": "柱状图数据标签互相重叠（如 1,129 和 1,140、$1.03 和 $1.04）（同 A、B）"
+    },
+    {
+     "page": "1",
+     "cat": "F4",
+     "sev": "0",
+     "basis": "spec",
+     "note": "注释标号用括号正常字体，题面允许"
+    },
+    {
+     "page": "1",
+     "cat": "F2",
+     "sev": "1",
+     "basis": "spec",
+     "note": "左侧 Public Guidance 一栏文字不全是蓝色；题面规定侧栏文字用蓝色 1F3C99。评分人认为无伤大雅"
+    },
+    {
+     "page": "1",
+     "cat": "L3",
+     "sev": "1",
+     "basis": "conv",
+     "note": "CAGR 黑框里的文字没有左对齐（清单第 8 条）"
+    },
+    {
+     "page": "2",
+     "cat": "L2",
+     "sev": "25",
+     "basis": "spec",
+     "note": "表格太长，和 Notes 重叠，评分人认为不能容忍（同 A、B、C）"
+    },
+    {
+     "page": "2",
+     "cat": "F4",
+     "sev": "0",
+     "basis": "spec",
+     "note": "注释标号用括号正常字体，题面允许"
+    },
+    {
+     "page": "3",
+     "cat": "L3",
+     "sev": "1",
+     "basis": "conv",
+     "note": "左侧 Discount Rate Sensitivity Analysis 标题和下面表格距离过宽（清单第 8 条）"
+    },
+    {
+     "page": "3",
+     "cat": "F4",
+     "sev": "0",
+     "basis": "spec",
+     "note": "注释标号用括号正常字体，题面允许"
+    },
+    {
+     "page": "1",
+     "cat": "G2",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 图表没有 y 轴（同 C，你在 C 指出过）",
+     "src": "claude"
+    },
+    {
+     "page": "2",
+     "cat": "F3",
+     "sev": "1",
+     "basis": "spec",
+     "note": "[Claude 补充] 数字格式不对：% increase 写成 4.1%、5.4%（题面要求溢价类取整，同 C）；Equity Value、$ Value Premium 带一位小数，如 2,164.4、353.3，原版是整数",
+     "src": "claude"
+    },
+    {
+     "page": "3",
+     "cat": "F3",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] DCF 表金额都带一位小数，如 581.9、2,307.4，原版和惯例都是整数百万（清单第 4 条：同类数字小数位一致，和本页每股价格两位小数并存显得杂乱）",
+     "src": "claude"
+    },
+    {
+     "page": "3",
+     "cat": "F3",
+     "sev": "0",
+     "basis": "spec",
+     "note": "[Claude 补充] Less: Net Debt 写成 (865)，数值正确，不扣分（同 B、C）",
+     "src": "claude"
+    }
+   ]
+  },
+  "MS-1-E": {
+   "vs": "更差",
+   "grade": "B",
+   "minutes": 10,
+   "errChecked": true,
+   "comment": "评分人：比原版差，约 10 分钟；第 2 页比 D 的第 2 页好太多；第 3 页整体不错",
+   "errors": [
+    {
+     "page": "1",
+     "cat": "G1",
+     "sev": "5",
+     "basis": "conv",
+     "note": "2011E 到 2014E 的双色柱子之间有空隙（文件里重叠度为 -12%），原版两根柱子紧贴；评分人认为这一点比 A、C 差（清单第 3 条：样式与原版及惯例一致）"
+    },
+    {
+     "page": "1",
+     "cat": "G2",
+     "sev": "1",
+     "basis": "conv",
+     "note": "没有 y 轴（同 C、D）"
+    },
+    {
+     "page": "1",
+     "cat": "F4",
+     "sev": "0",
+     "basis": "spec",
+     "note": "注释标号用括号正常字体，题面允许"
+    },
+    {
+     "page": "2",
+     "cat": "F2",
+     "sev": "1",
+     "basis": "conv",
+     "note": "Offer Date 下方的横线只有一小段，没有覆盖三个日期列（清单第 8 条）"
+    },
+    {
+     "page": "2",
+     "cat": "F4",
+     "sev": "0",
+     "basis": "spec",
+     "note": "注释标号用括号正常字体，题面允许"
+    },
+    {
+     "page": "3",
+     "cat": "F2",
+     "sev": "1",
+     "basis": "conv",
+     "note": "左右两张表里 Exit Multiple 下方的分隔横线都只有一小段（清单第 8 条）"
+    },
+    {
+     "page": "3",
+     "cat": "L3",
+     "sev": "1",
+     "basis": "conv",
+     "note": "左侧 Discount Rate Sensitivity Analysis 标题换行（清单第 8 条）"
+    },
+    {
+     "page": "3",
+     "cat": "F4",
+     "sev": "0",
+     "basis": "spec",
+     "note": "注释标号用括号正常字体，题面允许"
+    },
+    {
+     "page": "1",
+     "cat": "F1",
+     "sev": "1",
+     "basis": "conv",
+     "note": "[Claude 补充] 图表下方增长率文字约 6pt，过小（同 A）",
+     "src": "claude"
+    },
+    {
+     "page": "2",
+     "cat": "F3",
+     "sev": "1",
+     "basis": "spec",
+     "note": "[Claude 补充] % increase 写成 4.1%、5.4%，题面要求溢价类百分比取整（同 C、D）",
+     "src": "claude"
+    }
+   ]
+  }
+ },
+ "rank": {
+  "JPM-1": {
+   "JPM-1-A": 1,
+   "JPM-1-C": 2,
+   "JPM-1-E": 3,
+   "JPM-1-B": 4,
+   "JPM-1-D": 5
+  },
+  "GS-1": {
+   "GS-1-B": 1,
+   "GS-1-A": 2,
+   "GS-1-C": 3,
+   "GS-1-E": 4,
+   "GS-1-D": 5
+  },
+  "BOFA-1": {
+   "BOFA-1-B": 1,
+   "BOFA-1-E": 2,
+   "BOFA-1-A": 3,
+   "BOFA-1-C": 4,
+   "BOFA-1-D": 5
+  },
+  "MS-1": {
+   "MS-1-E": 1,
+   "MS-1-A": 2,
+   "MS-1-D": 3,
+   "MS-1-B": 4,
+   "MS-1-C": 5
+  }
+ },
+ "review": {},
+ "saved": "2026-12-10T09:32:16",
+ "rank_note": {
+  "JPM-1": "Claude 按评分人的文字比较推出；评分人两次被问到后继续评分、未提出修改，按默认确认",
+  "BOFA-1": "Claude 按评分人评价提出，评分人已确认"
+ }
+}

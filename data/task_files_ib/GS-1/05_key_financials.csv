@@ -1,0 +1,19 @@
+case,fiscal_year,ind_revenue_usd_mm,ind_adj_ebit_valuation_usd_mm,group_net_income_usd_mm,group_eps_usd
+Standalone,2019A,11061,590,221,2.21
+Standalone,2020E,7200,25,-128,-1.28
+Standalone,2021E,8208,286,104,1.04
+Standalone,2022E,9931,518,352,3.51
+Standalone,2023E,11382,674,508,5.07
+Standalone,2024E,12425,737,580,5.79
+Standalone,2025E,12675,764,600,5.99
+Buyer,2019A,11061,590,221,2.21
+Buyer,2020E,7200,25,-128,-1.28
+Buyer,2021E,8208,319,131,1.30
+Buyer,2022E,9931,641,443,4.42
+Buyer,2023E,11517,883,663,6.61
+Buyer,2024E,12742,1043,807,8.05
+Buyer,2025E,13953,1260,967,9.65
+Broker consensus,2019A,11061,530,221,2.21
+Broker consensus,2020E,7168,104,-81,-0.81
+Broker consensus,2021E,8523,331,161,1.61
+Broker consensus,2022E,9375,432,247,2.47

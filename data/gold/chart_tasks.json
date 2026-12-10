@@ -1,0 +1,73 @@
+[
+ {
+  "id": "C1",
+  "company": "Northwind Systems",
+  "system_prompt": "You are a financial analyst auditing a management commentary against the company's own charts.\nThe task folder holds two charts without data labels (revenue_chart.png, churn_chart.png) and a numbered list of statements.\nRead values off the charts using the axes, gridlines and legend. Check every statement against the charts.\nA statement is false only if the charts clearly contradict it; approximate wording (\"about\", \"roughly\") allows small reading error.\n\nTools: list_files, read_file (text files only), run_python. In run_python the task files are in the current working directory\nand Pillow and numpy are available, so you may open the PNG files and measure them. No network.\n\nWhen done, reply with one ```json block:\n{\"false_claims\": [list of statement numbers that the charts contradict, ascending],\n \"readouts\": {<each key requested in the task message>: value},\n \"notes\": \"one or two sentences\"}\nPercentages as numbers in percent units (12.5 means 12.5%). Quarter labels exactly as on the chart, e.g. \"Q3 FY25\".",
+  "task_message_img": "Audit the management commentary for Northwind Systems. Both charts are also attached to this message as images.\nReport which statements are false, and these readouts:\n- \"cloud_share_q3fy25_pct\": Cloud revenue as a % of total revenue in Q3 FY25\n- \"customers_q3fy26\": Customer count in Q3 FY26\n- \"churn_q2fy26_pct\": Monthly churn % in Q2 FY26\n- \"cloud_rev_q2fy26_musd\": Cloud revenue in Q2 FY26, $M",
+  "task_message_noimg": "Audit the management commentary for Northwind Systems. You cannot view images directly; the PNG files are only available through run_python.\nReport which statements are false, and these readouts:\n- \"cloud_share_q3fy25_pct\": Cloud revenue as a % of total revenue in Q3 FY25\n- \"customers_q3fy26\": Customer count in Q3 FY26\n- \"churn_q2fy26_pct\": Monthly churn % in Q2 FY26\n- \"cloud_rev_q2fy26_musd\": Cloud revenue in Q2 FY26, $M",
+  "false_claims": [
+   2,
+   6
+  ],
+  "readouts": {
+   "cloud_share_q3fy25_pct": {
+    "gold": 34.54545454545455,
+    "tol": 3.0,
+    "kind": "abs"
+   },
+   "customers_q3fy26": {
+    "gold": 4800,
+    "tol": 150,
+    "kind": "abs"
+   },
+   "churn_q2fy26_pct": {
+    "gold": 1.7,
+    "tol": 0.15,
+    "kind": "abs"
+   },
+   "cloud_rev_q2fy26_musd": {
+    "gold": 55,
+    "tol": 3,
+    "kind": "abs"
+   }
+  }
+ },
+ {
+  "id": "C2",
+  "company": "Larkspur Data",
+  "system_prompt": "You are a financial analyst auditing a management commentary against the company's own charts.\nThe task folder holds two charts without data labels (revenue_chart.png, churn_chart.png) and a numbered list of statements.\nRead values off the charts using the axes, gridlines and legend. Check every statement against the charts.\nA statement is false only if the charts clearly contradict it; approximate wording (\"about\", \"roughly\") allows small reading error.\n\nTools: list_files, read_file (text files only), run_python. In run_python the task files are in the current working directory\nand Pillow and numpy are available, so you may open the PNG files and measure them. No network.\n\nWhen done, reply with one ```json block:\n{\"false_claims\": [list of statement numbers that the charts contradict, ascending],\n \"readouts\": {<each key requested in the task message>: value},\n \"notes\": \"one or two sentences\"}\nPercentages as numbers in percent units (12.5 means 12.5%). Quarter labels exactly as on the chart, e.g. \"Q3 FY25\".",
+  "task_message_img": "Audit the management commentary for Larkspur Data. Both charts are also attached to this message as images.\nReport which statements are false, and these readouts:\n- \"usage_first_above_ps_quarter\": First quarter in which Usage revenue exceeded Professional services revenue\n- \"churn_peak_quarter\": Quarter with the highest monthly churn\n- \"churn_peak_pct\": Highest monthly churn %\n- \"customers_q3fy26\": Customer count in Q3 FY26\n- \"usage_rev_q4fy26_musd\": Usage revenue in Q4 FY26, $M",
+  "task_message_noimg": "Audit the management commentary for Larkspur Data. You cannot view images directly; the PNG files are only available through run_python.\nReport which statements are false, and these readouts:\n- \"usage_first_above_ps_quarter\": First quarter in which Usage revenue exceeded Professional services revenue\n- \"churn_peak_quarter\": Quarter with the highest monthly churn\n- \"churn_peak_pct\": Highest monthly churn %\n- \"customers_q3fy26\": Customer count in Q3 FY26\n- \"usage_rev_q4fy26_musd\": Usage revenue in Q4 FY26, $M",
+  "false_claims": [
+   2,
+   4
+  ],
+  "readouts": {
+   "usage_first_above_ps_quarter": {
+    "gold": "Q3 FY25",
+    "tol": null,
+    "kind": "label"
+   },
+   "churn_peak_quarter": {
+    "gold": "Q1 FY26",
+    "tol": null,
+    "kind": "label"
+   },
+   "churn_peak_pct": {
+    "gold": 2.2,
+    "tol": 0.15,
+    "kind": "abs"
+   },
+   "customers_q3fy26": {
+    "gold": 5700,
+    "tol": 200,
+    "kind": "abs"
+   },
+   "usage_rev_q4fy26_musd": {
+    "gold": 46,
+    "tol": 3,
+    "kind": "abs"
+   }
+  }
+ }
+]

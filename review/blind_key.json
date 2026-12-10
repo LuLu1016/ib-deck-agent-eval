@@ -1,0 +1,22 @@
+{
+ "JPM-1-A": "GPT-6.2 Sol",
+ "JPM-1-B": "Qwen4 Max",
+ "JPM-1-C": "Claude Sonnet 5.5",
+ "JPM-1-D": "DeepSeek V4 Pro",
+ "JPM-1-E": "Gemini 4 Hydrogen",
+ "GS-1-A": "Claude Sonnet 5.5",
+ "GS-1-B": "GPT-6.2 Sol",
+ "GS-1-C": "Gemini 4 Hydrogen",
+ "GS-1-D": "Qwen4 Max",
+ "GS-1-E": "DeepSeek V4 Pro",
+ "BOFA-1-A": "Qwen4 Max",
+ "BOFA-1-B": "Claude Sonnet 5.5",
+ "BOFA-1-C": "Gemini 4 Hydrogen",
+ "BOFA-1-D": "DeepSeek V4 Pro",
+ "BOFA-1-E": "GPT-6.2 Sol",
+ "MS-1-A": "Gemini 4 Hydrogen",
+ "MS-1-B": "DeepSeek V4 Pro",
+ "MS-1-C": "Claude Sonnet 5.5",
+ "MS-1-D": "Qwen4 Max",
+ "MS-1-E": "GPT-6.2 Sol"
+}

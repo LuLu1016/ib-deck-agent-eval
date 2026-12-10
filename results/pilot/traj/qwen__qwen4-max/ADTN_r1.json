@@ -1,0 +1,377 @@
+{
+ "ticker": "ADTN",
+ "model": "qwen/qwen4-max",
+ "started": 1796748152.682859,
+ "steps": [
+  {
+   "step": 1,
+   "meta": {
+    "provider": "Alibaba",
+    "finish": "tool_calls",
+    "id": "gen-1796748153-hVdnhTdIID6HrCdokpU7",
+    "model": "qwen/qwen4-max"
+   },
+   "usage": {
+    "prompt_tokens": 1359,
+    "completion_tokens": 21,
+    "total_tokens": 1380,
+    "cost": 0.00029355,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1280,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00029355,
+     "upstream_inference_prompt_cost": 0.000203775,
+     "upstream_inference_completions_cost": 8.9775e-05
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 6,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "Let me list the files.",
+   "tool_calls": [
+    {
+     "name": "list_files",
+     "args": {},
+     "is_error": false,
+     "result_chars": 145,
+     "result_head": "01_cover_and_balance_sheet.md  (108 lines)\n02_debt_footnote.md  (53 lines)\n03_equity_comp_footnote.md  (146 lines)\n04_eps_footnote.md  (25 lines)"
+    }
+   ],
+   "t": 2.9
+  },
+  {
+   "step": 2,
+   "meta": {
+    "provider": "Alibaba",
+    "finish": "tool_calls",
+    "id": "gen-1796748155-XNQKwjVOzSWIt9eqewzK",
+    "model": "qwen/qwen4-max"
+   },
+   "usage": {
+    "prompt_tokens": 1448,
+    "completion_tokens": 122,
+    "total_tokens": 1570,
+    "cost": 0.00085215,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1280,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00085215,
+     "upstream_inference_prompt_cost": 0.0003306,
+     "upstream_inference_completions_cost": 0.00052155
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "read_file",
+     "args": {
+      "path": "01_cover_and_balance_sheet.md"
+     },
+     "is_error": false,
+     "result_chars": 7630,
+     "result_head": "1: 12liability of warranty\n2: UNITED STATES\n3: SECURITIES AND EXCHANGE COMMISSION\n4: Washington, D.C. 20549.\n5: FORM 10-K\n6: \u2612 ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934\n7: For the Fiscal Year Ended December 31, 2025\n8: \u2610 TRANSITION REPORT PURSUANT TO SECTIO"
+    },
+    {
+     "name": "read_file",
+     "args": {
+      "path": "02_debt_footnote.md"
+     },
+     "is_error": false,
+     "result_chars": 17622,
+     "result_head": "1: Note 11 \u2013 Convertible Senior Notes and Capped Calls\n2: The outstanding principal and carrying value of the convertible senior notes were as follows:\n3: \n4: | As of |  |\n5: |---|---|\n6: | (In thousands) | December 31, 2025 |\n7: | Convertible senior notes | $201,250 |\n8: | Less: unamortized debt is"
+    },
+    {
+     "name": "read_file",
+     "args": {
+      "path": "03_equity_comp_footnote.md"
+     },
+     "is_error": false,
+     "result_chars": 17125,
+     "result_head": "1: Note 3 \u2013 Stock-Based Compensation\n2: 2024 Stock Incentive Plans\n3: At the annual meeting of stockholders held on May 8, 2024, the Company\u2019s stockholders approved, upon recommendation of the Board of Directors, the adoption of the ADTRAN Holdings, Inc. 2024 Employee Stock Incentive Plan (\u201c2024 Emp"
+    },
+    {
+     "name": "read_file",
+     "args": {
+      "path": "04_eps_footnote.md"
+     },
+     "is_error": false,
+     "result_chars": 1513,
+     "result_head": "1: Note 18 \u2013 Loss per Share\n2: The calculations of basic and diluted loss per share for the years ended December 31, 2025, 2024 and 2023 are as follows:\n3: \n4: | (In thousands, except for per share amounts) | 2025 | 2024 | 2023 |\n5: |---|---|---|---|\n6: | Numerator |  |  |  |\n7: | Net loss attributa"
+    }
+   ],
+   "t": 5.2
+  },
+  {
+   "step": 3,
+   "meta": {
+    "provider": "Alibaba",
+    "finish": "tool_calls",
+    "id": "gen-1796748159-agrIzcYZvdRYD0DSLJTd",
+    "model": "qwen/qwen4-max"
+   },
+   "usage": {
+    "prompt_tokens": 14658,
+    "completion_tokens": 1089,
+    "total_tokens": 15747,
+    "cost": 0.023810325,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 1280,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.023810325,
+     "upstream_inference_prompt_cost": 0.01915485,
+     "upstream_inference_completions_cost": 0.004655475
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 692,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": "I've read all four files. Now let me compute.",
+   "reasoning": "Key inputs:\n- Acquisition price: 1.5 \u00d7 8.69 = 13.035\n- Basic share count: cover page reports 80,659,651 shares as of February 19, 2026. Rule 1: \"Common shares outstanding reported on the cover of the 10-K\" \u2014 use 80.660 million shares (80.659651). Balance sheet shows 79,926 thousand shares outstanding as of December 31, 2025, but the rule specifies cover page. Using the cover: 80.659651 million shares.\n- Options: by row: 959k @5.23, 329k @7.95, 496k @12.10, 228k @18.34 (OTM). Offer price 13.035.\n  Incremental shares: 959\u00d7(13.035-5.23)/13.035 = 959\u00d77.805/13.035; 329\u00d7(13.035-7.95)/13.035; 496\u00d7(13.035-12.10)/13.035.\n- RSUs/PSUs: unvested 1,967 thousand shares \u2192 1.967 million shares (includes restricted stock; the rule specifies RSU and PSU unit counts as reported; this table combines PSUs, RSUs, and restricted stock; use 1.967 million shares).\n- Convertible bonds: principal $201,250 thousand shares; conversion price C = 1000/86.8206 = $11.518 \u2248 11.52. Offer price 13.035 > C. Incremental shares = 201.25/11.518 - 201.25/13.035. Compute exactly with C = 1000/86.8206.\n- Total debt: convertible principal 201.25 + revolver 25.0 = 226.25 million shares.\n- Cash: 95.696 + short-term investments \u2014 deferred compensation 35.174? These are current short-term investments (deferred comp). Rule 7: cash + short-term investments or marketable securities classified as current. Deferred comp ST investments are classified as current, so include them: 95.696 + 35.174 = 130.870. Restricted cash is excluded \u2014 not applicable here (cash collateral? not shown separately on the balance sheet). Include 35.174. Judgment note.\n- NCI: redeemable non-controlling interest (RNCI) 373.328 million shares. Preferred stock: none.\n\nCompute.",
+   "tool_calls": [
+    {
+     "name": "run_python",
+     "args": {
+      "code": "offer = 1.5 * 8.69\nbasic = 80.659651  # cover page shares outstanding Feb 19, 2026\n\nrows = [(0.959, 5.23), (0.329, 7.95), (0.496, 12.10), (0.228, 18.34)]\nopt = sum(n*(offer-k)/offer for n,k in rows if k < offer)\nfor n,k in rows:\n    print(n,k, n*(offer-k)/offer if k<offer else 0)\n\nrsu = 1.967\n\nprincipal = 201.250\nC = 1000/86.8206\nconv = principal/C - principal/offer if offer > C else 0.0\n\nfd = basic + opt + rsu + conv\ndebt = 201.250 + 25.0\ncash = 95.696 + 35.174  # incl current short-term investments (deferred comp)\nnci = 373.328\nev = offer*fd + debt + 0 + nci - cash\n\nprint(\"offer\", offer)\nprint(\"C\", C)\nprint(\"opt\", opt, \"conv\", conv)\nprint(\"fd\", fd)\nprint(\"equity value\", offer*fd)\nprint(\"debt\", debt, \"cash\", cash, \"nci\", nci)\nprint(\"ev\", ev)"
+     },
+     "is_error": false,
+     "result_chars": 291,
+     "result_head": "0.959 5.23 0.5742228615266589\n0.329 7.95 0.12834407364787112\n0.496 12.1 0.03557805907172998\n0.228 18.34 0\noffer 13.035\nC 11.518003791726848\nopt 0.73814499424626 conv 2.033443601937094\nfd 85.39823959618334\nequity value 1113.16605313625\ndebt 226.25 cash 130.87 nci 373.328\nev 1581.87405313625\n"
+    }
+   ],
+   "t": 16.5
+  },
+  {
+   "step": 4,
+   "meta": {
+    "provider": "Alibaba",
+    "finish": "stop",
+    "id": "gen-1796748179-P09xKZWFDyCuCMso0BeU",
+    "model": "qwen/qwen4-max"
+   },
+   "usage": {
+    "prompt_tokens": 16020,
+    "completion_tokens": 968,
+    "total_tokens": 16988,
+    "cost": 0.00721278,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 14592,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.00721278,
+     "upstream_inference_prompt_cost": 0.00307458,
+     "upstream_inference_completions_cost": 0.0041382
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 179,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": "All inputs were found. Summary of the calculation:\n\n- **Offer**: 1.5 \u00d7 $8.69 = **$13.035**\n- **Basic shares**: cover page reports 80,659,651 shares \u2192 80.660 M\n- **Options** (per exercise-price row, TSM): 959k @ $5.23 \u2192 0.574 M; 329k @ $7.95 \u2192 0.128 M; 496k @ $12.10 \u2192 0.036 M; 228k @ $18.34 out-of-the-money \u2192 0. Total 0.738 M\n- **RSUs/PSUs/restricted stock**: 1,967k unvested \u2192 1.967 M (1:1)\n- **Convertibles**: $201.25 M principal, rate 86.8206/$1,000 \u2192 C = $11.518 < $13.035, so net-share settlement: 201.25/11.518 \u2212 201.25/13.035 = 2.033 M incremental shares; full principal stays in debt. Capped calls ignored.\n- **Debt**: $201.25 M converts principal + $25.0 M drawn revolver = $226.25 M (leases excluded)\n- **Cash**: $95.696 M cash + $35.174 M current short-term investments = $130.870 M\n- **NCI**: redeemable noncontrolling interest $373.328 M at carrying value; no preferred\n- **EV**: 13.035 \u00d7 85.398 + 226.25 + 373.328 \u2212 130.87 = **$1,581.87 M**\n\n```json\n{\n  \"offer_price\": 13.035,\n  \"basic_shares_m\": 80.660,\n  \"option_dilution_m\": 0.738,\n  \"rsu_dilution_m\": 1.967,\n  \"convert_dilution_m\": 2.033,\n  \"fully_diluted_shares_m\": 85.398,\n  \"total_debt_musd\": 226.25,\n  \"cash_and_sti_musd\": 130.87,\n  \"ev_musd\": 1581.87,\n  \"missing_inputs\": [],\n  \"notes\": \"Used cover-page share count (80,659,651 as of Feb 19, 2026) per rule 1 rather than the 79,926k period-end balance-sheet count; included the $35.174M current 'short-term investments - deferred compensation' in cash and the $373.328M redeemable NCI at carrying value; RSU/PSU count is the combined unvested PSUs/RSUs/restricted stock line as reported; conversion price computed as 1000/86.8206 = $11.518 and capped calls ignored.\"\n}\n```",
+   "reasoning": "Checking convertible bonds: 201.25/11.518 = 17.4727 million shares; 201.25/13.035 = 15.4393; difference 2.0334. Good. The EPS footnote's anti-dilutive convertible shares of 4,931k are weighted average \u2014 ignore.\n\nNotes: Using share count from cover page (80,659,651 shares as of Feb 19, 2026) per Rule 1, rather than period-end 79,926k shares; including current deferred compensation short-term investments in cash; adding RNCI at book value; RSU line includes restricted stock as reported; capped call ignored; convertible principal remains in debt.",
+   "tool_calls": [],
+   "t": 35.4
+  }
+ ],
+ "termination": "answered",
+ "final_text": "All inputs were found. Summary of the calculation:\n\n- **Offer**: 1.5 \u00d7 $8.69 = **$13.035**\n- **Basic shares**: cover page reports 80,659,651 shares \u2192 80.660 M\n- **Options** (per exercise-price row, TSM): 959k @ $5.23 \u2192 0.574 M; 329k @ $7.95 \u2192 0.128 M; 496k @ $12.10 \u2192 0.036 M; 228k @ $18.34 out-of-the-money \u2192 0. Total 0.738 M\n- **RSUs/PSUs/restricted stock**: 1,967k unvested \u2192 1.967 M (1:1)\n- **Convertibles**: $201.25 M principal, rate 86.8206/$1,000 \u2192 C = $11.518 < $13.035, so net-share settlement: 201.25/11.518 \u2212 201.25/13.035 = 2.033 M incremental shares; full principal stays in debt. Capped calls ignored.\n- **Debt**: $201.25 M converts principal + $25.0 M drawn revolver = $226.25 M (leases excluded)\n- **Cash**: $95.696 M cash + $35.174 M current short-term investments = $130.870 M\n- **NCI**: redeemable noncontrolling interest $373.328 M at carrying value; no preferred\n- **EV**: 13.035 \u00d7 85.398 + 226.25 + 373.328 \u2212 130.87 = **$1,581.87 M**\n\n```json\n{\n  \"offer_price\": 13.035,\n  \"basic_shares_m\": 80.660,\n  \"option_dilution_m\": 0.738,\n  \"rsu_dilution_m\": 1.967,\n  \"convert_dilution_m\": 2.033,\n  \"fully_diluted_shares_m\": 85.398,\n  \"total_debt_musd\": 226.25,\n  \"cash_and_sti_musd\": 130.87,\n  \"ev_musd\": 1581.87,\n  \"missing_inputs\": [],\n  \"notes\": \"Used cover-page share count (80,659,651 as of Feb 19, 2026) per rule 1 rather than the 79,926k period-end balance-sheet count; included the $35.174M current 'short-term investments - deferred compensation' in cash and the $373.328M redeemable NCI at carrying value; RSU/PSU count is the combined unvested PSUs/RSUs/restricted stock line as reported; conversion price computed as 1000/86.8206 = $11.518 and capped calls ignored.\"\n}\n```",
+ "answer": {
+  "offer_price": 13.035,
+  "basic_shares_m": 80.66,
+  "option_dilution_m": 0.738,
+  "rsu_dilution_m": 1.967,
+  "convert_dilution_m": 2.033,
+  "fully_diluted_shares_m": 85.398,
+  "total_debt_musd": 226.25,
+  "cash_and_sti_musd": 130.87,
+  "ev_musd": 1581.87,
+  "missing_inputs": [],
+  "notes": "Used cover-page share count (80,659,651 as of Feb 19, 2026) per rule 1 rather than the 79,926k period-end balance-sheet count; included the $35.174M current 'short-term investments - deferred compensation' in cash and the $373.328M redeemable NCI at carrying value; RSU/PSU count is the combined unvested PSUs/RSUs/restricted stock line as reported; conversion price computed as 1000/86.8206 = $11.518 and capped calls ignored."
+ },
+ "usage": {
+  "prompt": 33485,
+  "completion": 2200,
+  "reasoning": 877,
+  "cached": 18432,
+  "cost": 0.032168805
+ },
+ "reminders": 0,
+ "n_steps": 4,
+ "seconds": 35.4,
+ "files_read": [
+  "01_cover_and_balance_sheet.md",
+  "02_debt_footnote.md",
+  "03_equity_comp_footnote.md",
+  "04_eps_footnote.md"
+ ],
+ "messages": [
+  {
+   "role": "system",
+   "content": "You are a financial analyst agent. You compute a company's fully diluted share count and enterprise value under a hypothetical takeover offer, using excerpts from its latest SEC Form 10-K.\n\nYou have tools to list and read the excerpt files and to run Python for arithmetic. Read the files yourself; do not rely on memory of the company. Read every file you need before answering.\n\nOffer price: 1.5 x the closing price on the fiscal period end date (last trading day on or before it). Premium chosen before any model run to balance in-the-money and out-of-the-money convertibles.\n\nCalculation rules (follow exactly, even where you would normally choose differently):\n1. basic_shares: Common shares outstanding as reported on the 10-K cover page; if there are several classes, add them all.\n2. options: Treasury stock method on options outstanding (not only exercisable). Incremental shares = n x (offer - strike) / offer, only when strike < offer. If the filing gives a table by exercise price range, apply this per row with that row's count and weighted average strike; otherwise use the total count and overall weighted average strike.\n3. rsu_psu: All unvested RSUs and PSUs outstanding at period end count 1:1 as new shares (change of control accelerates vesting). Use the unit counts as reported.\n4. convertibles: For each convertible series outstanding at period end: conversion price C (if only a conversion rate per $1,000 is given, C = 1000 / rate). If offer > C, net share settlement: incremental shares = principal / C - principal / offer, and the full principal stays in total debt. If offer <= C, no new shares and the full principal stays in total debt.\n5. ignore: Ignore capped calls, convertible note hedges and their associated warrants, all other warrants, and ESPP.\n6. total_debt: Principal amount outstanding of all borrowings (convertible notes, other notes, term loans, drawn revolvers), current plus long-term. Exclude operating and finance lease liabilities.\n7. cash: Cash and cash equivalents plus short-term investments or marketable securities classified as current. Exclude restricted cash and long-term investments.\n8. preferred_and_nci: Add preferred stock and noncontrolling interest at balance sheet carrying value if present, otherwise 0.\n9. ev: EV = offer price x fully diluted shares + total debt + preferred + noncontrolling interest - cash.\n10. missing_input: If a required input cannot be found in the files, output null for that field and every field that depends on it, and list the missing input in missing_inputs.\n\nUnits: Dollar amounts in $ millions with 2 decimals; share counts in millions with 3 decimals. Watch the unit stated in each table header (thousands, millions, or actual numbers).\n\nWhen you are done, reply with no tool call and a single JSON object in a ```json code block, with exactly these keys:\n{\n  \"offer_price\": number or null,   // offer price per share, $\n  \"basic_shares_m\": number or null,   // basic shares, millions\n  \"option_dilution_m\": number or null,   // incremental shares from options, millions\n  \"rsu_dilution_m\": number or null,   // incremental shares from RSUs/PSUs, millions\n  \"convert_dilution_m\": number or null,   // incremental shares from convertibles, millions\n  \"fully_diluted_shares_m\": number or null,   // fully diluted shares, millions\n  \"total_debt_musd\": number or null,   // total debt, $ millions\n  \"cash_and_sti_musd\": number or null,   // cash and short-term investments, $ millions\n  \"ev_musd\": number or null,   // enterprise value, $ millions\n  \"missing_inputs\": [list of strings, empty if none],\n  \"notes\": \"one or two sentences on any judgment you made\"\n}\nYour answer is graded field by field with tolerance: relative error within 0.5% per field."
+  },
+  {
+   "role": "user",
+   "content": "Company ticker: ADTN. Fiscal period end: 2025-12-31. Closing share price on the period end date: $8.69. The 10-K excerpts are in your working folder. Compute the fields and give the final JSON."
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_ea688ec453fd4026a09ec2fb",
+     "function": {
+      "name": "list_files",
+      "arguments": "{}"
+     }
+    }
+   ],
+   "reasoning_details": [
+    {
+     "type": "reasoning.text",
+     "text": "Let me list the files.",
+     "format": "unknown",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_ea688ec453fd4026a09ec2fb",
+   "content": "01_cover_and_balance_sheet.md  (108 lines)\n02_debt_footnote.md  (53 lines)\n03_equity_comp_footnote.md  (146 lines)\n04_eps_footnote.md  (25 lines)"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_ee80542cb2f14aca80616570",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"01_cover_and_balance_sheet.md\"}"
+     }
+    },
+    {
+     "type": "function",
+     "index": 1,
+     "id": "call_b6c4d6479a89484587b48959",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"02_debt_footnote.md\"}"
+     }
+    },
+    {
+     "type": "function",
+     "index": 2,
+     "id": "call_5972abbb206845ac9f3180ea",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"03_equity_comp_footnote.md\"}"
+     }
+    },
+    {
+     "type": "function",
+     "index": 3,
+     "id": "call_abf2426b7436478ba483b966",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\": \"04_eps_footnote.md\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_ee80542cb2f14aca80616570",
+   "content": "1: 12liability of warranty\n2: UNITED STATES\n3: SECURITIES AND EXCHANGE COMMISSION\n4: Washington, D.C. 20549.\n5: FORM 10-K\n6: \u2612 ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934\n7: For the Fiscal Year Ended December 31, 2025\n8: \u2610 TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934\n9: For the Transition Period from to\n10: Commission file number 000-41446\n11: ADTRAN Holdings, Inc.\n12: (Exact name of registrant as specified in its charter)\n13: \n14: | Delaware | 87-2164282 |\n15: |---|---|\n16: | (State or Other Jurisdiction of Incorporation or Organization) | (I.R.S. Employer Identification Number) |\n17: | 901 Explorer Boulevard |  |\n18: | Huntsville , Alabama | 35806-2807 |\n19: | (Address of Principal Executive Offices) | (Zip code) |\n20: \n21: 256-963-8000\n22: (Registrant's telephone number, including area code)\n23: Securities registered pursuant to Section 12(b) of the Act:\n24: \n25: | Title of each class | Trading Symbol(s) | Name of each exchange on which registered |\n26: |---|---|---|\n27: | Common Stock, Par Value $0.01 | ADTN | The Nasdaq Global Select Market |\n28: \n29: Securities registered pursuant to Section 12(g) of the Act: None\n30: Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes \u2610 No \u2612\n31: Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act. Yes \u2610 No \u2612\n32: Indicate by check mark whether the registrant (1) has filed all reports required to be filed by Section 13 or 15(d) of the Securities Exchange Act of 1934 during the preceding 12 months (or for such shorter period that the registrant was required to file such reports), and (2) has been subject to such filing requirements for the past 90 days. Yes \u2612 No \u2610\n33: Indicate by check mark whether the registrant has submitted electronically every Interactive Data File required to be submitted pursuant to Rule 405 of Regulations S-T (\u00a7 232.405 of this chapter) during the preceding 12 months (or for such shorter period that the registrant was required to submit such files). Yes \u2612 No \u2610\n34: Indicate by check mark whether the registrant is a large accelerated filer, an accelerated filer, a non-accelerated filer, a smaller reporting company, or an emerging growth company. See the definitions of \u201clarge accelerated filer,\u201d \u201caccelerated filer,\u201d \u201csmaller reporting company,\u201d and \u201cemerging growth company\u201d in Rule 12b-2 of the Exchange Act.\n35: \n36: | Large Accelerated Filer | \u2612 | Accelerated Filer | \u2610 |\n37: |---|---|---|---|\n38: | Non-accelerated Filer | \u2610 | Smaller Reporting Company | \u2610 |\n39: | Emerging growth company | \u2610 |  |  |\n40: \n41: If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610\n42: Indicate by check mark whether the registrant has filed a report on and attestation to its management\u2019s assessment of the effectiveness of its internal control over financial reporting under Section 404(b) of the Sarbanes-Oxley Act (15 U.S.C. 7262(b)) by the registered public accounting firm that prepared or issued its audit report. \u2612\n43: If securities are registered pursuant to Section 12(b) of the Act, indicate by check mark whether the financial statements of the registrant included in the filing reflect the correction of an error to previously issued financial statements. \u2612\n44: Indicate by check mark whether any of those error corrections are restatements that required a recovery analysis of incentive-based compensation received by any of the registrant\u2019s executive officers during the relevant recovery period pursuant to \u00a7 240.10D-1(b). \u2612\n45: Indicate by check mark whether the registrant is a shell company (as defined in Rule 12b-2 of the Act). Yes \u2610 No \u2612\n46: The aggregate market value of the registrant's outstanding common stock held by non-affiliates of the registrant on June 30, 2025 was $706,155,805 based on a closing market price of $8.97 as reported on the NASDAQ Global Select.\n47: There were 80,659,651 shares of common stock outstanding as of February 19, 2026.\n48: DOCUMENTS INCORPORATED BY REFERENCE\n49: Portions of the definitive Proxy Statement for the registrant's 2026 Annual Meeting of Stockholders to be filed within 120 days of the registrant's fiscal year-end are incorporated herein by reference into Part III of this report to the extent described in Part III.\n50: ADTRAN Holdings, Inc.\n51: \n52: ---\n53: \n54: Consolidated Balance Sheets\n55: (In thousands, except per share amount)\n56: December 31, 2025 and 2024\n57: \n58: | ASSETS | 2025 | 2024 |\n59: |---|---|---|\n60: | Current Assets |  |  |\n61: | Cash and cash equivalents | $95,696 | $76,021 |\n62: | Accounts receivable, less allowance for credit losses of $ 1,318 and $ 1,300 as of December 31, 2025 and 2024, respectively | 210,687 | 178,030 |\n63: | Other receivables | 7,046 | 9,775 |\n64: | Inventory, net | 215,736 | 261,557 |\n65: | Income tax receivable | 3,667 | 5,461 |\n66: | Prepaid expenses and other current assets | 55,317 | 56,395 |\n67: | Short-term investments - deferred compensation | 35,174 | \u2014 |\n68: | Assets held for sale | 11,901 | 11,901 |\n69: | Total Current Assets | 635,224 | 599,140 |\n70: | Property, plant and equipment, net | 124,384 | 106,454 |\n71: | Goodwill | 59,983 | 52,918 |\n72: | Intangibles, net | 294,047 | 284,893 |\n73: | Deferred tax assets | 16,481 | 17,826 |\n74: | Other non-current assets | 73,352 | 78,128 |\n75: | Long-term investments | 1,022 | 32,060 |\n76: | Total Assets | $1,204,493 | $1,171,419 |\n77: | LIABILITIES AND EQUITY |  |  |\n78: | Current Liabilities |  |  |\n79: | Accounts payable | $167,337 | $171,825 |\n80: | Unearned revenue | 87,541 | 52,701 |\n81: | Accrued expenses and other liabilities | 33,690 | 34,158 |\n82: | Accrued wages and benefits | 32,203 | 32,853 |\n83: | Deferred compensation liability | 37,447 | \u2014 |\n84: | Income tax payable | 3,642 | 1,936 |\n85: | Total Current Liabilities | 361,860 | 293,473 |\n86: | Non-current revolving credit agreement outstanding | 25,000 | 189,576 |\n87: | Non-current convertible senior notes, net of debt issuance costs | 193,038 | \u2014 |\n88: | Deferred tax liabilities | 27,453 | 30,372 |\n89: | Non-current unearned revenue | 27,143 | 22,065 |\n90: | Non-current pension liability | 6,277 | 8,983 |\n91: | Non-current deferred compensation liability | \u2014 | 33,203 |\n92: | Non-current lease obligations | 27,000 | 25,925 |\n93: | Other non-current liabilities | 17,564 | 17,928 |\n94: | Total Liabilities | 685,335 | 621,525 |\n95: | Commitments and contingencies (see Note 17) |  |  |\n96: | Redeemable Non-Controlling Interest | 373,328 | 422,943 |\n97: | Equity |  |  |\n98: | Common stock, par value $ 0.01 per share; 200,000 shares authorized; 80,188 shares issued and 79,926 outstanding as of December 31, 2025 and 79,483 shares issued and 79,218 outstanding as of December 31, 2024 | 802 | 795 |\n99: | Additional paid-in capital | 801,269 | 808,913 |\n100: | Accumulated other comprehensive income | 78,877 | 11,254 |\n101: | Retained deficit | ( 730,010) | ( 688,813) |\n102: | Less treasury stock at cost: 262 and 266 shares as of December 31, 2025 and 2024, respectively | ( 5,108) | ( 5,198) |\n103: | Total Equity | 145,830 | 126,951 |\n104: | Total Liabilities and Equity | $1,204,493 | $1,171,419 |\n105: \n106: See accompanying notes to consolidated financial statements.\n107: 72\n108: ADTRAN Holdings, Inc.\n[lines 1-108 of 108; end of file]"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_b6c4d6479a89484587b48959",
+   "content": "1: Note 11 \u2013 Convertible Senior Notes and Capped Calls\n2: The outstanding principal and carrying value of the convertible senior notes were as follows:\n3: \n4: | As of |  |\n5: |---|---|\n6: | (In thousands) | December 31, 2025 |\n7: | Convertible senior notes | $201,250 |\n8: | Less: unamortized debt issuance costs | ( 8,212) |\n9: | Non-current convertible senior notes, net of debt issuance costs | $193,038 |\n10: \n11: The estimated fair value of the 2030 Notes was $217.5 million as of December 31, 2025. The estimated fair value of the 2030 Notes, based on Level 2 inputs of the valuation hierarchy, were determined based on the quoted bid prices of the 2030 Notes in an over-the-counter market on the last trading day of the reporting period.\n12: The effective interest rate of the 2030 Notes over their expected life is 4.7%. The following is a summary of interest expense for the 2030 Notes:\n13: \n14: | For the Year Ended |  |\n15: |---|---|\n16: | (In thousands) | December 31, 2025 |\n17: | Contractual interest | $2,150 |\n18: | Amortization of issuance costs | 441 |\n19: | Total interest expense | $2,591 |\n20: \n21: On September 19, 2025, the Company issued $201.3 million principal amount of its 3.75% convertible senior notes due September 15, 2030. The 2030 Notes were issued pursuant to, and are governed by, an indenture (the \u201cIndenture\u201d), dated as of September 19, 2025, between the Company and U.S. Bank Trust Company, National Association, as trustee (the \u201cTrustee\u201d). The 2030 Notes are the Company\u2019s senior, unsecured obligations and bear interest at a rate of 3.75% per year payable semi-annually in arrears on March 15 and September 15 of each year, beginning on March 15, 2026. Each $1,000 principal amount of the 2030 Notes will be convertible into 86.8206 shares of the Company\u2019s common stock, which is equivalent to a conversion price of approximately $11.52 per share, subject to adjustment upon the occurrence of specified events. In addition, if certain corporate events that constitute a \u201cmake-whole fundamental\n22: 95\n23: change\u201d (as defined in the Indenture) occur, then the conversion rate will, in certain circumstances, be increased for a specified period of time.\n24: The 2030 Notes are convertible at the option of the holders of the 2030 Notes before June 15, 2030, only under the following circumstances: (1) during any calendar quarter (and only during such calendar quarter) commencing after the calendar quarter ending on December 31, 2025, if the last reported sale price per share of the Company\u2019s common stock exceeds 130% of the conversion price for each of at least 20 trading days, whether or not consecutive, during the 30 consecutive trading days ending on, and including, the last trading day of the immediately preceding calendar quarter; (2) during the five consecutive business days immediately after any 10 consecutive trading day period (such 10 consecutive trading day period, the \u201cmeasurement period\u201d) if the trading price per $1,000 principal amount of the 2030 Notes for each trading day of the measurement period was less than 98% of the product of the last reported sale price per share of our common stock on such trading day and the conversion rate on such trading day; (3) upon the occurrence of certain corporate events or distributions on the Company\u2019s common stock; or (4) if the Company calls (or is deemed to have called) the 2030 Notes for redemption. From and after June 15, 2030, noteholders may convert their 2030 Notes at any time at their election until the close of business on the second scheduled trading day immediately before the maturity date. The Company will settle conversions by paying cash up to the aggregate principal amount of the 2030 Notes to be converted and paying or delivering, as applicable, cash, shares of its common stock or a combination of cash and shares of its common stock, at the Company\u2019s election, in respect of the remainder, if any, of its conversion obligation in excess of the aggregate principal amount of the Notes being converted, based on the applicable conversion rate.\n25: The 2030 Notes will be redeemable, in whole or in part (subject to certain limitations described below), at the Company\u2019s option at any time, and from time to time, on or after September 20, 2028 and on or before the 46th scheduled trading day immediately before the maturity date, but only if (i) the Notes are \u201cFreely Tradable\u201d (as defined in the Indenture) as of the date the Company sends the related redemption notice, and all accrued and unpaid additional interest, if any, has been paid in full as of the most recent interest payment date occurring on or before the date the Company sends the related redemption notice; and (ii) the last reported sale price per share of the Company\u2019s common stock exceeds 130% of the conversion price on (1) each of at least 20 trading days, whether or not consecutive, during the 30 consecutive trading days ending on, and including, the trading day immediately before the date the Company sends the related redemption notice; and (2) the trading day immediately before the date the Company sends such redemption notice. However, the Company may not redeem less than all of the outstanding Notes unless at least $70.0 million aggregate principal amount of Notes are outstanding and not called for redemption as of the time the Company sends, and after giving effect to, the related redemption notice. The redemption price will be a cash amount equal to the principal amount of the Notes to be redeemed, plus accrued and unpaid interest, if any, to, but excluding, the redemption date. In addition, calling (or the deemed calling of) any Note for redemption will constitute a \u201cmake-whole fundamental change\u201d with respect to that Note, in which case the conversion rate applicable to the conversion of that Note will be increased in certain circumstances if it is converted during the related redemption conversion period. No sinking fund is provided for the 2030 Notes, which means the Company is not required to redeem or retire the 2030 Notes periodically.\n26: If certain corporate events that constitute a \u201cfundamental change\u201d (as defined in the Indenture) occur, then, subject to a limited exception for certain cash mergers, noteholders may require the Company to repurchase their Notes at a cash repurchase price equal to the principal amount of the Notes to be repurchased, plus accrued and unpaid interest, if any, to, but excluding, the fundamental change repurchase date. The definition of \u201cfundamental change\u201d includes certain business combination transactions involving the Company and certain de-listing events with respect to the Company\u2019s common stock.\n27: Capped Calls\n28: In connection with the pricing of the 2030 Notes and the exercise of the initial purchasers\u2019 option to purchase additional 2030 Notes, the Company entered into privately negotiated capped call transactions with one of the initial purchasers of the 2030 Notes or its affiliate and certain other financial institutions pursuant to capped call confirmations (collectively, the \u201cCapped Calls\u201d). The premiums paid for the purchases of the Capped Calls were approximately $17.6 million. The Capped Calls have an initial strike price of approximately $11.52 per share, subject to certain adjustments substantially similar to those applicable to the corresponding 2030 Notes. The Capped Calls have an initial cap price of approximately $15.51 per share, subject to certain adjustments. The Capped Calls cover, subject to anti-dilution adjustments, approximately 17.5 million shares of the Company\u2019s common stock.\n29: The Capped Calls are generally expected to reduce potential dilution to the Company\u2019s common stock and/or offset any cash payments that the Company is required to make in excess of the principal amount of any converted 2030 Notes, with such reduction and/or offset subject to a cap, based on the cap price of the Capped Calls.\n30: The Capped Calls are separate transactions and are not part of the terms of the 2030 Notes. The Capped Calls do not meet the criteria for separate accounting as a derivative as they are indexed to the Company's stock and meet the requirements to be classified in equity and, as such, are not remeasured each reporting period. The premiums paid for the Capped Calls were included as a net reduction to additional paid-in capital within stockholders\u2019 equity during the year ended December 31, 2025.\n31: \n32: Note 10 \u2013 Credit Agreement\n33: The carrying amounts of the Company's revolving credit agreement in its Consolidated Balance Sheets were as follows:\n34: 93\n35: \n36: | As of December 31, |  |  |\n37: |---|---|---|\n38: | (In thousands) | 2025 | 2024 |\n39: | Wells Fargo credit agreement | $25,000 | $189,576 |\n40: | Total non-current revolving credit facility | $25,000 | $189,576 |\n41: \n42: As of December 31, 2025 and 2024, the estimated fair value of our revolving credit agreement, approximates the carrying value. As of December 31, 2025 and 2024, the weighted average interest rate on our revolving credit agreement was 8.98% and 8.64%, respectively.\n43: Revolving Credit Agreement\n44: On July 18, 2022, ADTRAN, Inc., as the borrower (\"U.S. Borrower\"), and the Company entered into a credit agreement with a syndicate of banks, including Wells Fargo Bank, National Association, as administrative agent (\u201cAdministrative Agent\u201d), and the other lenders named therein (the \u201cOriginal Credit Agreement\u201d), as amended by the First Amendment to Credit Agreement, dated August 9, 2023 (\u201cAmendment No. 1\u201d), the Second Amendment to Credit Agreement, dated January 16, 2024 (\u201cAmendment No. 2\u201d), the Third Amendment to Credit Agreement, dated March 12, 2024 (\u201cAmendment No. 3\u201d), the Fourth Amendment to Credit Amendment, dated June 4, 2024 among Adtran Networks (the \"German Borrower\") and the parties set forth above (\"Amendment No. 4\") and the Fifth Amendment to Credit Agreement and Waiver, dated May 6, 2025, among the German Borrower and the parties set forth above (\u201cAmendment No. 5\u201d; the Original Credit Agreement as amended by Amendment No. 1, Amendment No. 2. Amendment No. 3, Amendment No. 4 and Amendment No. 5, the \u201cExisting Credit Agreement\u201d).\n45: On September 16, 2025, the U.S. Borrower, the German Borrower, and the lenders party thereto, including the Administrative Agent, entered into the Sixth Amendment and Consent to Credit Agreement, dated September 16, 2025 (\u201cAmendment No. 6\u201d; the Existing Credit Agreement as amended by Amendment No. 6, the \u201cAmended Credit Agreement\u201d). Amendment No. 6, among other things, (i) provides for a consent from the lenders to the issuance by the Company of new unsecured convertible indebtedness in an amount not to exceed $230.0 million, notwithstanding the cap on the amount of Permitted Convertible Indebtedness (as defined in the Amended Credit Agreement) the Company is permitted to incur, (ii) requires that the net cash proceeds of the new unsecured convertible indebtedness be used to (a) repay outstanding revolving credit loans under the Amended Credit Agreement, (b) pay fees, costs, and expenses related to Amendment No. 6 and the issuance of the new unsecured convertible indebtedness and (c) cash collateralize the obligations of the Company and its subsidiaries under the Amended Credit Agreement (with such cash only being permitted to be withdrawn for the purpose of financing the purchase of additional outstanding shares of Equity Interests (as defined in the Amended Credit Agreement) of the German Borrower that were not owned by the Company and its subsidiaries as of August 9, 2023 pursuant to Section 5, paragraph 1 of the DPLTA), and (iii) after the prepayment contemplated in the foregoing clause (ii)(a) and the provision of cash collateral contemplated in the foregoing clause (ii)(c), amends provisions governing the Subline (as defined below) to provide that future prepayments in respect of borrowings under the Subline will no longer permanently reduce the commitments in respect of the Subline.\n46: As of December 31, 2025, the Amended Credit Agreement provided for a secured revolving credit facility of up to $350.0 million of borrowings, $50.0 million of which is solely available to the German Borrower.\n47: As of December 31, 2025, the Company\u2019s borrowings under the revolving line of credit were $25.0 million. The credit facilities provided under the Amended Credit Agreement mature in July 2027, but the U.S. Borrower may request extensions subject to customary conditions. In addition, the U.S. Borrower may utilize up to $50.0 million of the $350.0 million total revolving facility for the issuance of letters of credit. As of December 31, 2025, the U.S. Borrower had a total of $5.8 million in letters of credit under the Amended Credit Agreement, leaving a net amount (after giving effect to the $25.0 million of outstanding borrowings described above) of $319.2 million available for future borrowings, based on debt covenant compliance metrics. Any future credit extensions under the Amended Credit Agreement are subject to customary conditions precedent. The proceeds of any loans may be used as described above, as well as for working capital and other general corporate purposes.\n48: Moreover, the Amended Credit Agreement provides for a sublimit under the existing $350.0 million revolving commitments in an aggregate amount of $50.0 million (\u201cSubline\u201d), which Subline is available for borrowings by the German Borrower. The Company had no borrowings under the Subline as of December 31, 2025. The existing swing line sublimit and letter of credit sublimit under the Amended Credit Agreement remain available to the U.S. Borrower (and not to the German Borrower). Otherwise, the loans under the Subline are subject to substantially the same terms and conditions under the Amended Credit Agreement (including with respect to the interest rate and maturity date) as the other existing revolving commitments.\n49: All U.S. borrowings under the Amended Credit Agreement bear interest at a rate tied to the Base Rate (as defined in the Amended Credit Agreement) or SOFR, at the Company\u2019s option, and all E.U. borrowings bear interest at a rate tied to the Euro Interbank Offered Rate as administered by the European Money Markets Institute (or a comparable or successor administrator approved by the Administrative Agent), in each case plus applicable margins which vary based on the consolidated net leverage ratio of the Company and its subsidiaries as determined pursuant to the terms of the Amended Credit Agreement. Default interest is 2.00% per annum in excess of the rate otherwise applicable.\n50: 94\n51: The Company made certain representations and warranties to the lenders in the Amended Credit Agreement that are customary for credit arrangements of this type. The Company also agreed to maintain a Consolidated Total Net Leverage Ratio of 5.00x, a Consolidated Senior Secured Net Leverage Ratio of 3.25x (4.0x to 3.5x during a \u201cSpringing Covenant Period,\u201d as defined below) and a Consolidated Fixed Charge Coverage Ratio of 1.25x (as such ratios are defined in the Amended Credit Agreement). A \u201cSpringing Covenant Event\u201d occurs when at least sixty percent (60.0%) of the outstanding shares of Adtran Networks that were not owned by the Company and its subsidiaries as of August 9, 2023 have been tendered and purchased by the Company. Upon the occurrence of a Springing Covenant Event, the Company will enter a \u201cSpringing Covenant Period\u201d, defined as the fiscal quarter in which a Springing Covenant Event occurs and the three (3) consecutive fiscal quarters thereafter. During a Springing Covenant Period, the Company\u2019s leverage ratios are increased. In addition, the cash and cash equivalents of the credit parties must be at least $50.0 million and the cash and cash equivalents of the Company and its subsidiaries must be at least $70.0 million. As of December 31, 2025, the Company was in compliance with all covenants under the Credit Agreement.\n52: The Amended Credit Agreement also contains customary events of default, such as misrepresentation and a default in the performance or observance of any covenant (subject to customary cure periods and materiality thresholds). Upon the occurrence and during the continuance of an event of default, the Administrative Agent is entitled to take various actions, including the acceleration of all amounts due under the Amended Credit Agreement.\n53: All obligations under the Amended Credit Agreement (including under the Subline) are guaranteed by the U.S. Borrower and certain subsidiaries of the U.S. Borrower (\u201cFull Facility Guarantors\u201d). To secure such guarantees, the U.S. Borrower and the Full Facility Guarantors have granted security interests in favor of the Administrative Agent over substantially all of their tangible and intangible assets, and the U.S. Borrower has granted mortgages in favor of the Administrative Agent over certain owned real estate assets. Certain of the German Borrower's subsidiaries (the \u201cSubline Guarantors\u201d) have also provided a guarantee solely of the obligations in respect of the Subline. Furthermore, to secure such guarantees, the German Borrower and the Subline Guarantors have granted security interests in favor of the Administrative Agent over substantially all of their tangible and intangible assets. Upon repayment in full and termination of the Subline, the guarantees by the Subline Guarantors and the liens granted by the German Borrower and the Subline Guarantors to secure obligations under the Subline will be released.\n54: \n[lines 1-54 of 54; end of file]"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_5972abbb206845ac9f3180ea",
+   "content": "1: Note 3 \u2013 Stock-Based Compensation\n2: 2024 Stock Incentive Plans\n3: At the annual meeting of stockholders held on May 8, 2024, the Company\u2019s stockholders approved, upon recommendation of the Board of Directors, the adoption of the ADTRAN Holdings, Inc. 2024 Employee Stock Incentive Plan (\u201c2024 Employee Plan\u201d) and the ADTRAN Holdings, Inc. 2024 Directors Stock Plan (\u201c2024 Directors Plan\u201d). No additional awards may be granted under the Company\u2019s previous stock incentive plans, including the 2020 Employee Stock Incentive Plan, the 2020 Directors Stock Plan, or the 2015 Employee Stock Incentive Plan. Outstanding awards granted under the Company's prior equity incentive plans will remain subject to the terms of such applicable plans, and shares under such plans that are cancelled or forfeited will be available for issuance under the 2024 Employee Plan or the 2024 Directors Plan, as applicable.\n4: Under the 2024 Employee Plan, the Company is authorized to issue 4.0 million shares of common stock to certain employees, key service providers and advisors through incentive stock options, non-qualified stock options, stock appreciation rights, RSUs and restricted stock, any of which may be subject to performance-based conditions. RSUs and restricted stock granted under the 2024 Employee Plan will typically vest pursuant to a four-year vesting schedule beginning on the first anniversary of the grant date. Stock options granted under the 2024 Employee Plan will typically become exercisable beginning after one year of continued employment, normally pursuant to a four-year vesting schedule beginning on the first anniversary of the grant date and have a ten-year contractual term. Stock options, RSUs and restricted stock granted under the 2024 Employee Plan reduce the shares authorized for issuance under the 2024 Employee Plan by one share of common stock for each share underlying the award. Forfeitures, cancellations and expirations of awards granted under the prior employee stock incentive plans increase the shares authorized for issuance under the 2024 Employee Plan by one share of common stock for each share underlying the award.\n5: Under the 2024 Directors Plan, the Company is authorized to issue 0.7 million shares of common stock through stock options, restricted stock and RSUs to non-employee directors. Stock awards issued under the 2024 Directors Plan typically will become vested in full on the first anniversary of the grant date. Stock options issued under the 2024 Directors Plan will have a ten-year contractual term. Stock options, restricted stock and RSUs granted under the 2024 Directors Plan reduce the shares authorized for issuance under the 2024 Directors Plan by one share of common stock for each share underlying the award. Forfeitures, cancellations and expirations of awards granted under the prior directors stock plan increase the shares authorized for issuance under the 2024 Directors Plan by one share of common stock for each share underlying the award.\n6: As of December 31, 2025, 4.7 million shares were available for issuance pursuant to awards that may be made in the future under stockholder-approved equity plans.\n7: For the years ended December 31, 2025, 2024 and 2023, stock-based compensation expense was $10.1 million, $16.0 million and $16.4 million respectively.\n8: 87\n9: The following table summarizes stock-based compensation expense related to stock options, PSUs, RSUs and restricted stock for the years ended December 31, 2025, 2024 and 2023:\n10: \n11: | (In thousands) | 2025 | 2024 | 2023 |\n12: |---|---|---|---|\n13: | Stock-based compensation expense included in cost of revenue | $986 | $1,142 | $1,293 |\n14: | Selling, general and administrative expenses | 5,971 | 11,058 | 11,066 |\n15: | Research and development expenses | 3,105 | 3,788 | 4,022 |\n16: | Stock-based compensation expense included in operating expenses | 9,076 | 14,846 | 15,088 |\n17: | Total stock-based compensation expense | 10,062 | 15,988 | 16,381 |\n18: | Tax benefit for expense associated with stock based compensation | ( 1,267) | ( 1,976) | ( 3,837) |\n19: | Total stock-based compensation expense, net of tax | $8,795 | $14,012 | $12,544 |\n20: \n21: PSUs, RSUs and Restricted stock\n22: The following table summarizes the activity related to our PSUs, RSUs and restricted stock for the year ended December 31, 2025:\n23: \n24: | Number of shares (In thousands) | Weighted Average Grant Date Fair Value (Per Share) |  |\n25: |---|---|---|\n26: | Unvested PSUs, RSUs and restricted stock outstanding, December 31, 2024 | 2,335 | $13.22 |\n27: | PSUs, RSUs and restricted stock granted | 1,308 | $10.33 |\n28: | PSUs, RSUs and restricted stock vested | ( 572) | $12.70 |\n29: | PSUs, RSUs and restricted stock forfeited | ( 1,104) | $13.87 |\n30: | Unvested PSUs, RSUs and restricted stock outstanding, December 31, 2025 | 1,967 | $10.70 |\n31: \n32: The fair value of PSUs with performance conditions, RSUs and restricted stock is equal to the closing price of the Company's stock on the date of grant. The fair value of PSUs with market conditions is calculated using a Monte Carlo simulation valuation method.\n33: The following table details the significant assumptions that impact the fair value estimate of the market-based PSUs:\n34: \n35: | 2025 | 2024 | 2023 |  |\n36: |---|---|---|---|\n37: | Estimated fair value per share | $12.32 | $8.29 | $19.26 |\n38: | Expected volatility | 55.09% | 51.34% | 51.52% |\n39: | Risk-free interest rate | 4.22% | 4.12% | 3.93% |\n40: | Expected dividend yield | \u2014 | \u2014 | 2.55% |\n41: \n42: For market-based PSUs, the number of shares of common stock earned by a recipient is subject to a market condition based on Adtran\u2019s relative total stockholder return against all companies in the NASDAQ Telecommunications Index at the end of a three-year performance period. Depending on the relative total stockholder return over the performance period, the recipient may earn from 0% to 150% of the shares underlying the PSUs, with the shares earned distributed upon the vesting. The fair value of the award is based on the market price of our common stock on the date of grant, adjusted for the expected outcome of the impact of market conditions using a Monte Carlo Simulation valuation method. A portion of the granted PSUs vests and the underlying shares become deliverable upon the death or disability of the recipient or upon a change of control of Adtran, as defined by the 2020 Employee Plan. The recipients of the PSUs receive dividend credits based on the shares of common stock underlying the PSUs. The dividend credits vest and are earned in the same manner as the PSUs and are paid in cash upon the issuance of common stock for the PSUs.\n43: The fair value of RSUs and restricted stock is equal to the closing price of our stock on the grant date. RSUs and restricted stock vest ratably over four-year and one-year periods, respectively.\n44: We will continue to assess the assumptions and methodologies used to calculate the estimated fair value of stock-based compensation. If circumstances change, and additional data becomes available over time, we may change our assumptions and methodologies, which may materially impact our fair value determination.\n45: As of December 31, 2025, total unrecognized compensation expense related to the non-vested portion of market-based PSUs, RSUs and restricted stock was approximately $13.1 million, which is expected to be recognized over an average remaining recognition period of 2.4 years. Unrecognized compensation expense will be adjusted for actual forfeitures as they occur.\n46: 88\n47: Stock Options\n48: The following table summarizes the activity related to our stock options for the year ended December 31, 2025:\n49: \n50: | Number of Options (In thousands) | Weighted Average Exercise Price (Per share) | Weighted Average Remaining Contractual Life in Years | Aggregate Intrinsic Value (In thousands) |  |\n51: |---|---|---|---|---|\n52: | Stock options outstanding, December 31, 2024 | 2,944 | $9.86 | 4.98 | $3,762 |\n53: | Stock options exercised | ( 273) | $6.70 |  |  |\n54: | Stock options forfeited | ( 233) | $14.65 |  |  |\n55: | Stock options expired | ( 426) | $14.01 |  |  |\n56: | Stock options outstanding, December 31, 2025 | 2,012 | $8.86 | 4.81 | $3,559 |\n57: | Stock options exercisable, December 31, 2025 | 1,828 | $7.83 | 4.95 | $3,559 |\n58: \n59: As of December 31, 2025, there was $0.1 million of unrecognized compensation expense related to stock options which will be recognized over the remaining weighted-average period of 0.4 years. No stock options were granted during 2025.\n60: The determination of the fair value of stock options was estimated using the Monte Carlo method and is affected by the historical volatility of its stock price, as well as assumptions regarding a number of complex and subjective variables that may have a significant impact on the fair value estimate. The stock option pricing model requires the use of several assumptions that impact the fair value estimate. These variables include, but are not limited to, the volatility of the Company's stock price and employee exercise behaviors.\n61: All of the options were previously issued at exercise prices that approximated fair market value at the date of grant.\n62: The aggregate intrinsic value of stock options represents the total pre-tax intrinsic value (the difference between the Company's closing stock price on the last trading day of the quarter and the exercise price, multiplied by the number of in-the-money options) that would have been received by the option holders had all option holders exercised their options on December 31, 2025. The amount of aggregate intrinsic value was $3.6 million as of December 31, 2025, which will change based on the fair market value of the Company's stock. The total pre-tax intrinsic value of options exercised during the years ended December 31, 2025 and 2024 was $0.8 million and $0.3 million, respectively.\n63: The following table further describes our stock options outstanding as of December 31, 2025:\n64: \n65: | Options Outstanding | Options Exercisable |  |  |  |  |\n66: |---|---|---|---|---|---|\n67: | Range of Exercise Prices (Per Share) | Options Outstanding at December 31, 2025 (In thousands) | Weighted Average Remaining Contractual Life in Years | Weighted Average Exercise Price (Per Share) | Options Exercisable at December 31, 2025 (In thousands) | Weighted Average Exercise Price |\n68: | $ 5.23 \u2013 $ 5.23 | 959 | 7.83 | $5.23 | 959 | $5.23 |\n69: | $ 5.24 \u2013 $ 8.58 | 329 | 1.07 | $7.95 | 329 | $7.95 |\n70: | $ 8.59 \u2013 $ 12.17 | 496 | 2.02 | $12.10 | 496 | $12.10 |\n71: | $ 12.18 \u2013 $ 19.08 | 228 | 3.27 | $18.34 | 44 | $15.31 |\n72: | 2,012 | 1,828 |  |  |  |  |\n73: \n74: The Black-Scholes option pricing model (the \u201cBlack-Scholes Model\u201d) is used to determine the estimated fair value of stock option awards on the date of grant. The Black-Scholes Model requires the input of certain assumptions that involve judgment. Because our stock options have characteristics significantly different from those of traded options, and because changes in the input assumptions can materially affect the fair value estimate, existing models may not provide reliable measures of fair value of our stock options. The stock option pricing model requires the use of several assumptions that impact the fair value estimate. These variables include, but are not limited to, the volatility of our stock price and employee exercise behaviors.\n75: The stock option pricing model requires the use of several assumptions that impact the fair value estimate. These variables include, but are not limited to, the volatility of our stock price and employee exercise behaviors.\n76: 89\n77: \n78: ---\n79: \n80: Note 14 \u2013 Equity\n81: The following table presents changes in accumulated other comprehensive income (loss), net of tax, by components of accumulated other comprehensive income (loss) for the years ended December 31, 2025, 2024 and 2023:\n82: \n83: | (In thousands) | Unrealized Gains (Losses) on Available- for-Sale Securities | Defined Benefit Plan Adjustments | Foreign Currency Adjustments | ASU 2018-02 Adoption (1) | Total |\n84: |---|---|---|---|---|---|\n85: | Balance as of December 31, 2022 | ($ 836) | ($ 1,016) | $27,593 | $385 | $26,126 |\n86: | Other comprehensive (loss) income before reclassifications | 734 | ( 1,590) | 22,822 | \u2014 | 21,966 |\n87: | Amounts reclassified from accumulated other comprehensive (loss) income | ( 280) | 100 | \u2014 | \u2014 | ( 180) |\n88: | Net current period other comprehensive income (loss) | 454 | ( 1,490) | 22,822 | \u2014 | 21,786 |\n89: | Less: Other comprehensive income attributable to non-controlling interest, net of tax | \u2014 | \u2014 | 382 | \u2014 | 382 |\n90: | Balance as of December 31, 2023 | ( 382) | ( 2,506) | 50,033 | 385 | 47,530 |\n91: | Other comprehensive (loss) income before reclassifications | ( 160) | 1,640 | ( 37,755) | \u2014 | ( 36,275) |\n92: | Amounts reclassified from accumulated other comprehensive income (loss) | 160 | ( 161) | \u2014 | \u2014 | ( 1) |\n93: | Net current period other comprehensive income (loss) | \u2014 | 1,479 | ( 37,755) | \u2014 | ( 36,276) |\n94: | Balance as of December 31, 2024 | ( 382) | ( 1,027) | 12,278 | 385 | 11,254 |\n95: | Other comprehensive income (loss) before reclassifications | 1 | 3,691 | 63,513 | \u2014 | 67,205 |\n96: | Amounts reclassified from accumulated other comprehensive (loss) income | ( 1) | 419 | \u2014 | \u2014 | 418 |\n97: | Net current period other comprehensive income | \u2014 | 4,110 | 63,513 | \u2014 | 67,623 |\n98: | Balance as of December 31, 2025 | ($ 382) | $3,083 | $75,791 | $385 | $78,877 |\n99: \n100: (1) With the adoption of ASU 2018-02 on January 1, 2019, stranded tax effects related to the Tax Cuts and Jobs Act of 2017- were reclassified to retained earnings.\n101: 107\n102: The following tables present the details of reclassifications out of accumulated other comprehensive income (loss) for the years ended December 31, 2025, 2024 and 2023:\n103: \n104: | (In thousands) | For the year ended December 31, |  |  |  |\n105: |---|---|---|---|---|\n106: | Details about Accumulated Other Comprehensive (Loss) Income Components | 2025 | 2024 | 2023 | Affected Line Item in the Statement Where Net Loss Is Presented |\n107: | Unrealized gains (loss) on available-for-sale securities: |  |  |  |  |\n108: | Net realized (loss) gain on sales of securities | ($ 1) | $216 | ($ 378) | Net investment gain |\n109: | Defined benefit plan adjustments \u2013 actuarial gain (loss) | 419 | ( 233) | 145 | Other (expense) income |\n110: | Total reclassifications for the period, before tax | 418 | ( 17) | ( 233) |  |\n111: | Tax expense | \u2014 | 16 | 53 |  |\n112: | Total reclassifications for the period, net of tax | $418 | ($ 1) | ($ 180) |  |\n113: \n114: The following tables present the tax effects related to the change in each component of other comprehensive income (loss) for the years ended December 31, 2025, 2024 and 2023:\n115: \n116: | 2025 |  |  |  |\n117: |---|---|---|---|\n118: | (In thousands) | Before-Tax Amount | Tax (Expense) Benefit | Net-of-Tax Amount |\n119: | Unrealized gains on available-for-sale securities | $1 | $\u2014 | $1 |\n120: | Reclassification adjustment for amounts related to available-for-sale investments included in net loss | ( 1) | \u2014 | ( 1) |\n121: | Defined benefit plan adjustments | 3,631 | 60 | 3,691 |\n122: | Reclassification adjustment for amounts related to defined benefit plan adjustments included in net income | 419 | \u2014 | 419 |\n123: | Foreign currency translation adjustment | 63,513 | \u2014 | 63,513 |\n124: | Total Other Comprehensive Income | $67,563 | $60 | $67,623 |\n125: \n126: | 2024 |  |  |  |\n127: |---|---|---|---|\n128: | (In thousands) | Before-Tax Amount | Tax (Expense) Benefit | Net-of-Tax Amount |\n129: | Unrealized (loss) gains on available-for-sale securities | ($ 216) | $56 | ($ 160) |\n130: | Reclassification adjustment for amounts related to available-for-sale investments included in net income (loss) | 216 | ( 56) | 160 |\n131: | Defined benefit plan adjustments | 1,640 | \u2014 | 1,640 |\n132: | Reclassification adjustment for amounts related to defined benefit plan adjustments included in net (loss) income | ( 233) | 72 | ( 161) |\n133: | Foreign currency translation adjustment | ( 37,755) | \u2014 | ( 37,755) |\n134: | Total Other Comprehensive Loss | ($ 36,348) | $72 | ($ 36,276) |\n135: \n136: | 2023 |  |  |  |\n137: |---|---|---|---|\n138: | (In thousands) | Before-Tax Amount | Tax (Expense) Benefit | Net-of-Tax Amount |\n139: | Unrealized gains (loss) on available-for-sale securities | $992 | ($ 258) | $734 |\n140: | Reclassification adjustment for amounts related to available-for-sale investments included in net (loss) income | ( 378) | 98 | ( 280) |\n141: | Defined benefit plan adjustments | ( 2,304) | 714 | ( 1,590) |\n142: | Reclassification adjustment for amounts related to defined benefit plan adjustments included in net income (loss) | 145 | ( 45) | 100 |\n143: | Foreign currency translation adjustment | 22,822 | \u2014 | 22,822 |\n144: | Total Other Comprehensive Income | $21,277 | $509 | $21,786 |\n145: \n146: 108\n[lines 1-146 of 146; end of file]"
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_abf2426b7436478ba483b966",
+   "content": "1: Note 18 \u2013 Loss per Share\n2: The calculations of basic and diluted loss per share for the years ended December 31, 2025, 2024 and 2023 are as follows:\n3: \n4: | (In thousands, except for per share amounts) | 2025 | 2024 | 2023 |\n5: |---|---|---|---|\n6: | Numerator |  |  |  |\n7: | Net loss attributable to ADTRAN Holdings, Inc. | ($ 45,656) | ($ 459,891) | ($ 268,852) |\n8: | Effect of redemption of RNCI | 4,085 | 2,981 | \u2014 |\n9: | Net loss attributable to ADTRAN Holdings, Inc. common stockholders | ($ 41,571) | ($ 456,910) | ($ 268,852) |\n10: | Denominator |  |  |  |\n11: | Weighted average number of shares \u2013 basic | 79,742 | 78,928 | 78,416 |\n12: | Effect of dilutive securities: |  |  |  |\n13: | Stock options | \u2014 | \u2014 | \u2014 |\n14: | PSUs, RSUs and restricted stock | \u2014 | \u2014 | \u2014 |\n15: | Weighted average number of shares \u2013 diluted | 79,742 | 78,928 | 78,416 |\n16: | Loss per share attributable to ADTRAN Holdings, Inc. \u2013 basic | ($ 0.52) | ($ 5.79) | ($ 3.43) |\n17: | Loss per share attributable to ADTRAN Holdings, Inc. \u2013 diluted | ($ 0.52) | ($ 5.79) | ($ 3.43) |\n18: \n19: The following potentially dilutive shares were excluded from the calculation of the diluted weighted average number of shares outstanding as the effect would have been anti-dilutive:\n20: \n21: | (In thousands) | 2025 | 2024 | 2023 |\n22: |---|---|---|---|\n23: | Convertible senior notes | 4,931 | \u2014 | \u2014 |\n24: | Stock options | 882 | 3,410 | 1,761 |\n25: | PSUs, RSUs and restricted stock | 911 | 834 | 514 |\n[lines 1-25 of 25; end of file]"
+  },
+  {
+   "role": "assistant",
+   "content": "I've read all four files. Now let me compute.",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_b48210981f4043a1bace115f",
+     "function": {
+      "name": "run_python",
+      "arguments": "{\"code\": \"offer = 1.5 * 8.69\\nbasic = 80.659651  # cover page shares outstanding Feb 19, 2026\\n\\nrows = [(0.959, 5.23), (0.329, 7.95), (0.496, 12.10), (0.228, 18.34)]\\nopt = sum(n*(offer-k)/offer for n,k in rows if k < offer)\\nfor n,k in rows:\\n    print(n,k, n*(offer-k)/offer if k<offer else 0)\\n\\nrsu = 1.967\\n\\nprincipal = 201.250\\nC = 1000/86.8206\\nconv = principal/C - principal/offer if offer > C else 0.0\\n\\nfd = basic + opt + rsu + conv\\ndebt = 201.250 + 25.0\\ncash = 95.696 + 35.174  # incl current short-term investments (deferred comp)\\nnci = 373.328\\nev = offer*fd + debt + 0 + nci - cash\\n\\nprint(\\\"offer\\\", offer)\\nprint(\\\"C\\\", C)\\nprint(\\\"opt\\\", opt, \\\"conv\\\", conv)\\nprint(\\\"fd\\\", fd)\\nprint(\\\"equity value\\\", offer*fd)\\nprint(\\\"debt\\\", debt, \\\"cash\\\", cash, \\\"nci\\\", nci)\\nprint(\\\"ev\\\", ev)\"}"
+     }
+    }
+   ],
+   "reasoning_details": [
+    {
+     "type": "reasoning.text",
+     "text": "Key inputs:\n- Acquisition price: 1.5 \u00d7 8.69 = 13.035\n- Basic share count: cover page reports 80,659,651 shares as of February 19, 2026. Rule 1: \"Common shares outstanding reported on the cover of the 10-K\" \u2014 use 80.660 million shares (80.659651). Balance sheet shows 79,926 thousand shares outstanding as of December 31, 2025, but the rule specifies cover page. Using the cover: 80.659651 million shares.\n- Options: by row: 959k @5.23, 329k @7.95, 496k @12.10, 228k @18.34 (OTM). Offer price 13.035.\n  Incremental shares: 959\u00d7(13.035-5.23)/13.035 = 959\u00d77.805/13.035; 329\u00d7(13.035-7.95)/13.035; 496\u00d7(13.035-12.10)/13.035.\n- RSUs/PSUs: unvested 1,967 thousand shares \u2192 1.967 million shares (includes restricted stock; the rule specifies RSU and PSU unit counts as reported; this table combines PSUs, RSUs, and restricted stock; use 1.967 million shares).\n- Convertible bonds: principal $201,250 thousand shares; conversion price C = 1000/86.8206 = $11.518 \u2248 11.52. Offer price 13.035 > C. Incremental shares = 201.25/11.518 - 201.25/13.035. Compute exactly with C = 1000/86.8206.\n- Total debt: convertible principal 201.25 + revolver 25.0 = 226.25 million shares.\n- Cash: 95.696 + short-term investments \u2014 deferred compensation 35.174? These are current short-term investments (deferred comp). Rule 7: cash + short-term investments or marketable securities classified as current. Deferred comp ST investments are classified as current, so include them: 95.696 + 35.174 = 130.870. Restricted cash is excluded \u2014 not applicable here (cash collateral? not shown separately on the balance sheet). Include 35.174. Judgment note.\n- NCI: redeemable non-controlling interest (RNCI) 373.328 million shares. Preferred stock: none.\n\nCompute.",
+     "format": "unknown",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_b48210981f4043a1bace115f",
+   "content": "0.959 5.23 0.5742228615266589\n0.329 7.95 0.12834407364787112\n0.496 12.1 0.03557805907172998\n0.228 18.34 0\noffer 13.035\nC 11.518003791726848\nopt 0.73814499424626 conv 2.033443601937094\nfd 85.39823959618334\nequity value 1113.16605313625\ndebt 226.25 cash 130.87 nci 373.328\nev 1581.87405313625\n"
+  },
+  {
+   "role": "assistant",
+   "content": "All inputs were found. Summary of the calculation:\n\n- **Offer**: 1.5 \u00d7 $8.69 = **$13.035**\n- **Basic shares**: cover page reports 80,659,651 shares \u2192 80.660 M\n- **Options** (per exercise-price row, TSM): 959k @ $5.23 \u2192 0.574 M; 329k @ $7.95 \u2192 0.128 M; 496k @ $12.10 \u2192 0.036 M; 228k @ $18.34 out-of-the-money \u2192 0. Total 0.738 M\n- **RSUs/PSUs/restricted stock**: 1,967k unvested \u2192 1.967 M (1:1)\n- **Convertibles**: $201.25 M principal, rate 86.8206/$1,000 \u2192 C = $11.518 < $13.035, so net-share settlement: 201.25/11.518 \u2212 201.25/13.035 = 2.033 M incremental shares; full principal stays in debt. Capped calls ignored.\n- **Debt**: $201.25 M converts principal + $25.0 M drawn revolver = $226.25 M (leases excluded)\n- **Cash**: $95.696 M cash + $35.174 M current short-term investments = $130.870 M\n- **NCI**: redeemable noncontrolling interest $373.328 M at carrying value; no preferred\n- **EV**: 13.035 \u00d7 85.398 + 226.25 + 373.328 \u2212 130.87 = **$1,581.87 M**\n\n```json\n{\n  \"offer_price\": 13.035,\n  \"basic_shares_m\": 80.660,\n  \"option_dilution_m\": 0.738,\n  \"rsu_dilution_m\": 1.967,\n  \"convert_dilution_m\": 2.033,\n  \"fully_diluted_shares_m\": 85.398,\n  \"total_debt_musd\": 226.25,\n  \"cash_and_sti_musd\": 130.87,\n  \"ev_musd\": 1581.87,\n  \"missing_inputs\": [],\n  \"notes\": \"Used cover-page share count (80,659,651 as of Feb 19, 2026) per rule 1 rather than the 79,926k period-end balance-sheet count; included the $35.174M current 'short-term investments - deferred compensation' in cash and the $373.328M redeemable NCI at carrying value; RSU/PSU count is the combined unvested PSUs/RSUs/restricted stock line as reported; conversion price computed as 1000/86.8206 = $11.518 and capped calls ignored.\"\n}\n```",
+   "reasoning_details": [
+    {
+     "type": "reasoning.text",
+     "text": "Checking convertible bonds: 201.25/11.518 = 17.4727 million shares; 201.25/13.035 = 15.4393; difference 2.0334. Good. The EPS footnote's anti-dilutive convertible shares of 4,931k are weighted average \u2014 ignore.\n\nNotes: Using share count from cover page (80,659,651 shares as of Feb 19, 2026) per Rule 1, rather than period-end 79,926k shares; including current deferred compensation short-term investments in cash; adding RNCI at book value; RSU line includes restricted stock as reported; capped call ignored; convertible principal remains in debt.",
+     "format": "unknown",
+     "index": 0
+    }
+   ]
+  }
+ ]
+}

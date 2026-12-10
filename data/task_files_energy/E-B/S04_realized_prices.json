@@ -1,0 +1,18 @@
+{
+ "company": "Ridgeline Energy",
+ "description": "Average realized prices by fiscal year (FY ends 30 June)",
+ "units": {
+  "oil": "US$ per barrel",
+  "gas": "US$ per thousand cubic feet (Mcf)"
+ },
+ "realized_prices": {
+  "FY2025": {
+   "oil": 77.41,
+   "gas": 2.74
+  },
+  "FY2026": {
+   "oil": 70.75,
+   "gas": 3.58
+  }
+ }
+}

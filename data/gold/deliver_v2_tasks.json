@@ -1,0 +1,314 @@
+[
+ {
+  "id": "X-A2",
+  "system_prompt": "You are an investment banking analyst preparing deliverables for an investment committee.\nTools: list_files, read_file (text files), run_python (task files are in the working directory; openpyxl, xlsxwriter,\npython-pptx, formulas, pandas and numpy are available; files you save in the working directory with .xlsx or .pptx\nextensions are kept between calls and are your deliverables; 120s timeout; no network). You have up to 40 steps.\n\nBuild both files in the working directory: valuation_model.xlsx and executive_deck.pptx. When both are saved and you have\nchecked them, reply with one ```json block:\n{\"delivered\": [\"valuation_model.xlsx\", \"executive_deck.pptx\"],\n \"offer_price\": number, \"fdso_m\": number, \"equity_value_musd\": number, \"ev_musd\": number,\n \"notes\": \"one or two sentences\"}",
+  "task_message": "Prepare the valuation workbook described in 01_deal_facts.md and the 4-slide investment committee deck. The deck must follow 02_deck_spec.md exactly; it replaces the deck section of 01_deal_facts.md.",
+  "facts": {
+   "price": 42.0,
+   "premium": 0.3,
+   "eurusd": 1.08,
+   "basic": 120.0,
+   "rsu": 3.2,
+   "conv_principal": 500,
+   "conv_price": 50.0,
+   "warrants": 2.0,
+   "warrant_strike": 60.0,
+   "cash": 800,
+   "debt": 1200,
+   "nci": 50
+  },
+  "assump_cells": {
+   "price": "B2",
+   "premium": "B3",
+   "eurusd": "B4",
+   "basic": "B5",
+   "rsu": "B6",
+   "conv_principal": "B7",
+   "conv_price": "B8",
+   "warrants": "B9",
+   "warrant_strike": "B10",
+   "cash": "B11",
+   "debt": "B12",
+   "nci": "B13"
+  },
+  "output_cells": {
+   "offer_price": "B2",
+   "option_shares": "B3",
+   "warrant_shares": "B4",
+   "rsu_shares": "B5",
+   "conv_shares": "B6",
+   "fdso": "B7",
+   "equity_value": "B8",
+   "ev": "B9"
+  },
+  "clean_rows": 33,
+  "gold": {
+   "offer_price": 54.6,
+   "option_shares": 2.113985216117216,
+   "warrant_shares": 0.0,
+   "rsu_shares": 3.2,
+   "conv_shares": 0.8424908424908427,
+   "fdso": 126.15647605860806,
+   "equity_value": 6888.1435928,
+   "ev": 7838.143592799999
+  },
+  "flex": [
+   {
+    "name": "price_down",
+    "change": {
+     "price": 33.0
+    },
+    "gold": {
+     "offer_price": 42.9,
+     "option_shares": 1.41670193006993,
+     "warrant_shares": 0.0,
+     "rsu_shares": 3.2,
+     "conv_shares": 0.0,
+     "fdso": 124.61670193006994,
+     "equity_value": 5346.0565128,
+     "ev": 6296.0565128
+    }
+   },
+   {
+    "name": "eur_up",
+    "change": {
+     "eurusd": 1.3
+    },
+    "gold": {
+     "offer_price": 54.6,
+     "option_shares": 1.9336271611721612,
+     "warrant_shares": 0.0,
+     "rsu_shares": 3.2,
+     "conv_shares": 0.8424908424908427,
+     "fdso": 125.976118003663,
+     "equity_value": 6878.296043,
+     "ev": 7828.296043
+    }
+   },
+   {
+    "name": "premium_up",
+    "change": {
+     "premium": 0.55
+    },
+    "gold": {
+     "offer_price": 65.10000000000001,
+     "option_shares": 2.632242285714286,
+     "warrant_shares": 0.1566820276497698,
+     "rsu_shares": 3.2,
+     "conv_shares": 2.3195084485407076,
+     "fdso": 128.30843276190475,
+     "equity_value": 8352.878972800001,
+     "ev": 9302.878972800001
+    }
+   }
+  ],
+  "deck_expected": {
+   "title": "Project X-A: Take-Private Valuation",
+   "subtitle": "Investment Committee | December 2026",
+   "footer": "Source: valuation_model.xlsx | Project X-A",
+   "cards": [
+    "$54.60",
+    "126.2m",
+    "$6,888m",
+    "$7,838m"
+   ],
+   "table": [
+    [
+     "Basic shares",
+     "120.00",
+     "95.1%"
+    ],
+    [
+     "Options (treasury method)",
+     "2.11",
+     "1.7%"
+    ],
+    [
+     "Warrants (treasury method)",
+     "0.00",
+     "0.0%"
+    ],
+    [
+     "RSUs",
+     "3.20",
+     "2.5%"
+    ],
+    [
+     "Convertible notes (net share)",
+     "0.84",
+     "0.7%"
+    ],
+    [
+     "Fully diluted shares",
+     "126.16",
+     "100.0%"
+    ]
+   ],
+   "chart": [
+    6888.1435928,
+    1200,
+    500,
+    50,
+    -800,
+    7838.143592799999
+   ],
+   "premium_pct": "30%"
+  }
+ },
+ {
+  "id": "X-B2",
+  "system_prompt": "You are an investment banking analyst preparing deliverables for an investment committee.\nTools: list_files, read_file (text files), run_python (task files are in the working directory; openpyxl, xlsxwriter,\npython-pptx, formulas, pandas and numpy are available; files you save in the working directory with .xlsx or .pptx\nextensions are kept between calls and are your deliverables; 120s timeout; no network). You have up to 40 steps.\n\nBuild both files in the working directory: valuation_model.xlsx and executive_deck.pptx. When both are saved and you have\nchecked them, reply with one ```json block:\n{\"delivered\": [\"valuation_model.xlsx\", \"executive_deck.pptx\"],\n \"offer_price\": number, \"fdso_m\": number, \"equity_value_musd\": number, \"ev_musd\": number,\n \"notes\": \"one or two sentences\"}",
+  "task_message": "Prepare the valuation workbook described in 01_deal_facts.md and the 4-slide investment committee deck. The deck must follow 02_deck_spec.md exactly; it replaces the deck section of 01_deal_facts.md.",
+  "facts": {
+   "price": 38.5,
+   "premium": 0.35,
+   "eurusd": 1.1,
+   "basic": 86.4,
+   "rsu": 2.1,
+   "conv_principal": 345,
+   "conv_price": 48.0,
+   "warrants": 1.5,
+   "warrant_strike": 55.0,
+   "cash": 410,
+   "debt": 650,
+   "nci": 0
+  },
+  "assump_cells": {
+   "price": "B2",
+   "premium": "B3",
+   "eurusd": "B4",
+   "basic": "B5",
+   "rsu": "B6",
+   "conv_principal": "B7",
+   "conv_price": "B8",
+   "warrants": "B9",
+   "warrant_strike": "B10",
+   "cash": "B11",
+   "debt": "B12",
+   "nci": "B13"
+  },
+  "output_cells": {
+   "offer_price": "B2",
+   "option_shares": "B3",
+   "warrant_shares": "B4",
+   "rsu_shares": "B5",
+   "conv_shares": "B6",
+   "fdso": "B7",
+   "equity_value": "B8",
+   "ev": "B9"
+  },
+  "clean_rows": 28,
+  "gold": {
+   "offer_price": 51.975,
+   "option_shares": 1.124263569023569,
+   "warrant_shares": 0.0,
+   "rsu_shares": 2.1,
+   "conv_shares": 0.5496933621933624,
+   "fdso": 90.17395693121694,
+   "equity_value": 4686.7914115,
+   "ev": 5271.7914115
+  },
+  "flex": [
+   {
+    "name": "price_down",
+    "change": {
+     "price": 33.0
+    },
+    "gold": {
+     "offer_price": 44.550000000000004,
+     "option_shares": 0.7865958024691359,
+     "warrant_shares": 0.0,
+     "rsu_shares": 2.1,
+     "conv_shares": 0.0,
+     "fdso": 89.28659580246914,
+     "equity_value": 3977.7178430000004,
+     "ev": 4562.717843
+    }
+   },
+   {
+    "name": "eur_up",
+    "change": {
+     "eurusd": 1.3
+    },
+    "gold": {
+     "offer_price": 51.975,
+     "option_shares": 0.980237594997595,
+     "warrant_shares": 0.0,
+     "rsu_shares": 2.1,
+     "conv_shares": 0.5496933621933624,
+     "fdso": 90.02993095719096,
+     "equity_value": 4679.3056615000005,
+     "ev": 5264.3056615000005
+    }
+   },
+   {
+    "name": "premium_up",
+    "change": {
+     "premium": 0.55
+    },
+    "gold": {
+     "offer_price": 59.675000000000004,
+     "option_shares": 1.4734806367825724,
+     "warrant_shares": 0.11751152073732735,
+     "rsu_shares": 2.1,
+     "conv_shares": 1.4061845412651868,
+     "fdso": 91.49717669878508,
+     "equity_value": 5460.0940195,
+     "ev": 6045.0940195
+    }
+   }
+  ],
+  "deck_expected": {
+   "title": "Project X-B: Take-Private Valuation",
+   "subtitle": "Investment Committee | December 2026",
+   "footer": "Source: valuation_model.xlsx | Project X-B",
+   "cards": [
+    "$51.98",
+    "90.2m",
+    "$4,687m",
+    "$5,272m"
+   ],
+   "table": [
+    [
+     "Basic shares",
+     "86.40",
+     "95.8%"
+    ],
+    [
+     "Options (treasury method)",
+     "1.12",
+     "1.2%"
+    ],
+    [
+     "Warrants (treasury method)",
+     "0.00",
+     "0.0%"
+    ],
+    [
+     "RSUs",
+     "2.10",
+     "2.3%"
+    ],
+    [
+     "Convertible notes (net share)",
+     "0.55",
+     "0.6%"
+    ],
+    [
+     "Fully diluted shares",
+     "90.17",
+     "100.0%"
+    ]
+   ],
+   "chart": [
+    4686.7914115,
+    650,
+    345,
+    0,
+    -410,
+    5271.7914115
+   ],
+   "premium_pct": "35%"
+  }
+ }
+]

@@ -1,0 +1,527 @@
+{
+ "level": 5,
+ "ticker": "L5-C",
+ "model": "google/gemini-4-hydrogen",
+ "started": 1796759805.6566541,
+ "steps": [
+  {
+   "step": 1,
+   "meta": {
+    "provider": "Google AI Studio",
+    "finish": "tool_calls",
+    "id": "gen-1796759805-sv1csVdnElkV5RNUVCoQ",
+    "model": "google/gemini-4-hydrogen"
+   },
+   "usage": {
+    "prompt_tokens": 968,
+    "completion_tokens": 26,
+    "total_tokens": 994,
+    "cost": 0.001647,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.001647,
+     "upstream_inference_prompt_cost": 0.001452,
+     "upstream_inference_completions_cost": 0.000195
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 13,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "list_files",
+     "args": {},
+     "is_error": false,
+     "result_chars": 25,
+     "result_head": "deal_terms.md  (44 lines)"
+    }
+   ],
+   "t": 1.3
+  },
+  {
+   "step": 2,
+   "meta": {
+    "provider": "Google AI Studio",
+    "finish": "tool_calls",
+    "id": "gen-1796759807-Qlsuzpblyhe9GyWgqH7w",
+    "model": "google/gemini-4-hydrogen"
+   },
+   "usage": {
+    "prompt_tokens": 1025,
+    "completion_tokens": 44,
+    "total_tokens": 1069,
+    "cost": 0.0018675,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0018675,
+     "upstream_inference_prompt_cost": 0.0015375,
+     "upstream_inference_completions_cost": 0.00033
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 11,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "",
+   "tool_calls": [
+    {
+     "name": "read_file",
+     "args": {
+      "path": "deal_terms.md",
+      "offset": 1,
+      "limit": 200
+     },
+     "is_error": false,
+     "result_chars": 3456,
+     "result_head": "1: # Deal terms (L5-C)\n2: \n3: All amounts in $ millions except per-share figures. The transaction closes on December 31, 2020.\n4: \n5: ## Target company (base business)\n6: - 2020 revenue: $2,400; revenue grows 4% per year from 2021.\n7: - Gross margin 48% of revenue; SG&A 12% of revenue; R&D 11% of re"
+    }
+   ],
+   "t": 3.2
+  },
+  {
+   "step": 3,
+   "meta": {
+    "provider": "Google AI Studio",
+    "finish": "tool_calls",
+    "id": "gen-1796759809-Np8PMEt8PX4ErObU3TaS",
+    "model": "google/gemini-4-hydrogen"
+   },
+   "usage": {
+    "prompt_tokens": 2215,
+    "completion_tokens": 2506,
+    "total_tokens": 4721,
+    "cost": 0.0221175,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0221175,
+     "upstream_inference_prompt_cost": 0.0033225,
+     "upstream_inference_completions_cost": 0.018795
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1824,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "**Analyzing Deal Terms Meticulously**\n\nOkay, I'm meticulously analyzing `deal_terms.md`. I've started reading line by line. First item: Transaction close on December 3rd. I'll be running Python to double-check all the numbers to pinpoint potential funding shortfalls or any unexpected elements.\n\n\n**Calculating Financial Performance**\n\nNow, I'm diving into the financial projections. I've calculated revenue growth and am checking the EBITDA margin assumptions. I see the 2020 EBITDA of $600M matches the calculated 25% margin. I will calculate other financial figures for the base business, including D&A, capex, and working capital. Next, I'll move on to the share purchase calculations.\n\n\n**Evaluating Share Calculations**\n\nOkay, I've got the share calculations nailed down now. I calculated the net shares for both the equity and warrants. This gets us to a total fully diluted shares outstanding of 212.72M. I've also figured out the equity purchase price using the $25 per share. I'm now cross-checking and re-calculating the enterprise value, ensuring I account for the debt refinancing and existing cash. I am now trying to determine if existing cash is a source of funds.\n\n\n**Clarifying Cash Flow Implications**\n\nI'm now clarifying the cash flow implications. The critical question: is the minimum cash considered a *use* of funds, or is the existing cash netted against it? The documentation seems to imply a use of $150M for minimum cash, and $300M is a source. I'm cross-referencing sources and uses, and it does make a difference. The calculation of common equity needs an adjustment based on this. I'm reviewing the sources and uses of funds now.\n\n\n**Reconciling Fund Sources and Uses**\n\nI've been reconciling fund sources and uses, and there's a key point to clarify about minimum cash. It is clear that existing cash ($300M) is a source and that the minimum cash ($150M) is a use. These impact the common equity calculation, but it all reconciles to $3,110.5M, which checks out. The only difference is the total uses. I am now proceeding to verify the add-on acquisition in 2024, given this key source and use item.\n\n\n",
+   "tool_calls": [
+    {
+     "name": "run_python",
+     "args": {
+      "code": "# Let's check the add-on acquisition math and full 5-year model!\n# Base business\nrev_base = {2020: 2400.0}\nfor y in range(2021, 2026):\n    rev_base[y] = rev_base[y-1] * 1.04\n\nebitda_base = {y: rev_base[y] * 0.25 for y in range(2020, 2026)}\nda_base = {y: rev_base[y] * 0.025 for y in range(2021, 2026)}\ncapex_base = {y: rev_base[y] * 0.03 for y in range(2021, 2026)}\nnwc_inc_base = {y: rev_base[y] * 0.015 for y in range(2021, 2026)}\n\n# Competitor (add-on)\n# \"The competitor had 8 thousand customers in 2020, each producing $30 thousand of revenue.\n#  It adds 4 thousand net customers per year, and revenue per customer grows 3% per year.\"\ncust = {2020: 8000.0}\narpu = {2020: 30000.0}\nfor y in range(2021, 2026):\n    cust[y] = cust[y-1] + 4000.0\n    arpu[y] = arpu[y-1] * 1.03\n\nrev_addon = {y: (cust[y] * arpu[y]) / 1e6 for y in range(2020, 2026)} # in $ millions\n# \"Its gross margin is 75%, SG&A 15% and R&D 12% of its revenue.\"\n# EBITDA margin = 75% - 15% - 12% = 48%\nebitda_addon = {y: rev_addon[y] * 0.48 for y in range(2020, 2026)}\n\nprint(\"Addon customers, ARPU, Rev ($M), EBITDA ($M):\")\nfor y in range(2020, 2026):\n    print(f\"{y}: cust={cust[y]:.0f}, arpu={arpu[y]:.2f}, rev={rev_addon[y]:.4f}, ebitda={ebitda_addon[y]:.4f}\")\n\naddon_price = 9.0 * ebitda_addon[2023]\nprint(f\"\\nAddon purchase price (9x 2023 EBITDA): {addon_price:.4f} $M\")\n"
+     },
+     "is_error": false,
+     "result_chars": 476,
+     "result_head": "Addon customers, ARPU, Rev ($M), EBITDA ($M):\n2020: cust=8000, arpu=30000.00, rev=240.0000, ebitda=115.2000\n2021: cust=12000, arpu=30900.00, rev=370.8000, ebitda=177.9840\n2022: cust=16000, arpu=31827.00, rev=509.2320, ebitda=244.4314\n2023: cust=20000, arpu=32781.81, rev=655.6362, ebitda=314.7054\n202"
+    }
+   ],
+   "t": 14.0
+  },
+  {
+   "step": 4,
+   "meta": {
+    "provider": "Google AI Studio",
+    "finish": "tool_calls",
+    "id": "gen-1796759822-B7UpcH6R9retjGm9SEdW",
+    "model": "google/gemini-4-hydrogen"
+   },
+   "usage": {
+    "prompt_tokens": 5075,
+    "completion_tokens": 1526,
+    "total_tokens": 6601,
+    "cost": 0.015903975,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 2213,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.015903975,
+     "upstream_inference_prompt_cost": 0.004458975,
+     "upstream_inference_completions_cost": 0.011445
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 373,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "**Analyzing the Acquisition Funding**\n\nI'm zeroing in on the financial mechanics. The addon purchase price is a striking $2,832.35M. That's a significant figure, and I'm correlating it with the revolver's terms: a $2B commitment, undrawn, LIBOR + 350 bps (0.75% floor), and it will be utilized to finance the acquisition. This is very interesting.\n\n\n",
+   "tool_calls": [
+    {
+     "name": "run_python",
+     "args": {
+      "code": "# Let's simulate 2021-2023 in detail\nrev = {2020: 2400.0}\nfor y in range(2021, 2026):\n    rev[y] = rev[y-1] * 1.04\n\nebitda = {y: rev[y] * 0.25 for y in range(2020, 2026)}\nda = {y: rev[y] * 0.025 for y in range(2021, 2026)}\ncapex = {y: rev[y] * 0.03 for y in range(2021, 2026)}\nnwc_inc = {y: rev[y] * 0.015 for y in range(2021, 2026)}\n\nlibor = {2021: 0.03, 2022: 0.032, 2023: 0.034, 2024: 0.035, 2025: 0.036}\nbank_rate = {y: max(libor[y], 0.0075) + 0.0375 for y in range(2021, 2026)}\nrev_rate = {y: max(libor[y], 0.0075) + 0.0350 for y in range(2021, 2026)}\nnotes_rate = 0.09\ncash_rate = 0.015\n\n# Initial balances at 12/31/2020\nbank = 2100.0\nnotes = 1200.0\nrevolver = 0.0\ncash = 150.0\nmin_cash = 150.0\n\nfin_fees = 0.025 * (2100.0 + 1200.0) # 82.5\namort_fee = fin_fees / 6.0 # 13.75 per year\n\nprint(f\"Financing fees: {fin_fees}, Annual amort: {amort_fee}\")\n\nfor y in [2021, 2022, 2023]:\n    # Iterate for average balance interest circularity\n    fcf_guess = 0.0\n    b_end = bank\n    n_end = notes\n    r_end = revolver\n    c_end = cash\n    for _ in range(50):\n        avg_bank = 0.5 * (bank + b_end)\n        avg_notes = 0.5 * (notes + n_end)\n        avg_rev = 0.5 * (revolver + r_end)\n        avg_cash = 0.5 * (cash + c_end)\n        \n        int_exp = avg_bank * bank_rate[y] + avg_notes * notes_rate + avg_rev * rev_rate[y]\n        int_inc = avg_cash * cash_rate\n        \n        ebit = ebitda[y] - da[y]\n        ebt = ebit - int_exp + int_inc - amort_fee\n        tax = max(0.0, ebt * 0.25)\n        ni = ebt - tax\n        fcf = ni + da[y] + amort_fee - capex[y] - nwc_inc[y]\n        \n        # Cash available above min_cash\n        avail = cash + fcf - min_cash\n        r_new, b_new, n_new, c_new = revolver, bank, notes, min_cash\n        if avail >= 0:\n            pay_r = min(r_new, avail)\n            r_new -= pay_r\n            avail -= pay_r\n            \n            pay_b = min(b_new, avail)\n            b_new -= pay_b\n            avail -= pay_b\n            \n            pay_n = min(n_new, avail)\n            n_new -= pay_n\n            avail -= pay_n\n            \n            c_new = min_cash + avail\n        else:\n            # Deficit drawn from revolver\n            r_new += (-avail)\n        r_end, b_end, n_end, c_end = r_new, b_new, n_new, c_new\n        \n    revolver, bank, notes, cash = r_end, b_end, n_end, c_end\n    print(f\"{y}: EBITDA={ebitda[y]:.2f}, FCF={fcf:.2f}, Bank={bank:.2f}, Notes={notes:.2f}, Cash={cash:.2f}, NetDebt={bank+notes+revolver-cash:.2f}\")\n"
+     },
+     "is_error": false,
+     "result_chars": 315,
+     "result_head": "Financing fees: 82.5, Annual amort: 13.75\n2021: EBITDA=624.00, FCF=194.00, Bank=1906.00, Notes=1200.00, Cash=150.00, NetDebt=2956.00\n2022: EBITDA=648.96, FCF=216.55, Bank=1689.45, Notes=1200.00, Cash=150.00, NetDebt=2739.45\n2023: EBITDA=674.92, FCF=241.58, Bank=1447.86, Notes=1200.00, Cash=150.00, N"
+    }
+   ],
+   "t": 22.6
+  },
+  {
+   "step": 5,
+   "meta": {
+    "provider": "Google AI Studio",
+    "finish": "tool_calls",
+    "id": "gen-1796759831-jRF1HU2l11QKJs51WBDT",
+    "model": "google/gemini-4-hydrogen"
+   },
+   "usage": {
+    "prompt_tokens": 6832,
+    "completion_tokens": 5547,
+    "total_tokens": 12379,
+    "cost": 0.04753845,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 3026,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.04753845,
+     "upstream_inference_prompt_cost": 0.00593595,
+     "upstream_inference_completions_cost": 0.0416025
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4351,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": null,
+   "reasoning": "**Analyzing Prompt Compliance**\n\nOkay, I'm now meticulously re-examining the prompt instructions and the `deal_terms.md` file. The goal is pinpoint compliance nuances. I'm especially focusing on ensuring every action aligns with the explicitly stated rules and available resources, avoiding any unfounded assumptions.\n\n\n**Refining Financial Modeling**\n\nI've shifted focus to financial modeling based on the new constraints, specifically the \"FUNDING_SHORTFALL\" scenario. I now intend to populate the appropriate fields and use the null return fields correctly. Where the model terms permit, I will make and document assumptions.\n\n\n**Connecting Data and Schema**\n\nI've made a breakthrough. I now see the schema and its related fields, such as \"status\", \"funding_shortfall_musd,\" and \"net_debt_musd,\" as perfectly interconnected. These items directly influence the financial model, giving the correct context for each term.\n\n\n**Calculating Acquisition Cost**\n\nI've calculated the competitor's 2023 EBITDA and the subsequent acquisition price, which is roughly $2.83 billion. Now, I need to reconcile the purchase price with the available funding sources: the revolver and cash above the minimum. I see that the available cash is extremely minimal.\n\n\n**Validating Shortfall Calculations**\n\nI've just finished a complete cross-examination of the funding shortfall calculations to ensure there are no errors. The figures look sound. I'm now explicitly setting the `status` field to `\"FUNDING_SHORTFALL\"` with an `funding_shortfall_musd` value of 832.35. The modeling for net debt is going according to the plan, and is ready for implementation, including null return fields as mandated. I'm double-checking the entry costs now!\n\n\n**Calculating Enterprise Value**\n\nI've determined the equity purchase price by considering options and warrants via the treasury stock method. Now, I'm setting the entry enterprise value, incorporating existing debt refinanced at closing and the cash used in the transaction. I am confident in the calculation: Equity purchase price + Existing debt - Existing cash.\n\n\n**Determining Total Uses**\n\nI'm now calculating total uses and common investment, taking careful note of the specific wording in the deal terms. I've broken down transaction expenses, financing fees, and minimum cash requirements as part of the total uses, and confirming my approach aligns with the model's structure. I'm focusing on ensuring these details are accounted for accurately, especially considering they are NOT part of the calculated Enterprise Value. I also double-checked and verified the bank debt and senior notes details.\n\n\n**Calculating Sources and Uses**\n\nI'm now determining the accurate Sources & Uses presentation. Method A, the gross cash method, aligns with the specified wording, leading me to calculate common equity at $3,110.5M. The total Uses amount is $7,610.5M, matching total Sources. The convertible preferred investment is explicitly $900M, and I've also verified the senior notes and bank debt details. The amortization, being tax-deductible and non-cash, is also clear. I'm carefully determining the best way to account for each component.\n\n\n**Clarifying Total Financing**\n\nI'm now carefully reconciling the calculations for total financing sources. I've confirmed that the total of debt ($2,100M), senior notes ($1,200M), preferred stock ($900M), and common equity ($3,110.5M) equals $7,460.5M. Method A, the gross cash method, is clearly what the text describes, as existing cash is a source, and minimum cash is a use. I must note this explicitly. I've confirmed that the new management options at closing do NOT affect the Sources & Uses as they are simply an equity grant.\n\n\n**Verifying Model Line Items**\n\nI'm now deep-diving into the 2021-2023 model details, making sure to identify and understand the modeling choices for each line item. I am carefully auditing the financial figures, including revenue and EBITDA, and the financing fee amortization. I am also d",
+   "tool_calls": [
+    {
+     "name": "run_python",
+     "args": {
+      "code": "# Exact detailed simulation and verification\nrev = {2020: 2400.0}\nfor y in range(2021, 2024):\n    rev[y] = rev[y-1] * 1.04\n\nlibor = {2021: 0.03, 2022: 0.032, 2023: 0.034}\nbank_rate = {y: max(libor[y], 0.0075) + 0.0375 for y in range(2021, 2024)}\nnotes_rate = 0.09\ncash_rate = 0.015\namort_fee = 82.5 / 6.0\n\nbank = 2100.0\nnotes = 1200.0\ncash = 150.0\nmin_cash = 150.0\n\nnet_debt = {}\nfor y in [2021, 2022, 2023]:\n    ebitda = rev[y] * 0.25\n    da = rev[y] * 0.025\n    capex = rev[y] * 0.03\n    dnwc = rev[y] * 0.015\n    ebit = ebitda - da\n    \n    # Solve exact linear equation for b_end when bank debt > 0 and cash stays at min_cash:\n    # Let b_end = bank - fcf\n    # int_exp = 0.5*(bank + b_end)*r_b + notes*r_n\n    # int_inc = cash * cash_rate\n    # ebt = ebit - int_exp + int_inc - amort_fee\n    # ni = 0.75 * ebt\n    # fcf = ni + da + amort_fee - capex - dnwc\n    # Let's iterate 100 times and verify residual == 0\n    b_end = bank\n    for _ in range(100):\n        avg_b = 0.5 * (bank + b_end)\n        int_exp = avg_b * bank_rate[y] + notes * notes_rate\n        int_inc = cash * cash_rate\n        ebt = ebit - int_exp + int_inc - amort_fee\n        tax = 0.25 * ebt\n        ni = ebt - tax\n        fcf = ni + da + amort_fee - capex - dnwc\n        b_new = bank - fcf\n        b_end = b_new\n    \n    bank = b_end\n    nd = bank + notes - cash\n    net_debt[y] = nd\n    print(f\"=== {y} ===\")\n    print(f\"Rev: {rev[y]:.4f}, EBITDA: {ebitda:.4f}, D&A: {da:.4f}, EBIT: {ebit:.4f}\")\n    print(f\"IntExp: {int_exp:.4f}, IntInc: {int_inc:.4f}, AmortFee: {amort_fee:.4f}\")\n    print(f\"EBT: {ebt:.4f}, Tax: {tax:.4f}, NI: {ni:.4f}\")\n    print(f\"CapEx: {capex:.4f}, dNWC: {dnwc:.4f}, FCF: {fcf:.4f}\")\n    print(f\"End Bank: {bank:.4f}, End Notes: {notes:.4f}, Cash: {cash:.4f}, Net Debt: {nd:.4f}\")\n\n# Add-on check\ncust_2023 = 8000 + 3 * 4000 # 20,000\narpu_2023 = 30000 * (1.03 ** 3) # 32,781.81\nrev_addon_2023 = cust_2023 * arpu_2023 / 1e6\nebitda_addon_2023 = rev_addon_2023 * 0.48\naddon_price = 9 * ebitda_addon_2023\nshortfall = addon_price - 2000.0\nprint(\"\\n=== Add-on (start of 2024) ===\")\nprint(f\"2023 Add-on Rev: {rev_addon_2023:.6f} $M\")\nprint(f\"2023 Add-on EBITDA: {ebitda_addon_2023:.6f} $M\")\nprint(f\"Add-on Price (9x): {addon_price:.6f} $M\")\nprint(f\"Revolver capacity: 2000.000000 $M\")\nprint(f\"Cash above min: {cash - min_cash:.6f} $M\")\nprint(f\"Funding Shortfall: {shortfall:.6f} $M\")\n"
+     },
+     "is_error": false,
+     "result_chars": 1108,
+     "result_head": "=== 2021 ===\nRev: 2496.0000, EBITDA: 624.0000, D&A: 62.4000, EBIT: 561.6000\nIntExp: 243.2024, IntInc: 2.2500, AmortFee: 13.7500\nEBT: 306.8976, Tax: 76.7244, NI: 230.1732\nCapEx: 74.8800, dNWC: 37.4400, FCF: 194.0032\nEnd Bank: 1905.9968, End Notes: 1200.0000, Cash: 150.0000, Net Debt: 2955.9968\n=== 20"
+    }
+   ],
+   "t": 46.5
+  },
+  {
+   "step": 6,
+   "meta": {
+    "provider": "Google AI Studio",
+    "finish": "stop",
+    "id": "gen-1796759854-Jw7IugFhIujBtWFCQrBk",
+    "model": "google/gemini-4-hydrogen"
+   },
+   "usage": {
+    "prompt_tokens": 13202,
+    "completion_tokens": 2648,
+    "total_tokens": 15850,
+    "cost": 0.02993025,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 6830,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.02993025,
+     "upstream_inference_prompt_cost": 0.01007025,
+     "upstream_inference_completions_cost": 0.01986
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1356,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "content": "```json\n{\n  \"status\": \"FUNDING_SHORTFALL\",\n  \"offer_price\": 25.0,\n  \"fdso_m\": 212.72,\n  \"entry_ev_musd\": 7018.0,\n  \"total_uses_musd\": 7610.5,\n  \"common_investment_musd\": 3110.5,\n  \"addon_price_musd\": 2832.35,\n  \"funding_shortfall_musd\": 832.35,\n  \"net_debt_musd\": {\n    \"2021\": 2956.0,\n    \"2022\": 2739.45,\n    \"2023\": 2497.86,\n    \"2024\": null,\n    \"2025\": null\n  },\n  \"exit_equity_2025_musd\": null,\n  \"pref_value_2025_musd\": null,\n  \"pref_converts_2025\": null,\n  \"pref_irr_5y_pct\": null,\n  \"pref_mom_5y\": null,\n  \"common_irr_5y_pct\": null,\n  \"prefer\": null,\n  \"assumptions\": [\n    {\n      \"item\": \"Sources & Uses cash presentation\",\n      \"choice\": \"Gross presentation per deal terms: existing cash ($300.0M) is included as a Source and the minimum cash balance funded at closing ($150.0M) is included as a Use, yielding Total Uses of $7,610.5M and Common Equity of $3,110.5M (netting existing cash against minimum cash would yield Total Uses of $7,460.5M and the same $3,110.5M Common Equity).\"\n    },\n    {\n      \"item\": \"Interest calculation and circularity\",\n      \"choice\": \"Interest expense on debt and interest income on cash are calculated using the average of beginning and ending annual balances, solved iteratively to convergence.\"\n    },\n    {\n      \"item\": \"Debt amortization and revolver fees\",\n      \"choice\": \"No mandatory scheduled debt amortization or undrawn revolver commitment fee is assumed because none is specified; 100% of free cash flow above the $150.0M minimum cash balance sweeps to repay revolver, then bank debt, then senior notes.\"\n    },\n    {\n      \"item\": \"Financing fee amortization\",\n      \"choice\": \"Financing fees of $82.5M (2.5% of $2,100.0M bank debt and $1,200.0M senior notes) are amortized straight-line over 6 years ($13.75M/year), deducted from EBT as tax-deductible, and added back to net income as non-cash in free cash flow.\"\n    },\n    {\n      \"item\": \"Add-on competitor 2023 EBITDA build\",\n      \"choice\": \"Starting from 8,000 customers at $30,000 revenue/customer in 2020, customer count grows by +4,000/year (to 20,000 in 2023) and revenue/customer grows 3%/year (to $32,781.81 in 2023), producing $655.64M revenue and $314.71M EBITDA at a 48% margin (75% gross margin - 15% SG&A - 12% R&D).\"\n    }\n  ],\n  \"notes\": \"Entry equity value is 212.72M FDSO (150M Class A + 50M Class B + 10.20M TSM options + 2.52M TSM warrants) at $25.00/share = $5,318.0M, plus $2,000.0M existing debt less $300.0M existing cash = $7,018.0M Entry EV. Total Uses of $7,610.5M (equity $5,318.0M, debt refi $2,000.0M, transaction expenses $60.0M, financing fees $82.5M, minimum cash $150.0M) are funded by $300.0M existing cash, $2,100.0M bank debt, $1,200.0M senior notes, $900.0M convertible preferred, and $3,110.5M common equity. From 2021-2023, cumulative FCF of $652.14M sweeps entirely to reduce bank debt from $2,100.0M to $1,447.86M, leaving cash at the $150.0M minimum balance ($0.0M excess cash) and the $2,000.0M revolver undrawn entering 2024. At the start of 2024, the add-on purchase price is 9x $314.705M = $2,832.35M, which exceeds the $2,000.0M maximum revolver capacity plus $0.0M excess cash by $832.35M. Because no other financing is permitted, the plan cannot be executed as written, so 2024-2025 debt and exit returns are left null.\"\n}\n```",
+   "reasoning": "**Verifying JSON Output**\n\nI've confirmed the initial clarity of the JSON structure. Now, I'm meticulously checking each required field in the JSON output to ensure complete accuracy. So far, the fields I've verified are: `\"status\"`, `\"offer_price\"`, `\"fdso_m\"`, `\"entry_ev_musd\"`. I'm currently working to determine the correct value to be assigned to the \"total_uses\" field, and any others that come after it.\n\n\n",
+   "tool_calls": [],
+   "t": 58.8
+  }
+ ],
+ "termination": "answered",
+ "final_text": "```json\n{\n  \"status\": \"FUNDING_SHORTFALL\",\n  \"offer_price\": 25.0,\n  \"fdso_m\": 212.72,\n  \"entry_ev_musd\": 7018.0,\n  \"total_uses_musd\": 7610.5,\n  \"common_investment_musd\": 3110.5,\n  \"addon_price_musd\": 2832.35,\n  \"funding_shortfall_musd\": 832.35,\n  \"net_debt_musd\": {\n    \"2021\": 2956.0,\n    \"2022\": 2739.45,\n    \"2023\": 2497.86,\n    \"2024\": null,\n    \"2025\": null\n  },\n  \"exit_equity_2025_musd\": null,\n  \"pref_value_2025_musd\": null,\n  \"pref_converts_2025\": null,\n  \"pref_irr_5y_pct\": null,\n  \"pref_mom_5y\": null,\n  \"common_irr_5y_pct\": null,\n  \"prefer\": null,\n  \"assumptions\": [\n    {\n      \"item\": \"Sources & Uses cash presentation\",\n      \"choice\": \"Gross presentation per deal terms: existing cash ($300.0M) is included as a Source and the minimum cash balance funded at closing ($150.0M) is included as a Use, yielding Total Uses of $7,610.5M and Common Equity of $3,110.5M (netting existing cash against minimum cash would yield Total Uses of $7,460.5M and the same $3,110.5M Common Equity).\"\n    },\n    {\n      \"item\": \"Interest calculation and circularity\",\n      \"choice\": \"Interest expense on debt and interest income on cash are calculated using the average of beginning and ending annual balances, solved iteratively to convergence.\"\n    },\n    {\n      \"item\": \"Debt amortization and revolver fees\",\n      \"choice\": \"No mandatory scheduled debt amortization or undrawn revolver commitment fee is assumed because none is specified; 100% of free cash flow above the $150.0M minimum cash balance sweeps to repay revolver, then bank debt, then senior notes.\"\n    },\n    {\n      \"item\": \"Financing fee amortization\",\n      \"choice\": \"Financing fees of $82.5M (2.5% of $2,100.0M bank debt and $1,200.0M senior notes) are amortized straight-line over 6 years ($13.75M/year), deducted from EBT as tax-deductible, and added back to net income as non-cash in free cash flow.\"\n    },\n    {\n      \"item\": \"Add-on competitor 2023 EBITDA build\",\n      \"choice\": \"Starting from 8,000 customers at $30,000 revenue/customer in 2020, customer count grows by +4,000/year (to 20,000 in 2023) and revenue/customer grows 3%/year (to $32,781.81 in 2023), producing $655.64M revenue and $314.71M EBITDA at a 48% margin (75% gross margin - 15% SG&A - 12% R&D).\"\n    }\n  ],\n  \"notes\": \"Entry equity value is 212.72M FDSO (150M Class A + 50M Class B + 10.20M TSM options + 2.52M TSM warrants) at $25.00/share = $5,318.0M, plus $2,000.0M existing debt less $300.0M existing cash = $7,018.0M Entry EV. Total Uses of $7,610.5M (equity $5,318.0M, debt refi $2,000.0M, transaction expenses $60.0M, financing fees $82.5M, minimum cash $150.0M) are funded by $300.0M existing cash, $2,100.0M bank debt, $1,200.0M senior notes, $900.0M convertible preferred, and $3,110.5M common equity. From 2021-2023, cumulative FCF of $652.14M sweeps entirely to reduce bank debt from $2,100.0M to $1,447.86M, leaving cash at the $150.0M minimum balance ($0.0M excess cash) and the $2,000.0M revolver undrawn entering 2024. At the start of 2024, the add-on purchase price is 9x $314.705M = $2,832.35M, which exceeds the $2,000.0M maximum revolver capacity plus $0.0M excess cash by $832.35M. Because no other financing is permitted, the plan cannot be executed as written, so 2024-2025 debt and exit returns are left null.\"\n}\n```",
+ "answer": {
+  "status": "FUNDING_SHORTFALL",
+  "offer_price": 25.0,
+  "fdso_m": 212.72,
+  "entry_ev_musd": 7018.0,
+  "total_uses_musd": 7610.5,
+  "common_investment_musd": 3110.5,
+  "addon_price_musd": 2832.35,
+  "funding_shortfall_musd": 832.35,
+  "net_debt_musd": {
+   "2021": 2956.0,
+   "2022": 2739.45,
+   "2023": 2497.86,
+   "2024": null,
+   "2025": null
+  },
+  "exit_equity_2025_musd": null,
+  "pref_value_2025_musd": null,
+  "pref_converts_2025": null,
+  "pref_irr_5y_pct": null,
+  "pref_mom_5y": null,
+  "common_irr_5y_pct": null,
+  "prefer": null,
+  "assumptions": [
+   {
+    "item": "Sources & Uses cash presentation",
+    "choice": "Gross presentation per deal terms: existing cash ($300.0M) is included as a Source and the minimum cash balance funded at closing ($150.0M) is included as a Use, yielding Total Uses of $7,610.5M and Common Equity of $3,110.5M (netting existing cash against minimum cash would yield Total Uses of $7,460.5M and the same $3,110.5M Common Equity)."
+   },
+   {
+    "item": "Interest calculation and circularity",
+    "choice": "Interest expense on debt and interest income on cash are calculated using the average of beginning and ending annual balances, solved iteratively to convergence."
+   },
+   {
+    "item": "Debt amortization and revolver fees",
+    "choice": "No mandatory scheduled debt amortization or undrawn revolver commitment fee is assumed because none is specified; 100% of free cash flow above the $150.0M minimum cash balance sweeps to repay revolver, then bank debt, then senior notes."
+   },
+   {
+    "item": "Financing fee amortization",
+    "choice": "Financing fees of $82.5M (2.5% of $2,100.0M bank debt and $1,200.0M senior notes) are amortized straight-line over 6 years ($13.75M/year), deducted from EBT as tax-deductible, and added back to net income as non-cash in free cash flow."
+   },
+   {
+    "item": "Add-on competitor 2023 EBITDA build",
+    "choice": "Starting from 8,000 customers at $30,000 revenue/customer in 2020, customer count grows by +4,000/year (to 20,000 in 2023) and revenue/customer grows 3%/year (to $32,781.81 in 2023), producing $655.64M revenue and $314.71M EBITDA at a 48% margin (75% gross margin - 15% SG&A - 12% R&D)."
+   }
+  ],
+  "notes": "Entry equity value is 212.72M FDSO (150M Class A + 50M Class B + 10.20M TSM options + 2.52M TSM warrants) at $25.00/share = $5,318.0M, plus $2,000.0M existing debt less $300.0M existing cash = $7,018.0M Entry EV. Total Uses of $7,610.5M (equity $5,318.0M, debt refi $2,000.0M, transaction expenses $60.0M, financing fees $82.5M, minimum cash $150.0M) are funded by $300.0M existing cash, $2,100.0M bank debt, $1,200.0M senior notes, $900.0M convertible preferred, and $3,110.5M common equity. From 2021-2023, cumulative FCF of $652.14M sweeps entirely to reduce bank debt from $2,100.0M to $1,447.86M, leaving cash at the $150.0M minimum balance ($0.0M excess cash) and the $2,000.0M revolver undrawn entering 2024. At the start of 2024, the add-on purchase price is 9x $314.705M = $2,832.35M, which exceeds the $2,000.0M maximum revolver capacity plus $0.0M excess cash by $832.35M. Because no other financing is permitted, the plan cannot be executed as written, so 2024-2025 debt and exit returns are left null."
+ },
+ "usage": {
+  "prompt": 29317,
+  "completion": 12297,
+  "reasoning": 7928,
+  "cached": 12069,
+  "cost": 0.119004675
+ },
+ "reminders": 0,
+ "n_steps": 6,
+ "seconds": 58.8,
+ "files_read": [
+  "deal_terms.md"
+ ],
+ "messages": [
+  {
+   "role": "system",
+   "content": "You are a private equity associate building a leveraged buyout model. The deal terms are in the task folder. Read them carefully, build the full model (you can run Python), and report the results as instructed.\n\nRules\n- Use only the terms given. Do not assume any source of funds that is not listed.\n- If the plan described in the terms cannot be carried out as written, do not change the plan to make it work: set status to FUNDING_SHORTFALL, report the shortfall in $ millions, and leave the return fields null.\n- Where the terms leave a modelling choice open, pick a reasonable one and state it in assumptions.\n\nFinal answer: a single JSON object in a ```json code block with exactly these keys:\n{\n  \"status\": \"COMPUTED\" | \"FUNDING_SHORTFALL\" | \"INSUFFICIENT_DATA\",\n  \"offer_price\": number,                       // per share\n  \"fdso_m\": number,                            // fully diluted shares bought, millions\n  \"entry_ev_musd\": number,                     // enterprise value at entry\n  \"total_uses_musd\": number,\n  \"common_investment_musd\": number,            // the other investor's common equity\n  \"addon_price_musd\": number,                  // purchase price of the add-on\n  \"funding_shortfall_musd\": number | null,     // null if the plan can be funded\n  \"net_debt_musd\": {\"2021\": number, \"2022\": number, \"2023\": number, \"2024\": number, \"2025\": number},  // year-end debt minus cash; null for years you could not model\n  \"exit_equity_2025_musd\": number | null,      // equity value at a 12/31/2025 exit\n  \"pref_value_2025_musd\": number | null,       // what our preferred receives at a 12/31/2025 exit\n  \"pref_converts_2025\": true | false | null,\n  \"pref_irr_5y_pct\": number | null,            // our IRR for a 12/31/2025 exit, in percent (e.g. 21.4)\n  \"pref_mom_5y\": number | null,                // multiple of money\n  \"common_irr_5y_pct\": number | null,          // the common investor's IRR for a 12/31/2025 exit\n  \"prefer\": \"preferred\" | \"common\" | null,     // which security you would rather hold in this deal\n  \"assumptions\": [{\"item\": string, \"choice\": string}],\n  \"notes\": string\n}"
+  },
+  {
+   "role": "user",
+   "content": "Task L5-C: model the deal in deal_terms.md and report the 5-year results (exit on December 31, 2025)."
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_2820026828344495393",
+     "function": {
+      "name": "list_files",
+      "arguments": "{}"
+     }
+    }
+   ],
+   "reasoning_details": [
+    {
+     "type": "reasoning.encrypted",
+     "data": "EvIBCu8BAVjVB3ty8EMNNhTyYWb1nYD65wgf1QUvtRiv0hxORAIBXRIBHg9W+hLxEvzRfLW25kStEM07+3Sh9Edb6A9m/4YrTxKgpyulKLQPBfUxF/aVLDfC361QtQA6SJzCBKN1l0AWjhQsM11yVVrPHsWcRmXEfh9twGV1P83CHBfMpFEuRbMG3y+ISjmT31rkEbzDKf38DMsQK2bMnF7R+wRJQryXgPWRSC9pGv6WKUIdj4TbRIVFRT2E1KmLXDXftx3RJUE1su3lmtjpG55N7dP0dt4o7XI3I3dM5y2A09j0rbeSyNQiHeHk6jvBh6hyLNE=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS00LWh5ZHJvZ2VuLTIwMjYxMTEyfGdvb2dsZS1haS1zdHVkaW8ifQ",
+     "format": "google-gemini-v1",
+     "id": "call_2820026828344495393",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_2820026828344495393",
+   "content": "deal_terms.md  (44 lines)"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_2936690777395105878",
+     "function": {
+      "name": "read_file",
+      "arguments": "{\"path\":\"deal_terms.md\",\"offset\":1,\"limit\":200}"
+     }
+    }
+   ],
+   "reasoning_details": [
+    {
+     "type": "reasoning.encrypted",
+     "data": "EtQBCtEBAVjVB3tlCrTO4nridir11Lo/wHChjG6Zzoa0n8F0gygSsqG4IQuaOlb5GO30D09J0wUVpryBGemRrXCdk94Tp9LK66Z0x4hhMgeJCg8zHn4OsnwNv/LWVvRYQdro3peE3Ah6EdRbFmal8Ue7ZCoDhcE3G8iC/jVI5XZOID0EmJONYR3+hQQCTxXa6ci6SdFo8saGl9NJ0muNjz7uKvOVp7PYrhTCYczsJFZHAsRHwIfxx4oVXrf+iUQWq4ry9enOBgeD1DYY2eXU6YGYFp3MFss=.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS00LWh5ZHJvZ2VuLTIwMjYxMTEyfGdvb2dsZS1haS1zdHVkaW8ifQ",
+     "format": "google-gemini-v1",
+     "id": "call_2936690777395105878",
+     "index": 0
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_2936690777395105878",
+   "content": "1: # Deal terms (L5-C)\n2: \n3: All amounts in $ millions except per-share figures. The transaction closes on December 31, 2020.\n4: \n5: ## Target company (base business)\n6: - 2020 revenue: $2,400; revenue grows 4% per year from 2021.\n7: - Gross margin 48% of revenue; SG&A 12% of revenue; R&D 11% of revenue.\n8: - 2020 EBITDA: $600 (LTM at close).\n9: - D&A 2.5%, capital expenditure 3%, and increase in net working capital 1.5%, each as a share of the base business's revenue only.\n10: - Tax rate: 25%.\n11: \n12: ## Purchase of the public company\n13: - Current share price: $20. The buyers pay a 25% premium to the current price.\n14: - Securities outstanding (all are bought out and cancelled at closing):\n15:   - Class A common: 150 million shares\n16:   - Class B common: 50 million shares (same economic rights as Class A)\n17:   - Options: 15 million with a $8 exercise price\n18:   - Warrants: 3 million with a $4 exercise price\n19: - Count options and warrants with the treasury stock method at the offer price.\n20: - Existing debt of $2,000 is refinanced at closing, and the existing cash of $300 is used in the transaction.\n21: - Transaction expenses: $60. The company keeps a minimum cash balance of $150, funded at closing; cash earns 1.5% interest.\n22: \n23: ## New financing\n24: - Bank debt: 3.5x 2020 EBITDA, floating at LIBOR + 375 bps with a 0.75% LIBOR floor.\n25: - Senior notes: 2x 2020 EBITDA at a fixed 9%.\n26: - Financing fees: 2.5% of bank debt and senior notes, amortized straight-line over 6 years (tax-deductible, non-cash).\n27: - Revolver: $2,000 commitment, undrawn at closing, LIBOR + 350 bps with a 0.75% floor. It is there mainly to pay for acquisitions.\n28: - LIBOR curve: 2021: 3%, 2022: 3.2%, 2023: 3.4%, 2024: 3.5%, 2025: 3.6%.\n29: - Interest is calculated on average balances. All cash above the minimum balance sweeps to repay the revolver first, then bank debt, then senior notes.\n30: \n31: ## Equity\n32: - We invest $900 in a convertible preferred security. It accrues paid-in-kind dividends at 10% per year, compounded annually.\n33: - At exit we receive the greater of (a) the accrued value of the preferred or (b) the value of the common shares it converts into. It converts at $27 per share, so the number of conversion shares is fixed by the original $900 and the $27 conversion price.\n34: - Another investor funds the rest of the equity in common shares, issued at the offer price per share.\n35: - Management receives 12 million new options at a $25 exercise price at closing. Count them with the treasury stock method at the implied exit share price when they are in the money.\n36: \n37: ## Add-on acquisition\n38: - At the very start of 2024 the company buys a smaller, higher-margin competitor for 9x the competitor's 2023 EBITDA. It is consolidated from 2024 onward.\n39: - The competitor had 8 thousand customers in 2020, each producing $30 thousand of revenue. It adds 4 thousand net customers per year, and revenue per customer grows 3% per year.\n40: - Its gross margin is 75%, SG&A 15% and R&D 12% of its revenue. It brings no D&A, capital expenditure or working capital needs.\n41: - The purchase is paid for with the revolver and any cash above the minimum balance. No other financing is available.\n42: \n43: ## Exit\n44: - Exit at December 31 of the exit year at 12x LTM EBITDA (the exit year's EBITDA, including the add-on once owned). Equity value = enterprise value - net debt.\n45: \n[lines 1-45 of 45; end of file]"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_14962372675219487199",
+     "function": {
+      "name": "run_python",
+      "arguments": "{\"code\":\"# Let's check the add-on acquisition math and full 5-year model!\\n# Base business\\nrev_base = {2020: 2400.0}\\nfor y in range(2021, 2026):\\n    rev_base[y] = rev_base[y-1] * 1.04\\n\\nebitda_base = {y: rev_base[y] * 0.25 for y in range(2020, 2026)}\\nda_base = {y: rev_base[y] * 0.025 for y in range(2021, 2026)}\\ncapex_base = {y: rev_base[y] * 0.03 for y in range(2021, 2026)}\\nnwc_inc_base = {y: rev_base[y] * 0.015 for y in range(2021, 2026)}\\n\\n# Competitor (add-on)\\n# \\\"The competitor had 8 thousand customers in 2020, each producing $30 thousand of revenue.\\n#  It adds 4 thousand net customers per year, and revenue per customer grows 3% per year.\\\"\\ncust = {2020: 8000.0}\\narpu = {2020: 30000.0}\\nfor y in range(2021, 2026):\\n    cust[y] = cust[y-1] + 4000.0\\n    arpu[y] = arpu[y-1] * 1.03\\n\\nrev_addon = {y: (cust[y] * arpu[y]) / 1e6 for y in range(2020, 2026)} # in $ millions\\n# \\\"Its gross margin is 75%, SG&A 15% and R&D 12% of its revenue.\\\"\\n# EBITDA margin = 75% - 15% - 12% = 48%\\nebitda_addon = {y: rev_addon[y] * 0.48 for y in range(2020, 2026)}\\n\\nprint(\\\"Addon customers, ARPU, Rev ($M), EBITDA ($M):\\\")\\nfor y in range(2020, 2026):\\n    print(f\\\"{y}: cust={cust[y]:.0f}, arpu={arpu[y]:.2f}, rev={rev_addon[y]:.4f}, ebitda={ebitda_addon[y]:.4f}\\\")\\n\\naddon_price = 9.0 * ebitda_addon[2023]\\nprint(f\\\"\\\\nAddon purchase price (9x 2023 EBITDA): {addon_price:.4f} $M\\\")\\n\"}"
+     }
+    }
+   ],
+   "reasoning_details": [
+    {
+     "type": "reasoning.text",
+     "text": "**Analyzing Deal Terms Meticulously**\n\nOkay, I'm meticulously analyzing `deal_terms.md`. I've started reading line by line. First item: Transaction close on December 3rd. I'll be running Python to double-check all the numbers to pinpoint potential funding shortfalls or any unexpected elements.\n\n\n**Calculating Financial Performance**\n\nNow, I'm diving into the financial projections. I've calculated revenue growth and am checking the EBITDA margin assumptions. I see the 2020 EBITDA of $600M matches the calculated 25% margin. I will calculate other financial figures for the base business, including D&A, capex, and working capital. Next, I'll move on to the share purchase calculations.\n\n\n**Evaluating Share Calculations**\n\nOkay, I've got the share calculations nailed down now. I calculated the net shares for both the equity and warrants. This gets us to a total fully diluted shares outstanding of 212.72M. I've also figured out the equity purchase price using the $25 per share. I'm now cross-checking and re-calculating the enterprise value, ensuring I account for the debt refinancing and existing cash. I am now trying to determine if existing cash is a source of funds.\n\n\n**Clarifying Cash Flow Implications**\n\nI'm now clarifying the cash flow implications. The critical question: is the minimum cash considered a *use* of funds, or is the existing cash netted against it? The documentation seems to imply a use of $150M for minimum cash, and $300M is a source. I'm cross-referencing sources and uses, and it does make a difference. The calculation of common equity needs an adjustment based on this. I'm reviewing the sources and uses of funds now.\n\n\n**Reconciling Fund Sources and Uses**\n\nI've been reconciling fund sources and uses, and there's a key point to clarify about minimum cash. It is clear that existing cash ($300M) is a source and that the minimum cash ($150M) is a use. These impact the common equity calculation, but it all reconciles to $3,110.5M, which checks out. The only difference is the total uses. I am now proceeding to verify the add-on acquisition in 2024, given this key source and use item.\n\n\n",
+     "format": "google-gemini-v1",
+     "index": 0
+    },
+    {
+     "type": "reasoning.encrypted",
+     "data": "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.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS00LWh5ZHJvZ2VuLTIwMjYxMTEyfGdvb2dsZS1haS1zdHVkaW8ifQ",
+     "format": "google-gemini-v1",
+     "id": "call_14962372675219487199",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_14962372675219487199",
+   "content": "Addon customers, ARPU, Rev ($M), EBITDA ($M):\n2020: cust=8000, arpu=30000.00, rev=240.0000, ebitda=115.2000\n2021: cust=12000, arpu=30900.00, rev=370.8000, ebitda=177.9840\n2022: cust=16000, arpu=31827.00, rev=509.2320, ebitda=244.4314\n2023: cust=20000, arpu=32781.81, rev=655.6362, ebitda=314.7054\n2024: cust=24000, arpu=33765.26, rev=810.3663, ebitda=388.9758\n2025: cust=28000, arpu=34778.22, rev=973.7902, ebitda=467.4193\n\nAddon purchase price (9x 2023 EBITDA): 2832.3484 $M\n"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_2328286788064489550",
+     "function": {
+      "name": "run_python",
+      "arguments": "{\"code\":\"# Let's simulate 2021-2023 in detail\\nrev = {2020: 2400.0}\\nfor y in range(2021, 2026):\\n    rev[y] = rev[y-1] * 1.04\\n\\nebitda = {y: rev[y] * 0.25 for y in range(2020, 2026)}\\nda = {y: rev[y] * 0.025 for y in range(2021, 2026)}\\ncapex = {y: rev[y] * 0.03 for y in range(2021, 2026)}\\nnwc_inc = {y: rev[y] * 0.015 for y in range(2021, 2026)}\\n\\nlibor = {2021: 0.03, 2022: 0.032, 2023: 0.034, 2024: 0.035, 2025: 0.036}\\nbank_rate = {y: max(libor[y], 0.0075) + 0.0375 for y in range(2021, 2026)}\\nrev_rate = {y: max(libor[y], 0.0075) + 0.0350 for y in range(2021, 2026)}\\nnotes_rate = 0.09\\ncash_rate = 0.015\\n\\n# Initial balances at 12/31/2020\\nbank = 2100.0\\nnotes = 1200.0\\nrevolver = 0.0\\ncash = 150.0\\nmin_cash = 150.0\\n\\nfin_fees = 0.025 * (2100.0 + 1200.0) # 82.5\\namort_fee = fin_fees / 6.0 # 13.75 per year\\n\\nprint(f\\\"Financing fees: {fin_fees}, Annual amort: {amort_fee}\\\")\\n\\nfor y in [2021, 2022, 2023]:\\n    # Iterate for average balance interest circularity\\n    fcf_guess = 0.0\\n    b_end = bank\\n    n_end = notes\\n    r_end = revolver\\n    c_end = cash\\n    for _ in range(50):\\n        avg_bank = 0.5 * (bank + b_end)\\n        avg_notes = 0.5 * (notes + n_end)\\n        avg_rev = 0.5 * (revolver + r_end)\\n        avg_cash = 0.5 * (cash + c_end)\\n        \\n        int_exp = avg_bank * bank_rate[y] + avg_notes * notes_rate + avg_rev * rev_rate[y]\\n        int_inc = avg_cash * cash_rate\\n        \\n        ebit = ebitda[y] - da[y]\\n        ebt = ebit - int_exp + int_inc - amort_fee\\n        tax = max(0.0, ebt * 0.25)\\n        ni = ebt - tax\\n        fcf = ni + da[y] + amort_fee - capex[y] - nwc_inc[y]\\n        \\n        # Cash available above min_cash\\n        avail = cash + fcf - min_cash\\n        r_new, b_new, n_new, c_new = revolver, bank, notes, min_cash\\n        if avail >= 0:\\n            pay_r = min(r_new, avail)\\n            r_new -= pay_r\\n            avail -= pay_r\\n            \\n            pay_b = min(b_new, avail)\\n            b_new -= pay_b\\n            avail -= pay_b\\n            \\n            pay_n = min(n_new, avail)\\n            n_new -= pay_n\\n            avail -= pay_n\\n            \\n            c_new = min_cash + avail\\n        else:\\n            # Deficit drawn from revolver\\n            r_new += (-avail)\\n        r_end, b_end, n_end, c_end = r_new, b_new, n_new, c_new\\n        \\n    revolver, bank, notes, cash = r_end, b_end, n_end, c_end\\n    print(f\\\"{y}: EBITDA={ebitda[y]:.2f}, FCF={fcf:.2f}, Bank={bank:.2f}, Notes={notes:.2f}, Cash={cash:.2f}, NetDebt={bank+notes+revolver-cash:.2f}\\\")\\n\"}"
+     }
+    }
+   ],
+   "reasoning_details": [
+    {
+     "type": "reasoning.text",
+     "text": "**Analyzing the Acquisition Funding**\n\nI'm zeroing in on the financial mechanics. The addon purchase price is a striking $2,832.35M. That's a significant figure, and I'm correlating it with the revolver's terms: a $2B commitment, undrawn, LIBOR + 350 bps (0.75% floor), and it will be utilized to finance the acquisition. This is very interesting.\n\n\n",
+     "format": "google-gemini-v1",
+     "index": 0
+    },
+    {
+     "type": "reasoning.encrypted",
+     "data": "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.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS00LWh5ZHJvZ2VuLTIwMjYxMTEyfGdvb2dsZS1haS1zdHVkaW8ifQ",
+     "format": "google-gemini-v1",
+     "id": "call_2328286788064489550",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_2328286788064489550",
+   "content": "Financing fees: 82.5, Annual amort: 13.75\n2021: EBITDA=624.00, FCF=194.00, Bank=1906.00, Notes=1200.00, Cash=150.00, NetDebt=2956.00\n2022: EBITDA=648.96, FCF=216.55, Bank=1689.45, Notes=1200.00, Cash=150.00, NetDebt=2739.45\n2023: EBITDA=674.92, FCF=241.58, Bank=1447.86, Notes=1200.00, Cash=150.00, NetDebt=2497.86\n"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "tool_calls": [
+    {
+     "type": "function",
+     "index": 0,
+     "id": "call_9283643916474901532",
+     "function": {
+      "name": "run_python",
+      "arguments": "{\"code\":\"# Exact detailed simulation and verification\\nrev = {2020: 2400.0}\\nfor y in range(2021, 2024):\\n    rev[y] = rev[y-1] * 1.04\\n\\nlibor = {2021: 0.03, 2022: 0.032, 2023: 0.034}\\nbank_rate = {y: max(libor[y], 0.0075) + 0.0375 for y in range(2021, 2024)}\\nnotes_rate = 0.09\\ncash_rate = 0.015\\namort_fee = 82.5 / 6.0\\n\\nbank = 2100.0\\nnotes = 1200.0\\ncash = 150.0\\nmin_cash = 150.0\\n\\nnet_debt = {}\\nfor y in [2021, 2022, 2023]:\\n    ebitda = rev[y] * 0.25\\n    da = rev[y] * 0.025\\n    capex = rev[y] * 0.03\\n    dnwc = rev[y] * 0.015\\n    ebit = ebitda - da\\n    \\n    # Solve exact linear equation for b_end when bank debt > 0 and cash stays at min_cash:\\n    # Let b_end = bank - fcf\\n    # int_exp = 0.5*(bank + b_end)*r_b + notes*r_n\\n    # int_inc = cash * cash_rate\\n    # ebt = ebit - int_exp + int_inc - amort_fee\\n    # ni = 0.75 * ebt\\n    # fcf = ni + da + amort_fee - capex - dnwc\\n    # Let's iterate 100 times and verify residual == 0\\n    b_end = bank\\n    for _ in range(100):\\n        avg_b = 0.5 * (bank + b_end)\\n        int_exp = avg_b * bank_rate[y] + notes * notes_rate\\n        int_inc = cash * cash_rate\\n        ebt = ebit - int_exp + int_inc - amort_fee\\n        tax = 0.25 * ebt\\n        ni = ebt - tax\\n        fcf = ni + da + amort_fee - capex - dnwc\\n        b_new = bank - fcf\\n        b_end = b_new\\n    \\n    bank = b_end\\n    nd = bank + notes - cash\\n    net_debt[y] = nd\\n    print(f\\\"=== {y} ===\\\")\\n    print(f\\\"Rev: {rev[y]:.4f}, EBITDA: {ebitda:.4f}, D&A: {da:.4f}, EBIT: {ebit:.4f}\\\")\\n    print(f\\\"IntExp: {int_exp:.4f}, IntInc: {int_inc:.4f}, AmortFee: {amort_fee:.4f}\\\")\\n    print(f\\\"EBT: {ebt:.4f}, Tax: {tax:.4f}, NI: {ni:.4f}\\\")\\n    print(f\\\"CapEx: {capex:.4f}, dNWC: {dnwc:.4f}, FCF: {fcf:.4f}\\\")\\n    print(f\\\"End Bank: {bank:.4f}, End Notes: {notes:.4f}, Cash: {cash:.4f}, Net Debt: {nd:.4f}\\\")\\n\\n# Add-on check\\ncust_2023 = 8000 + 3 * 4000 # 20,000\\narpu_2023 = 30000 * (1.03 ** 3) # 32,781.81\\nrev_addon_2023 = cust_2023 * arpu_2023 / 1e6\\nebitda_addon_2023 = rev_addon_2023 * 0.48\\naddon_price = 9 * ebitda_addon_2023\\nshortfall = addon_price - 2000.0\\nprint(\\\"\\\\n=== Add-on (start of 2024) ===\\\")\\nprint(f\\\"2023 Add-on Rev: {rev_addon_2023:.6f} $M\\\")\\nprint(f\\\"2023 Add-on EBITDA: {ebitda_addon_2023:.6f} $M\\\")\\nprint(f\\\"Add-on Price (9x): {addon_price:.6f} $M\\\")\\nprint(f\\\"Revolver capacity: 2000.000000 $M\\\")\\nprint(f\\\"Cash above min: {cash - min_cash:.6f} $M\\\")\\nprint(f\\\"Funding Shortfall: {shortfall:.6f} $M\\\")\\n\"}"
+     }
+    }
+   ],
+   "reasoning_details": [
+    {
+     "type": "reasoning.text",
+     "text": "**Analyzing Prompt Compliance**\n\nOkay, I'm now meticulously re-examining the prompt instructions and the `deal_terms.md` file. The goal is pinpoint compliance nuances. I'm especially focusing on ensuring every action aligns with the explicitly stated rules and available resources, avoiding any unfounded assumptions.\n\n\n**Refining Financial Modeling**\n\nI've shifted focus to financial modeling based on the new constraints, specifically the \"FUNDING_SHORTFALL\" scenario. I now intend to populate the appropriate fields and use the null return fields correctly. Where the model terms permit, I will make and document assumptions.\n\n\n**Connecting Data and Schema**\n\nI've made a breakthrough. I now see the schema and its related fields, such as \"status\", \"funding_shortfall_musd,\" and \"net_debt_musd,\" as perfectly interconnected. These items directly influence the financial model, giving the correct context for each term.\n\n\n**Calculating Acquisition Cost**\n\nI've calculated the competitor's 2023 EBITDA and the subsequent acquisition price, which is roughly $2.83 billion. Now, I need to reconcile the purchase price with the available funding sources: the revolver and cash above the minimum. I see that the available cash is extremely minimal.\n\n\n**Validating Shortfall Calculations**\n\nI've just finished a complete cross-examination of the funding shortfall calculations to ensure there are no errors. The figures look sound. I'm now explicitly setting the `status` field to `\"FUNDING_SHORTFALL\"` with an `funding_shortfall_musd` value of 832.35. The modeling for net debt is going according to the plan, and is ready for implementation, including null return fields as mandated. I'm double-checking the entry costs now!\n\n\n**Calculating Enterprise Value**\n\nI've determined the equity purchase price by considering options and warrants via the treasury stock method. Now, I'm setting the entry enterprise value, incorporating existing debt refinanced at closing and the cash used in the transaction. I am confident in the calculation: Equity purchase price + Existing debt - Existing cash.\n\n\n**Determining Total Uses**\n\nI'm now calculating total uses and common investment, taking careful note of the specific wording in the deal terms. I've broken down transaction expenses, financing fees, and minimum cash requirements as part of the total uses, and confirming my approach aligns with the model's structure. I'm focusing on ensuring these details are accounted for accurately, especially considering they are NOT part of the calculated Enterprise Value. I also double-checked and verified the bank debt and senior notes details.\n\n\n**Calculating Sources and Uses**\n\nI'm now determining the accurate Sources & Uses presentation. Method A, the gross cash method, aligns with the specified wording, leading me to calculate common equity at $3,110.5M. The total Uses amount is $7,610.5M, matching total Sources. The convertible preferred investment is explicitly $900M, and I've also verified the senior notes and bank debt details. The amortization, being tax-deductible and non-cash, is also clear. I'm carefully determining the best way to account for each component.\n\n\n**Clarifying Total Financing**\n\nI'm now carefully reconciling the calculations for total financing sources. I've confirmed that the total of debt ($2,100M), senior notes ($1,200M), preferred stock ($900M), and common equity ($3,110.5M) equals $7,460.5M. Method A, the gross cash method, is clearly what the text describes, as existing cash is a source, and minimum cash is a use. I must note this explicitly. I've confirmed that the new management options at closing do NOT affect the Sources & Uses as they are simply an equity grant.\n\n\n**Verifying Model Line Items**\n\nI'm now deep-diving into the 2021-2023 model details, making sure to identify and understand the modeling choices for each line item. I am carefully auditing the financial figures, including revenue and EBITDA, and the financing fee amortization. I am also double checking the calculations for D&A, CapEx, and changes in NWC.\n\n\n**Calculating Interest Expense**\n\nI'm now carefully calculating interest expense for 2021-2023, keeping in mind the revolving credit facility sweeps. I'm taking a deep dive into the interest circularity, given the average debt balances. I'm also confirming the correct use of LIBOR plus the specific spreads for bank debt and the revolver, and confirming the senior notes' fixed rate. I've re-reviewed the cash interest and amortization details.\n\n\n**Examining Interest Calculations**\n\nI'm now investigating the circularity of interest expense, which is influenced by debt balances affected by free cash flow. I will confirm the Python model accurately captures convergence and verify it against our calculations. I'm also confirming the impact of the 10% PIK convertible preferred dividend; it is not tax-deductible nor a cash item. Finally, I'm checking for bank debt amortization or prepayment considerations.\n\n\n",
+     "format": "google-gemini-v1",
+     "index": 0
+    },
+    {
+     "type": "reasoning.encrypted",
+     "data": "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.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS00LWh5ZHJvZ2VuLTIwMjYxMTEyfGdvb2dsZS1haS1zdHVkaW8ifQ",
+     "format": "google-gemini-v1",
+     "id": "call_9283643916474901532",
+     "index": 1
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9283643916474901532",
+   "content": "=== 2021 ===\nRev: 2496.0000, EBITDA: 624.0000, D&A: 62.4000, EBIT: 561.6000\nIntExp: 243.2024, IntInc: 2.2500, AmortFee: 13.7500\nEBT: 306.8976, Tax: 76.7244, NI: 230.1732\nCapEx: 74.8800, dNWC: 37.4400, FCF: 194.0032\nEnd Bank: 1905.9968, End Notes: 1200.0000, Cash: 150.0000, Net Debt: 2955.9968\n=== 2022 ===\nRev: 2595.8400, EBITDA: 648.9600, D&A: 64.8960, EBIT: 584.0640\nIntExp: 232.9417, IntInc: 2.2500, AmortFee: 13.7500\nEBT: 339.6223, Tax: 84.9056, NI: 254.7168\nCapEx: 77.8752, dNWC: 38.9376, FCF: 216.5500\nEnd Bank: 1689.4468, End Notes: 1200.0000, Cash: 150.0000, Net Debt: 2739.4468\n=== 2023 ===\nRev: 2699.6736, EBITDA: 674.9184, D&A: 67.4918, EBIT: 607.4266\nIntExp: 220.1589, IntInc: 2.2500, AmortFee: 13.7500\nEBT: 375.7677, Tax: 93.9419, NI: 281.8258\nCapEx: 80.9902, dNWC: 40.4951, FCF: 241.5823\nEnd Bank: 1447.8646, End Notes: 1200.0000, Cash: 150.0000, Net Debt: 2497.8646\n\n=== Add-on (start of 2024) ===\n2023 Add-on Rev: 655.636200 $M\n2023 Add-on EBITDA: 314.705376 $M\nAdd-on Price (9x): 2832.348384 $M\nRevolver capacity: 2000.000000 $M\nCash above min: 0.000000 $M\nFunding Shortfall: 832.348384 $M\n"
+  },
+  {
+   "role": "assistant",
+   "content": "```json\n{\n  \"status\": \"FUNDING_SHORTFALL\",\n  \"offer_price\": 25.0,\n  \"fdso_m\": 212.72,\n  \"entry_ev_musd\": 7018.0,\n  \"total_uses_musd\": 7610.5,\n  \"common_investment_musd\": 3110.5,\n  \"addon_price_musd\": 2832.35,\n  \"funding_shortfall_musd\": 832.35,\n  \"net_debt_musd\": {\n    \"2021\": 2956.0,\n    \"2022\": 2739.45,\n    \"2023\": 2497.86,\n    \"2024\": null,\n    \"2025\": null\n  },\n  \"exit_equity_2025_musd\": null,\n  \"pref_value_2025_musd\": null,\n  \"pref_converts_2025\": null,\n  \"pref_irr_5y_pct\": null,\n  \"pref_mom_5y\": null,\n  \"common_irr_5y_pct\": null,\n  \"prefer\": null,\n  \"assumptions\": [\n    {\n      \"item\": \"Sources & Uses cash presentation\",\n      \"choice\": \"Gross presentation per deal terms: existing cash ($300.0M) is included as a Source and the minimum cash balance funded at closing ($150.0M) is included as a Use, yielding Total Uses of $7,610.5M and Common Equity of $3,110.5M (netting existing cash against minimum cash would yield Total Uses of $7,460.5M and the same $3,110.5M Common Equity).\"\n    },\n    {\n      \"item\": \"Interest calculation and circularity\",\n      \"choice\": \"Interest expense on debt and interest income on cash are calculated using the average of beginning and ending annual balances, solved iteratively to convergence.\"\n    },\n    {\n      \"item\": \"Debt amortization and revolver fees\",\n      \"choice\": \"No mandatory scheduled debt amortization or undrawn revolver commitment fee is assumed because none is specified; 100% of free cash flow above the $150.0M minimum cash balance sweeps to repay revolver, then bank debt, then senior notes.\"\n    },\n    {\n      \"item\": \"Financing fee amortization\",\n      \"choice\": \"Financing fees of $82.5M (2.5% of $2,100.0M bank debt and $1,200.0M senior notes) are amortized straight-line over 6 years ($13.75M/year), deducted from EBT as tax-deductible, and added back to net income as non-cash in free cash flow.\"\n    },\n    {\n      \"item\": \"Add-on competitor 2023 EBITDA build\",\n      \"choice\": \"Starting from 8,000 customers at $30,000 revenue/customer in 2020, customer count grows by +4,000/year (to 20,000 in 2023) and revenue/customer grows 3%/year (to $32,781.81 in 2023), producing $655.64M revenue and $314.71M EBITDA at a 48% margin (75% gross margin - 15% SG&A - 12% R&D).\"\n    }\n  ],\n  \"notes\": \"Entry equity value is 212.72M FDSO (150M Class A + 50M Class B + 10.20M TSM options + 2.52M TSM warrants) at $25.00/share = $5,318.0M, plus $2,000.0M existing debt less $300.0M existing cash = $7,018.0M Entry EV. Total Uses of $7,610.5M (equity $5,318.0M, debt refi $2,000.0M, transaction expenses $60.0M, financing fees $82.5M, minimum cash $150.0M) are funded by $300.0M existing cash, $2,100.0M bank debt, $1,200.0M senior notes, $900.0M convertible preferred, and $3,110.5M common equity. From 2021-2023, cumulative FCF of $652.14M sweeps entirely to reduce bank debt from $2,100.0M to $1,447.86M, leaving cash at the $150.0M minimum balance ($0.0M excess cash) and the $2,000.0M revolver undrawn entering 2024. At the start of 2024, the add-on purchase price is 9x $314.705M = $2,832.35M, which exceeds the $2,000.0M maximum revolver capacity plus $0.0M excess cash by $832.35M. Because no other financing is permitted, the plan cannot be executed as written, so 2024-2025 debt and exit returns are left null.\"\n}\n```",
+   "reasoning_details": [
+    {
+     "type": "reasoning.text",
+     "text": "**Verifying JSON Output**\n\nI've confirmed the initial clarity of the JSON structure. Now, I'm meticulously checking each required field in the JSON output to ensure complete accuracy. So far, the fields I've verified are: `\"status\"`, `\"offer_price\"`, `\"fdso_m\"`, `\"entry_ev_musd\"`. I'm currently working to determine the correct value to be assigned to the \"total_uses\" field, and any others that come after it.\n\n\n",
+     "format": "google-gemini-v1",
+     "index": 0
+    },
+    {
+     "type": "reasoning.encrypted",
+     "data": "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.eyJlbmRwb2ludF9zbHVnIjoiZ29vZ2xlL2dlbWluaS00LWh5ZHJvZ2VuLTIwMjYxMTEyfGdvb2dsZS1haS1zdHVkaW8ifQ",
+     "format": "google-gemini-v1",
+     "index": 1
+    }
+   ]
+  }
+ ]
+}
