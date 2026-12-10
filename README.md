@@ -2,7 +2,7 @@
 
 # IB Deck Agent Eval
 
-**Can LLM agents deliver investment-bank board deck pages? DeepSeek V4 Pro vs. four frontier models**
+**Evaluating LLM agents on investment-banking board presentations**
 
 [Report (Chinese)](REPORT.md) | [Report with figures (HTML)](report/report_final.html) | [Per-deck scores](report/per_deck_scores.md) | [Runs and trajectories](results/ib_pilot/)
 
@@ -21,12 +21,9 @@
 
 ## 1. Introduction
 
-A financial-analysis agent is useful when it hands over a file someone can use, not just when it gets the numbers right. This repository takes four investment-bank board decks from public SEC filings (valuation materials presented to the board in take-private deals) as the answer key, reconstructs their inputs, and asks five models, in the same harness, to compute the valuation from raw data and build three pages each. Each deck is scored by 497 code checks and a blind human review.
+IB Deck Agent Eval tests whether an LLM agent can build investment-banking presentation pages from raw data. Each case is based on a board presentation filed with the SEC in a take-private transaction. We reconstruct the inputs an analyst would have had (financial data, the page template and a written brief from the MD). The agent computes the valuation and builds three PowerPoint pages, which we compare with the original pages.
 
-- **Real target:** the answer key is pages that banks actually delivered to a board, not a spec written for the test.
-- **End to end:** the model reads the brief and data, writes code to compute, builds the PPTX from a template, and replies within 60 steps.
-- **Judged as rendered:** the human reviewer reads each page as PowerPoint renders it; code checks are a secondary signal.
-- **Fully traceable:** every trajectory, delivered deck, raw score and the unblinding key are in the repo.
+We evaluate DeepSeek V4 Pro, GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 4 Hydrogen and Qwen4 Max in the same harness. Each deck is scored by 497 automated checks on the PPTX file and by a blind human review of the rendered pages. All trajectories, delivered decks and raw scores are included in this repository.
 
 ## 2. Main Results
 
@@ -38,29 +35,29 @@ A financial-analysis agent is useful when it hands over a file someone can use, 
 | Qwen4 Max | **4/4** | 3.8 | 3 | 95.6% | $1.69 | 49.7 | 0/4 |
 | DeepSeek V4 Pro | 2/4 | 4.5 | 5 | 92.0% | **$0.35** | 164.2 | 0/4 |
 
-One run per model per case, one human rater. Cost and time are summed over the four cases; bold marks the best in each column.
+One run per model per case and a single human rater. Cost and time are totals over the four cases. The best value in each column is in bold.
 
 <p align="center"><img src="report/figures/fig1_key_metrics_en.png" width="90%"></p>
 
 **Findings**
 
-1. **Computation is no longer the bottleneck; the gap appears after rendering.** Code-check pass rates differ by only 6.2 points, while human penalties differ 5.6x. 12 of the 14 critical errors are content running off the page or overlapping other content. Only GPT has no critical error.
-2. **Code checks are a biased proxy.** They catch only 19% of the errors the human reviewer marked.
-3. **DeepSeek is the cheapest but does not deliver reliably.** It cost $0.35 for all four cases, under 40% of GPT's cost, but replied within 60 steps in only 2 of 4 cases and took 13x GPT's total time.
+1. Code-check pass rates are close (92.0% to 98.2%), but the mean human penalty per deck ranges from 10.0 to 55.8. Most of the gap is layout: 12 of the 14 critical errors are content that runs off the slide or overlaps other content. GPT-6.2 Sol is the only model with no critical error.
+2. The automated checks found 19% of the errors marked in the human review. They read the shape sizes declared in the file, so they miss problems that only appear after rendering, such as table rows that grow taller than declared.
+3. DeepSeek V4 Pro had the lowest cost, $0.35 for the four cases (38% of GPT-6.2 Sol's cost). It sent a final reply within the 60-step limit in 2 of 4 cases, and its total run time was 164 minutes against 12 minutes for GPT-6.2 Sol.
 
-**Ranking:** GPT-6.2 Sol > Claude Sonnet 5.5 > Gemini 4 Hydrogen > Qwen4 Max > DeepSeek V4 Pro. Ranks 3 and 4 are close.
+Ordered by mean human rank: GPT-6.2 Sol, Claude Sonnet 5.5, Gemini 4 Hydrogen, Qwen4 Max, DeepSeek V4 Pro. Gemini 4 Hydrogen and Qwen4 Max are close.
 
-The same page side by side (left: correct answer rebuilt from the answer key; middle: DeepSeek; right: GPT; red boxes mark errors):
+Example from case MS-1, page 2. Left: reference rebuilt from the answer key. Middle: DeepSeek V4 Pro. Right: GPT-6.2 Sol. Red boxes mark errors.
 
 <p align="center"><img src="report/figures/fig5_ms1_table_en.jpg" width="100%"></p>
 
-More comparisons, the error breakdown and DeepSeek's trajectory analysis are in [section 4 of the report](REPORT.md#4-分析).
+More examples, the error analysis and the DeepSeek V4 Pro trajectory analysis are in [section 4 of the report](REPORT.md#4-分析) (Chinese).
 
 ## 3. Evaluation Setup
 
-**Cases.** Four board decks from SC 13E-3 exhibits of two transactions, labeled JPM-1, GS-1, BOFA-1 and MS-1 (code names only). Each case asks for three pages, with 111, 141, 118 and 127 code checks respectively, 497 in total.
+**Cases.** The four decks come from SC 13E-3 exhibits in two transactions. We refer to them as JPM-1, GS-1, BOFA-1 and MS-1; these are case IDs only. Each case asks for three pages and has 111, 141, 118 and 127 automated checks respectively (497 in total).
 
-**Models.** All called through OpenRouter with provider defaults and no per-model tuning.
+**Models.** All models are called through OpenRouter with default sampling settings and no per-model tuning.
 
 | Model | OpenRouter ID | Provider |
 |---|---|---|
@@ -70,13 +67,13 @@ More comparisons, the error breakdown and DeepSeek's trajectory analysis are in 
 | Gemini 4 Hydrogen | `google/gemini-4-hydrogen` | Google AI Studio |
 | Qwen4 Max | `qwen/qwen4-max` | Alibaba |
 
-DeepSeek's first-party endpoint is unavailable under the account's no-training privacy setting, so it runs on third-party hosts. The other models are pinned to their first-party provider with no fallback.
+The DeepSeek first-party endpoint is not available under our account's no-training privacy setting, so DeepSeek V4 Pro runs on third-party hosts restricted to fp8 or bf16. The other models are pinned to their first-party provider with fallback disabled.
 
-**Harness.** A small custom agent loop with three tools: `list_files`, `read_file` (paged) and `run_python` (no network, 120 s timeout). The run stops at 60 steps, or after the same call repeats 3 times in a row.
+**Harness.** A minimal agent loop with three tools: `list_files`, `read_file` (paged) and `run_python` (no network, 120 s timeout). A run ends when the model sends its final reply, after 60 steps, or when the same tool call is repeated three times in a row.
 
 **Scoring.**
-- Code checks ([`scripts/grade_ib.py`](scripts/grade_ib.py)): numbers, table structure, colors, page numbers, footnotes and overlaps. The reference deck scores 100%, and injecting one error fails only the matching check.
-- Blind human review ([`review/RUBRIC.md`](review/RUBRIC.md)): files carry random IDs. Each deck is judged better, same or worse than the original (after GDPval), the five decks in each case are ranked, and errors fall into 15 categories with penalties of 1, 5 and 25 for minor, major and critical (after MQM).
+- Automated checks ([`scripts/grade_ib.py`](scripts/grade_ib.py)) cover numbers, table structure, colors, page numbers, footnotes and overlaps. We validated them by grading the reference deck (100%) and copies with single injected errors (only the matching check fails).
+- Human review ([`review/RUBRIC.md`](review/RUBRIC.md)) is blind: files are shuffled and renamed with random IDs. The rater compares each deck with the original page (better, on par or worse, following GDPval), ranks the five decks within each case, and logs errors in 15 categories with MQM-style penalties of 1, 5 and 25 points for minor, major and critical errors.
 
 <details>
 <summary><b>Full prompts (identical for all models)</b></summary>
@@ -101,15 +98,15 @@ User message (`USER`):
 The MD's brief is in 00_brief.md; the template and data files are in the same folder. Please build the pages.
 ````
 
-Brief: `00_brief.md` in each case folder, written as an MD's note to an analyst, about 1,000 to 1,300 words. Example: [MS-1](data/task_files_ib/MS-1/00_brief.md).
+Brief: each case folder has a `00_brief.md`, written as instructions from an MD to an analyst (about 1,000 to 1,300 words). Example: [MS-1](data/task_files_ib/MS-1/00_brief.md).
 
-Truncation notice ([`harness/agent.py`](harness/agent.py), at most twice per run, same for all models):
+Truncation notice ([`harness/agent.py`](harness/agent.py)), sent at most twice per run when output is cut off before any tool call:
 
 ````text
 Your last reply was cut off at the output length limit before any tool call was sent. Send smaller pieces of code: build the deck over several run_python calls.
 ````
 
-Step-budget notice (only in the ablation in section 5 of the report, `--budget-notice 45`):
+Step-budget notice, used only in the ablation in section 5 of the report (`--budget-notice 45`):
 
 ````text
 Step budget: you have used {step} of {max_steps} steps. If the deliverable is complete, stop checking and send your final ```json reply now. Otherwise finish the remaining work and reply within the next {max_steps - step} steps.
@@ -141,45 +138,45 @@ The `prompts/` folder holds prompts for the earlier calculation tasks (L1 to L5)
 
 Trajectories cited in the report: section 4.3, [`results/ib_pilot/traj/deepseek__deepseek-v4-pro-0813/GS-1_r1.json`](results/ib_pilot/traj/deepseek__deepseek-v4-pro-0813/GS-1_r1.json); section 4.4 (L4-M2), [`results/l4_pass1/traj/deepseek__deepseek-v4-pro-0813/M2_r1.json`](results/l4_pass1/traj/deepseek__deepseek-v4-pro-0813/M2_r1.json).
 
-The report, rubric and reviewer notes are in Chinese, as the task required. Code, prompts and data are in English.
+The report, rubric and reviewer notes are written in Chinese. Code, prompts and task data are in English.
 
 ## 5. Reproduce
 
 ```bash
 python3.13 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
-# No model calls: recompute the human-review summary, section 4 numbers and figures
+# Recompute the human-review summary, analysis numbers and figures (no model calls)
 .venv/bin/python scripts/analyze_human_scores.py review/human_scores.json
 .venv/bin/python scripts/analyze_insights.py
 .venv/bin/python scripts/make_figures.py
 
-# Dry run with the mock client, no cost
+# Dry run with the mock client (no API calls)
 .venv/bin/python scripts/run_ib.py --tag try --cases GS-1 --models "DeepSeek V4 Pro" --max-cost 0 --mock
 
-# Real run: set OPENROUTER_API_KEY in .env (see .env.example); a cost cap is required
+# Real run: set OPENROUTER_API_KEY in .env (see .env.example). --max-cost is required.
 .venv/bin/python scripts/run_ib.py --tag try --cases GS-1 --models "DeepSeek V4 Pro" --max-cost 1 --run-cap 0.5
 ```
 
-Total spend for all experiments was $35.95, of which the deck study was $9.23.
+Total API spend was $35.95 across all experiments, of which $9.23 was for the deck cases.
 
 ## 6. Limitations
 
-- One run per model per case: results show direction, not statistical significance.
-- One human rater, who knew the study's hypotheses.
-- The harness and grader were written with help from Claude Code, and a Claude model is among those tested. Findings that Claude Code surfaced and the rater confirmed account for 16% of all penalty points; the ranking was also checked using rater-only findings.
+- Each model was run once per case, so the results show direction but not statistical significance.
+- A single rater scored all 20 decks. File identities were hidden, but the rater knew the study's hypotheses.
+- The harness and grader were written with Claude Code, and a Claude model is among those evaluated. Errors first found by Claude Code and then confirmed by the rater account for 16% of all penalty points. Penalty points from rater-found errors alone are: GPT-6.2 Sol 28, Claude Sonnet 5.5 107, Gemini 4 Hydrogen 108, Qwen4 Max 110, DeepSeek V4 Pro 182 ([`report/human_eval_summary.md`](report/human_eval_summary.md)).
 
 ## 7. Data Notes
 
-- The original bank pages, and comparison pages made from them, were used only for local scoring and are not in the repo. The source material is public SC 13E-3 exhibits on SEC EDGAR. The "correct answer" pages in `report/figures/render/` are rebuilt from the answer key, not the originals.
-- Downloaded 10-K and 10-Q filings (about 130 MB) are not included; `scripts/fetch_10q.py` and related scripts fetch them again from EDGAR. Inputs to the calculation tasks are excerpts from these public filings; bank names that appear there are the companies' lenders or underwriters and are unrelated to the deck cases.
-- The PPTX copies used for blind review are identical to those in `results/ib_pilot/files/` except for a cleared author field. Trial-run folders (`*_mock`, `*_smoke`, `smoke*`) are not included.
-- Local paths in trajectories are replaced with `/Users/USER`.
+- The original pages, and comparison images made from them, were used only for local scoring and are not included. The source documents are public SC 13E-3 exhibits on SEC EDGAR. The reference pages in `report/figures/render/` are rebuilt from the answer key.
+- The 10-K and 10-Q filings (about 130 MB) are not included; `scripts/fetch_10q.py` and related scripts download them from EDGAR. The calculation-task inputs are excerpts from these filings. Bank names that appear in them refer to the companies' lenders or underwriters and are unrelated to the deck cases.
+- The PPTX files used for blind review are the files in `results/ib_pilot/files/` with the author field cleared. Trial-run folders (`*_mock`, `*_smoke`, `smoke*`) are not included.
+- Local paths in trajectories have been replaced with `/Users/USER`.
 
 ## 8. Citation
 
 ```bibtex
 @misc{ibdeckagenteval2026,
-  title  = {IB Deck Agent Eval: Evaluating LLM Agents on Investment-Bank Board Deck Delivery},
+  title  = {IB Deck Agent Eval: Evaluating LLM Agents on Investment-Banking Board Presentations},
   author = {LuLu1016},
   year   = {2026},
   url    = {https://github.com/LuLu1016/ib-deck-agent-eval}
