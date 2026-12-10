@@ -2,35 +2,35 @@
 
 # IB Deck Agent Eval
 
-**投行 board deck 交付评测：DeepSeek V4 Pro 与四个主流模型对比**
+**Can LLM agents deliver investment-bank board deck pages? DeepSeek V4 Pro vs. four frontier models**
 
-[报告全文](REPORT.md) | [带图单文件报告（HTML）](report/report_final.html) | [逐份评分](report/per_deck_scores.md) | [运行记录与 trajectory](results/ib_pilot/)
+[Report (Chinese)](REPORT.md) | [Report with figures (HTML)](report/report_final.html) | [Per-deck scores](report/per_deck_scores.md) | [Runs and trajectories](results/ib_pilot/)
 
 </div>
 
-## 目录
+## Table of Contents
 
-1. [简介](#1-简介)
-2. [主要结果](#2-主要结果)
-3. [评测设置](#3-评测设置)
-4. [仓库结构](#4-仓库结构)
-5. [复现](#5-复现)
-6. [局限](#6-局限)
-7. [数据说明](#7-数据说明)
-8. [引用](#8-引用)
+1. [Introduction](#1-introduction)
+2. [Main Results](#2-main-results)
+3. [Evaluation Setup](#3-evaluation-setup)
+4. [Repository Layout](#4-repository-layout)
+5. [Reproduce](#5-reproduce)
+6. [Limitations](#6-limitations)
+7. [Data Notes](#7-data-notes)
+8. [Citation](#8-citation)
 
-## 1. 简介
+## 1. Introduction
 
-金融分析 Agent 的价值在于交出能直接用的文件，而不只是算对数字。本仓库以 SEC 公开的 4 份投行 board deck（take-private 交易中提交董事会的估值材料）为标准答案，反推其输入数据，让五个模型在同一 harness 下从原始数据算出估值并各做 3 页 PPT，再用 497 项代码检查和人工盲评打分。
+A financial-analysis agent is useful when it hands over a file someone can use, not just when it gets the numbers right. This repository takes four investment-bank board decks from public SEC filings (valuation materials presented to the board in take-private deals) as the answer key, reconstructs their inputs, and asks five models, in the same harness, to compute the valuation from raw data and build three pages each. Each deck is scored by 497 code checks and a blind human review.
 
-- **场景真实：** 标准答案是投行实际交付给董事会的页面，不是自拟的规范。
-- **端到端：** 模型要读题面和数据、写代码计算、按模板出 PPT，并在 60 步内答复。
-- **以 render 结果为准：** 人工逐页查看 PowerPoint 渲染后的页面，代码检查只作辅助。
-- **全程可追溯：** 每次运行的 trajectory、交付的 PPT、原始评分和揭盲对照都在仓库中。
+- **Real target:** the answer key is pages that banks actually delivered to a board, not a spec written for the test.
+- **End to end:** the model reads the brief and data, writes code to compute, builds the PPTX from a template, and replies within 60 steps.
+- **Judged as rendered:** the human reviewer reads each page as PowerPoint renders it; code checks are a secondary signal.
+- **Fully traceable:** every trajectory, delivered deck, raw score and the unblinding key are in the repo.
 
-## 2. 主要结果
+## 2. Main Results
 
-| 模型 | 按时答复 | 人工平均排名 | 致命错误 | 代码检查 | 总成本 | 总用时（分钟） | 与原版相当 |
+| Model | Replied in budget | Mean human rank | Critical errors | Code checks | Total cost | Total time (min) | On par with original |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | GPT-6.2 Sol | **4/4** | **1.2** | **0** | **98.2%** | $0.91 | **12.4** | **1/4** |
 | Claude Sonnet 5.5 | **4/4** | 2.5 | 3 | 96.8% | $2.60 | 19.5 | 0/4 |
@@ -38,50 +38,50 @@
 | Qwen4 Max | **4/4** | 3.8 | 3 | 95.6% | $1.69 | 49.7 | 0/4 |
 | DeepSeek V4 Pro | 2/4 | 4.5 | 5 | 92.0% | **$0.35** | 164.2 | 0/4 |
 
-每个模型每个案例运行 1 次，评分人 1 名；成本和用时为 4 个案例合计，粗体为该列最优。
+One run per model per case, one human rater. Cost and time are summed over the four cases; bold marks the best in each column.
 
 <p align="center"><img src="report/figures/fig1_key_metrics.png" width="90%"></p>
 
-**主要发现**
+**Findings**
 
-1. **计算已不是瓶颈，差距出现在 render 之后。** 代码检查通过率只差 6.2 个百分点，人工扣分差 5.6 倍；14 个致命错误中 12 个是内容出界或遮挡，只有 GPT 没有致命错误。
-2. **代码检查是有偏的代理指标**，只查出人工所标错误的 19%。
-3. **DeepSeek 最便宜，但交付不稳定。** 4 个案例共 $0.35，不到 GPT 的四成；但只有 2 个在 60 步内答复，总用时是 GPT 的 13 倍。
+1. **Computation is no longer the bottleneck; the gap appears after rendering.** Code-check pass rates differ by only 6.2 points, while human penalties differ 5.6x. 12 of the 14 critical errors are content running off the page or overlapping other content. Only GPT has no critical error.
+2. **Code checks are a biased proxy.** They catch only 19% of the errors the human reviewer marked.
+3. **DeepSeek is the cheapest but does not deliver reliably.** It cost $0.35 for all four cases, under 40% of GPT's cost, but replied within 60 steps in only 2 of 4 cases and took 13x GPT's total time.
 
-**排序：** GPT-6.2 Sol > Claude Sonnet 5.5 > Gemini 4 Hydrogen > Qwen4 Max > DeepSeek V4 Pro。第 3、4 名差距很小。
+**Ranking:** GPT-6.2 Sol > Claude Sonnet 5.5 > Gemini 4 Hydrogen > Qwen4 Max > DeepSeek V4 Pro. Ranks 3 and 4 are close.
 
-同一页的对比（左：按标准答案重建的正确答案；中：DeepSeek；右：GPT。红框为错误位置）：
+The same page side by side (left: correct answer rebuilt from the answer key; middle: DeepSeek; right: GPT; red boxes mark errors, notes in Chinese):
 
 <p align="center"><img src="report/figures/fig5_ms1_table.jpg" width="100%"></p>
 
-更多对比图、错误归因和 DeepSeek 的 trajectory 分析见 [报告第 4 节](REPORT.md#4-分析)。
+More comparisons, the error breakdown and DeepSeek's trajectory analysis are in [section 4 of the report](REPORT.md#4-分析).
 
-## 3. 评测设置
+## 3. Evaluation Setup
 
-**案例。** 4 份 board deck 来自 SEC SC 13E-3 附件中的两宗交易，记为 JPM-1、GS-1、BOFA-1、MS-1（均为代号）。每个案例要求做 3 页，代码检查项分别为 111、141、118、127，共 497 项。
+**Cases.** Four board decks from SC 13E-3 exhibits of two transactions, labeled JPM-1, GS-1, BOFA-1 and MS-1 (code names only). Each case asks for three pages, with 111, 141, 118 and 127 code checks respectively, 497 in total.
 
-**模型。** 全部通过 OpenRouter 调用，使用服务商默认参数，不为任何模型调优。
+**Models.** All called through OpenRouter with provider defaults and no per-model tuning.
 
-| 模型 | OpenRouter ID | 服务商 |
+| Model | OpenRouter ID | Provider |
 |---|---|---|
-| DeepSeek V4 Pro | `deepseek/deepseek-v4-pro-0813` | 第三方托管，限 fp8 或 bf16 |
+| DeepSeek V4 Pro | `deepseek/deepseek-v4-pro-0813` | Third-party hosts, fp8 or bf16 only |
 | GPT-6.2 Sol | `openai/gpt-6.2-sol` | OpenAI |
 | Claude Sonnet 5.5 | `anthropic/claude-sonnet-5.5` | Anthropic |
 | Gemini 4 Hydrogen | `google/gemini-4-hydrogen` | Google AI Studio |
 | Qwen4 Max | `qwen/qwen4-max` | Alibaba |
 
-DeepSeek 的官方接口因账户的不训练隐私设置无法使用，只能走第三方托管；其余模型锁定原厂、不允许回退。
+DeepSeek's first-party endpoint is unavailable under the account's no-training privacy setting, so it runs on third-party hosts. The other models are pinned to their first-party provider with no fallback.
 
-**Harness。** 自写的 agent loop，三个工具：`list_files`、`read_file`（分页读取）、`run_python`（断网，120 秒超时）。上限 60 步，同一调用连续重复 3 次即终止。
+**Harness.** A small custom agent loop with three tools: `list_files`, `read_file` (paged) and `run_python` (no network, 120 s timeout). The run stops at 60 steps, or after the same call repeats 3 times in a row.
 
-**评分。**
-- 代码检查（[`scripts/grade_ib.py`](scripts/grade_ib.py)）：数字、表格结构、配色、页码、脚注和重叠，参考答案满分，改错一处只有对应检查失败。
-- 人工盲评（[`review/RUBRIC.md`](review/RUBRIC.md)）：文件随机编号，对照原版判断更好、相当或更差（参考 GDPval）；案例内 5 份排序；错误分 15 类，轻微、严重、致命各扣 1、5、25 分（参考 MQM）。
+**Scoring.**
+- Code checks ([`scripts/grade_ib.py`](scripts/grade_ib.py)): numbers, table structure, colors, page numbers, footnotes and overlaps. The reference deck scores 100%, and injecting one error fails only the matching check.
+- Blind human review ([`review/RUBRIC.md`](review/RUBRIC.md)): files carry random IDs. Each deck is judged better, same or worse than the original (after GDPval), the five decks in each case are ranked, and errors fall into 15 categories with penalties of 1, 5 and 25 for minor, major and critical (after MQM).
 
 <details>
-<summary><b>Prompt 原文（所有模型相同）</b></summary>
+<summary><b>Full prompts (identical for all models)</b></summary>
 
-系统提示词（[`scripts/run_ib.py`](scripts/run_ib.py) 中的 `SYSTEM`）：
+System prompt (`SYSTEM` in [`scripts/run_ib.py`](scripts/run_ib.py)):
 
 ````text
 You are an investment banking analyst. Tools: list_files, read_file (text files), run_python (task files,
@@ -95,85 +95,87 @@ template.pptx. Check the deck before you finish (open it again with python-pptx 
 {"delivered": ["board_pages.pptx"], "answer": "the one-line reply the brief asks for", "notes": "one or two sentences"}
 ````
 
-用户消息（`USER`）：
+User message (`USER`):
 
 ````text
 The MD's brief is in 00_brief.md; the template and data files are in the same folder. Please build the pages.
 ````
 
-题面：每个案例的 `00_brief.md`，以 MD 口吻写成，约 1000 到 1300 个英文词，例如 [MS-1](data/task_files_ib/MS-1/00_brief.md)。
+Brief: `00_brief.md` in each case folder, written as an MD's note to an analyst, about 1,000 to 1,300 words. Example: [MS-1](data/task_files_ib/MS-1/00_brief.md).
 
-输出被截断时的提示（[`harness/agent.py`](harness/agent.py)，每次运行最多 2 次，所有模型相同）：
+Truncation notice ([`harness/agent.py`](harness/agent.py), at most twice per run, same for all models):
 
 ````text
 Your last reply was cut off at the output length limit before any tool call was sent. Send smaller pieces of code: build the deck over several run_python calls.
 ````
 
-收尾提示（只用于报告第 5 节的消融实验，`--budget-notice 45`）：
+Step-budget notice (only in the ablation in section 5 of the report, `--budget-notice 45`):
 
 ````text
 Step budget: you have used {step} of {max_steps} steps. If the deliverable is complete, stop checking and send your final ```json reply now. Otherwise finish the remaining work and reply within the next {max_steps - step} steps.
 ````
 
-`prompts/` 目录中是前期计算题（L1 到 L5）的提示词，与 PPT 案例无关。
+The `prompts/` folder holds prompts for the earlier calculation tasks (L1 to L5), not for the deck cases.
 
 </details>
 
-## 4. 仓库结构
+## 4. Repository Layout
 
-| 路径 | 内容 | 报告章节 |
+| Path | Contents | Report section |
 |---|---|---|
-| `data/task_files_ib/<案例>/` | 模型拿到的全部输入：题面 `00_brief.md`、数据文件、模板 | 2 |
-| `scripts/run_ib.py` | 运行案例；prompt 在文件开头 | 2 |
-| `harness/`，`config/models.json` | agent loop、工具、模型和服务商设置；`agent.py` 的 `budget_notice_at` 是收尾提示 | 2，5 |
-| `data/gold/ib_*.json`，`scripts/grade_ib.py` | 标准答案（含原版四舍五入的容差）和 497 项代码检查 | 2，3 |
-| `scripts/ib_*_pack.py`，`scripts/ref_ib_*.py` | 从原版反推输入；生成参考答案 PPT，并可注入错误来测试判分器 | 2 |
-| `results/ib_pilot/` | `runs.jsonl` 每次运行的得分和失败项，`traj/` 完整 trajectory，`files/` 交付的 PPT，`superseded/` Gemini 撞上输出上限的首次运行 | 3，4 |
-| `review/` | 盲评标准 `RUBRIC.md`、原始评分 `human_scores.json`（盲评编号）、揭盲对照 `blind_key.json` | 2，3 |
-| `report/per_deck_scores.md` | 20 份逐份打分、14 个致命错误、代码检查的漏判和误判 | 3，4 |
-| `scripts/analyze_human_scores.py` → `report/human_eval_summary.md` | 揭盲汇总：排名、扣分分项、违反题面和惯例、评分人标注和 AI 复核补充 | 3，7 |
-| `scripts/analyze_insights.py` | 第 4 节的相关系数、MS-1 表格边距、长题组花费 | 4 |
-| `scripts/make_figures.py` → `report/figures/fig1` 到 `fig4` | 报告图 1、2、3、5；步数和每步用时从 trajectory 计算 | 3，4 |
-| `scripts/make_compare_figs.py` → `report/figures/fig5_*.jpg` | 报告图 4a 到 4d；输入是 `report/figures/render/` 下的 PowerPoint 截图 | 4.1 |
-| `results/ib_stop_ctrl/`，`results/ib_stop_notice/` | 收尾提示消融，各 3 次 | 5 |
-| `results/` 其余目录，`report/tables.md` | 前期 37 道计算题（含 L4-M2、K1、K2），`scripts/summarize*.py` 汇总 | 2，4.4，5 |
-| `scripts/build_report_html.py`，`scripts/count_words.py` | 由 `REPORT.md` 生成 HTML；字数统计 | |
+| `data/task_files_ib/<case>/` | Everything the model receives: brief `00_brief.md`, data files, template | 2 |
+| `scripts/run_ib.py` | Runs the cases; prompts at the top of the file | 2 |
+| `harness/`, `config/models.json` | Agent loop, tools, model and provider settings; `budget_notice_at` in `agent.py` is the step-budget notice | 2, 5 |
+| `data/gold/ib_*.json`, `scripts/grade_ib.py` | Answer key (with the original's rounding tolerance) and the 497 code checks | 2, 3 |
+| `scripts/ib_*_pack.py`, `scripts/ref_ib_*.py` | Reconstruct inputs from the original; build the reference deck and inject errors to test the grader | 2 |
+| `results/ib_pilot/` | `runs.jsonl` scores and failed checks per run, `traj/` full trajectories, `files/` delivered decks, `superseded/` Gemini's first run that hit the output limit | 3, 4 |
+| `review/` | Rubric `RUBRIC.md`, raw scores `human_scores.json` (blind IDs), unblinding key `blind_key.json` | 2, 3 |
+| `report/per_deck_scores.md` | Scores for all 20 decks, the 14 critical errors, code-check misses and false alarms | 3, 4 |
+| `scripts/analyze_human_scores.py` → `report/human_eval_summary.md` | Unblinded summary: ranks, penalty breakdown, spec vs. convention, rater vs. AI-assisted findings | 3, 7 |
+| `scripts/analyze_insights.py` | Section 4 correlations, MS-1 table cell margins, long-task costs | 4 |
+| `scripts/make_figures.py` → `report/figures/fig1` to `fig4` | Report figures 1, 2, 3 and 5; steps and seconds per step from trajectories | 3, 4 |
+| `scripts/make_compare_figs.py` → `report/figures/fig5_*.jpg` | Report figures 4a to 4d, from PowerPoint renders in `report/figures/render/` | 4.1 |
+| `results/ib_stop_ctrl/`, `results/ib_stop_notice/` | Step-budget notice ablation, 3 runs each | 5 |
+| Other `results/` folders, `report/tables.md` | The 37 earlier calculation tasks (incl. L4-M2, K1, K2), summarized by `scripts/summarize*.py` | 2, 4.4, 5 |
+| `scripts/build_report_html.py`, `scripts/count_words.py` | Build the HTML report from `REPORT.md`; word count | |
 
-报告第 4.3 节引用的 trajectory：[`results/ib_pilot/traj/deepseek__deepseek-v4-pro-0813/GS-1_r1.json`](results/ib_pilot/traj/deepseek__deepseek-v4-pro-0813/GS-1_r1.json)；第 4.4 节的 L4-M2：[`results/l4_pass1/traj/deepseek__deepseek-v4-pro-0813/M2_r1.json`](results/l4_pass1/traj/deepseek__deepseek-v4-pro-0813/M2_r1.json)。
+Trajectories cited in the report: section 4.3, [`results/ib_pilot/traj/deepseek__deepseek-v4-pro-0813/GS-1_r1.json`](results/ib_pilot/traj/deepseek__deepseek-v4-pro-0813/GS-1_r1.json); section 4.4 (L4-M2), [`results/l4_pass1/traj/deepseek__deepseek-v4-pro-0813/M2_r1.json`](results/l4_pass1/traj/deepseek__deepseek-v4-pro-0813/M2_r1.json).
 
-## 5. 复现
+The report, rubric and reviewer notes are in Chinese, as the task required. Code, prompts and data are in English.
+
+## 5. Reproduce
 
 ```bash
 python3.13 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
-# 不调用模型：重算人工评分汇总、第 4 节数字和图
+# No model calls: recompute the human-review summary, section 4 numbers and figures
 .venv/bin/python scripts/analyze_human_scores.py review/human_scores.json
 .venv/bin/python scripts/analyze_insights.py
 .venv/bin/python scripts/make_figures.py
 
-# 用 mock client 跑通流程，不花钱
+# Dry run with the mock client, no cost
 .venv/bin/python scripts/run_ib.py --tag try --cases GS-1 --models "DeepSeek V4 Pro" --max-cost 0 --mock
 
-# 真实运行：在 .env 中设置 OPENROUTER_API_KEY（见 .env.example），必须给出花费上限
+# Real run: set OPENROUTER_API_KEY in .env (see .env.example); a cost cap is required
 .venv/bin/python scripts/run_ib.py --tag try --cases GS-1 --models "DeepSeek V4 Pro" --max-cost 1 --run-cap 0.5
 ```
 
-全部实验的总花费为 $35.95，其中 PPT 研究 $9.23。
+Total spend for all experiments was $35.95, of which the deck study was $9.23.
 
-## 6. 局限
+## 6. Limitations
 
-- 每个案例每个模型只运行 1 次，结果只能说明方向，不足以判断显著性。
-- 评分人 1 名，了解研究假设。
-- harness 和判分器由 Claude Code 协助编写，被测模型中也有 Claude。AI 复核补充（Claude Code 找到、经评分人确认的条目）占总扣分的 16%，排序已对照只看评分人标注的结果。
+- One run per model per case: results show direction, not statistical significance.
+- One human rater, who knew the study's hypotheses.
+- The harness and grader were written with help from Claude Code, and a Claude model is among those tested. Findings that Claude Code surfaced and the rater confirmed account for 16% of all penalty points; the ranking was also checked using rater-only findings.
 
-## 7. 数据说明
+## 7. Data Notes
 
-- 原版投行页面及由它生成的对照页只用于本地评分，不在仓库中。原始材料是 SEC EDGAR 上公开的 SC 13E-3 附件。`report/figures/render/` 中的“正确答案”是按标准答案重建的页面，不是原版。
-- 下载的 10-K、10-Q 原文（约 130 MB）不在仓库中，可用 `scripts/fetch_10q.py` 等脚本从 EDGAR 重新下载。计算题的输入摘录自这些公开文件，其中出现的银行名称是公司的贷款方或承销商，与 board deck 案例无关。
-- 盲评用的 PPT 副本与 `results/ib_pilot/files/` 中的文件相同，只清除了作者字段。试运行目录（`*_mock`、`*_smoke`、`smoke*`）未收录。
-- trajectory 中的本机路径已替换为 `/Users/USER`。
+- The original bank pages, and comparison pages made from them, were used only for local scoring and are not in the repo. The source material is public SC 13E-3 exhibits on SEC EDGAR. The "correct answer" pages in `report/figures/render/` are rebuilt from the answer key, not the originals.
+- Downloaded 10-K and 10-Q filings (about 130 MB) are not included; `scripts/fetch_10q.py` and related scripts fetch them again from EDGAR. Inputs to the calculation tasks are excerpts from these public filings; bank names that appear there are the companies' lenders or underwriters and are unrelated to the deck cases.
+- The PPTX copies used for blind review are identical to those in `results/ib_pilot/files/` except for a cleared author field. Trial-run folders (`*_mock`, `*_smoke`, `smoke*`) are not included.
+- Local paths in trajectories are replaced with `/Users/USER`.
 
-## 8. 引用
+## 8. Citation
 
 ```bibtex
 @misc{ibdeckagenteval2026,
