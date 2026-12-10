@@ -4,6 +4,7 @@ Input: PowerPoint renders in report/figures/render/ (reference rebuilt from the 
 Output: report/figures/fig5_*.jpg. Red boxes mark errors; numbered notes under each panel explain them.
 Box coordinates are in the 1267x952 render pixels.
 """
+import re
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
@@ -20,8 +21,10 @@ def font(size, bold=False):
 
 def wrap(text, f, width, draw):
     lines, cur = [], ""
-    for ch in text:
-        if draw.textlength(cur + ch, font=f) > width and ch not in "，。、）)；：,.":
+    ascii_text = sum(c.isascii() for c in text) > 0.8 * len(text)
+    tokens = re.findall(r"\S+\s*", text) if ascii_text else text   # English wraps by word, Chinese by character
+    for ch in tokens:
+        if cur and draw.textlength(cur.rstrip() + ch.rstrip(), font=f) > width and ch not in "，。、）)；：,.":
             lines.append(cur); cur = ch
         else:
             cur += ch
@@ -118,4 +121,17 @@ figure("fig5_ms1_dcf.jpg", "案例 4（MS-1）第 3 页：DCF 表头（内容错
     panel("ms1_p3_ds.jpg", "DeepSeek V4 Pro", [(1, (374, 310, 1214, 344))],
           ["① 表头写成 8.5% 8.5% 8.5% / 9.0% 9.0% 9.0% / 9.5% 9.5% 9.5%，下面的数值却按正确顺序计算，读者会把数值对应到错误的折现率（致命，C1）。"],
           "排名 4/5"),
+])
+
+
+# English version of figure 4a, for the GitHub README
+figure("fig5_ms1_table_en.jpg", "Case 4 (MS-1), page 2: review of offer proposals", [
+    panel("ms1_p2_ref.jpg", "Correct answer", [], ["The whole table and all 5 notes fit on the page; the header uses thin rules only."],
+          "rebuilt from the answer key"),
+    panel("ms1_p2_ds.jpg", "DeepSeek V4 Pro", [(1, (376, 808, 1216, 950)), (2, (378, 212, 1212, 290))],
+          ["① Notes sit on top of the table; the table runs about 1.5 inches past the page and its last rows fall off (critical, L2).",
+           "② Header uses navy fill with white borders, unlike the template (major, L3)."], "rank 4/5"),
+    panel("ms1_p2_gpt.jpg", "GPT-6.2 Sol", [(1, (515, 220, 636, 242))],
+          ["Table and notes fit on the page.",
+           "① The rule under Offer Date spans only one column (minor, F2)."], "rank 1/5"),
 ])

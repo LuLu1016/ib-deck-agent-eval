@@ -1,7 +1,7 @@
 """Draw the report figures from the run records and the human scores.
 
 Inputs:  results/ib_pilot/runs.jsonl, review/human_scores.json, review/blind_key.json
-Outputs: report/figures/fig1_key_metrics.png, fig2_penalty_source.png, fig3_cost_quality.png, fig4_trajectory.png
+Outputs: report/figures/fig1_key_metrics.png (and _en for the README), fig2_penalty_source.png, fig3_cost_quality.png, fig4_trajectory.png
 """
 import json
 import os
@@ -89,19 +89,32 @@ def hbar(ax, values, title, fmt, xmax):
     style(ax)
 
 
-def fig1(m):
+FIG1_TEXT = {
+    "zh": dict(acc="代码检查准确率（%，越高越好）", pen="人工盲评平均扣分（每份，越低越好）",
+               cost="总成本（4 个案例，美元）", min="总耗时（4 个案例，分钟）",
+               title="5 个模型在 4 个投行 board deck 案例上的表现（每个案例 1 次）",
+               note="数据：results/ib_pilot/runs.jsonl，review/human_scores.json。扣分按 MQM：轻微 1、严重 5、致命 25。",
+               out="fig1_key_metrics.png"),
+    "en": dict(acc="Code-check pass rate (%, higher is better)", pen="Mean human penalty per deck (lower is better)",
+               cost="Total cost, 4 cases (USD)", min="Total time, 4 cases (minutes)",
+               title="5 models on 4 investment-bank board deck cases (1 run per case)",
+               note="Data: results/ib_pilot/runs.jsonl, review/human_scores.json. MQM-style penalties: minor 1, major 5, critical 25.",
+               out="fig1_key_metrics_en.png"),
+}
+
+
+def fig1(m, lang="zh"):
+    t = FIG1_TEXT[lang]
     fig, axes = plt.subplots(2, 2, figsize=(10, 6.4), dpi=200)
     get = lambda k: [m[l][k] for l in ORDER]
-    hbar(axes[0, 0], get("acc"), "代码检查准确率（%，越高越好）", lambda v: f"{v:.1f}%", 112)
-    hbar(axes[0, 1], get("penalty_avg"), "人工盲评平均扣分（每份，越低越好）", lambda v: f"{v:.1f}", 66)
-    hbar(axes[1, 0], get("cost"), "总成本（4 个案例，美元）", lambda v: f"${v:.2f}", 3.8)
-    hbar(axes[1, 1], get("minutes"), "总耗时（4 个案例，分钟）", lambda v: f"{v:.1f}", 196)
-    fig.suptitle("5 个模型在 4 个投行 board deck 案例上的表现（每个案例 1 次）",
-                 x=0.02, ha="left", fontsize=13, color=TEXT)
-    fig.text(0.02, 0.005, "数据：results/ib_pilot/runs.jsonl，review/human_scores.json。扣分按 MQM：轻微 1、严重 5、致命 25。",
-             fontsize=8.5, color=TEXT2)
+    hbar(axes[0, 0], get("acc"), t["acc"], lambda v: f"{v:.1f}%", 112)
+    hbar(axes[0, 1], get("penalty_avg"), t["pen"], lambda v: f"{v:.1f}", 66)
+    hbar(axes[1, 0], get("cost"), t["cost"], lambda v: f"${v:.2f}", 3.8)
+    hbar(axes[1, 1], get("minutes"), t["min"], lambda v: f"{v:.1f}", 196)
+    fig.suptitle(t["title"], x=0.02, ha="left", fontsize=13, color=TEXT)
+    fig.text(0.02, 0.005, t["note"], fontsize=8.5, color=TEXT2)
     fig.tight_layout(rect=(0, 0.03, 1, 0.95))
-    fig.savefig(os.path.join(OUT, "fig1_key_metrics.png"), facecolor="white")
+    fig.savefig(os.path.join(OUT, t["out"]), facecolor="white")
 
 
 def fig2(m):
@@ -217,6 +230,7 @@ if __name__ == "__main__":
         d = m[l]
         print(f"{SHORT[l]:9s} acc {d['acc']:.1f}  penalty {d['penalty_avg']:.1f}  layout {d['layout']:.0f}  cost {d['cost']:.2f}  min {d['minutes']:.0f}")
     fig1(m)
+    fig1(m, "en")
     fig2(m)
     fig3(m)
     fig4(m)

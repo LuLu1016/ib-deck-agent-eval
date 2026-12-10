@@ -40,7 +40,7 @@ A financial-analysis agent is useful when it hands over a file someone can use, 
 
 One run per model per case, one human rater. Cost and time are summed over the four cases; bold marks the best in each column.
 
-<p align="center"><img src="report/figures/fig1_key_metrics.png" width="90%"></p>
+<p align="center"><img src="report/figures/fig1_key_metrics_en.png" width="90%"></p>
 
 **Findings**
 
@@ -50,9 +50,9 @@ One run per model per case, one human rater. Cost and time are summed over the f
 
 **Ranking:** GPT-6.2 Sol > Claude Sonnet 5.5 > Gemini 4 Hydrogen > Qwen4 Max > DeepSeek V4 Pro. Ranks 3 and 4 are close.
 
-The same page side by side (left: correct answer rebuilt from the answer key; middle: DeepSeek; right: GPT; red boxes mark errors, notes in Chinese):
+The same page side by side (left: correct answer rebuilt from the answer key; middle: DeepSeek; right: GPT; red boxes mark errors):
 
-<p align="center"><img src="report/figures/fig5_ms1_table.jpg" width="100%"></p>
+<p align="center"><img src="report/figures/fig5_ms1_table_en.jpg" width="100%"></p>
 
 More comparisons, the error breakdown and DeepSeek's trajectory analysis are in [section 4 of the report](REPORT.md#4-分析).
 
@@ -133,8 +133,8 @@ The `prompts/` folder holds prompts for the earlier calculation tasks (L1 to L5)
 | `report/per_deck_scores.md` | Scores for all 20 decks, the 14 critical errors, code-check misses and false alarms | 3, 4 |
 | `scripts/analyze_human_scores.py` → `report/human_eval_summary.md` | Unblinded summary: ranks, penalty breakdown, spec vs. convention, rater vs. AI-assisted findings | 3, 7 |
 | `scripts/analyze_insights.py` | Section 4 correlations, MS-1 table cell margins, long-task costs | 4 |
-| `scripts/make_figures.py` → `report/figures/fig1` to `fig4` | Report figures 1, 2, 3 and 5; steps and seconds per step from trajectories | 3, 4 |
-| `scripts/make_compare_figs.py` → `report/figures/fig5_*.jpg` | Report figures 4a to 4d, from PowerPoint renders in `report/figures/render/` | 4.1 |
+| `scripts/make_figures.py` → `report/figures/fig1` to `fig4` | Report figures 1, 2, 3 and 5 (plus `fig1_key_metrics_en.png` for this README); steps and seconds per step from trajectories | 3, 4 |
+| `scripts/make_compare_figs.py` → `report/figures/fig5_*.jpg` | Report figures 4a to 4d (plus `fig5_ms1_table_en.jpg` for this README), from PowerPoint renders in `report/figures/render/` | 4.1 |
 | `results/ib_stop_ctrl/`, `results/ib_stop_notice/` | Step-budget notice ablation, 3 runs each | 5 |
 | Other `results/` folders, `report/tables.md` | The 37 earlier calculation tasks (incl. L4-M2, K1, K2), summarized by `scripts/summarize*.py` | 2, 4.4, 5 |
 | `scripts/build_report_html.py`, `scripts/count_words.py` | Build the HTML report from `REPORT.md`; word count | |
